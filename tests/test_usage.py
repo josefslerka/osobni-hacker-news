@@ -7,11 +7,12 @@ from unittest.mock import Mock
 from google import genai
 from google.genai.types import GenerateContentResponseUsageMetadata
 
-from src.summarize import Article, llm_generator, summarize_articles
+from src.summarize import Article, VERIFICATION_INSTRUCTION, llm_generator, summarize_articles
 from src.usage import GEMINI_MODEL, OPENAI_MODEL, Usage
 
 
 def test_gemini_reports_cache_thinking_and_validation_retry(monkeypatch, make_entry):
+    source = "The council scheduled the opening of the new building for March."
     model = Mock()
     model.generate_content.side_effect = [
         SimpleNamespace(text="malformed JSON", usage_metadata=GenerateContentResponseUsageMetadata(
@@ -20,22 +21,27 @@ def test_gemini_reports_cache_thinking_and_validation_retry(monkeypatch, make_en
         )),
         SimpleNamespace(text=json.dumps({"items": [{
             "entry_id": 1, "title_cs": "Nový plán", "summary_cs": "Otevření je plánováno na březen.",
-            "category": None, "is_promo": False,
+            "evidence": [source], "category": None, "is_promo": False,
         }]}), usage_metadata=GenerateContentResponseUsageMetadata(
             prompt_token_count=200, candidates_token_count=40, thoughts_token_count=10,
         )),
+        SimpleNamespace(text='{"items":[{"entry_id":1,"supported":true}]}',
+                        usage_metadata=GenerateContentResponseUsageMetadata(
+                            prompt_token_count=100, candidates_token_count=16,
+                        )),
     ]
     monkeypatch.setattr(genai, "Client", lambda **kwargs: nullcontext(SimpleNamespace(models=model)))
     usage = Usage(GEMINI_MODEL)
 
     with llm_generator("gemini", "placeholder", usage) as generate:
-        entry, = summarize_articles([Article(make_entry(), "Podklady pro novou stavbu", None)], (), generate)
+        entry, = summarize_articles([Article(make_entry(), source, None)], (), generate)
 
     assert entry.summarized
     assert model.generate_content.call_args.kwargs["model"] == "gemini-3-flash-preview"
-    assert usage.requests == usage.measured_requests == 2
-    assert (usage.input_tokens, usage.cached_input_tokens, usage.output_tokens) == (1200, 400, 100)
-    assert usage.estimated_usd() == Decimal("0.00072")
+    assert model.generate_content.call_args.kwargs["config"].system_instruction == VERIFICATION_INSTRUCTION
+    assert usage.requests == usage.measured_requests == 3
+    assert (usage.input_tokens, usage.cached_input_tokens, usage.output_tokens) == (1300, 400, 116)
+    assert usage.estimated_usd() == Decimal("0.000818")
 
 
 def test_usage_reports_partial_estimate_and_unmeasured_calls(tmp_path, capsys):

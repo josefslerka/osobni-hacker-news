@@ -7,12 +7,14 @@ from bs4 import BeautifulSoup
 
 from src.cache import load_cache, save_cache
 from src.main import update_feed
+from src.summarize import VerificationBatch
 
 
 def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_path, now, make_entry):
     path = tmp_path / "data" / "entries.json"
     output = tmp_path / "dist"
     old_date = now - timedelta(days=3)
+    evidence = "Plánovaná úprava začne na jaře."
     save_cache(path, {
         1: make_entry(1, summarized=True, summary_cs="Uložené shrnutí.", category="Původní složka"),
         2: make_entry(2, published_at=old_date, summarized=True),
@@ -24,7 +26,7 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
 
     def row(entry_id, feed_id, published=None, **extra):
         return {"id": entry_id, "feed_id": feed_id, "title": f"Titulek {entry_id}",
-                "content": "<p>Pouze vstup modelu.</p>", "published": (published or now).isoformat(),
+                "content": f"<p>Pouze vstup modelu. {evidence}</p>", "published": (published or now).isoformat(),
                 "url": "https://example.org/clanek?token=dropme&id=11", **extra}
 
     client = Mock()
@@ -39,15 +41,20 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
     ]
     client.cached_entries.return_value = [row(2, 20, old_date), row(6, 40, old_date), row(7, 30, old_date)]
 
-    def generate(body):
+    def generate(body, instructions, schema):
         request = json.loads(body)
+        if schema is VerificationBatch:
+            assert "Pouze vstup modelu" not in body and "Soukromý vstup" not in body
+            return json.dumps({"items": [
+                {"entry_id": item["entry_id"], "supported": True} for item in request["articles"]
+            ]})
         assert request["allowed_categories"] == ["Veřejné"]
         assert "Soukromý vstup" not in body and "dropme" not in body
         assert [item["entry_id"] for item in request["articles"]] == [3, 4, 8]
         assert request["articles"][1]["assigned_category"] is None
         return json.dumps({"items": [
             {"entry_id": entry_id, "title_cs": f"Nový titul {entry_id}",
-             "summary_cs": "Významná změna se projeví během jara.", "category": "Veřejné",
+             "summary_cs": "Významná změna se projeví během jara.", "evidence": [evidence], "category": "Veřejné",
              "is_promo": entry_id == 8}
             for entry_id in (3, 4, 8)
         ]})
