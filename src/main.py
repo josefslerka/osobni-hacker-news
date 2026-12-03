@@ -1,0 +1,118 @@
+"""Hodinová aktualizace cache a sestavení statického webu."""
+
+import logging
+import os
+import sys
+from contextlib import AbstractContextManager
+from datetime import UTC, datetime
+from pathlib import Path
+
+import requests
+from dotenv import load_dotenv
+
+from .cache import (
+    DISPLAY_WINDOW, OTHER, RETENTION, Cache, CacheError, load_cache, retain_recent, save_cache,
+)
+from .fetch_feedbin import (
+    DEFAULT_EXCLUDED_CATEGORIES, FeedbinClient, FeedbinError, article_text,
+    entry_metadata, feed_folders,
+)
+from .render import render_site
+from .summarize import Article, Generate, llm_generator, summarize_articles
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def update_feed(
+    client: FeedbinClient,
+    generator: AbstractContextManager[Generate],
+    *,
+    excluded_categories: str,
+    cache_path: Path,
+    output_dir: Path,
+    now: datetime,
+) -> tuple[int, int]:
+    cached = retain_recent(load_cache(cache_path), now)
+    sources = client.subscriptions()
+    folders = feed_folders(client.taggings(), excluded_categories)
+    rows = {
+        row["id"]: row for row in client.recent_entries(now - DISPLAY_WINDOW)
+        if type(row.get("id")) is int
+    }
+    # Znovu ověřit složku i u starších položek. Feed ID zůstává jen v paměti.
+    for row in client.cached_entries(cached.keys() - rows.keys()):
+        rows[row["id"]] = row
+
+    updated: Cache = {}
+    pending: list[Article] = []
+    cutoff = now - RETENTION
+    for entry_id, row in rows.items():
+        feed_id = row.get("feed_id")
+        if type(feed_id) is not int or feed_id not in sources or feed_id in folders.excluded_feeds:
+            continue
+        entry = entry_metadata(row, sources[feed_id])
+        if entry is None or not cutoff <= entry.published_at <= now:
+            continue
+
+        assigned_category = folders.assigned.get(feed_id)
+        previous = cached.get(entry_id)
+        if previous is not None and previous.summarized:
+            category = assigned_category or (
+                previous.category if previous.category in folders.allowed else OTHER
+            )
+            updated[entry_id] = entry.model_copy(update={
+                "title_cs": previous.title_cs, "summary_cs": previous.summary_cs,
+                "is_promo": previous.is_promo, "summarized": True, "category": category,
+            })
+        else:
+            pending.append(Article(entry, article_text(row), assigned_category))
+
+    if pending:
+        pending.sort(key=lambda article: article.entry.published_at, reverse=True)
+        with generator as generate:
+            for entry in summarize_articles(pending, folders.allowed, generate):
+                updated[entry.entry_id] = entry
+
+    shown = render_site(updated.values(), output_dir, now)
+    save_cache(cache_path, updated)
+    return shown, sum(not entry.summarized for entry in updated.values())
+
+
+def main() -> int:
+    # SDK mohou v režimu ladění zaznamenávat požadavky. Aplikace vypisuje jen vlastní stav.
+    logging.disable(logging.CRITICAL)
+    try:
+        load_dotenv(ROOT / ".env", interpolate=False, verbose=False)
+        required = ("FEEDBIN_EMAIL", "FEEDBIN_PASSWORD", "LLM_API_KEY")
+        missing = [key for key in required if not os.getenv(key, "").strip()]
+        if missing:
+            print(f"Chybí nastavení {', '.join(missing)}.", file=sys.stderr)
+            return 1
+
+        provider = (os.getenv("LLM_PROVIDER") or "gemini").strip().casefold()
+        if provider not in {"gemini", "openai"}:
+            print("LLM_PROVIDER musí být gemini nebo openai.", file=sys.stderr)
+            return 1
+
+        with requests.Session() as session:
+            shown, pending = update_feed(
+                FeedbinClient(session, os.environ["FEEDBIN_EMAIL"], os.environ["FEEDBIN_PASSWORD"]),
+                llm_generator(provider, os.environ["LLM_API_KEY"]),
+                excluded_categories=os.getenv("EXCLUDED_CATEGORIES", DEFAULT_EXCLUDED_CATEGORIES),
+                cache_path=ROOT / "data" / "entries.json",
+                output_dir=ROOT / "dist",
+                now=datetime.now(UTC),
+            )
+    except (CacheError, FeedbinError) as error:
+        print(str(error), file=sys.stderr)
+        return 1
+    except Exception:
+        print("Aktualizace selhala při zpracování dat nebo sestavení webu.", file=sys.stderr)
+        return 1
+
+    print(f"Vygenerováno {shown} položek. Položky k opakování shrnutí: {pending}.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

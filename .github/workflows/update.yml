@@ -1,0 +1,82 @@
+name: Aktualizace agregátoru
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - name: Načíst aktuální výchozí větev
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: refs/heads/${{ github.event.repository.default_branch }}
+
+      - name: Připravit Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Nainstalovat závislosti
+        run: python -m pip install -r requirements.txt
+
+      - name: Spustit testy bez živých API
+        run: python -m pytest -q
+
+      - name: Sestavit web
+        env:
+          FEEDBIN_EMAIL: ${{ secrets.FEEDBIN_EMAIL }}
+          FEEDBIN_PASSWORD: ${{ secrets.FEEDBIN_PASSWORD }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          EXCLUDED_CATEGORIES: ${{ vars.EXCLUDED_CATEGORIES || 'Lifestyle & Beletrie' }}
+        run: python -m src.main
+
+      - name: Uložit změněnou cache
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if git diff --quiet -- data/entries.json; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/entries.json
+          git commit -m 'Aktualizace cache Feedbinu [skip ci]'
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+
+      - name: Nahrát web pro GitHub Pages
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0
+        with:
+          path: dist
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Nasadit na GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

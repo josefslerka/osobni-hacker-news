@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Osobní Hacker News</title>
+  <style>{{ css | safe }}</style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <h1>Osobní Hacker News</h1>
+      <p class="updated">Aktualizováno <time id="updated-at" datetime="{{ updated_at }}"></time></p>
+    </header>
+
+    <section class="toolbar" aria-label="Filtry článků">
+      <div id="categories" class="categories" role="group" aria-label="Kategorie"></div>
+      <div class="toolbar-actions">
+        <input id="search" type="search" aria-label="Hledat v článcích" placeholder="Hledat v článcích" autocomplete="off">
+        <button id="expand-all" class="expand-all" type="button" disabled>Rozbalit vše</button>
+      </div>
+    </section>
+
+    <p id="status" class="sr-only" role="status" aria-atomic="true"></p>
+    <p id="empty" class="empty" hidden></p>
+    <ol id="entries" class="entries" role="list"></ol>
+    <noscript><p class="empty">Pro zobrazení článků zapněte JavaScript.</p></noscript>
+  </main>
+
+  <template id="entry-template">
+    <li class="entry">
+      <span class="rank" aria-hidden="true"></span>
+      <article>
+        <div class="entry-heading">
+          <h2 class="entry-title"></h2>
+          <span class="source"></span>
+        </div>
+        <div class="entry-meta">
+          <time class="age"></time>
+          <span class="category"></span>
+          <button class="summary-toggle" type="button" aria-expanded="false">[+ shrnutí]</button>
+        </div>
+        <div class="drawer" aria-hidden="true">
+          <div class="drawer-inner">
+            <div class="summary">
+              <p class="summary-text"></p>
+              <p class="original"><span>Původní titulek</span> <span class="original-title"></span></p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </li>
+  </template>
+
+  <script type="application/json" id="entries-data">{{ entries_json | safe }}</script>
+  <script>{{ js | safe }}</script>
+</body>
+</html>
