@@ -20,7 +20,7 @@ Veřejný přehled RSS článků a newsletterů z Feedbinu. Každou hodinu se st
    | Proměnná | Hodnota |
    | --- | --- |
    | `EXCLUDED_CATEGORIES` | Názvy složek oddělené čárkami, například `Lifestyle & Beletrie, Interní newslettery`. Výchozí seznam obsahuje `Lifestyle & Beletrie`. Samotná čárka značí prázdný seznam. |
-   | `LLM_PROVIDER` | Výchozí `gemini` používá Gemini 3.8 Flash. Volba `openai` používá `gpt-4o-mini`. |
+   | `LLM_PROVIDER` | Výchozí `gemini` používá `gemini-3-flash-preview`. Volba `openai` používá `gpt-4o-mini`. |
 
 4. V **Settings → Pages → Build and deployment → Source** vyberte **GitHub Actions**. Pokud prostředí `github-pages` omezuje větve, povolte výchozí větev. Pravidla výchozí větve musí umožnit přímý push aktualizované cache z workflow. [Nastavení zdroje pro GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 5. V **Settings → Secrets and variables → Actions → Secrets** přidejte přes **New repository secret** tři hodnoty.
@@ -56,7 +56,8 @@ python -m pytest -q
 
 ## Data a provoz
 
-- HTML článku se očistí v paměti. Zvolený poskytovatel LLM obdrží titulek a nejvýše 6 000 znaků očištěného textu. Veřejný repozitář a web používají metadata a vygenerované české shrnutí. Externí odkazy přicházejí o běžné sledovací a osobní parametry i o fragment. [Gemini 3.8 Flash](https://aistudio.google.com/docs/models/gemini-3.8-flash), [OpenAI GPT-4o mini](https://developers.openai.com/api/docs/models/gpt-4o-mini)
+- HTML článku se očistí v paměti. Zvolený poskytovatel LLM obdrží titulek a nejvýše 6 000 znaků očištěného textu. Veřejný repozitář a web používají metadata a vygenerované české shrnutí. Externí odkazy přicházejí o běžné sledovací a osobní parametry i o fragment.
+- Přehled každého běhu v GitHub Actions obsahuje počty vstupních, cachovaných a výstupních tokenů, volání bez údajů a odhad v USD podle standardního ceníku. Ve výstupních tokenech Gemini je započtené i uvažování modelu. Skutečné účtované částky jsou dostupné v účtu zvoleného poskytovatele. [Ceník Gemini 3 Flash Preview](https://aistudio.google.com/docs/models/gemini-3-flash-preview#pricing), [Ceník GPT-4o mini](https://developers.openai.com/api/docs/models/gpt-4o-mini)
 - `data/entries.json` obsahuje záznamy za sedm dní. Starší položky v aktuálním souboru se mažou. Dříve zveřejněná metadata mohou být nadále dostupná v historii commitů. Vyloučené složky proto nastavte před prvním zpracováním příslušného zdroje.
 - Při každém běhu se načtou aktuální odběry a složky. Položky ze sedmidenní cache, které chybí v čerstvých výsledcích, se znovu ověří podle ID. Změny složek a odběrů se tak použijí i na starší položky. Při více povolených složkách rozhoduje abecední řazení bez rozlišení velikosti písmen. Hotové shrnutí se použije z cache. U nezařazeného záznamu se dříve vybraná kategorie zachová, pokud složka stále existuje. [Feedbin API pro položky](https://github.com/feedbin/feedbin-api/blob/master/content/entries.md)
 - Při neplatné odpovědi dávky zkusí aplikace jednotlivé články. Položky bez výsledku dostanou původní titulek a čekají na další běh. Pokud selže samotné načítání Feedbinu, zůstane online poslední úspěšně nasazená stránka.

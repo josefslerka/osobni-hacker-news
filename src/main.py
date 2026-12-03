@@ -19,6 +19,7 @@ from .fetch_feedbin import (
 )
 from .render import render_site
 from .summarize import Article, Generate, llm_generator, summarize_articles
+from .usage import MODELS, Usage
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -81,6 +82,7 @@ def update_feed(
 def main() -> int:
     # SDK mohou v režimu ladění zaznamenávat požadavky. Aplikace vypisuje jen vlastní stav.
     logging.disable(logging.CRITICAL)
+    usage = None
     try:
         load_dotenv(ROOT / ".env", interpolate=False, verbose=False)
         required = ("FEEDBIN_EMAIL", "FEEDBIN_PASSWORD", "LLM_API_KEY")
@@ -90,14 +92,15 @@ def main() -> int:
             return 1
 
         provider = (os.getenv("LLM_PROVIDER") or "gemini").strip().casefold()
-        if provider not in {"gemini", "openai"}:
+        if provider not in MODELS:
             print("LLM_PROVIDER musí být gemini nebo openai.", file=sys.stderr)
             return 1
 
+        usage = Usage(MODELS[provider])
         with requests.Session() as session:
             shown, pending = update_feed(
                 FeedbinClient(session, os.environ["FEEDBIN_EMAIL"], os.environ["FEEDBIN_PASSWORD"]),
-                llm_generator(provider, os.environ["LLM_API_KEY"]),
+                llm_generator(provider, os.environ["LLM_API_KEY"], usage),
                 excluded_categories=os.getenv("EXCLUDED_CATEGORIES", DEFAULT_EXCLUDED_CATEGORIES),
                 cache_path=ROOT / "data" / "entries.json",
                 output_dir=ROOT / "dist",
@@ -109,6 +112,9 @@ def main() -> int:
     except Exception:
         print("Aktualizace selhala při zpracování dat nebo sestavení webu.", file=sys.stderr)
         return 1
+    finally:
+        if usage is not None:
+            usage.report(os.getenv("GITHUB_STEP_SUMMARY"))
 
     print(f"Vygenerováno {shown} položek. Položky k opakování shrnutí: {pending}.")
     return 0

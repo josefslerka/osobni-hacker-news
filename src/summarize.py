@@ -11,10 +11,9 @@ from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
 from .cache import OTHER, Entry
 from .fetch_feedbin import ARTICLE_LIMIT
+from .usage import MODELS, Usage
 
 BATCH_SIZE = 10
-GEMINI_MODEL = "gemini-3.8-flash"
-OPENAI_MODEL = "gpt-4o-mini"
 MAX_OUTPUT_TOKENS = 8_192
 Generate = Callable[[str], str]
 
@@ -86,7 +85,7 @@ class Article:
 
 
 @contextmanager
-def llm_generator(provider: str, api_key: str) -> Iterator[Generate]:
+def llm_generator(provider: str, api_key: str, usage: Usage) -> Iterator[Generate]:
     schema = SummaryBatch.model_json_schema()
     if provider == "gemini":
         from google import genai
@@ -104,9 +103,16 @@ def llm_generator(provider: str, api_key: str) -> Iterator[Generate]:
             http_options=types.HttpOptions(timeout=60_000),
         ) as client:
             def gemini(payload: str) -> str:
+                usage.requests += 1
                 result = client.models.generate_content(
-                    model=GEMINI_MODEL, contents=payload, config=config,
+                    model=MODELS[provider], contents=payload, config=config,
                 )
+                tokens = result.usage_metadata
+                if tokens is not None:
+                    output = (tokens.candidates_token_count or 0) + (tokens.thoughts_token_count or 0)
+                    if tokens.total_token_count is not None and tokens.prompt_token_count is not None:
+                        output = max(output, tokens.total_token_count - tokens.prompt_token_count)
+                    usage.record(tokens.prompt_token_count, tokens.cached_content_token_count, output)
                 return result.text or ""
 
             yield gemini
@@ -115,14 +121,19 @@ def llm_generator(provider: str, api_key: str) -> Iterator[Generate]:
 
         with OpenAI(api_key=api_key, timeout=60, max_retries=1) as client:
             def openai(payload: str) -> str:
+                usage.requests += 1
                 result = client.responses.create(
-                    model=OPENAI_MODEL, instructions=SYSTEM_INSTRUCTION, input=payload,
+                    model=MODELS[provider], instructions=SYSTEM_INSTRUCTION, input=payload,
                     store=False, max_output_tokens=MAX_OUTPUT_TOKENS,
                     text={"format": {
                         "type": "json_schema", "name": "summary_batch",
                         "schema": schema, "strict": True,
                     }},
                 )
+                tokens = result.usage
+                if tokens is not None:
+                    cached = tokens.input_tokens_details
+                    usage.record(tokens.input_tokens, cached.cached_tokens if cached else 0, tokens.output_tokens)
                 return result.output_text
 
             yield openai

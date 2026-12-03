@@ -1,0 +1,51 @@
+import json
+from contextlib import nullcontext
+from decimal import Decimal
+from types import SimpleNamespace
+from unittest.mock import Mock
+
+from google import genai
+from google.genai.types import GenerateContentResponseUsageMetadata
+
+from src.summarize import Article, llm_generator, summarize_articles
+from src.usage import GEMINI_MODEL, OPENAI_MODEL, Usage
+
+
+def test_gemini_reports_cache_thinking_and_validation_retry(monkeypatch, make_entry):
+    model = Mock()
+    model.generate_content.side_effect = [
+        SimpleNamespace(text="malformed JSON", usage_metadata=GenerateContentResponseUsageMetadata(
+            prompt_token_count=1_000, cached_content_token_count=400,
+            candidates_token_count=20, thoughts_token_count=30, total_token_count=1_050,
+        )),
+        SimpleNamespace(text=json.dumps({"items": [{
+            "entry_id": 1, "title_cs": "Nový plán", "summary_cs": "Otevření je plánováno na březen.",
+            "category": None, "is_promo": False,
+        }]}), usage_metadata=GenerateContentResponseUsageMetadata(
+            prompt_token_count=200, candidates_token_count=40, thoughts_token_count=10,
+        )),
+    ]
+    monkeypatch.setattr(genai, "Client", lambda **kwargs: nullcontext(SimpleNamespace(models=model)))
+    usage = Usage(GEMINI_MODEL)
+
+    with llm_generator("gemini", "placeholder", usage) as generate:
+        entry, = summarize_articles([Article(make_entry(), "Podklady pro novou stavbu", None)], (), generate)
+
+    assert entry.summarized
+    assert model.generate_content.call_args.kwargs["model"] == "gemini-3-flash-preview"
+    assert usage.requests == usage.measured_requests == 2
+    assert (usage.input_tokens, usage.cached_input_tokens, usage.output_tokens) == (1200, 400, 100)
+    assert usage.estimated_usd() == Decimal("0.00072")
+
+
+def test_usage_reports_partial_estimate_and_unmeasured_calls(tmp_path, capsys):
+    usage = Usage(OPENAI_MODEL, requests=2)
+    assert usage.estimated_usd() is None
+    usage.record(input_tokens=1_000, cached_tokens=500, output_tokens=200)
+    assert usage.estimated_usd() == Decimal("0.0002325")
+
+    summary = tmp_path / "summary.md"
+    usage.report(str(summary))
+    assert "Volání bez tokenových údajů **1**" in summary.read_text(encoding="utf-8")
+    assert "LLM gpt-4o-mini | volání 2 | s údaji 1" in capsys.readouterr().out
+    assert Usage(GEMINI_MODEL).estimated_usd() == 0
