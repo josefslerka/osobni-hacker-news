@@ -85,6 +85,7 @@ function createRow(entry, index) {
     category: entry.category,
     searchText: searchable([entry.title_cs, entry.title_orig, entry.summary_cs, source, domain, entry.category].join(" ")),
   };
+  setExpanded(row, true);
   toggle.addEventListener("click", () => {
     setExpanded(row, !isExpanded(row));
     updateExpandButton();
@@ -96,9 +97,8 @@ let activeCategory = null;
 let visible = [];
 
 function updateExpandButton() {
-  const allExpanded = visible.length > 0 && visible.every(isExpanded);
   expandAll.disabled = visible.length === 0;
-  expandAll.textContent = allExpanded ? "Sbalit vše" : "Rozbalit vše";
+  expandAll.textContent = rows.some(isExpanded) ? "Sbalit vše" : "Rozbalit vše";
 }
 
 function applyFilters() {
@@ -158,8 +158,8 @@ for (const category of [...counts.keys()].sort(collator.compare)) {
 updated.textContent = formatDate.format(new Date(updated.dateTime));
 search.addEventListener("input", applyFilters);
 expandAll.addEventListener("click", () => {
-  const expand = !visible.every(isExpanded);
-  for (const row of visible) setExpanded(row, expand);
+  const expand = !rows.some(isExpanded);
+  for (const row of rows) setExpanded(row, expand);
   updateExpandButton();
 });
 applyFilters();

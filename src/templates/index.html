@@ -19,7 +19,7 @@
       <div id="categories" class="categories" role="group" aria-label="Kategorie"></div>
       <div class="toolbar-actions">
         <input id="search" type="search" aria-label="Hledat v článcích" placeholder="Hledat v článcích" autocomplete="off">
-        <button id="expand-all" class="expand-all" type="button" disabled>Rozbalit vše</button>
+        <button id="expand-all" class="expand-all" type="button" aria-controls="entries" disabled>Sbalit vše</button>
       </div>
     </section>
 
@@ -37,11 +37,6 @@
           <h2 class="entry-title"></h2>
           <span class="source"></span>
         </div>
-        <div class="entry-meta">
-          <time class="age"></time>
-          <span class="category"></span>
-          <button class="summary-toggle" type="button" aria-expanded="false">[+ shrnutí]</button>
-        </div>
         <div class="drawer" aria-hidden="true">
           <div class="drawer-inner">
             <div class="summary">
@@ -49,6 +44,11 @@
               <p class="original"><span>Původní titulek</span> <span class="original-title"></span></p>
             </div>
           </div>
+        </div>
+        <div class="entry-meta">
+          <time class="age"></time>
+          <span class="category"></span>
+          <button class="summary-toggle" type="button" aria-expanded="false">[+ shrnutí]</button>
         </div>
       </article>
     </li>
