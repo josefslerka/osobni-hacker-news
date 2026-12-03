@@ -46,5 +46,17 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5469595676": {
+    "entry_id": 5469595676,
+    "published_at": "2026-12-03T21:32:14Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/newsletter/the-briefing/the-briefing-12-3-2026/",
+    "title_orig": "How Americans followed the 2026 midterm results",
+    "title_cs": "Jak Američané sledovali výsledky průběžných voleb 2026",
+    "summary_cs": "Společnost Apple oznámila strategické partnerství s více než 20 zpravodajskými organizacemi, jehož cílem je poskytnout umělé inteligenci v rámci asistentky Siri přístup k přesnějšímu a aktuálnějšímu obsahu. Tato iniciativa má zlepšit schopnost systému odpovídat na dotazy uživatelů týkající se aktuálního dění a zpráv. Spolupráce přichází v době, kdy se technologičtí giganti snaží integrovat generativní AI do svých produktů při zachování důvěryhodnosti informací. Krok Applu reflektuje rostoucí potřebu propojovat velké jazykové modely s ověřenými zdroji dat. Tento posun může významně ovlivnit způsob, jakým budou lidé v budoucnu konzumovat denní zpravodajství prostřednictvím hlasových asistentů.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
