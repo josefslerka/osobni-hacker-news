@@ -1,1 +1,50 @@
-{}
+{
+  "5469413505": {
+    "entry_id": 5469413505,
+    "published_at": "2026-11-28T08:15:34Z",
+    "source_name": "The Disinformation Observer",
+    "url": "https://thedisinformationobserver.substack.com/p/this-week-in-information-warfare-e47",
+    "title_orig": "This Week In Information Warfare 22 - 28 Nov 202",
+    "title_cs": "Tento týden v informační válce (22.–28. listopadu 2026)",
+    "summary_cs": "Proruské informační kanály zneužily autentický záběr ukrajinské majorky Olhy Bihar, která v Londýně prezentovala uniformy pro těhotné vojákyně, k šíření lži o nucené mobilizaci žen. Dezinformace, kterou inicioval sankcionovaný zpravodaj RT Chay Bowes, tvrdila, že Ukrajina nutí těhotné ženy bojovat v první linii až do třetího trimestru za peníze západních daňových poplatníků. Ve skutečnosti je služba žen na Ukrajině dobrovolná a zákon umožňuje těhotným vojákyním odejít do civilu nebo nastoupit na mateřskou dovolenou. Případ ukazuje, jak lze vytržením autentického klipu z kontextu vytvořit falešný narativ, který následně přebírají ruské státní agentury jako TASS. Analýza rovněž upozorňuje na neúčinnost osobních sankcí v zamezení šíření manipulativního obsahu na sociálních sítích.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5469428596": {
+    "entry_id": 5469428596,
+    "published_at": "2026-12-03T20:10:01Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/real-americans-on-ai",
+    "title_orig": "Real Americans On AI",
+    "title_cs": "Skuteční Američané a umělá inteligence",
+    "summary_cs": "Debata o umělé inteligenci v USA se často točí kolem vzájemné nevraživosti různých názorových frakcí, které se navzájem obviňují z odtržení od reality běžných občanů. Autor ironicky rozebírá, jak se miliardáři, neziskové organizace, politici i akademici snaží mluvit jménem „skutečných Američanů“, zatímco většinový názor se v historii často mýlil. V liberální společnosti je však klíčové, že i nepopulární názory mají svůj prostor a nemusí se podřizovat tlaku davu, dokud nejsou omezeny zákonem. Text kritizuje tendenci považovat konsenzuální názor za automaticky správný a varuje před předčasným podřizováním se společenskému tlaku. V kontextu AI to znamená, že strach z inovací nemusí být legitimním důvodem pro jejich zastavení jen proto, že jsou v daný moment nepopulární.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5469444109": {
+    "entry_id": 5469444109,
+    "published_at": "2026-12-03T20:19:51Z",
+    "source_name": "NewsGuard's Reality Check",
+    "url": "https://www.newsguardrealitycheck.com/p/russia-claims-ukrainian-crematorium",
+    "title_orig": "Russia Claims Ukrainian Crematorium Is Heating Homes",
+    "title_cs": "Rusko tvrdí, že ukrajinské krematorium vytápí domy",
+    "summary_cs": "Proruské zdroje a dezinformační sítě šíří falešnou zprávu, že starosta Lvova Andrij Sadovyj nařídil napojit nové městské krematorium na topnou síť pro vytápění domácností. Tato tvrzení se opírají o zfalšovaný dokument městské rady, jehož pravost byla vyvrácena, neboť oficiální rozhodnutí pod stejným číslem se týká územního rozvoje. Lvovská radnice označila informace za naprostý podvrh a zdůraznila, že žádné takové plány neexistují. Kampaň se objevila na stovkách webů napojených na síť Pravda a u prokremelských blogerů s cílem diskreditovat Ukrajinu v souvislosti s energetickou krizí. Jde o další z řady morbidních dezinformací, které mají za úkol vykreslit ukrajinské představitele v negativním světle.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5469476588": {
+    "entry_id": 5469476588,
+    "published_at": "2026-12-03T20:18:00Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+    "title_orig": "European Commission: Meta likely broke the law by allowing scam ads",
+    "title_cs": "Evropská komise: Meta pravděpodobně porušila zákon tím, že povolila podvodné reklamy",
+    "summary_cs": "Prvotní posouzení evropských orgánů naznačuje, že společnost Meta opakovaně selhala v ochraně svých uživatelů před podvodnou reklamou na platformách Instagram a Facebook. Podle regulátorů systém kontroly reklam nedostatečně bránil šíření podvodů, což může mít za následek právní postihy v rámci digitální legislativy EU. Orgány se zaměřují na to, jakým způsobem technologický gigant moderuje placený obsah a zda podniká dostatečné kroky k identifikaci a odstraňování klamavých nabídek. Toto zjištění je součástí širšího úsilí Evropské komise o zvýšení bezpečnosti digitálního prostředí a odpovědnosti velkých platforem za obsah, který zprostředkovávají.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  }
+}
