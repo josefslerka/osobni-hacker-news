@@ -336,5 +336,44 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5470356027": {
+    "entry_id": 5470356027,
+    "published_at": "2026-12-04T13:08:15Z",
+    "first_seen_at": "2026-12-04T14:28:21.843959Z",
+    "source_name": "Robert Lansing Institute",
+    "url": "https://lansinginstitute.org/2026/12/04/war-until-2029-an-information-and-psychological-operation-against-france-britain-and-europes-deterrence-architecture/",
+    "title_orig": "“War Until 2029”: An Information and Psychological Operation Against France, Britain and Europe’s Deterrence Architecture",
+    "title_cs": "„Válka až do roku 2029“: Informační a psychologická operace proti Francii, Británii a evropské architektuře odstrašení",
+    "summary_cs": "Ruské státní agentury a pro-váleční blogeři zahájili koordinovanou dezinformační kampaň využívající údajný přepis rozhovoru mezi Emmanuelem Macronem a britským premiérem. Cílem této operace je obrátit vinu za pokračování války na Ukrajině na evropské mocnosti a diskreditovat snahy NATO o posílení obrany. Kampaň pracuje s horizontem roku 2029, což je termín, který si Rusko vypůjčilo z reálných německých obranných odhadů o obnově ruských sil, ale překroutilo ho jako termín plánovaného útoku na Rusko. K šíření využili model „praní informací“ přes jihoafrická média a anonymní účty na platformě Medium, aby budili dojem nezávislých zdrojů. Celá operace má za cíl legitimizovat ruské jaderné vydírání a vysvětlit domácímu publiku nutnost pokračování konfliktu jako formu sebeobrany.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5470362920": {
+    "entry_id": 5470362920,
+    "published_at": "2026-12-04T13:15:00Z",
+    "first_seen_at": "2026-12-04T14:28:21.843959Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/china-hackers-russia-belarus",
+    "title_orig": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+    "title_cs": "Čínsky mluvící hackeři špehovali desítky organizací v Rusku a Bělorusku",
+    "summary_cs": "Podle výzkumníků ze společnosti Kaspersky se desítky organizací v Rusku a Bělorusku staly terčem kybernetické špionážní operace vedené čínsky mluvícími hackery. Tato kampaň trvá minimálně od roku 2022 a zaměřuje se na sběr citlivých informací v obou zemích. Odhalení ukazuje na pokračující digitální aktivity směřující proti státním i nestátním entitám v regionu, přestože jsou tyto země považovány za partnery Číny.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5470388963": {
+    "entry_id": 5470388963,
+    "published_at": "2026-12-04T14:00:00Z",
+    "first_seen_at": "2026-12-04T14:28:21.843959Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/cryptography-google-chrome-security",
+    "title_orig": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+    "title_cs": "Chrome se zbaví široce používané kryptografie, šíří se spekulace o jejím prolomení",
+    "summary_cs": "Prohlížeč Chrome od Googlu přestane důvěřovat certifikátům vydaným pomocí jednoho z nejrozšířenějších kryptografických algoritmů na internetu. Společnost toto rozhodnutí oznámila v souvislosti se sílícími obavami a nepotvrzenými zprávami o nových zranitelnostech v šifrování. Krok je součástí širší snahy o zvýšení bezpečnosti webové komunikace tváří v tvář potenciálním hrozbám, které by mohly ohrozit současné standardy ochrany dat.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
