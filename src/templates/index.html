@@ -13,6 +13,9 @@
     <header class="masthead">
       <h1>Osobní Hacker News</h1>
       <p class="updated">Aktualizováno <time id="updated-at" datetime="{{ updated_at }}"></time></p>
+      <p id="reading-progress" class="reading-progress" role="status" aria-atomic="true" tabindex="-1" hidden>
+        Od posledního čtení <strong id="new-count"></strong>
+      </p>
     </header>
 
     <section class="toolbar" aria-label="Filtry a řazení článků">
@@ -30,7 +33,12 @@
     <p id="status" class="sr-only" role="status" aria-atomic="true"></p>
     <p id="save-error" class="empty" role="alert" hidden></p>
     <p id="empty" class="empty" hidden></p>
-    <ol id="entries" class="entries" role="list"></ol>
+    <ol id="entries" class="entries" role="list">
+      <li id="reading-action" class="reading-action" role="presentation" hidden>
+        <button id="mark-read" class="mark-read" type="button">Mám přečteno</button>
+        <p id="read-error" class="read-error" role="alert" hidden>Stav přečtení se nepodařilo uložit v prohlížeči.</p>
+      </li>
+    </ol>
     <noscript><p class="empty">Pro zobrazení článků zapněte JavaScript.</p></noscript>
   </main>
 

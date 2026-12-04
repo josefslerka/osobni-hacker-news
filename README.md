@@ -4,6 +4,8 @@ Veřejný přehled RSS článků a newsletterů z Feedbinu. Každou hodinu se st
 
 **Nově přidané** řadí podle prvního zachycení článku v přehledu. Volba **Podle vydání** použije čas vydání uvedený u titulku.
 
+Počítadlo nahoře ukazuje zprávy přidané od posledního označení **Mám přečteno**. Tlačítko je pod poslední novinkou při zobrazení všech novinek. Stav čtení se ukládá v prohlížeči.
+
 ## Nasazení na GitHub Pages
 
 1. Na GitHubu vytvořte **veřejný repozitář** přes **New repository**. Položky pro vytvoření README, `.gitignore` a licence nechte prázdné. V adresáři projektu uložte výchozí soubory a odešlete je do větve `main`. V příkazu nahraďte `UZIVATEL` a `REPOZITAR` skutečnými názvy.

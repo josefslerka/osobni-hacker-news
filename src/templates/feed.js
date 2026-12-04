@@ -7,14 +7,34 @@ const filters = document.getElementById("categories");
 const search = document.getElementById("search");
 const sortOrder = document.getElementById("sort-order");
 const expandAll = document.getElementById("expand-all");
+const readingProgress = document.getElementById("reading-progress");
+const newCount = document.getElementById("new-count");
+const readingAction = document.getElementById("reading-action");
+const markRead = document.getElementById("mark-read");
+const readError = document.getElementById("read-error");
 const empty = document.getElementById("empty");
 const saveError = document.getElementById("save-error");
 const status = document.getElementById("status");
 const updated = document.getElementById("updated-at");
+const buildTime = Date.parse(updated.dateTime);
 const formatDate = new Intl.DateTimeFormat("cs-CZ", {dateStyle: "medium", timeStyle: "short"});
+const pluralRules = new Intl.PluralRules("cs-CZ");
+const newsForms = {one: "nová zpráva", few: "nové zprávy", other: "nových zpráv"};
 const savedFilter = Symbol("saved");
 const savedPrefix = "osobni-hacker-news.saved:";
+const readThroughKey = "osobni-hacker-news.read-through";
 const feedEntries = new Map(entries.map((entry) => [entry.entry_id, entry]));
+
+function loadReadThrough() {
+  try {
+    const stored = Date.parse(localStorage.getItem(readThroughKey));
+    return Number.isFinite(stored) ? stored : -Infinity;
+  } catch {
+    return -Infinity;
+  }
+}
+
+let readThrough = loadReadThrough();
 
 function parseSavedEntry(value, id) {
   try {
@@ -196,6 +216,34 @@ function updateExpandButton() {
   expandAll.textContent = rows.some(isExpanded) ? "Sbalit vše" : "Rozbalit vše";
 }
 
+function updateReadingProgress() {
+  const unread = rows.filter((row) => row.firstSeen > readThrough && feedEntries.has(row.entry.entry_id));
+  const count = unread.length;
+  const message = `${count} ${newsForms[pluralRules.select(count)]}`;
+  if (message !== newCount.textContent) newCount.textContent = message;
+  readingProgress.hidden = false;
+
+  const canMark = activeCategory !== savedFilter && count > 0 && unread.every((row) => !row.node.hidden);
+  if (canMark) unread.at(-1).node.after(readingAction);
+  readingAction.hidden = !canMark;
+}
+
+function markNewsAsRead() {
+  if (readingAction.hidden) return;
+  const stored = loadReadThrough();
+  try {
+    // Otevřený přehled může být starší než poslední nasazení nebo jiná karta.
+    if (buildTime > stored) localStorage.setItem(readThroughKey, updated.dateTime);
+  } catch {
+    readError.hidden = false;
+    return;
+  }
+  readThrough = Math.max(readThrough, stored, buildTime);
+  readError.hidden = true;
+  updateReadingProgress();
+  readingProgress.focus();
+}
+
 function applyFilters() {
   const words = searchable(search.value).trim().split(/\s+/).filter(Boolean);
   const showSaved = activeCategory === savedFilter;
@@ -220,6 +268,7 @@ function applyFilters() {
   empty.textContent = itemCount ? "Žádný článek neodpovídá filtrům." : emptyList;
   status.textContent = `Počet výsledků ${visible.length}.`;
   updateExpandButton();
+  updateReadingProgress();
 }
 
 function addFilter(category, label, count) {
@@ -268,9 +317,16 @@ for (const category of [...counts.keys()].sort(collator.compare)) {
   addFilter(category, category, counts.get(category));
 }
 
-updated.textContent = formatDate.format(new Date(updated.dateTime));
+updated.textContent = formatDate.format(buildTime);
 search.addEventListener("input", applyFilters);
 sortOrder.addEventListener("change", applyOrder);
+markRead.addEventListener("click", markNewsAsRead);
+window.addEventListener("storage", (event) => {
+  if (event.key === readThroughKey || event.key === null) {
+    readThrough = loadReadThrough();
+    updateReadingProgress();
+  }
+});
 expandAll.addEventListener("click", () => {
   const expand = !rows.some(isExpanded);
   for (const row of rows) setExpanded(row, expand);

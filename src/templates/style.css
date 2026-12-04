@@ -52,6 +52,8 @@ a { color: inherit; }
 h1 { margin: 0; font-size: clamp(1.25rem, 2.8vw, 1.7rem); letter-spacing: -.035em; }
 .updated { margin: 0; color: var(--muted); font-size: .8125rem; font-variant-numeric: tabular-nums; }
 .updated time { white-space: nowrap; }
+.reading-progress { flex-basis: 100%; margin: 0; color: var(--muted); font-size: .875rem; }
+.reading-progress strong { color: var(--text); font-variant-numeric: tabular-nums; }
 
 .toolbar {
   padding: .6rem 1.15rem;
@@ -68,7 +70,7 @@ h1 { margin: 0; font-size: clamp(1.25rem, 2.8vw, 1.7rem); letter-spacing: -.035e
 .categories { flex: 1 1 20rem; }
 .toolbar-actions { flex: 0 1 auto; }
 
-.filter, .expand-all, #search, #sort-order {
+.filter, .expand-all, #search, #sort-order, .mark-read {
   min-height: 2rem;
   border: 1px solid var(--line);
   border-radius: .3rem;
@@ -86,6 +88,10 @@ h1 { margin: 0; font-size: clamp(1.25rem, 2.8vw, 1.7rem); letter-spacing: -.035e
 #search { width: min(100%, 14rem); }
 
 .entries { margin: 0; padding: 0; list-style: none; }
+.reading-action { padding: .65rem 1.15rem .65rem 3.9rem; border-bottom: 1px solid var(--line); background: var(--background); }
+.mark-read { border-color: var(--accent); background: var(--accent-bg); color: var(--accent); font-weight: 650; }
+.mark-read:hover { text-decoration: underline; }
+.read-error { margin: .4rem 0 0; color: var(--accent); font-size: .875rem; }
 .entry {
   display: grid;
   grid-template-columns: 2.1rem minmax(0, 1fr);
@@ -145,7 +151,8 @@ h1 { margin: 0; font-size: clamp(1.25rem, 2.8vw, 1.7rem); letter-spacing: -.035e
   .toolbar-actions { flex: 1 1 100%; }
   #search { flex: 1 1 9rem; width: auto; min-width: 0; }
   #search, #sort-order { font-size: 1rem; }
-  .filter, .expand-all, #search, #sort-order { min-height: 2.35rem; }
+  .filter, .expand-all, #search, #sort-order, .mark-read { min-height: 2.35rem; }
+  .reading-action { padding-inline: 2.5rem .75rem; }
   .entry { grid-template-columns: 1.55rem minmax(0, 1fr); gap: .45rem; padding-inline: .5rem .75rem; }
   .summary-toggle, .save-toggle { min-height: 2rem; }
   .save-toggle { min-width: 2rem; }
