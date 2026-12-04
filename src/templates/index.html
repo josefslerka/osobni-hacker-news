@@ -24,6 +24,7 @@
     </section>
 
     <p id="status" class="sr-only" role="status" aria-atomic="true"></p>
+    <p id="save-error" class="empty" role="alert" hidden></p>
     <p id="empty" class="empty" hidden></p>
     <ol id="entries" class="entries" role="list"></ol>
     <noscript><p class="empty">Pro zobrazení článků zapněte JavaScript.</p></noscript>
@@ -34,7 +35,10 @@
       <span class="rank" aria-hidden="true"></span>
       <article>
         <div class="entry-heading">
-          <h2 class="entry-title"></h2>
+          <div class="entry-title-line">
+            <h2 class="entry-title"></h2>
+            <button class="save-toggle" type="button" aria-label="Uložit na později" aria-pressed="false">☆</button>
+          </div>
           <span class="source"></span>
         </div>
         <div class="drawer" aria-hidden="true">

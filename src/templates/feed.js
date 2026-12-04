@@ -7,9 +7,59 @@ const filters = document.getElementById("categories");
 const search = document.getElementById("search");
 const expandAll = document.getElementById("expand-all");
 const empty = document.getElementById("empty");
+const saveError = document.getElementById("save-error");
 const status = document.getElementById("status");
 const updated = document.getElementById("updated-at");
 const formatDate = new Intl.DateTimeFormat("cs-CZ", {dateStyle: "medium", timeStyle: "short"});
+const savedFilter = Symbol("saved");
+const savedPrefix = "osobni-hacker-news.saved:";
+const feedEntries = new Map(entries.map((entry) => [entry.entry_id, entry]));
+
+function parseSavedEntry(value, id) {
+  try {
+    const entry = JSON.parse(value);
+    const textFields = ["published_at", "title_cs", "title_orig", "summary_cs", "source_name", "category"];
+    if (entry?.entry_id === id && /^[1-9]\d*$/.test(id)
+        && textFields.every((field) => typeof entry[field] === "string")
+        && Number.isFinite(Date.parse(entry.published_at))) {
+      return entry;
+    }
+  } catch {
+    // Poškozený záznam lze přeskočit při načítání ostatních uložených článků.
+  }
+  return null;
+}
+
+function loadSavedEntries() {
+  const saved = new Map();
+  try {
+    for (let index = 0; index < localStorage.length; index++) {
+      const key = localStorage.key(index);
+      if (!key?.startsWith(savedPrefix)) continue;
+      const id = key.slice(savedPrefix.length);
+      const stored = localStorage.getItem(key);
+      const snapshot = parseSavedEntry(stored, id);
+      if (snapshot === null) continue;
+      const fresh = feedEntries.get(id);
+      saved.set(id, fresh ?? snapshot);
+      if (fresh) {
+        const updated = JSON.stringify(fresh);
+        try {
+          if (updated !== stored && localStorage.getItem(key) === stored) {
+            localStorage.setItem(key, updated);
+          }
+        } catch {
+          // Při chybě zápisu zůstane dostupný poslední uložený text.
+        }
+      }
+    }
+  } catch {
+    // Když úložiště není dostupné, hlavní přehled lze procházet dál.
+  }
+  return saved;
+}
+
+const savedEntries = loadSavedEntries();
 
 function safeUrl(value) {
   if (typeof value !== "string" || !/^https?:\/\/[^/]/i.test(value) || /[\s\\\x00-\x1f\x7f]/u.test(value)) {
@@ -34,6 +84,7 @@ function relativeAge(timestamp) {
   const minutes = Math.max(0, Math.floor((Date.now() - timestamp) / 60000));
   if (minutes === 0) return "právě teď";
   if (minutes < 60) return `před ${minutes} min`;
+  if (minutes >= 48 * 60) return formatDate.format(timestamp);
   return `před ${Math.floor(minutes / 60)} h`;
 }
 
@@ -46,6 +97,43 @@ function setExpanded(row, expanded) {
 
 function isExpanded(row) {
   return row.toggle.getAttribute("aria-expanded") === "true";
+}
+
+function updateStar(row) {
+  const saved = savedEntries.has(row.entry.entry_id);
+  row.star.setAttribute("aria-pressed", String(saved));
+  row.star.textContent = saved ? "★" : "☆";
+  row.star.title = saved ? "Odebrat z uložených" : "Uložit na později";
+}
+
+function toggleSaved(row) {
+  const entry = row.entry;
+  const id = entry.entry_id;
+  const keep = !savedEntries.has(id);
+  const key = savedPrefix + id;
+  try {
+    if (keep) localStorage.setItem(key, JSON.stringify(entry));
+    else localStorage.removeItem(key);
+  } catch {
+    saveError.textContent = keep ? "Článek se nepodařilo uložit v prohlížeči." : "Článek se nepodařilo odebrat z uložených.";
+    saveError.hidden = false;
+    return;
+  }
+  saveError.hidden = true;
+
+  if (keep) {
+    savedEntries.set(id, entry);
+  } else {
+    savedEntries.delete(id);
+    if (!feedEntries.has(id)) {
+      rows.splice(rows.indexOf(row), 1);
+      row.node.remove();
+    }
+  }
+  updateStar(row);
+  savedCount.textContent = ` ${savedEntries.size}`;
+  applyFilters();
+  if (!keep && activeCategory === savedFilter) buttons.get(savedFilter).focus();
 }
 
 function createRow(entry, index) {
@@ -78,14 +166,18 @@ function createRow(entry, index) {
 
   const drawer = node.querySelector(".drawer");
   const toggle = node.querySelector(".summary-toggle");
+  const star = node.querySelector(".save-toggle");
   drawer.id = `summary-${index}`;
   toggle.setAttribute("aria-controls", drawer.id);
+  title.id = `title-${index}`;
+  star.setAttribute("aria-describedby", title.id);
   const row = {
-    node, rank: node.querySelector(".rank"), age, timestamp, drawer, toggle,
-    category: entry.category,
+    entry, node, rank: node.querySelector(".rank"), age, timestamp, drawer, toggle, star,
     searchText: searchable([entry.title_cs, entry.title_orig, entry.summary_cs, source, domain, entry.category].join(" ")),
   };
   setExpanded(row, true);
+  updateStar(row);
+  star.addEventListener("click", () => toggleSaved(row));
   toggle.addEventListener("click", () => {
     setExpanded(row, !isExpanded(row));
     updateExpandButton();
@@ -103,10 +195,13 @@ function updateExpandButton() {
 
 function applyFilters() {
   const words = searchable(search.value).trim().split(/\s+/).filter(Boolean);
+  const showSaved = activeCategory === savedFilter;
   visible = [];
   for (const row of rows) {
-    const matches = (activeCategory === null || activeCategory === row.category)
-      && words.every((word) => row.searchText.includes(word));
+    const inView = showSaved
+      ? savedEntries.has(row.entry.entry_id)
+      : feedEntries.has(row.entry.entry_id) && (activeCategory === null || activeCategory === row.entry.category);
+    const matches = inView && words.every((word) => row.searchText.includes(word));
     row.node.hidden = !matches;
     if (matches) {
       visible.push(row);
@@ -117,16 +212,18 @@ function applyFilters() {
     button.setAttribute("aria-pressed", String(category === activeCategory));
   }
   empty.hidden = visible.length > 0;
-  empty.textContent = rows.length ? "Žádný článek neodpovídá filtrům." : "Za posledních 48 hodin tu nejsou žádné články.";
+  const itemCount = showSaved ? savedEntries.size : entries.length;
+  const emptyList = showSaved ? "Zatím tu nejsou žádné uložené články." : "Za posledních 48 hodin tu nejsou žádné články.";
+  empty.textContent = itemCount ? "Žádný článek neodpovídá filtrům." : emptyList;
   status.textContent = `Počet výsledků ${visible.length}.`;
   updateExpandButton();
 }
 
-function addFilter(category, count) {
+function addFilter(category, label, count) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "filter";
-  button.textContent = category ?? "Vše";
+  button.textContent = label;
   const badge = document.createElement("span");
   badge.className = "filter-count";
   badge.textContent = ` ${count}`;
@@ -137,22 +234,27 @@ function addFilter(category, count) {
   });
   buttons.set(category, button);
   filters.append(button);
+  return badge;
 }
 
-const rows = entries.map(createRow);
+const savedOnly = [...savedEntries.values()].filter((entry) => !feedEntries.has(entry.entry_id));
+const rows = [...entries, ...savedOnly]
+  .sort((left, right) => Date.parse(right.published_at) - Date.parse(left.published_at))
+  .map(createRow);
 const fragment = document.createDocumentFragment();
 const counts = new Map();
-for (const row of rows) {
-  fragment.append(row.node);
-  counts.set(row.category, (counts.get(row.category) ?? 0) + 1);
+for (const row of rows) fragment.append(row.node);
+for (const entry of entries) {
+  counts.set(entry.category, (counts.get(entry.category) ?? 0) + 1);
 }
 list.append(fragment);
 
 const buttons = new Map();
 const collator = new Intl.Collator("cs");
-addFilter(null, rows.length);
+addFilter(null, "Vše", entries.length);
+const savedCount = addFilter(savedFilter, "Na později", savedEntries.size);
 for (const category of [...counts.keys()].sort(collator.compare)) {
-  addFilter(category, counts.get(category));
+  addFilter(category, category, counts.get(category));
 }
 
 updated.textContent = formatDate.format(new Date(updated.dateTime));

@@ -25,7 +25,8 @@ def render_site(entries: Iterable[Entry], output_dir: Path, now: datetime) -> in
         key=lambda entry: (entry.published_at, entry.entry_id), reverse=True,
     )
     data = [
-        {"published_at": entry.published_at.isoformat(), "source_name": entry.source_name,
+        {"entry_id": str(entry.entry_id), "published_at": entry.published_at.isoformat(),
+         "source_name": entry.source_name,
          "url": clean_url(entry.url), "title_orig": entry.title_orig, "title_cs": entry.title_cs,
          "summary_cs": entry.summary_cs, "category": entry.category}
         for entry in visible

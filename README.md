@@ -1,6 +1,6 @@
 # Osobní Hacker News
 
-Veřejný přehled RSS článků a newsletterů z Feedbinu. Každou hodinu se stáhnou nové položky a přibudou české titulky a jednoodstavcová shrnutí. Stránka ukazuje posledních 48 hodin, podporuje filtry podle složek a hledání v titulcích, zdrojích a shrnutích bez ohledu na diakritiku.
+Veřejný přehled RSS článků a newsletterů z Feedbinu. Každou hodinu se stáhnou nové položky a přibudou české titulky a jednoodstavcová shrnutí. Stránka ukazuje posledních 48 hodin, podporuje filtry podle složek a hledání v titulcích, zdrojích a shrnutích bez ohledu na diakritiku. Hvězdička u titulku uloží článek do prohlížeče. Filtr **Na později** ho nabídne i po uplynutí 48 hodin.
 
 ## Nasazení na GitHub Pages
 

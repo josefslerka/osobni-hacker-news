@@ -36,7 +36,7 @@ def test_cache_with_extra_body_field_is_rejected(tmp_path, make_entry):
 
 def test_render_is_standalone_sorted_filtered_and_xss_safe(tmp_path, now, make_entry):
     dangerous = '</script><!--<script><i>text</i>'
-    latest = make_entry(1, title_cs=dangerous, source_name=dangerous, category=dangerous,
+    latest = make_entry(9_007_199_254_740_993, title_cs=dangerous, source_name=dangerous, category=dangerous,
                         summary_cs=dangerous, url="javascript:void(0)")
     boundary = make_entry(2, published_at=now - timedelta(hours=48),
                           url="https://example.org/a?id=1&token=secret")
@@ -56,6 +56,7 @@ def test_render_is_standalone_sorted_filtered_and_xss_safe(tmp_path, now, make_e
     assert r"<\/script>\u003c!--\u003cscript>" in data_script.string
     assert dangerous not in html
     entries = json.loads(data_script.string)
+    assert [item["entry_id"] for item in entries] == ["9007199254740993", "2"]
     assert [item["title_cs"] for item in entries] == [dangerous, boundary.title_cs]
     assert entries[0]["url"] is None
     assert entries[1]["url"] == "https://example.org/a?id=1"
