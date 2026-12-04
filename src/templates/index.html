@@ -15,10 +15,14 @@
       <p class="updated">Aktualizováno <time id="updated-at" datetime="{{ updated_at }}"></time></p>
     </header>
 
-    <section class="toolbar" aria-label="Filtry článků">
+    <section class="toolbar" aria-label="Filtry a řazení článků">
       <div id="categories" class="categories" role="group" aria-label="Kategorie"></div>
       <div class="toolbar-actions">
         <input id="search" type="search" aria-label="Hledat v článcích" placeholder="Hledat v článcích" autocomplete="off">
+        <select id="sort-order" aria-label="Řazení článků" aria-controls="entries">
+          <option value="added">Nově přidané</option>
+          <option value="published">Podle vydání</option>
+        </select>
         <button id="expand-all" class="expand-all" type="button" aria-controls="entries" disabled>Sbalit vše</button>
       </div>
     </section>
@@ -40,6 +44,7 @@
             <button class="save-toggle" type="button" aria-label="Uložit na později" aria-pressed="false">☆</button>
           </div>
           <span class="source"></span>
+          <span class="publication">Vydáno <time class="age"></time></span>
         </div>
         <div class="drawer" aria-hidden="true">
           <div class="drawer-inner">
@@ -50,7 +55,6 @@
           </div>
         </div>
         <div class="entry-meta">
-          <time class="age"></time>
           <span class="category"></span>
           <button class="summary-toggle" type="button" aria-expanded="false">[+ shrnutí]</button>
         </div>

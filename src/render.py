@@ -22,10 +22,12 @@ def render_site(entries: Iterable[Entry], output_dir: Path, now: datetime) -> in
     cutoff = now - DISPLAY_WINDOW
     visible = sorted(
         (entry for entry in entries if cutoff <= entry.published_at <= now and not entry.is_promo),
-        key=lambda entry: (entry.published_at, entry.entry_id), reverse=True,
+        key=lambda entry: (entry.first_seen_at or entry.published_at, entry.published_at, entry.entry_id),
+        reverse=True,
     )
     data = [
         {"entry_id": str(entry.entry_id), "published_at": entry.published_at.isoformat(),
+         "first_seen_at": (entry.first_seen_at or entry.published_at).isoformat(),
          "source_name": entry.source_name,
          "url": clean_url(entry.url), "title_orig": entry.title_orig, "title_cs": entry.title_cs,
          "summary_cs": entry.summary_cs, "category": entry.category}

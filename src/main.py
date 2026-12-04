@@ -57,6 +57,8 @@ def update_feed(
 
         assigned_category = folders.assigned.get(feed_id)
         previous = cached.get(entry_id)
+        first_seen_at = now if previous is None else previous.first_seen_at or previous.published_at
+        entry = entry.model_copy(update={"first_seen_at": first_seen_at})
         if previous is not None and previous.summarized:
             category = assigned_category or (
                 previous.category if previous.category in folders.allowed else OTHER

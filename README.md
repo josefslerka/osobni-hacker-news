@@ -2,6 +2,8 @@
 
 Veřejný přehled RSS článků a newsletterů z Feedbinu. Každou hodinu se stáhnou nové položky a přibudou české titulky a jednoodstavcová shrnutí. Stránka ukazuje posledních 48 hodin, podporuje filtry podle složek a hledání v titulcích, zdrojích a shrnutích bez ohledu na diakritiku. Hvězdička u titulku uloží článek do prohlížeče. Filtr **Na později** ho nabídne i po uplynutí 48 hodin.
 
+**Nově přidané** řadí podle prvního zachycení článku v přehledu. Volba **Podle vydání** použije čas vydání uvedený u titulku.
+
 ## Nasazení na GitHub Pages
 
 1. Na GitHubu vytvořte **veřejný repozitář** přes **New repository**. Položky pro vytvoření README, `.gitignore` a licence nechte prázdné. V adresáři projektu uložte výchozí soubory a odešlete je do větve `main`. V příkazu nahraďte `UZIVATEL` a `REPOZITAR` skutečnými názvy.

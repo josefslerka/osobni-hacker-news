@@ -18,6 +18,7 @@ class Entry(BaseModel):
 
     entry_id: Annotated[int, Field(gt=0)]
     published_at: AwareDatetime
+    first_seen_at: AwareDatetime | None = None
     source_name: str
     url: str | None
     title_orig: str

@@ -14,15 +14,21 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
     path = tmp_path / "data" / "entries.json"
     output = tmp_path / "dist"
     old_date = now - timedelta(days=3)
+    published_recently = now - timedelta(hours=1)
+    retry_seen = now - timedelta(minutes=30)
+    late_publication = now - timedelta(hours=18)
     evidence = "Plánovaná úprava začne na jaře."
     save_cache(path, {
         1: make_entry(1, summarized=True, summary_cs="Uložené shrnutí.", category="Původní složka"),
         2: make_entry(2, published_at=old_date, summarized=True),
-        3: make_entry(3, summarized=False),
+        3: make_entry(3, summarized=False, first_seen_at=retry_seen),
         5: make_entry(5, published_at=now - timedelta(days=8), summarized=True),
         6: make_entry(6, published_at=old_date, summarized=True),
         7: make_entry(7, published_at=old_date, summarized=True, category="Starý odhad"),
     })
+    legacy_data = json.loads(path.read_bytes())
+    del legacy_data["1"]["first_seen_at"]
+    path.write_text(json.dumps(legacy_data), encoding="utf-8")
 
     def row(entry_id, feed_id, published=None, **extra):
         return {"id": entry_id, "feed_id": feed_id, "title": f"Titulek {entry_id}",
@@ -37,7 +43,9 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
         {"feed_id": 20, "name": "Soukromí"},
     ]
     client.recent_entries.return_value = [
-        row(1, 10), row(3, 10), row(4, 30), row(4, 30), row(8, 10), row(9, 20, content="Soukromý vstup"),
+        row(1, 10, published_recently), row(3, 10, published_recently),
+        row(4, 30, late_publication), row(4, 30, late_publication),
+        row(8, 10), row(9, 20, content="Soukromý vstup"),
     ]
     client.cached_entries.return_value = [row(2, 20, old_date), row(6, 40, old_date), row(7, 30, old_date)]
 
@@ -50,8 +58,8 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
             ]})
         assert request["allowed_categories"] == ["Veřejné"]
         assert "Soukromý vstup" not in body and "dropme" not in body
-        assert [item["entry_id"] for item in request["articles"]] == [3, 4, 8]
-        assert request["articles"][1]["assigned_category"] is None
+        assert [item["entry_id"] for item in request["articles"]] == [8, 3, 4]
+        assert request["articles"][2]["assigned_category"] is None
         return json.dumps({"items": [
             {"entry_id": entry_id, "title_cs": f"Nový titul {entry_id}",
              "summary_cs": "Významná změna se projeví během jara.", "evidence": [evidence], "category": "Veřejné",
@@ -65,16 +73,23 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
     client.cached_entries.assert_called_once_with({2, 6, 7})
     data = load_cache(path)
     assert set(data) == {1, 3, 4, 7, 8}
+    assert data[1].first_seen_at == published_recently
+    assert data[3].first_seen_at == retry_seen
+    assert data[4].first_seen_at == now
     assert data[1].summary_cs == "Uložené shrnutí." and data[1].category == "Veřejné"
     assert data[4].category == "Veřejné" and data[7].category == "Ostatní"
     assert "Pouze vstup modelu" not in path.read_text(encoding="utf-8")
     assert "dropme" not in path.read_text(encoding="utf-8")
     html = (output / "index.html").read_text(encoding="utf-8")
     script = BeautifulSoup(html, "html.parser").find("script", id="entries-data")
-    assert [item["title_orig"] for item in json.loads(script.string)] == ["Titulek 4", "Titulek 3", "Titulek 1"]
+    rendered = json.loads(script.string)
+    assert [item["entry_id"] for item in rendered] == ["4", "3", "1"]
+    assert rendered[0]["published_at"] == late_publication.isoformat()
+    assert rendered[0]["first_seen_at"] == now.isoformat()
     assert "Pouze vstup modelu" not in html
 
     client.cached_entries.return_value = [row(7, 30, old_date)]
     unused = Mock()
-    assert update_feed(client, nullcontext(unused), **options) == (3, 0)
+    assert update_feed(client, nullcontext(unused), **(options | {"now": now + timedelta(hours=1)})) == (3, 0)
     unused.assert_not_called()
+    assert load_cache(path) == data

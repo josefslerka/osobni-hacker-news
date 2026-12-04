@@ -13,12 +13,12 @@ def test_cache_retains_seven_days_and_has_stable_metadata_only_output(tmp_path, 
     assert load_cache(cache_path) == {}
     old = make_entry(2, published_at=now - timedelta(days=7, seconds=1))
     boundary = make_entry(3, published_at=now - timedelta(days=7))
-    fresh = make_entry(1)
+    fresh = make_entry(1, first_seen_at=now)
     cache = retain_recent({2: old, 3: boundary, 1: fresh}, now)
     save_cache(cache_path, cache)
     assert load_cache(cache_path) == {1: fresh, 3: boundary}
     assert set(json.loads(cache_path.read_bytes())["1"]) == {
-        "entry_id", "published_at", "source_name", "url", "title_orig", "title_cs",
+        "entry_id", "published_at", "first_seen_at", "source_name", "url", "title_orig", "title_cs",
         "summary_cs", "category", "is_promo", "summarized",
     }
     before = cache_path.stat().st_mtime_ns
@@ -58,6 +58,7 @@ def test_render_is_standalone_sorted_filtered_and_xss_safe(tmp_path, now, make_e
     entries = json.loads(data_script.string)
     assert [item["entry_id"] for item in entries] == ["9007199254740993", "2"]
     assert [item["title_cs"] for item in entries] == [dangerous, boundary.title_cs]
+    assert entries[0]["first_seen_at"] == entries[0]["published_at"]
     assert entries[0]["url"] is None
     assert entries[1]["url"] == "https://example.org/a?id=1"
     assert "old record" not in html and "promotional record" not in html and "future record" not in html

@@ -5,6 +5,7 @@ const template = document.getElementById("entry-template");
 const list = document.getElementById("entries");
 const filters = document.getElementById("categories");
 const search = document.getElementById("search");
+const sortOrder = document.getElementById("sort-order");
 const expandAll = document.getElementById("expand-all");
 const empty = document.getElementById("empty");
 const saveError = document.getElementById("save-error");
@@ -161,6 +162,7 @@ function createRow(entry, index) {
   const age = node.querySelector(".age");
   age.dateTime = entry.published_at;
   const timestamp = Date.parse(entry.published_at);
+  const firstSeen = typeof entry.first_seen_at === "string" ? Date.parse(entry.first_seen_at) : timestamp;
   age.title = formatDate.format(timestamp);
   age.textContent = relativeAge(timestamp);
 
@@ -173,6 +175,7 @@ function createRow(entry, index) {
   star.setAttribute("aria-describedby", title.id);
   const row = {
     entry, node, rank: node.querySelector(".rank"), age, timestamp, drawer, toggle, star,
+    firstSeen: Number.isFinite(firstSeen) ? firstSeen : timestamp,
     searchText: searchable([entry.title_cs, entry.title_orig, entry.summary_cs, source, domain, entry.category].join(" ")),
   };
   setExpanded(row, true);
@@ -237,17 +240,25 @@ function addFilter(category, label, count) {
   return badge;
 }
 
+function applyOrder() {
+  const byFirstSeen = sortOrder.value === "added";
+  rows.sort((left, right) =>
+    (byFirstSeen ? right.firstSeen - left.firstSeen : 0)
+    || right.timestamp - left.timestamp
+    || Number(BigInt(right.entry.entry_id) - BigInt(left.entry.entry_id)),
+  );
+  const fragment = document.createDocumentFragment();
+  for (const row of rows) fragment.append(row.node);
+  list.append(fragment);
+  applyFilters();
+}
+
 const savedOnly = [...savedEntries.values()].filter((entry) => !feedEntries.has(entry.entry_id));
-const rows = [...entries, ...savedOnly]
-  .sort((left, right) => Date.parse(right.published_at) - Date.parse(left.published_at))
-  .map(createRow);
-const fragment = document.createDocumentFragment();
+const rows = [...entries, ...savedOnly].map(createRow);
 const counts = new Map();
-for (const row of rows) fragment.append(row.node);
 for (const entry of entries) {
   counts.set(entry.category, (counts.get(entry.category) ?? 0) + 1);
 }
-list.append(fragment);
 
 const buttons = new Map();
 const collator = new Intl.Collator("cs");
@@ -259,12 +270,13 @@ for (const category of [...counts.keys()].sort(collator.compare)) {
 
 updated.textContent = formatDate.format(new Date(updated.dateTime));
 search.addEventListener("input", applyFilters);
+sortOrder.addEventListener("change", applyOrder);
 expandAll.addEventListener("click", () => {
   const expand = !rows.some(isExpanded);
   for (const row of rows) setExpanded(row, expand);
   updateExpandButton();
 });
-applyFilters();
+applyOrder();
 
 if (rows.length) {
   setInterval(() => {
