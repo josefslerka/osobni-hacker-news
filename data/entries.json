@@ -440,5 +440,31 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5470510458": {
+    "entry_id": 5470510458,
+    "published_at": "2026-12-04T16:02:16Z",
+    "first_seen_at": "2026-12-04T16:27:52.536844Z",
+    "source_name": "Complexity Thoughts",
+    "url": "https://manlius.substack.com/p/complexity-thoughts-issue-96",
+    "title_orig": "Complexity Thoughts: Issue #96",
+    "title_cs": "Complexity Thoughts: Issue #96",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5470519343": {
+    "entry_id": 5470519343,
+    "published_at": "2026-12-04T16:03:11Z",
+    "first_seen_at": "2026-12-04T16:27:52.536844Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
+    "title_orig": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
+    "title_cs": "Klíčové zjištění: Jen málo Američanů věří lídrům technologických firem, že jednají ve veřejném zájmu",
+    "summary_cs": "Průzkum Pew Research Center z listopadu 2026 ukazuje na klesající důvěru americké veřejnosti v představitele technologického sektoru. Pouze 33 % dospělých obyvatel USA uvedlo, že má důvěru v lídry technologických firem, což je méně než u jiných zkoumaných skupin a institucí. Tento výsledek podtrhuje rostoucí skepticismus ohledně toho, zda technologičtí giganti při svém rozhodování zohledňují nejlepší zájmy veřejnosti. Sledování trendů v důvěře je součástí dlouhodobé činnosti centra, které monitoruje vztah Američanů k různým společenským aktérům.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
