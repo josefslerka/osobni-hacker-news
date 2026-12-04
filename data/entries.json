@@ -448,11 +448,11 @@
     "source_name": "Complexity Thoughts",
     "url": "https://manlius.substack.com/p/complexity-thoughts-issue-96",
     "title_orig": "Complexity Thoughts: Issue #96",
-    "title_cs": "Complexity Thoughts: Issue #96",
-    "summary_cs": "",
+    "title_cs": "Complexity Thoughts: Vydání č. 96",
+    "summary_cs": "Nové vydání newsletteru se věnuje pokrokům ve zkoumání komplexních systémů a využití velkých jazykových modelů (LLM) ve společenských vědách. Vědecká část představuje informačně-termodynamické principy, které umožňují analyzovat odezvu komplexních sítí na perturbace mimo rovnovážné stavy. Další studie ukazuje, že LLM mohou sloužit jako simulovaní účastníci výzkumu, pokud jsou ukotveni v kognitivních modelech lidského chování, což zlepšuje jejich schopnost replikovat lidské rozhodování například v logistických hrách. Newsletter rovněž upozorňuje na roli LLM jako automatizovaných analytiků a spolupracovníků při tvorbě hypotéz. Přestože LLM urychlují vědecký objev, stále čelí výzvám v kauzální inferenci a etických otázkách souvisejících s dezinformacemi.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5470519343": {
     "entry_id": 5470519343,
@@ -490,6 +490,19 @@
     "title_cs": "Neidealizujte „homogenní“ společnosti",
     "summary_cs": "Autor reflektuje fascinaci americké pravice (hnutí MAGA) Japonskem jako modelem kulturně a etnicky homogenní společnosti, která se brání masové imigraci. Japonsko je v těchto kruzích vnímáno jako prosperující civilizace se silnou sdílenou kulturou, jazykem a sociálními návyky, což usnadňuje vzájemnou důvěru a čitelnost společenského chování. Článek popisuje konkrétní projevy této kultury, od trpělivého čekání na zelenou až po extrémní perfekcionismus v gastronomii či balení dárků. Přestože autor uznává přitažlivost života ve vysokodůvěrové společnosti, upozorňuje na zásadní problémy spojené s tímto toužebným upínáním se k japonskému vzoru. Navzdory obdivu k homogenitě čelí takové systémy vlastním výzvám, které MAGA rétorika často přehlíží.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5470612472": {
+    "entry_id": 5470612472,
+    "published_at": "2026-12-04T17:30:00Z",
+    "first_seen_at": "2026-12-04T18:30:34.260874Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+    "title_orig": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+    "title_cs": "Ministerstvo spravedlnosti USA vydalo pokyny pro firemní využití AI; nebude prý jejím „obecným regulátorem“",
+    "summary_cs": "Americké ministerstvo spravedlnosti (DOJ) vydalo nové pokyny, které upřesňují očekávání ohledně toho, jak mají korporace nakládat s umělou inteligencí a dodržovat stávající zákony. Úřad zároveň jasně deklaroval, že se nehodlá stát univerzálním regulátorem vývoje nebo nasazování AI. Tento krok naznačuje snahu dohlížet na soulad s předpisy v rámci stávajících právních rámců, nikoliv vytvářet zcela nové dohledové struktury nad technologickým sektorem. Firmy tak musí zajistit, aby jejich používání AI neporušovalo platnou legislativu, zatímco DOJ se soustředí na prosazování práva v konkrétních případech zneužití.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
