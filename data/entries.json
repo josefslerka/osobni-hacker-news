@@ -466,5 +466,31 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5470562644": {
+    "entry_id": 5470562644,
+    "published_at": "2026-12-04T16:47:00Z",
+    "first_seen_at": "2026-12-04T17:26:17.730445Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "title_orig": "DoorDash says AI tools used to steal user data",
+    "title_cs": "DoorDash says AI tools used to steal user data",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5470581474": {
+    "entry_id": 5470581474,
+    "published_at": "2026-12-04T17:02:21Z",
+    "first_seen_at": "2026-12-04T17:26:17.730445Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/dont-idealize-homogenous-societies",
+    "title_orig": "Don’t Idealize “Homogenous” Societies",
+    "title_cs": "Neidealizujte „homogenní“ společnosti",
+    "summary_cs": "Autor reflektuje fascinaci americké pravice (hnutí MAGA) Japonskem jako modelem kulturně a etnicky homogenní společnosti, která se brání masové imigraci. Japonsko je v těchto kruzích vnímáno jako prosperující civilizace se silnou sdílenou kulturou, jazykem a sociálními návyky, což usnadňuje vzájemnou důvěru a čitelnost společenského chování. Článek popisuje konkrétní projevy této kultury, od trpělivého čekání na zelenou až po extrémní perfekcionismus v gastronomii či balení dárků. Přestože autor uznává přitažlivost života ve vysokodůvěrové společnosti, upozorňuje na zásadní problémy spojené s tímto toužebným upínáním se k japonskému vzoru. Navzdory obdivu k homogenitě čelí takové systémy vlastním výzvám, které MAGA rétorika často přehlíží.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
