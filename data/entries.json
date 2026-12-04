@@ -890,10 +890,10 @@
     "source_name": "Schneier on Security",
     "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
     "title_orig": "Friday Squid Blogging: Giant Squid in Newfoundland",
-    "title_cs": "Friday Squid Blogging: Giant Squid in Newfoundland",
-    "summary_cs": "",
+    "title_cs": "Páteční blogování o krakaticích: Obří krakatice v Newfoundlandu",
+    "summary_cs": "Tento stručný příspěvek odkazuje na historii výskytu obřích krakatic v oblasti Newfoundlandu. Autor tradičně využívá prostor blogu o hlavonožcích také jako otevřené fórum pro diskuzi čtenářů o bezpečnostních zprávách, které v posledním období nestihl samostatně pokrýt. Text rovněž připomíná existenci pravidel pro moderování diskusí na blogu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   }
 }
