@@ -474,11 +474,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
     "title_orig": "DoorDash says AI tools used to steal user data",
-    "title_cs": "DoorDash says AI tools used to steal user data",
-    "summary_cs": "",
+    "title_cs": "DoorDash uvádí, že k krádeži uživatelských dat byly použity nástroje AI",
+    "summary_cs": "Společnost DoorDash oznámila, že se stala terčem kybernetického útoku, při kterém útočníci zcizili osobní údaje zákazníků. Mezi uniklá data patří jména, telefonní čísla a doručovací adresy uživatelů. Firma zdůraznila, že útočníci nezískali přístup k citlivým finančním informacím, jako jsou úplné údaje o bankovních účtech nebo platebních kartách, a nebyla kompromitována ani uživatelská hesla. K incidentu měly být podle vyjádření využity nástroje založené na umělé inteligenci.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5470581474": {
     "entry_id": 5470581474,
@@ -516,6 +516,32 @@
     "title_cs": "Uvnitř Artificial Analysis v5: Jak se přestavoval AI žebříček",
     "summary_cs": "Platforma Artificial Analysis představila novou verzi svého Intelligence Indexu, která reaguje na snahu laboratoří trénovat modely přímo na veřejně dostupných testech. Nově 60 % váhy hodnocení pochází z neveřejných testovacích sad, přičemž rovnoměrné zastoupení mají oblasti kódování, vědy a všeobecných schopností. Autoři vysvětlují, že sledování komplexních úloh, jako je tvorba investiční prezentace agentem trvající dvě hodiny, poskytuje mnohem lepší srovnání než pouhá cena tokenů. Novinkou je také open-source nástroj Tokedex, který umožňuje automaticky směrovat požadavky na nejlevnější modely splňující zadanou kvalitativní hranici. Diskuse se věnuje i problematice, proč levnější tokeny mohou ve výsledku znamenat dražší běh agenta a jak si zachovat nezávislost na prodeji tréninkových dat.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5470741199": {
+    "entry_id": 5470741199,
+    "published_at": "2026-12-04T19:48:56Z",
+    "first_seen_at": "2026-12-04T20:27:05.191000Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+    "title_orig": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+    "title_cs": "Uvnitř Ode sázka Anthropicu na AI služby za 1,5 miliardy dolarů | Eddie Siegel & Hugh Wimberly",
+    "summary_cs": "Společnost Ode (dříve Fractional AI) získala od investorů v čele s Anthropicem a Blackstone 1,5 miliardy dolarů na vybudování gigantu v oblasti služeb postavených na umělé inteligenci. Zakladatelé věří, že AI zásadně změní byznys model tradičních poradenských firem, které účtují za hodinu práce, a nahradí je vysoce efektivními týmy „AI inženýrů“. Ode se zaměřuje na řešení komplexních problémů u velkých korporací, kde díky nástrojům jako Claude Code dokáží i velmi malé týmy o několika lidech generovat hodnotu v řádech miliard dolarů. Strategie firmy nespočívá v budování vlastní platformy, ale v aplikovaném inženýrství, které využívá stávající jazykové modely k modernizaci kódu a automatizaci procesů. Firma se vyhýbá tradičnímu prodeji a spoléhá na doporučení od investorů z oblasti private equity.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5470747596": {
+    "entry_id": 5470747596,
+    "published_at": "2026-12-04T19:48:48Z",
+    "first_seen_at": "2026-12-04T20:27:05.191000Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/among-the-giants",
+    "title_orig": "Among The Giants",
+    "title_cs": "Mezi obry",
+    "summary_cs": "Autor v humorně laděném textu reflektuje svou zkušenost s rodinou manželky, která se vyznačuje nadprůměrnou výškou, což v něm vyvolává pocity méněcennosti při společném fotografování. V rámci širšího experimentu s genetickým sekvenováním od společnosti Herasight se rozhodl nenechat si sdělit predikce IQ svých dětí, aby si uchoval otcovské ideály a naději v jejich genialitu. Manželka však výsledky prostudovala a nakonec mu sdělila jedinou konkrétní informaci týkající se fyzických proporcí jejich syna. Podle genetické předpovědi má jejich potomek v dospělosti dorůst do výšky 6 stop a 2 palců (přes 188 cm), čímž pravděpodobně zapadne do rodinné tradice „obrů“. Text se dotýká témat eugeniky, genetického testování embryí i psychologických dopadů znalosti dědičných vloh.",
+    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   }
