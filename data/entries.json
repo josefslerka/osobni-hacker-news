@@ -219,12 +219,36 @@
     "entry_id": 5469944709,
     "published_at": "2026-12-04T04:16:07Z",
     "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/why_grok_bot_is_winning_lauren_tan_matt_palmer/",
-    "title_orig": "Why Grok Bot is Winning — Lauren Tan & Matt Palmer",
+    "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+    "title_orig": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
     "title_cs": "Proč Grok Bot vítězí — Lauren Tan & Matt Palmer",
     "summary_cs": "Grok Bot představuje novou formu AI agenta, který disponuje vlastním počítačem, dokáže se připojit k týmovým hovorům a spolupracovat s dalšími agenty. Vývojáři Lauren Tan a Matt Palmer vysvětlují, že bot jako formát funguje díky své schopnosti integrovat se přímo do komunikačních nástrojů jako Slack, kde dokáže autonomně zpracovávat úkoly. Během jediného měsíce tento systém zvládl odbavit 11 000 schválených pull requestů, přičemž klíčem k úspěchu je povinnost agenta nejprve zopakovat zadaný úkol před zahájením práce. K optimalizaci a hodnocení dovedností agentů tým využívá nástroj SkillOpt a slepé porovnávání výsledků podle stanovených rubrik. Vlastní dedikovaný hardware pak botovi umožňuje být neustále online a vykonávat náročné pracovní postupy, které se následně promítají do automatizovaných videí o změnách v produktu.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5469954825": {
+    "entry_id": 5469954825,
+    "published_at": "2026-12-04T04:47:10Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+    "title_orig": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+    "title_cs": "[AINews] Boti ženou Cognition k hodnotě 78 miliard dolarů, Baseten na 30 miliard – boti frčí!",
+    "summary_cs": "Sektor umělé inteligence zažívá další vlnu masivních investic, kdy společnosti Cognition a Baseten oznámily miliardová investiční kola, která výrazně navýšila jejich tržní ocenění. Cognition, tvůrce vývojářského agenta Devin, získala přes 3 miliardy dolarů při valuaci 78 miliard dolarů, přičemž její roční tržby vzrostly na 1,4 miliardy dolarů. Společnost Baseten rovněž získala 3 miliardy dolarů, čímž její hodnota stoupla na 30 miliard dolarů. Vedle finančních zpráv technologický svět znepokojil naléhavý apel velkých hráčů jako Apple, Google či Microsoft na urychlený přechod k post-kvantové kryptografii (PQC). Cloudflare dokonce posunul termín úplného přechodu na rok 2027 kvůli obavám, že pokroky v AI mohou urychlit schopnost útočníků prolomit stávající šifrovací standardy, ačkoliv experti zatím nevidí bezprostřední hrozbu pro RSA-2048.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5469959804": {
+    "entry_id": 5469959804,
+    "published_at": "2026-12-04T04:49:00Z",
+    "source_name": "Snoop.ro",
+    "url": "https://snoop.ro/doi-ani-de-la-alegerile-anulate-ce-se-intampla-in-cazul-campaniei-pnl-ajunsa-sa-l-sustina-pe-tiktok-pe-calin-georgescu/",
+    "title_orig": "Doi ani de la alegerile anulate: ce se întâmplă în cazul campaniei PNL ajunsă să-l susțină pe TikTok pe Călin Georgescu",
+    "title_cs": "Doi ani de la alegerile anulate: ce se întâmplă în cazul campaniei PNL ajunsă să-l susțină pe TikTok pe Călin Georgescu",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
   }
 }
