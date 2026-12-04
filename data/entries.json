@@ -214,5 +214,17 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5469944709": {
+    "entry_id": 5469944709,
+    "published_at": "2026-12-04T04:16:07Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/why_grok_bot_is_winning_lauren_tan_matt_palmer/",
+    "title_orig": "Why Grok Bot is Winning — Lauren Tan & Matt Palmer",
+    "title_cs": "Proč Grok Bot vítězí — Lauren Tan & Matt Palmer",
+    "summary_cs": "Grok Bot představuje novou formu AI agenta, který disponuje vlastním počítačem, dokáže se připojit k týmovým hovorům a spolupracovat s dalšími agenty. Vývojáři Lauren Tan a Matt Palmer vysvětlují, že bot jako formát funguje díky své schopnosti integrovat se přímo do komunikačních nástrojů jako Slack, kde dokáže autonomně zpracovávat úkoly. Během jediného měsíce tento systém zvládl odbavit 11 000 schválených pull requestů, přičemž klíčem k úspěchu je povinnost agenta nejprve zopakovat zadaný úkol před zahájením práce. K optimalizaci a hodnocení dovedností agentů tým využívá nástroj SkillOpt a slepé porovnávání výsledků podle stanovených rubrik. Vlastní dedikovaný hardware pak botovi umožňuje být neustále online a vykonávat náročné pracovní postupy, které se následně promítají do automatizovaných videí o změnách v produktu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
