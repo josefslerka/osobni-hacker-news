@@ -284,5 +284,31 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5470208901": {
+    "entry_id": 5470208901,
+    "published_at": "2026-12-04T10:39:47Z",
+    "first_seen_at": "2026-12-04T11:26:08.177847Z",
+    "source_name": "Context.ro",
+    "url": "https://context.ro/un-tribunal-care-publica-acuzatii-privind-crimele-de-razboi-comise-de-ucraina-finantat-in-secret-de-kremlin/",
+    "title_orig": "Un „tribunal” care publică acuzații privind crimele de război comise de Ucraina, finanțat în secret de Kremlin",
+    "title_cs": "„Tribunál“ zveřejňující obvinění z válečných zločinů spáchaných Ukrajinou je tajně financován Kremlem",
+    "summary_cs": "Uniklé dokumenty odhalily, že ruská organizace podléhající mezinárodním sankcím tajně financuje subjekt s názvem „Mezinárodní veřejný tribunál pro zločiny ukrajinských neonacistů a jejich kompliců“. Tato instituce slouží k šíření obvinění z válečných zločinů údajně spáchaných ukrajinskou stranou. Investigace rovněž ukázala na manipulativní metody získávání svědectví; jeden z mužů citovaných ve zprávách tribunálu vypověděl, že byl k falešnému prohlášení donucen ozbrojenými vojáky. Celý projekt tak vykazuje znaky koordinované dezinformační kampaně řízené přímo z Ruska.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5470236514": {
+    "entry_id": 5470236514,
+    "published_at": "2026-12-04T11:02:18Z",
+    "first_seen_at": "2026-12-04T11:26:08.177847Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/eastern-europe-is-choosing-tractors",
+    "title_orig": "Eastern Europe Is Choosing Tractors Over Tanks",
+    "title_cs": "Východní Evropa si vybírá traktory místo tanků",
+    "summary_cs": "Navzdory pokračující válce na Ukrajině a tlaku Spojených států na posílení evropské obranyschopnosti zůstává společný rozpočet EU (MFF) zaměřen primárně na zemědělské dotace a kohezní fondy. Nový návrh rozpočtu na období 2028–2034 počítá s desetinásobně vyššími výdaji na zemědělství než na obranu, přičemž i tyto skromné obranné ambice jsou při vyjednáváních dále osekávány. Paradoxní roli hrají země východního křídla EU, jako jsou pobaltské státy či Polsko, které sice samy vydávají na vlastní obranu značné prostředky, v Bruselu však upřednostňují zachování příjmů z regionálních fondů. Tento transakční přístup k EU, kde je unie vnímána pouze jako vzdálená pokladnice, komplikuje financování společných veřejných statků. Situaci zhoršuje i fakt, že unijní výdaje na obranu jsou často chápany jako průmyslové dotace pro velké zbrojovky v Německu či Francii, což u menších států vyvolává neochotu vzdát se peněz na domácí infrastrukturu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
