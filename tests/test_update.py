@@ -10,7 +10,7 @@ from src.main import update_feed
 from src.summarize import VerificationBatch
 
 
-def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_path, now, make_entry):
+def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_path, now, make_entry, monkeypatch):
     path = tmp_path / "data" / "entries.json"
     output = tmp_path / "dist"
     old_date = now - timedelta(days=3)
@@ -18,6 +18,9 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
     retry_seen = now - timedelta(minutes=30)
     late_publication = now - timedelta(hours=18)
     evidence = "Plánovaná úprava začne na jaře."
+    extract_link = "https://extract.feedbin.com/test"
+    extract = Mock(return_value=evidence)
+    monkeypatch.setattr("src.main.extracted_article_text", extract)
     save_cache(path, {
         1: make_entry(1, summarized=True, summary_cs="Uložené shrnutí.", category="Původní složka"),
         2: make_entry(2, published_at=old_date, summarized=True),
@@ -42,9 +45,10 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
         {"feed_id": 20, "name": "Veřejné"},
         {"feed_id": 20, "name": "Soukromí"},
     ]
+    late_row = row(4, 30, late_publication, content="", extracted_content_url=extract_link)
     client.recent_entries.return_value = [
         row(1, 10, published_recently), row(3, 10, published_recently),
-        row(4, 30, late_publication), row(4, 30, late_publication),
+        late_row, late_row,
         row(8, 10), row(9, 20, content="Soukromý vstup"),
     ]
     client.cached_entries.return_value = [row(2, 20, old_date), row(6, 40, old_date), row(7, 30, old_date)]
@@ -60,6 +64,7 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
         assert "Soukromý vstup" not in body and "dropme" not in body
         assert [item["entry_id"] for item in request["articles"]] == [8, 3, 4]
         assert request["articles"][2]["assigned_category"] is None
+        assert request["articles"][2]["text"] == evidence
         return json.dumps({"items": [
             {"entry_id": entry_id, "title_cs": f"Nový titul {entry_id}",
              "summary_cs": "Významná změna se projeví během jara.", "evidence": [evidence], "category": "Veřejné",
@@ -69,6 +74,8 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
 
     options = dict(excluded_categories="Soukromí", cache_path=path, output_dir=output, now=now)
     assert update_feed(client, nullcontext(generate), **options) == (3, 0)
+    extract.assert_called_once()
+    assert extract.call_args.args[0] == extract_link and extract.call_args.args[1].entry_id == 4
     client.recent_entries.assert_called_once_with(now - timedelta(hours=48))
     client.cached_entries.assert_called_once_with({2, 6, 7})
     data = load_cache(path)
@@ -92,4 +99,5 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
     unused = Mock()
     assert update_feed(client, nullcontext(unused), **(options | {"now": now + timedelta(hours=1)})) == (3, 0)
     unused.assert_not_called()
+    extract.assert_called_once()
     assert load_cache(path) == data

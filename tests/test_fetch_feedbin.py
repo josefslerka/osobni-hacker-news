@@ -1,4 +1,5 @@
 import json
+from base64 import urlsafe_b64encode
 from datetime import timedelta
 from unittest.mock import Mock
 
@@ -12,6 +13,7 @@ from src.fetch_feedbin import (
     clean_html,
     clean_url,
     entry_metadata,
+    extracted_article_text,
     feed_folders,
 )
 
@@ -37,6 +39,56 @@ def test_html_is_clean_plain_text():
 def test_article_input_uses_cleaned_summary_and_caps_length():
     assert article_text({"content": "<img src='pixel'>", "summary": "<p>Náhradní text.</p>"}) == "Náhradní text."
     assert article_text({"content": "<p>" + "ž" * 6_005 + "</p>"}) == "ž" * 6_000
+    assert article_text({"content": "<p>Titulek</p>", "title": "Titulek", "summary": "<p>Popis.</p>"}) == "Popis."
+
+
+def signed_extraction_link(url):
+    encoded = urlsafe_b64encode(url.encode()).decode()
+    return f"https://extract.feedbin.com/parser/feedbin/{'a' * 40}?base64_url={encoded}"
+
+
+def test_extracts_the_same_article_without_credentials_or_redirects(monkeypatch, make_entry):
+    entry = make_entry(title_orig="Today's test article")
+    link = signed_extraction_link(entry.url)
+    result = response(rows={
+        "url": "https://www.example.org/clanek/",
+        "title": "Today’s test article | Example",
+        "content": "<nav>Menu</nav><p>" + "ž" * 6_005 + "</p>",
+    })
+    session = requests.Session()
+    session.get = Mock(return_value=result)
+    monkeypatch.setattr("src.fetch_feedbin.requests.Session", lambda: session)
+
+    assert extracted_article_text(link, entry) == "ž" * 6_000
+    assert session.auth is None and not session.trust_env
+    session.get.assert_called_once_with(link, timeout=12, allow_redirects=False, stream=True)
+
+
+def test_extract_rejects_an_unrelated_link_without_making_a_request(monkeypatch, make_entry):
+    entry = make_entry()
+    session = Mock()
+    monkeypatch.setattr("src.fetch_feedbin.requests.Session", session)
+    other_article = signed_extraction_link("https://example.org/other")
+    other_host = signed_extraction_link(entry.url).replace("extract.feedbin.com", "example.org")
+    assert extracted_article_text(other_article, entry) == ""
+    assert extracted_article_text(other_host, entry) == ""
+    session.assert_not_called()
+
+
+@pytest.mark.parametrize("status, overrides", [
+    (302, {}), (503, {}), (200, {"url": "https://example.org/other"}),
+    (200, {"title": "Unrelated headline"}),
+])
+def test_extract_skips_redirects_errors_and_mismatched_results(monkeypatch, make_entry, status, overrides):
+    entry = make_entry()
+    result = response(status, rows={
+        "url": entry.url, "title": entry.title_orig, "content": "<p>Podklady z článku.</p>", **overrides,
+    })
+    session = requests.Session()
+    session.get = Mock(return_value=result)
+    monkeypatch.setattr("src.fetch_feedbin.requests.Session", lambda: session)
+
+    assert extracted_article_text(signed_extraction_link(entry.url), entry) == ""
 
 
 @pytest.mark.parametrize("value", [

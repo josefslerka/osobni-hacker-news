@@ -15,7 +15,7 @@ from .cache import (
 )
 from .fetch_feedbin import (
     DEFAULT_EXCLUDED_CATEGORIES, FeedbinClient, FeedbinError, article_text,
-    entry_metadata, feed_folders,
+    entry_metadata, extracted_article_text, feed_folders,
 )
 from .render import render_site
 from .summarize import Article, Generate, llm_generator, summarize_articles
@@ -46,6 +46,7 @@ def update_feed(
 
     updated: Cache = {}
     pending: list[Article] = []
+    empty_inputs = extracted_inputs = 0
     cutoff = now - RETENTION
     for entry_id, row in rows.items():
         feed_id = row.get("feed_id")
@@ -68,7 +69,15 @@ def update_feed(
                 "is_promo": previous.is_promo, "summarized": True, "category": category,
             })
         else:
-            pending.append(Article(entry, article_text(row), assigned_category))
+            text = article_text(row)
+            if not text:
+                empty_inputs += 1
+                text = extracted_article_text(row.get("extracted_content_url"), entry)
+                extracted_inputs += bool(text)
+            pending.append(Article(entry, text, assigned_category))
+
+    if empty_inputs:
+        print(f"Feedbin doplnil text extrakcí u {extracted_inputs} z {empty_inputs} položek bez textu.")
 
     if pending:
         pending.sort(key=lambda article: article.entry.published_at, reverse=True)

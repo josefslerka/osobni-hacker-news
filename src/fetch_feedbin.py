@@ -1,10 +1,13 @@
 """Feedbin REST API, pravidla složek a čištění dat před zpracováním."""
 
+import json
 import re
+from base64 import b64decode
 from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
+from html import unescape
 from itertools import batched
 from time import sleep
 from unicodedata import normalize
@@ -20,8 +23,11 @@ API_ROOT = "https://api.feedbin.com/v2/"
 HTTP_TIMEOUT = 30
 MAX_ATTEMPTS = 4
 ARTICLE_LIMIT = 6_000
+EXTRACT_TIMEOUT = 12
+MAX_EXTRACT_BYTES = 1_000_000
 DEFAULT_EXCLUDED_CATEGORIES = "Lifestyle & Beletrie"
 _ENTRIES_URL = API_ROOT + "entries.json"
+_EXTRACT_PATH = re.compile(r"/parser/feedbin/[0-9a-f]{40}")
 _HTTP_PREFIX = re.compile(r"^https?://[^/]", re.IGNORECASE | re.ASCII)
 _UNSAFE_URL_CHARS = re.compile(r"[\s\\\x00-\x1f\x7f]")
 _EMAIL_ADDRESS = re.compile(r"[^\s/@?&]+@[^\s/@?&]+\.[^\s/@?&]+")
@@ -114,7 +120,72 @@ def clean_html(html: object) -> str:
 
 
 def article_text(row: dict) -> str:
-    return (clean_html(row.get("content")) or clean_html(row.get("summary")))[:ARTICLE_LIMIT].rstrip()
+    placeholders = ("", row.get("title"), row.get("url"))
+    for field in ("content", "summary"):
+        text = clean_html(row.get(field))
+        if text not in placeholders:
+            return text[:ARTICLE_LIMIT].rstrip()
+    return ""
+
+
+def _extraction_url(value: object, article_url: str) -> str | None:
+    if not isinstance(value, str) or _UNSAFE_URL_CHARS.search(value):
+        return None
+    try:
+        parts = urlsplit(value)
+        if (parts.scheme, parts.netloc) != ("https", "extract.feedbin.com"):
+            return None
+        if parts.fragment or not _EXTRACT_PATH.fullmatch(parts.path):
+            return None
+        query = parse_qs(parts.query, strict_parsing=True, max_num_fields=1)
+        encoded, = query.get("base64_url", ())
+        target = b64decode(encoded, altchars=b"-_", validate=True).decode("utf-8")
+    except ValueError:
+        return None
+    return value if target == article_url else None
+
+
+def _article_address(url: str) -> tuple[str, str, str, str]:
+    parts = urlsplit(url)
+    return parts.scheme, parts.netloc.lower().removeprefix("www."), parts.path.rstrip("/"), parts.query
+
+
+def _title_words(title: str) -> list[str]:
+    return re.findall(r"\w+", normalize("NFC", unescape(title)).casefold())
+
+
+def extracted_article_text(link: object, entry: Entry) -> str:
+    if entry.url is None or (url := _extraction_url(link, entry.url)) is None:
+        return ""
+    try:
+        # Podepsaný odkaz funguje bez přihlášení k API.
+        with requests.Session() as session:
+            session.trust_env = False
+            with session.get(url, timeout=EXTRACT_TIMEOUT, allow_redirects=False, stream=True) as response:
+                if response.status_code != 200:
+                    return ""
+                body = bytearray()
+                for chunk in response.iter_content(chunk_size=16_384):
+                    body.extend(chunk)
+                    if len(body) > MAX_EXTRACT_BYTES:
+                        return ""
+        extracted = json.loads(body)
+    except (requests.RequestException, ValueError):
+        return ""
+
+    if not isinstance(extracted, dict):
+        return ""
+    source_url = clean_url(extracted.get("url"))
+    if source_url is None or _article_address(source_url) != _article_address(entry.url):
+        return ""
+    title = extracted.get("title")
+    if not isinstance(title, str):
+        return ""
+    expected_title = _title_words(entry.title_orig)
+    if not expected_title or expected_title not in (_title_words(title), _title_words(title.split(" | ", 1)[0])):
+        return ""
+    text = article_text(extracted)
+    return text if _title_words(text) != expected_title else ""
 
 
 def _name_key(name: str) -> str:
