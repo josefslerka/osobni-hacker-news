@@ -250,5 +250,17 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5470098268": {
+    "entry_id": 5470098268,
+    "published_at": "2026-12-04T08:00:41Z",
+    "source_name": "Global Investigative Journalism Network (GIJN)",
+    "url": "https://gijn.org/stories/spains-rightward-shift-europes-gender-pay-gap/",
+    "title_orig": "Mexico’s Massacre Epidemic, Spain’s Rightward Shift, Argentina’s Falling Vaccination Rates, Europe’s Gender Pay Gap",
+    "title_cs": "Epidemie masakrů v Mexiku, posun Španělska doprava, klesající proočkovanost v Argentině a mzdové rozdíly v Evropě",
+    "summary_cs": "Španělská pravice dosáhla v posledních volbách svého nejlepšího výsledku od roku 1978, kdy Lidová strana v koalici s krajně pravicovým Voxem získala více než polovinu hlasů, a to i díky podpoře mladých voličů. V Mexiku analýza dat z úmrtních listů odhalila 301 masakrů za rok 2025, přičemž celkově jich bylo od roku 1998 zaznamenáno přes 7 500 s více než 30 000 oběťmi. Ve Spojených státech se od roku 2018 o polovinu zvýšil podíl kritických případů, kdy sanitka přijela až po 30 minutách, což souvisí s nedostatkem personálu a financí. Německý list Die Zeit digitalizoval miliony záznamů o členkách nacistických ženských organizací a zjistil, že do nich byla zapojena přibližně každá pátá žena v Říši. Mezi dalšími tématy datové žurnalistiky figuruje klesající míra očkování dětí v Argentině a mapování online kampaní syrského režimu proti novinářkám.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
   }
 }
