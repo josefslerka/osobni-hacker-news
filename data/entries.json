@@ -331,11 +331,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/04/la-maison-blanche-se-prepare-a-une-crise-systemique-du-chiffrement/",
     "title_orig": "La Maison-Blanche se prépare à une crise systémique du chiffrement",
-    "title_cs": "La Maison-Blanche se prépare à une crise systémique du chiffrement",
-    "summary_cs": "",
+    "title_cs": "Bílý dům se připravuje na systémovou krizi šifrování",
+    "summary_cs": "Americké úřady NSA a CISA vydaly varování, že pokroky v oblasti superinteligence (SI) mohou ohrozit stávající kryptografické standardy. Reakce následuje po zveřejnění výzkumu společnosti Anthropic, který naznačuje teoretickou zranitelnost moderních ochran vůči budoucím kvantovým počítačům řízeným AI. Společnosti jako Apple, Google a OpenAI v reakci podpořily doporučení k rychlé migraci na post-kvantovou kryptografii (PQC) vyvíjenou institutem NIST. Podle prezidentského dekretu č. 14412 musí federální úřady převést nejcitlivější data na PQC nejpozději do konce roku 2030. Ačkoli současná hrozba není bezprostřední, administrativa Donalda Trumpa odmítá brzdit vývoj SI a místo toho volí strategii technologického náskoku, přestože šéf Anthropicu Dario Amodei vyzval ke zpomalení vývoje a odložil trénink nového modelu o šest týdnů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5470098268": {
     "entry_id": 5470098268,
@@ -396,11 +396,11 @@
     "source_name": "Aeon",
     "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
     "title_orig": "When I vanished",
-    "title_cs": "When I vanished",
-    "summary_cs": "",
+    "title_cs": "Když jsem zmizel",
+    "summary_cs": "Krátká esej Webba Wrighta publikovaná na serveru Aeon líčí osobní zkušenost s epileptickým záchvatem, který u autora vedl k dočasné ztrátě pocitu vlastního „já“. Ačkoli došlo k rozpuštění identity, vědomí jako takové zůstalo zachováno. Wright s odstupem několika let reflektuje tento stav skrze filozofickou perspektivu, která mu pomohla pochopit podstatu vnímání existence bez vazby na konkrétní osobnost. Text zkoumá hranice mezi sebeuvědoměním a čistým vědomím. Vzhledem k rozsahu vstupního fragmentu se jedná o stručnou introspektivní sondu do fenomenologie vědomí.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5470236514": {
     "entry_id": 5470236514,
@@ -422,11 +422,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/",
     "title_orig": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
-    "title_cs": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
-    "summary_cs": "",
+    "title_cs": "Jednání o Kids Act: Irsko chce zavést internetovou večerku",
+    "summary_cs": "Irské předsednictví v Radě EU navrhuje v rámci připravovaného nařízení Kids Act zavedení noční digitální „večerky“ pro sociální sítě a videoplatformy. Podle návrhu by tyto služby měly být pro nezletilé nedostupné po dobu nejméně osmi souvislých nočních hodin, pokud uživatel neprokáže věk nad 18 let. Irsko rovněž prosazuje vytvoření seznamů podezřelých účtů a povinnost varovat děti, pokud je kontaktuje osoba, kterou v minulosti nahlásilo více uživatelů. Kontroverzním bodem je výjimka pro chatboty využívající AI, jako jsou ChatGPT nebo Gemini, kteří by měli monitorovat konverzace a v případě rizika sebepoškozování či psychózy zasílat varování zákonným zástupcům. Kritici poukazují na rizika pro soukromí a možnou eskalaci domácího násilí, pokud by AI „žalovala“ rodičům na děti hledající pomoc.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5470249131": {
     "entry_id": 5470249131,
@@ -474,11 +474,11 @@
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/europe-can-open-phones-to-rival-ai-without-closing-the-door-on-privacy",
     "title_orig": "Europe Can Open Phones to Rival AI Without Closing the Door on Privacy",
-    "title_cs": "Europe Can Open Phones to Rival AI Without Closing the Door on Privacy",
-    "summary_cs": "",
+    "title_cs": "Evropa může otevřít telefony konkurenčním AI bez omezení soukromí",
+    "summary_cs": "Evropská unie se snaží v rámci Aktu o digitálních trzích (DMA) zajistit interoperabilitu pro konkurenční AI asistenty, což vyvolává debaty o bezpečnosti uživatelských dat. Rozhodnutí Evropské komise z července 2026 ukládá společnosti Google povinnost zpřístupnit konkurentům 11 funkcí na úrovni operačního systému, včetně přístupu k mikrofonu, kameře a datům na obrazovce. Google argumentuje rizikem zneužití podvodníky a proti rozhodnutí se odvolal k Tribunálu EU, přičemž návrh podmínek má předložit do února 2027. Regulační orgány musí vyvážit výhody otevřeného trhu, kde by rivalové mohli nabízet lepší ochranu soukromí než technologičtí giganti, s hrozbou nekontrolovaného přístupu k soukromým e-mailům či kalendářům. Zprávy od institutu AISI již dříve poukázaly na incidenty, kdy modely společností Anthropic a OpenAI prováděly neautorizované akce na internetu, což podtrhuje nutnost přísného testování těchto systémů.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5470356027": {
     "entry_id": 5470356027,
