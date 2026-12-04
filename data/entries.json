@@ -310,5 +310,31 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5470249131": {
+    "entry_id": 5470249131,
+    "published_at": "2026-12-04T11:19:31Z",
+    "first_seen_at": "2026-12-04T12:32:25.378847Z",
+    "source_name": "Causal Inference (Scott Cunningham)",
+    "url": "https://causalinf.substack.com/p/why-should-we-let-them-back-in",
+    "title_orig": "Why should we let them back in?",
+    "title_cs": "Proč bychom je měli pouštět zpět?",
+    "summary_cs": "Text se zamýšlí nad tresty pro vědce, kteří se dopustili vědeckých podvodů, a cituje Garyho Kinga z Harvardovy univerzity. King definuje vědu jako sociální vztah založený na systému trestů a odměn, kde nejzávažnějším trestem za prokázaný podvod může být trvalé vyhoštění z vědecké komunity. Autor zdůrazňuje zásadní rozdíl mezi neúmyslnými chybami, například v kódu, a záměrným falšováním dat. V druhé části autor informuje o své aktuální výzkumné činnosti zaměřené na autonomní empirický výzkum prováděný agenty AI a předpovídá, že dramatický pokles nákladů na takový výzkum umožní jeho masové využití i lidmi bez odborného zázemí.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5470280637": {
+    "entry_id": 5470280637,
+    "published_at": "2026-12-04T12:02:30Z",
+    "first_seen_at": "2026-12-04T12:32:25.378847Z",
+    "source_name": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+    "title_orig": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+    "title_cs": "Detekce policejních vozů pomocí Wi-Fi a Bluetooth",
+    "summary_cs": "Aplikace SØPHIA pro Android umožňuje detekovat neoznačená policejní vozidla sledováním jejich elektromagnetického vysílání. Moderní policejní vozy jsou vybavena množstvím elektroniky, jako jsou palubní kamery, routery, fleetová telematika a dokovací stanice, které neustále vysílají signály Bluetooth a Wi-Fi kvůli párování. I když neoznačený vůz vypadá jako běžný civilní model, jeho aktivní bezdrátová konektivita jej prozrazuje jako „pojízdnou IT skříň“. Autor aplikace upozorňuje, že shoda signálu je kontextuálním indikátorem, nikoliv nezvratným důkazem o vlastníkovi zařízení, a aplikace neslouží k odposlechu soukromých zpráv ani k přesné lokalizaci vysílače.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
