@@ -505,5 +505,18 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5470663265": {
+    "entry_id": 5470663265,
+    "published_at": "2026-12-04T18:24:42Z",
+    "first_seen_at": "2026-12-04T18:39:41.722397Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+    "title_orig": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+    "title_cs": "Uvnitř Artificial Analysis v5: Jak se přestavoval AI žebříček",
+    "summary_cs": "Platforma Artificial Analysis představila novou verzi svého Intelligence Indexu, která reaguje na snahu laboratoří trénovat modely přímo na veřejně dostupných testech. Nově 60 % váhy hodnocení pochází z neveřejných testovacích sad, přičemž rovnoměrné zastoupení mají oblasti kódování, vědy a všeobecných schopností. Autoři vysvětlují, že sledování komplexních úloh, jako je tvorba investiční prezentace agentem trvající dvě hodiny, poskytuje mnohem lepší srovnání než pouhá cena tokenů. Novinkou je také open-source nástroj Tokedex, který umožňuje automaticky směrovat požadavky na nejlevnější modely splňující zadanou kvalitativní hranici. Diskuse se věnuje i problematice, proč levnější tokeny mohou ve výsledku znamenat dražší běh agenta a jak si zachovat nezávislost na prodeji tréninkových dat.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
