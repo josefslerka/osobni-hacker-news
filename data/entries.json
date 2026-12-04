@@ -370,11 +370,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/pegasus-skandal-in-polen-ehemalige-minister-fuer-ueberwachung-verantwortlich/",
     "title_orig": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
-    "title_cs": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
-    "summary_cs": "",
+    "title_cs": "Skandál Pegasus v Polsku: Za sledování jsou zodpovědní bývalí ministři",
+    "summary_cs": "Parlamentní vyšetřovací komise v Polsku dospěla k závěru, že nákup a nasazení špionážního softwaru Pegasus v letech 2015 až 2023 bylo nezákonné. Z politické odpovědnosti jsou obviňováni bývalí ministři vlády strany PiS, včetně exministra spravedlnosti Zbigniewa Ziobra a vnitra Mariusze Kamińského. Podle premiéra Donalda Tuska byla sledována i jeho rodina a advokát, přičemž celkový počet obětí sledování se odhaduje na téměř 600 osob. Vyšetřovatelé identifikovali devět podezřelých z řad bývalých vedení bezpečnostních složek. Software, který umožňuje úplné ovládnutí chytrého telefonu, byl údajně zakoupen za 7 milionů eur z fondu určeného pro oběti trestných činů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5470208901": {
     "entry_id": 5470208901,
@@ -882,5 +882,18 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5470857579": {
+    "entry_id": 5470857579,
+    "published_at": "2026-12-04T22:03:12Z",
+    "first_seen_at": "2026-12-04T22:26:11.950478Z",
+    "source_name": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+    "title_orig": "Friday Squid Blogging: Giant Squid in Newfoundland",
+    "title_cs": "Friday Squid Blogging: Giant Squid in Newfoundland",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
   }
 }
