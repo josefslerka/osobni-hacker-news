@@ -89,11 +89,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/",
     "title_orig": "Journalism will rebuild the apprenticeship ladder",
-    "title_cs": "Journalism will rebuild the apprenticeship ladder",
-    "summary_cs": "",
+    "title_cs": "Žurnalistika obnoví učňovský žebříček",
+    "summary_cs": "Tradiční žurnalistika se po desetiletí opírala o princip učení praxí, kdy si mladí reportéři osvojovali základy řemesla skrze rutinní úkoly, jako je ověřování faktů a rešerše v archivech. S nástupem umělé inteligence se tyto časově náročné procesy zkracují na sekundy, což sice zvyšuje efektivitu, ale zároveň narušuje přirozenou křivku profesního rozvoje. AI sice může rozšířit produkční kapacitu začínajících novinářů, ale nedokáže nahradit zpětnou vazbu, mentorství a zkušenosti získané při budování vztahů v komunitách. V roce 2027 bude proto klíčovou výzvou vybudovat nový „učňovský žebříček“, který zachová důležité etapy učení i v digitálním věku. Odpovědnost za formování nové generace novinářů ponesou společně odborné školy i redakce, které musí cíleně vytvářet prostor pro mentorství a chyby.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5469737790": {
     "entry_id": 5469737790,
@@ -149,11 +149,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
     "title_orig": "Creator journalism will become just journalism",
-    "title_cs": "Creator journalism will become just journalism",
-    "summary_cs": "",
+    "title_cs": "Novinařina tvůrců se stane prostě novinařinou",
+    "summary_cs": "Debata o tom, zda nezávislí tvůrci a influenceři na platformách jako TikTok patří do světa žurnalistiky, se v blízké budoucnosti vytratí. Podstatné totiž není médium nebo titul autora, ale kvalita obsahu a dodržování novinářských standardů, jako jsou etika, ověřování faktů a transparentnost financování. Publikum si již samo vybírá formáty, které mu vyhovují, a hranice mezi tradičními redakcemi a talentovanými jednotlivci se stírají. V roce 2027 by měl obor přestat ignorovat ekosystém tvůrců a raději se soustředit na podporu zodpovědného zpravodajství v jakémkoliv formátu. Skutečná žurnalistika totiž nevyžaduje certifikaci ani výplatu od zavedené mediální organizace, ale závazek k přesnosti, férovosti a veřejné službě.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5469737796": {
     "entry_id": 5469737796,
@@ -161,11 +161,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/",
     "title_orig": "Local news funding builds learning in",
-    "title_cs": "Local news funding builds learning in",
-    "summary_cs": "",
+    "title_cs": "Financování lokálních zpráv v sobě nese i vzdělávání",
+    "summary_cs": "Lokální zpravodajství funguje jako zásadní občanská infrastruktura, která má pozitivní dopad na soudržnost komunit, omezování osamělosti i efektivitu finančních trhů. V roce 2027 se pozornost přesune od pouhého sledování kliků a zhlédnutí k sofistikovanějšímu měření reálného přínosu pro společnost. Donátoři a tvůrci politik budou vyžadovat jasné důkazy o tom, jak investice do lokálních médií zlepšují stav veřejného života. Jednou z cest je zapojení akademického výzkumu přímo do dotačních programů, což umožní rigorózní srovnávání dat napříč různými komunitami. Samotné redakce by neměly být zatěžovány prováděním studií, ale měly by pouze reportovat metriky jako objem původního obsahu nebo rozsah pokrytí samosprávy.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5469737797": {
     "entry_id": 5469737797,
@@ -202,5 +202,17 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5469833684": {
+    "entry_id": 5469833684,
+    "published_at": "2026-12-04T00:53:47Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/the-sage-of-omaha-was-not-a-unique",
+    "title_orig": "The Sage of Omaha Was Not a Unique Special Snowflake with an Uncopyable Personal Secret Sauce: THURSDAY THAUMATURGY",
+    "title_cs": "The Sage of Omaha Was Not a Unique Special Snowflake with an Uncopyable Personal Secret Sauce: THURSDAY THAUMATURGY",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
