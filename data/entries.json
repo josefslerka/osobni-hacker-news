@@ -1045,10 +1045,36 @@
     "first_seen_at": "2026-12-05T15:25:17.555264Z",
     "source_name": "Persuasion",
     "url": "https://www.persuasion.community/p/when-you-gaze-into-pride-and-prejudice",
-    "title_orig": "When You Gaze Into Pride and Prejudice, Pride and Prejudice Gazes Back Into You",
+    "title_orig": "A Truth Gen Z Refuses to Acknowledge",
     "title_cs": "Když se díváte na Pýchu a předsudek, Pýcha a předsudek se dívá na vás",
     "summary_cs": "Nová adaptace románu Pýcha a předsudek na Netflixu představuje Elizabeth Bennetovou, která se v rozporu s dobovými mravy vloupá do domu budoucího souseda, aby si ho prohlédla. Scenáristka Dolly Alderton se sice snaží rozšířit svět sester Bennetových, ale výsledné postavy působí odtažitě a neodpovídají duchu předlohy. Podle autorky článku film reflektuje spíše hodnoty generace Z, jako jsou sebestřednost, represe a nespokojenost se životem, namísto optimismu a vtipu, kterými byla Lizzy Austenové typická. Současná Lizzy v podání Emmy Corrin odráží narůstající introverzi a sociální úzkost mladých lidí po pandemii covidu. Místo touhy oslnit okolí svou bystrostí se filmové postavy raději uchylují k izolaci a „ochraně vlastního klidu“ na pohovce.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5471386876": {
+    "entry_id": 5471386876,
+    "published_at": "2026-12-05T15:20:23Z",
+    "first_seen_at": "2026-12-05T16:25:05.024091Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/crosspost-andrew-gelman-that-freakonomics",
+    "title_orig": "CROSSPOST: ANDREW GELMAN: That Freakonomics Prediction of “30 Years of Global Cooling” . . . How’s That Going??",
+    "title_cs": "CROSSPOST: ANDREW GELMAN: That Freakonomics Prediction of “30 Years of Global Cooling” . . . How’s That Going??",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5471412204": {
+    "entry_id": 5471412204,
+    "published_at": "2026-12-05T15:58:33Z",
+    "first_seen_at": "2026-12-05T16:25:05.024091Z",
+    "source_name": "Bellingcat",
+    "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
+    "title_orig": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+    "title_cs": "Po nitazenech přichází nová generace smrtících syntetických opioidů",
+    "summary_cs": "Na trhu se objevuje nová třída extrémně silných laboratorně vyráběných drog zvaných „orphiny“, které začínají nahrazovat dosavadní nitazeny. Například látka cychlorphin je přibližně desetkrát silnější než fentanyl a v samotném Tennessee již byla spojena se 71 úmrtími, přičemž oběti přibývají i v Evropě, zejména v Pobaltí. Tento trend je důsledkem neustálého souboje mezi regulátory a výrobci, především z Číny, kteří po zákazu nitazenů v červenci loňského roku upravili chemické struktury látek, aby obešli zákon. Podle Evropské agentury pro drogy (EUDA) pohání šíření orphinů jejich nízké výrobní náklady, vysoká potence a zatím omezená právní regulace ve většině zemí. Ačkoliv fentanyl zůstává v USA hlavním zabijákem, prudký nárůst detekcí orphinů z 17 případů v roce 2024 na 165 případů v roce následujícím vyvolává vážné obavy úřadů.",
+    "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
   }
