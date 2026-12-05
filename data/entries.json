@@ -1111,10 +1111,10 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/",
     "title_orig": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
-    "title_cs": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
-    "summary_cs": "",
+    "title_cs": "Rozhovor: Hrozí nám kryptokalypsa, pane Neumanne?",
+    "summary_cs": "Využití umělé inteligence k prolomení šifrování pravděpodobně nepředstavuje okamžitý kolaps digitální bezpečnosti, ale spíše postupný proces snižování nákladů na útok. Expert na IT bezpečnost Linus Neumann vysvětluje, že kryptografie se považuje za teoreticky prolomenou v momentě, kdy je nalezen snazší způsob řešení matematického problému, než se předpokládalo. Praktická hrozba však závisí na ekonomické náročnosti; zatímco pro tajné služby může být rentabilní prolomit šifru za milion eur, pro široké zneužití je rozhodující pokles ceny útoku na minimum. V současnosti se kromě AI hovoří také o hrozbě kvantových počítačů, které mají odlišné výpočetní vlastnosti umožňující efektivnější napadení asymetrického šifrování. Německý úřad BSI proto doporučuje včasný přechod na postkvantové šifrování, které by mělo odolat i těmto pokročilým technologiím.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   }
 }
