@@ -1124,9 +1124,22 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/",
     "title_orig": "L’explosion de la coalition Macron est en cours",
-    "title_cs": "L’explosion de la coalition Macron est en cours",
-    "summary_cs": "",
+    "title_cs": "Exploze Macronovy koalice právě probíhá",
+    "summary_cs": "Francouzská politická scéna prochází zásadní proměnou a pět měsíců před prezidentskými volbami se situace oproti roku 2021 zcela obrátila. Zatímco dříve dominoval Emmanuel Macron, v aktuálním průzkumu Cluster 17 vedou Marine Le Pen se 29 % a Jean-Luc Mélenchon s 21 %, což by vedlo k jejich vzájemnému duelu v druhém kole. Macronova původní koalice, která v roce 2017 čerpala 47 % od voličů Hollanda a 17 % od Sarkozyho, se nyní rozpadá na několik frakcí. Levé křídlo macronismu se přiklání k Raphaëlu Glucksmannovi (10 %), zatímco pravicoví voliči přecházejí k Davidu Lisnardovi (11 %). Édouard Philippe, dříve považovaný za přirozeného nástupce středu, výrazně oslabil a se ziskem 9 % nyní zaostává za Mélenchonem o téměř třináct procentních bodů.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5471572834": {
+    "entry_id": 5471572834,
+    "published_at": "2026-12-05T20:26:18Z",
+    "first_seen_at": "2026-12-05T21:25:44.845258Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+    "title_orig": "How Could AI Kill All Humans?",
+    "title_cs": "How Could AI Kill All Humans?",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": false
   }
