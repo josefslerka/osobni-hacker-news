@@ -915,7 +915,7 @@
     "first_seen_at": "2026-12-05T08:28:09.906311Z",
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/podcast/315-off-the-record-hey-leute-wie-brauchen-uebrigens-noch-fast-500-000-euro/",
-    "title_orig": "#315 Off The Record: „Hey Leute, wie brauchen übrigens noch fast 500.000 Euro“",
+    "title_orig": "#315 Off The Record: „Hey Leute, wir brauchen übrigens noch fast 500.000 Euro“",
     "title_cs": "#315 Mimo záznam: „Hej lidi, mimochodem potřebujeme ještě skoro 500 000 eur“",
     "summary_cs": "V nové epizodě podcastu Off The Record diskutují zástupci portálu netzpolitik.org o probíhající vánoční sbírce, ve které organizaci zbývá vybrat přibližně 350 000 eur pro zajištění dalšího provozu. Hosté rozebírají zhoršující se situaci na trhu s dary pro neziskové organizace a vysvětlují, proč je pro jejich nezávislost klíčové získat zbývající finance od čtenářů. Kromě financování se podcast věnuje i aktuálním politickým tématům, jako je snaha německého ministra vnitra omezit zákon o svobodném přístupu k informacím (IFG) nebo spuštění evropské platební alternativy k PayPal s názvem Wero. Diskutuje se také o dopadech budování obřích datových center, která by podle studie Greenpeace mohla více než zdvojnásobit spotřebu vody, a o selhání evropské regulace v oblasti online reklamy.",
     "category": "Ekonomie & Geopolitika",
@@ -1077,5 +1077,44 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5471443629": {
+    "entry_id": 5471443629,
+    "published_at": "2026-12-05T16:39:18Z",
+    "first_seen_at": "2026-12-05T17:26:06.544307Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/trump-thinks-the-midterm-elections",
+    "title_orig": "Trump Thinks the Midterm Elections Are in the Future",
+    "title_cs": "Trump Thinks the Midterm Elections Are in the Future",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5471443631": {
+    "entry_id": 5471443631,
+    "published_at": "2026-12-05T16:30:38Z",
+    "first_seen_at": "2026-12-05T17:26:06.544307Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/global-warming-continues-and-accelerates",
+    "title_orig": "Global Warming Continues & Accelerates: CHART OF THE DAY",
+    "title_cs": "Global Warming Continues & Accelerates: CHART OF THE DAY",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5471465726": {
+    "entry_id": 5471465726,
+    "published_at": "2026-12-05T17:01:02Z",
+    "first_seen_at": "2026-12-05T17:26:06.544307Z",
+    "source_name": "Netzpolitik.org (DE)",
+    "url": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/",
+    "title_orig": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+    "title_cs": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
