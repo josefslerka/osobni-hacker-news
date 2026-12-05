@@ -960,5 +960,31 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5471237592": {
+    "entry_id": 5471237592,
+    "published_at": "2026-12-05T11:01:15Z",
+    "first_seen_at": "2026-12-05T11:26:04.136354Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/andy-masley",
+    "title_orig": "Andy Masley on Why Data Centers Aren't the Real AI Problem",
+    "title_cs": "Andy Masley o tom, proč datová centra nejsou skutečným problémem AI",
+    "summary_cs": "Obavy ze spotřeby vody a energie při používání umělé inteligence jsou podle výzkumníka Andyho Masleyho značně nadsazené. Jedna náročnější otázka pro ChatGPT odpovídá energeticky zhruba jedné sekundě provozu mikrovlnné trouby nebo jedné minutě hraní videoher. Aby uživatel zvýšil svou osobní uhlíkovou stopu o pouhé jedno procento, musel by denně odeslat stovky až tisíce dotazů, což v praxi znamená intenzivní chatování patnáct hodin denně. Masley argumentuje, že environmentální dopad AI je třeba posuzovat v kontextu jiných průmyslových odvětví a masového rozšíření mezi miliardy uživatelů. Izolovaná čísla o milionech galonů vody sice působí šokujícím dojmem, ale při srovnání s běžnými lidskými aktivitami se AI jeví jako udržitelná. Paradoxně může čas strávený u počítače s AI celkovou stopu jednotlivce snižovat, protože nahrazuje energeticky náročnější činnosti.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5471241961": {
+    "entry_id": 5471241961,
+    "published_at": "2026-12-05T11:01:14Z",
+    "first_seen_at": "2026-12-05T11:26:04.136354Z",
+    "source_name": "Yascha Mounk",
+    "url": "https://writing.yaschamounk.com/p/andy-masley",
+    "title_orig": "Andy Masley on Why Data Centers Aren't the Real AI Problem",
+    "title_cs": "Andy Masley o tom, proč datová centra nejsou skutečným problémem AI",
+    "summary_cs": "Obavy ze spotřeby vody a energie při používání umělé inteligence jsou podle výzkumníka Andyho Masleyho značně nadsazené. Jedna náročnější otázka pro ChatGPT odpovídá energeticky zhruba jedné sekundě provozu mikrovlnné trouby nebo jedné minutě hraní videoher. Aby uživatel zvýšil svou osobní uhlíkovou stopu o pouhé jedno procento, musel by denně odeslat stovky až tisíce dotazů, což v praxi znamená intenzivní chatování patnáct hodin denně. Masley argumentuje, že environmentální dopad AI je třeba posuzovat v kontextu jiných průmyslových odvětví a masového rozšíření mezi miliardy uživatelů. Izolovaná čísla o milionech galonů vody sice působí šokujícím dojmem, ale při srovnání s běžnými lidskými aktivitami se AI jeví jako udržitelná. Paradoxně může čas strávený u počítače s AI celkovou stopu jednotlivce snižovat, protože nahrazuje energeticky náročnější činnosti.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
