@@ -986,5 +986,18 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5471275948": {
+    "entry_id": 5471275948,
+    "published_at": "2026-12-05T12:00:00Z",
+    "first_seen_at": "2026-12-05T12:30:19.148410Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-5-26/",
+    "title_orig": "❄️ How Americans celebrate the holidays",
+    "title_cs": "❄️ Jak Američané slaví svátky",
+    "summary_cs": "Týdenní přehled nejnovějších zjištění Pew Research Center se zaměřuje na tradice spojené s oslavami vánočních svátků ve Spojených státech. Z výzkumu vyplývá, že nezanedbatelná část židovské komunity v USA dodržuje specifickou tradici konzumace čínského jídla na Štědrý den nebo na první svátek vánoční. Tento zvyk má hluboké historické kořeny, které sahají až do konce 19. století. Článek je součástí pravidelného souhrnu poznatků z aktuálních výzkumů veřejného mínění a sociologických šetření. Celkově se text snaží přiblížit kulturní rozmanitost a historický kontext amerických svátečních zvyklostí.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
