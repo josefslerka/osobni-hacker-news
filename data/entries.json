@@ -1019,11 +1019,37 @@
     "first_seen_at": "2026-12-05T14:25:17.635077Z",
     "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
     "url": "https://statmodeling.stat.columbia.edu/2026/12/05/that-freakonomics-prediction-of-30-years-of-global-cooling-hows-that-going/",
-    "title_orig": "That Freakonomics prediction of “30 years of global cooling” . . . How’s that going??",
-    "title_cs": "That Freakonomics prediction of “30 years of global cooling” . . . How’s that going??",
-    "summary_cs": "",
+    "title_orig": "That Freakonomics prediction of “30 years of global cooling” . . . How’s that going??  And will they ever take the opportunity to learn from their error?",
+    "title_cs": "Předpověď Freakonomics o „30 letech globálního ochlazování“... Jak to pokračuje? A poučí se někdy ze své chyby?",
+    "summary_cs": "Autor kritizuje autory populárně-naučného projektu Freakonomics za jejich článek z roku 2009, ve kterém na základě pochybného výzkumu předpovídali 30 let globálního ochlazování. Navzdory tomu, že se teploty prokazatelně zvyšují, tým Freakonomics svou chybu nikdy neuznal ani se za šíření dezinformací neomluvil. Text poukazuje na jejich „drive-by“ přístup k vědě, kdy přebírají kontrariánské myšlenky pro efekt, ale již nekontrolují jejich správnost. Kritika směřuje i k jejich tendenci označovat zastánce vědeckého konsensu za „hlučné“ a odmítat legitimní připomínky. Podle autora by veřejná omluva od takto důvěryhodného zdroje mohla pomoci změnit postoj lidí, kteří klimatickou změnu popírají jen na základě podobných chybných tvrzení.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
+  },
+  "5471350863": {
+    "entry_id": 5471350863,
+    "published_at": "2026-12-05T14:16:31Z",
+    "first_seen_at": "2026-12-05T15:25:17.555264Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/05/dans-la-tete-de-leconomiste-de-la-revolution-milei/",
+    "title_orig": "Dans la tête de l’économiste de la révolution Milei ",
+    "title_cs": "V hlavě Mileie, ekonoma revoluce",
+    "summary_cs": "Argentinský ministr pro deregulaci v rozhovoru vysvětluje principy libertariánské vlády prezidenta Javiera Mileie, která se opírá o rozpočtový přebytek a ekonomickou svobodu. Mileiovi se podařilo během prvního měsíce snížit veřejné výdaje o 5 % HDP a následně srazit inflaci z 200 % na přibližně 30 %, díky čemuž klesla míra chudoby z 53 % na 33 %. Ekonomika pod jeho vedením vzrostla o 10 % a očekává se, že do konce funkčního období dosáhne růstu 12 až 13 %. Klíčovým motorem jsou exporty, zejména v energetice a hornictví, kde Argentina díky deregulaci schidlicového plynu a těžby míří k trojnásobnému zvýšení vývozu během deseti let. Přestože reálné mzdy v neformálním sektoru rostou, formální sektor zaostává a výzvy v sociální soudržnosti přetrvávají.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5471374004": {
+    "entry_id": 5471374004,
+    "published_at": "2026-12-05T15:00:54Z",
+    "first_seen_at": "2026-12-05T15:25:17.555264Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/when-you-gaze-into-pride-and-prejudice",
+    "title_orig": "When You Gaze Into Pride and Prejudice, Pride and Prejudice Gazes Back Into You",
+    "title_cs": "Když se díváte na Pýchu a předsudek, Pýcha a předsudek se dívá na vás",
+    "summary_cs": "Nová adaptace románu Pýcha a předsudek na Netflixu představuje Elizabeth Bennetovou, která se v rozporu s dobovými mravy vloupá do domu budoucího souseda, aby si ho prohlédla. Scenáristka Dolly Alderton se sice snaží rozšířit svět sester Bennetových, ale výsledné postavy působí odtažitě a neodpovídají duchu předlohy. Podle autorky článku film reflektuje spíše hodnoty generace Z, jako jsou sebestřednost, represe a nespokojenost se životem, namísto optimismu a vtipu, kterými byla Lizzy Austenové typická. Současná Lizzy v podání Emmy Corrin odráží narůstající introverzi a sociální úzkost mladých lidí po pandemii covidu. Místo touhy oslnit okolí svou bystrostí se filmové postavy raději uchylují k izolaci a „ochraně vlastního klidu“ na pohovce.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
