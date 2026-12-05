@@ -947,5 +947,18 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5471176252": {
+    "entry_id": 5471176252,
+    "published_at": "2026-12-05T08:06:07Z",
+    "first_seen_at": "2026-12-05T09:26:11.910435Z",
+    "source_name": "The Disinformation Observer",
+    "url": "https://thedisinformationobserver.substack.com/p/this-week-in-information-warfare-981",
+    "title_orig": "This Week In Information Warfare 29 Nov - 5 Dec",
+    "title_cs": "Tento týden v informační válce: 29. listopadu – 5. prosince",
+    "summary_cs": "Nová studie společnosti Sopra Steria a data od NATO StratCom COE upozorňují na rostoucí fenomén tzv. „LLM groomingu“, tedy záměrného publikování obsahu s cílem ovlivnit odpovědi generativní AI. Podle NewsGuardu opakovaly přední chatboty nepravdivá tvrzení v srpnu 2025 v 35 % případů, což představuje nárůst oproti 18 % v předchozím roce. Výzkum NATO ukázal, že míra vystavení nepřátelské propagandě se zásadně liší podle jazyka dotazu; v ruštině uváděly AI vyhledávače zdroje vlastněné či ovlivněné nepřátelským státem v 34,6 % případů, zatímco v angličtině to bylo 9,8 % a v lotyštině pouze 4 %. Rizikem není jen šíření vyslovených lží, ale i to, že AI začíná přebírat dlouhodobé narativy cizích států jako faktické reference, což je proces, který klasický fact-checking nedokáže zachytit. Jako obranu doporučuje NATO zvýšit dostupnost autoritativních materiálů v konkrétních jazycích, aby je algoritmy AI mohly upřednostnit.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
   }
 }
