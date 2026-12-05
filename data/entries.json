@@ -1012,5 +1012,18 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5471341443": {
+    "entry_id": 5471341443,
+    "published_at": "2026-12-05T14:04:09Z",
+    "first_seen_at": "2026-12-05T14:25:17.635077Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/05/that-freakonomics-prediction-of-30-years-of-global-cooling-hows-that-going/",
+    "title_orig": "That Freakonomics prediction of “30 years of global cooling” . . . How’s that going??",
+    "title_cs": "That Freakonomics prediction of “30 years of global cooling” . . . How’s that going??",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
   }
 }
