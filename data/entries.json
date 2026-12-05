@@ -999,5 +999,18 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5471308626": {
+    "entry_id": 5471308626,
+    "published_at": "2026-12-05T13:01:03Z",
+    "first_seen_at": "2026-12-05T13:25:54.533051Z",
+    "source_name": "Causal Inference (Scott Cunningham)",
+    "url": "https://causalinf.substack.com/p/closing-tabs-leaving-knoxville-edition",
+    "title_orig": "Closing tabs: leaving Knoxville edition",
+    "title_cs": "Zavírání karet: edice odlet z Knoxville",
+    "summary_cs": "Autor se v rámci pravidelného úklidu prohlížeče věnuje aktuálním kauzám v ekonomii, zejména podezřením z fabrikace dat na prestižních univerzitách, což považuje za poslední případy z éry před masivním rozšířením AI. Umělá inteligence podle něj v budoucnu umožní vytvářet falešné datové sady bez zjevných stop, což ztíží jejich odhalování. V textu dále reflektuje výzkum Zachariáše Warda, který v novém dokumentu NBER podrobil kritice model sociální mobility Grega Clarka a ve 13 testech pro něj nenašel oporu v amerických sčítacích záznamech. Newsletter zmiňuje také vliv AI na akademické poradenství a nové nástroje pro kódovací agenty, kteří umožňují transparentnější analýzu dat než lidští výzkumníci. Vedle odborných témat autor přidává tipy na dárky, jako jsou rukavice pro dotykové displeje nebo klimatizované matrace pro lepší spánek.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
