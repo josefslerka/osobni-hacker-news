@@ -1155,5 +1155,18 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5471769560": {
+    "entry_id": 5471769560,
+    "published_at": "2026-12-06T04:41:24Z",
+    "first_seen_at": "2026-12-06T05:26:12.492446Z",
+    "source_name": "404 Media",
+    "url": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
+    "title_orig": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
+    "title_cs": "Tento živočich může žít déle než 1 000 let, zjistili vědci",
+    "summary_cs": "Vědci publikovali nové poznatky o odolnosti želvušek (tardigrad), které dokážou přežít v extrémních podmínkách díky stavu zvanému anhydrobióza. Výzkum vedený Adrià Nogalesem Moralem ukázal, že tyto mikroskopické organismy při dehydrataci nemění složení proteinů, ale spoléhají na svou přirozeně hustou cytoplazmu, která stabilizuje buněčnou architekturu. Další studie v časopise Astrobiology naznačuje, že želvušky by mohly v tomto latentním stavu přežít na Marsu déle než tisíc let, pokud by byly chráněny před UV zářením. Kromě výzkumu želvušek článek zmiňuje objev nového druhu štíra Brachistosternus ascotan, který obývá extrémní vulkanické oblasti v Chile v nadmořských výškách přes 9 000 metrů. Text se věnuje také ekologickému dopadu zdivočelých koz na sporném ostrově ve Východočínském moři, kde dochází k výrazným změnám vegetace.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
   }
 }
