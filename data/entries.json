@@ -1293,11 +1293,11 @@
     "source_name": "ChinaTalk (Jordan Schneider)",
     "url": "https://www.chinatalk.media/p/booktalk-the-social-history-of-the",
     "title_orig": "BookTalk: The Social History of the Machine Gun",
-    "title_cs": "BookTalk: The Social History of the Machine Gun",
-    "summary_cs": "",
+    "title_cs": "BookTalk: Sociální dějiny kulometu",
+    "summary_cs": "Nová série BookTalk analyzuje starší knihy v kontextu současného vývoje AI, přičemž první díl se věnuje dílu „The Social History of the Machine Gun“ od Johna Ellise z roku 1975. Diskuse zdůrazňuje tragickou ironii technologického pokroku, kdy byl kulomet původně prezentován jako prostředek k zefektivnění a paradoxně i k záchraně životů, aby se nakonec stal nástrojem masového vraždění v první světové válce. Autoři upozorňují na historickou neschopnost vojenských institucí pochopit transformační sílu nové technologie, což vedlo k úmrtí přibližně deseti milionů vojáků. Text nachází paralely mezi tehdejším selháním představivosti a dnešními snahami o uchopení dopadů umělé inteligence. Kniha také popisuje mechanizaci amerického zbrojního průmyslu v 19. století a to, jak ideologie průmyslové revoluce formovala vnímání kulometu jako „humanitárního pokroku“.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472039032": {
     "entry_id": 5472039032,
@@ -1488,11 +1488,11 @@
     "source_name": "LessWrong",
     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "title_orig": "Donald Knuth, Near The End",
-    "title_cs": "Donald Knuth, Near The End",
-    "summary_cs": "",
+    "title_cs": "Donald Knuth, blízko konce",
+    "summary_cs": "Donald Knuth, autor monumentálního díla „The Art of Computer Programming“ (TAOCP), věnoval svou vánoční přednášku na Stanfordu v roce 2025 zkušenostem s modely LLM, konkrétně systému Claude. Knuth popsal svůj posun od skepticismu k fascinaci, přičemž zmínil dramatický nárůst hlášení o chybách ve svých knihách vygenerovaných umělou inteligencí. Zatímco dříve dostával hlášení ojediněle, nově jich přicházejí stovky najednou, což ho donutilo pozastavit vyplácení tradičních odměn ve výši 2,56 USD za nalezenou chybu. Devětaosmdesátiletý profesor vyjádřil lítost nad tím, že tyto chyby neodhalili lidé dříve. Text také líčí, jak AI agenti začali generovat odpovědi na otázky pro budoucí výzkum uvedené v závěrech kapitol a dokonce našli fundamentální chybu v jednom z jeho důkazů, čímž se obrátila role učence a stroje.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472252147": {
     "entry_id": 5472252147,
