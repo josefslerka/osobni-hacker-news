@@ -24,6 +24,10 @@ from .usage import MODELS, Usage, UsageError, add_usage_record, load_usage
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def _report_summary_failure(entry_id: int, reason: str) -> None:
+    print(f"Shrnutí položky {entry_id} odloženo. {reason}")
+
+
 def _collect_entries(
     client: FeedbinClient,
     generator: AbstractContextManager[Generate],
@@ -80,7 +84,7 @@ def _collect_entries(
     if pending:
         pending.sort(key=lambda article: article.entry.published_at, reverse=True)
         with generator as generate:
-            for entry in summarize_articles(pending, folders.allowed, generate):
+            for entry in summarize_articles(pending, folders.allowed, generate, on_failure=_report_summary_failure):
                 updated[entry.entry_id] = entry
 
     return updated

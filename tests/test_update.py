@@ -60,7 +60,7 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
         if schema is VerificationBatch:
             assert "Pouze vstup modelu" not in body and "Soukromý vstup" not in body
             return json.dumps({"items": [
-                {"entry_id": item["entry_id"], "supported": True} for item in request["articles"]
+                {"entry_id": item["entry_id"], "verdict": "supported"} for item in request["articles"]
             ]})
         assert request["allowed_categories"] == ["Veřejné"]
         assert "Soukromý vstup" not in body and "dropme" not in body

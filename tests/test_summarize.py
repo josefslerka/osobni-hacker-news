@@ -33,7 +33,7 @@ def test_batch_matches_ids_and_uses_only_allowed_categories(make_entry):
         if schema is VerificationBatch:
             assert [item["entry_id"] for item in payload["articles"]] == [1, 2, 3]
             assert payload["articles"][0]["evidence"] == [SOURCE]
-            return json.dumps({"items": [{"entry_id": i, "supported": True} for i in (3, 1, 2)]})
+            return json.dumps({"items": [{"entry_id": i, "verdict": "supported"} for i in (3, 1, 2)]})
         assert payload["allowed_categories"] == ["Doprava", "Města"]
         assert len(payload["articles"][0]["text"]) == 6_000
         assert payload["articles"][0]["assigned_category"] == "Města"
@@ -57,19 +57,23 @@ def test_batch_matches_ids_and_uses_only_allowed_categories(make_entry):
 def test_bad_batch_retries_individually_and_stores_a_safe_fallback(make_entry, invalid_batch):
     articles = [Article(make_entry(1), SOURCE, None), Article(make_entry(2), SOURCE, "Města")]
     requests = []
+    failures = []
 
     def generate(body, instructions, schema):
         ids = [row["entry_id"] for row in json.loads(body)["articles"]]
         if schema is VerificationBatch:
-            return json.dumps({"items": [{"entry_id": i, "supported": True} for i in ids]})
+            return json.dumps({"items": [{"entry_id": i, "verdict": "supported"} for i in ids]})
         requests.append(ids)
         if len(ids) == 2:
             return invalid_batch
         result = model_item(ids[0]) if ids == [1] else model_item(2, is_promo="false")
         return json.dumps({"items": [result]})
 
-    success, fallback = summarize_articles(articles, ("Doprava", "Města"), generate)
+    success, fallback = summarize_articles(
+        articles, ("Doprava", "Města"), generate, on_failure=lambda entry_id, reason: failures.append((entry_id, reason)),
+    )
     assert requests == [[1, 2], [1], [2]]
+    assert failures == [(2, "Model vrátil neplatnou odpověď při tvorbě shrnutí.")]
     assert success.summarized is True
     assert fallback.title_cs == fallback.title_orig
     assert fallback.summary_cs == ""
@@ -93,10 +97,16 @@ def test_verbatim_body_is_not_kept_as_summary(make_entry):
 
 
 def test_provider_failure_uses_fallback_without_disclosing_error(make_entry, caplog, capsys):
+    failures = []
+
     def generate(body, instructions, schema):
         raise RuntimeError("Authorization: placeholder")
 
-    entry, = summarize_articles([Article(make_entry(), "Podklady", None)], (), generate)
+    entry, = summarize_articles(
+        [Article(make_entry(), "Podklady", None)], (), generate,
+        on_failure=lambda entry_id, reason: failures.append((entry_id, reason)),
+    )
+    assert failures == [(1, "Volání modelu selhalo při tvorbě shrnutí.")]
     assert not entry.summarized
     assert entry.title_cs == entry.title_orig
     assert not caplog.records
@@ -108,6 +118,7 @@ def test_summary_grounded_in_unrelated_feed_text_is_rejected(make_entry):
     text = "Apple announced a partnership to bring more newspaper coverage to Siri."
     article = Article(make_entry(title_orig=title), text, "Zprávy")
     checks = []
+    failures = []
 
     def generate(body, instructions, schema):
         if schema is SummaryBatch:
@@ -115,38 +126,55 @@ def test_summary_grounded_in_unrelated_feed_text_is_rejected(make_entry):
                 1, summary_cs="Apple oznámil nové partnerství pro asistentku Siri.", evidence=[text],
             )]})
         checks.extend(json.loads(body)["articles"])
-        return json.dumps({"items": [{"entry_id": 1, "supported": False}]})
+        return json.dumps({"items": [{"entry_id": 1, "verdict": "topic_mismatch"}]})
 
-    entry, = summarize_articles([article], (), generate)
+    entry, = summarize_articles(
+        [article], (), generate, on_failure=lambda entry_id, reason: failures.append((entry_id, reason)),
+    )
     assert len(checks) == 1 and checks[0]["title"] == title and checks[0]["evidence"] == [text]
+    assert failures == [(1, "Podle kontroly shrnutí nebo úryvky patří k jinému tématu než titulek.")]
     assert entry.title_cs == title and entry.category == "Zprávy"
     assert not entry.summarized and entry.summary_cs == ""
 
 
-def test_evidence_from_another_article_is_rejected_before_review(make_entry):
+@pytest.mark.parametrize("review_fails", [False, True])
+def test_evidence_from_another_article_is_rejected_before_review(make_entry, review_fails):
     other_source = "The newspaper reported that an election result was contested."
     articles = [Article(make_entry(1), other_source, None), Article(make_entry(2), SOURCE, None)]
     reviewed = []
+    failures = []
 
     def generate(body, instructions, schema):
         if schema is SummaryBatch:
             return json.dumps({"items": [model_item(1), model_item(2)]})
         ids = [item["entry_id"] for item in json.loads(body)["articles"]]
         reviewed.extend(ids)
-        return json.dumps({"items": [{"entry_id": i, "supported": True} for i in ids]})
+        if review_fails:
+            raise RuntimeError("Soukromá odpověď poskytovatele")
+        return json.dumps({"items": [{"entry_id": i, "verdict": "supported"} for i in ids]})
 
-    rejected, supported = summarize_articles(articles, (), generate)
+    rejected, second = summarize_articles(
+        articles, (), generate, on_failure=lambda entry_id, reason: failures.append((entry_id, reason)),
+    )
     assert reviewed == [2]
     assert not rejected.summarized and rejected.summary_cs == ""
-    assert supported.summarized
+    assert second.summarized == (not review_fails)
+    assert failures[0] == (1, "Citovaný úryvek se v podkladovém textu nenašel.")
+    assert failures[1:] == ([(2, "Volání modelu selhalo při ověření shrnutí.")] if review_fails else [])
 
 
 def test_empty_source_is_not_sent_to_model(make_entry):
+    failures = []
+
     def generate(*args):
         pytest.fail("Článek bez podkladů volal model.")
 
-    entry, = summarize_articles([Article(make_entry(), " \n", None)], (), generate)
+    entry, = summarize_articles(
+        [Article(make_entry(), " \n", None)], (), generate,
+        on_failure=lambda entry_id, reason: failures.append((entry_id, reason)),
+    )
     assert not entry.summarized and entry.summary_cs == ""
+    assert failures == [(1, "Z Feedbinu se nepodařilo získat použitelný text.")]
 
 
 def test_incomplete_review_retries_individual_articles(make_entry):
@@ -158,7 +186,9 @@ def test_incomplete_review_retries_individual_articles(make_entry):
         if schema is SummaryBatch:
             return json.dumps({"items": [model_item(i) for i in ids]})
         reviewed.append(ids)
-        return json.dumps({"items": [{"entry_id": ids[0], "supported": ids[0] == 1}]})
+        return json.dumps({"items": [{
+            "entry_id": ids[0], "verdict": "supported" if ids[0] == 1 else "unsupported_claims",
+        }]})
 
     supported, rejected = summarize_articles(articles, (), generate)
     assert reviewed == [[1, 2], [1], [2]]

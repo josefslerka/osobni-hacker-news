@@ -26,7 +26,7 @@ def test_gemini_reports_cache_thinking_and_validation_retry(monkeypatch, make_en
         }]}), usage_metadata=GenerateContentResponseUsageMetadata(
             prompt_token_count=200, candidates_token_count=40, thoughts_token_count=10,
         )),
-        SimpleNamespace(text='{"items":[{"entry_id":1,"supported":true}]}',
+        SimpleNamespace(text='{"items":[{"entry_id":1,"verdict":"supported"}]}',
                         usage_metadata=GenerateContentResponseUsageMetadata(
                             prompt_token_count=100, candidates_token_count=16,
                         )),
