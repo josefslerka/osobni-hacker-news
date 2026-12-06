@@ -1168,5 +1168,31 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5471796081": {
+    "entry_id": 5471796081,
+    "published_at": "2026-12-06T05:37:01Z",
+    "first_seen_at": "2026-12-06T06:33:42.890848Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+    "title_orig": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+    "title_cs": "Top 100 vědeckých prací roku 2026 – Náhled na NeurIPS 2026 s alphaXiv",
+    "summary_cs": "Tým alphaXiv představil výběr nejvýznamnějších vědeckých prací v oblasti umělé inteligence pro rok 2026, kterému dominují témata rekurzivních jazykových modelů a inovací v post-trainingu. Práce „Recursive Language Models“ umožňuje modelům rozdělit dlouhé prompty na části a využít více výpočetního výkonu na složité úseky. Studie „Finetuning with Sampling“ zkoumá limity ladění modelů pomocí expertních příkladů upravených tak, aby odpovídaly přirozenému výstupu modelu. V oblasti otevřených modelů vzbudil pozornost DeepSeek-V4.1-Flash díky své architektuře kodéru-dekodéru a výrazně menší KV cache. Pozornost byla věnována také bezpečnosti, například v testu „Dead Salmons“ pro interpretabilitu nebo u studie „Mind Viruses“ o šíření myšlenek mezi agenty se sdílenou pamětí.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5471797408": {
+    "entry_id": 5471797408,
+    "published_at": "2026-12-06T05:30:00Z",
+    "first_seen_at": "2026-12-06T06:33:42.890848Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/06/jean-claude-passeron-et-la-sociologie-critique-de-leducation/",
+    "title_orig": "Jean-Claude Passeron et la sociologie critique de l’éducation",
+    "title_cs": "Jean-Claude Passeron et la sociologie critique de l’éducation",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
