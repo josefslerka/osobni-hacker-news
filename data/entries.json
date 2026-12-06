@@ -1280,11 +1280,11 @@
     "source_name": "Grasping Reality (Brad DeLong)",
     "url": "https://braddelong.substack.com/p/the-polish-post-communist-economic",
     "title_orig": "The Polish Post-Communist Economic Miracle: CHART OF THE DAY",
-    "title_cs": "The Polish Post-Communist Economic Miracle: CHART OF THE DAY",
-    "summary_cs": "",
+    "title_cs": "Polský postkomunistický hospodářský zázrak: GRAF DNE",
+    "summary_cs": "Polsko zaznamenalo od pádu komunismu mimořádný ekonomický růst, kdy průměrné roční tempo přesahovalo 3,5 % a HDP na obyvatele dosáhlo v roce 2021 výše 48 000 USD (v paritě kupní síly). Pro srovnání, v roce 1990 bylo HDP na obyvatele v Rusku 2,5krát vyšší než v Polsku, zatímco dnes je ruské HDP bez započtení těžby surovin pouze 35 000 USD. Za úspěchem stojí kombinace institucionálních reforem Leszka Balcerowicze, investic do vzdělávání a efektivního zapojení do evropských dodavatelských řetězců. Polsko těžilo z otevřenosti trhu a z egalitářské společnosti, která po válce a komunismu nekladla odpor liberálním změnám. Klíčovým faktorem byla podle ekonoma Rüdiho Dornbusche také geografická blízkost k západním trhům, umožňující snadnou logistiku.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472097906": {
     "entry_id": 5472097906,
@@ -1311,5 +1311,18 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5472166105": {
+    "entry_id": 5472166105,
+    "published_at": "2026-12-06T17:14:29Z",
+    "first_seen_at": "2026-12-06T17:25:23.842443Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/daire-mcfadden-on-the-ebb-of-the",
+    "title_orig": "Daire McFadden on the Ebb of the Outperformance of BRK: CHART OF THE DAY",
+    "title_cs": "Daire McFadden on the Ebb of the Outperformance of BRK: CHART OF THE DAY",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
