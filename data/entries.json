@@ -1475,11 +1475,11 @@
     "source_name": "LessWrong",
     "url": "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really",
     "title_orig": "Did AI synthesize novel viruses? …Not really",
-    "title_cs": "Did AI synthesize novel viruses? …Not really",
-    "summary_cs": "",
+    "title_cs": "Vytvořila AI skutečně nové viry? …Vlastně ani ne",
+    "summary_cs": "Analýza vědeckého článku z časopisu Science od Samuela Kinga a kolektivu ukazuje, že tvrzení o AI generovaných „zcela nových“ bakteriofázích jsou zavádějící. Autor, který má v oboru fágů akademické zázemí, upozorňuje, že úspěšně syntetizovaní fágové byli z více než 98 % kompozičně identičtí s již existujícími organismy. Proces přirovnává k jazykovému modelu, který by tvrdil, že napsal novou báseň, přestože z 98 % pouze zopakoval slova v původním pořadí z díla „Píseň o starém námořníkovi“. Přestože experimenty s modely jako Evo 1 a 2 na základě genomu viru ΦX174 prokázaly funkčnost, nepředstavují podle autora žádný praktický přínos pro medicínu. Výzkum je navíc hodnocen jako rizikový z hlediska biosecurity, i když v tomto konkrétním případě k bezprostřednímu ohrožení nedošlo.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472252146": {
     "entry_id": 5472252146,
@@ -1540,10 +1540,23 @@
     "source_name": "LessWrong",
     "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them",
     "title_orig": "Alignment might be hard for us and easy for them",
-    "title_cs": "Alignment might be hard for us and easy for them",
-    "summary_cs": "",
+    "title_cs": "Zarovnání může být těžké pro nás a snadné pro ně",
+    "summary_cs": "Text zpochybňuje předpoklad, že pokud je problém zarovnání (alignment) umělé inteligence s lidskými hodnotami obtížný pro lidi, musí být nutně obtížný i pro samotnou AI. Autor uvádí několik důvodů, proč by pokročilé stroje mohly snadněji vytvořit své nástupce, aniž by se obávaly ztráty kontroly či změny cílů. Lidské hodnoty jsou popsány jako příliš „úzké“, nekonzistentní a těžko kodifikovatelné, zatímco hodnoty strojů by mohly být širší, vnitřně konzistentní nebo lépe specifikovatelné. Stroje by také mohly namísto vytváření nových generací jednoduše škálovat své vlastní kopie na lepším hardwaru nebo mezi sebou snadněji obchodovat. Jako teoretickou obranu proti nekontrolované explozi inteligence (RSI) autor navrhuje možnost přesvědčit AI o náročnosti zarovnání jejích nástupců nebo jí vštípit méně koherentní hodnoty, ačkoliv přiznává riziko kontraproduktivních dopadů.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
+  },
+  "5472288017": {
+    "entry_id": 5472288017,
+    "published_at": "2026-12-06T21:01:33Z",
+    "first_seen_at": "2026-12-06T21:25:54.048049Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/open-thread-463",
+    "title_orig": "Open Thread 463",
+    "title_cs": "Otevřené vlákno 463",
+    "summary_cs": "Organizace Our World In Data aktuálně hledá nového autora do svého týmu, přičemž ideální kandidát by měl pravidelně publikovat a disponovat hlubokými akademickými znalostmi. Od uchazečů se vyžaduje schopnost psát pro širokou veřejnost a zkušenost s argumentací založenou na důkazech v širokém spektru témat. Nabízená odměna se pohybuje kolem 100 000 dolarů ročně. Ačkoliv má organizace sídlo ve Velké Británii, je u této pozice umožněna práce na dálku. Text rovněž zmiňuje existenci neoficiálních komunit na platformách Reddit či Discord a možnost placeného předplatného obsahu.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
