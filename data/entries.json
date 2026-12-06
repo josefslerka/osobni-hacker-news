@@ -1558,5 +1558,18 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5472311989": {
+    "entry_id": 5472311989,
+    "published_at": "2026-12-06T21:52:58Z",
+    "first_seen_at": "2026-12-06T22:25:13.437338Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/aisys/",
+    "title_orig": "The Case for AI Systems Engineering",
+    "title_cs": "Případ pro AI systématické inženýrství",
+    "summary_cs": "Obor AI inženýrství se nachází ve fázi, kdy navzdory obrovskému mediálnímu zájmu a nárůstu počtu inženýrů na jeden milion chybí širší ekonomický dopad, přičemž instituce jako Goldman Sachs odhadují příspěvek AI k HDP v roce 2026 na pouhých 0,1 %. Autor navrhuje přechod k „AI systématickému inženýrství“ založeném na identifikaci a prolamování čtyř základních omezení: inteligence, efektivity (náklady a čas), kontextu a propustnosti (výpočetní infrastruktura). Aplikace Goldrattovy teorie omezení na vývoj softwaru ukazuje, že úzkým hrdlem nemusí být jen výpočetní výkon, ale často i firemní politika. Podle Littleova zákona a Kingmanova vzorce může nadměrná produkce kódu a prototypů pomocí LLM vést k nelineárnímu nárůstu doby cyklu a zahlcení rozpracované výroby. Cesta k vyšší produktivitě tak spočívá v cíleném řešení těchto úzkých hrdel místo prostého spoléhání na vyšší inteligenci modelů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
