@@ -1233,5 +1233,31 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5472039032": {
+    "entry_id": 5472039032,
+    "published_at": "2026-12-06T13:23:05Z",
+    "first_seen_at": "2026-12-06T14:26:12.158356Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/researchers-say-propaganda-doesnt-have-to-persuade-to-work",
+    "title_orig": "Researchers Say Propaganda Doesn't Have to Persuade to Work",
+    "title_cs": "Vědci tvrdí, že propaganda nemusí přesvědčovat, aby fungovala",
+    "summary_cs": "Ruské vlivové operace, jako je kampaň Storm-1516, se v současnosti nezaměřují primárně na změnu přesvědčení lidí, ale na ovlivnění témat, o nichž se diskutuje. Výzkumníci z Clemson University v nové studii publikované v PNAS změřili dopad tzv. praní narativů (narrative laundering), kdy jsou vykonstruované příběhy o ukrajinském prezidentu Zelenském šířeny přes influencery do organické diskuse. Analýza 11 narativů, včetně lživých tvrzení o nákupu luxusního vozu Bugatti Tourbillon či vily v Egyptě, ukázala, že tyto dezinformace tvořily v průměru 8 % veškeré konverzace o Zelenském na síti X v týdnu po jejich vypuštění. Cílem této strategie je podle autorů ovlivnit tvůrce politik tím, že se vytvoří zdání, o co se veřejnost zajímá, spíše než snaha o přímou změnu názorů jednotlivců.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472054325": {
+    "entry_id": 5472054325,
+    "published_at": "2026-12-06T14:07:31Z",
+    "first_seen_at": "2026-12-06T14:26:12.158356Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/06/what-makes-a-great-composer-a-data-driven-exploration-of-music-history/",
+    "title_orig": "“What Makes a Great Composer?  A Data-Driven Exploration of Music History”",
+    "title_cs": "“What Makes a Great Composer?  A Data-Driven Exploration of Music History”",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
   }
 }
