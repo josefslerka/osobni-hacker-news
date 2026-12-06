@@ -1462,11 +1462,11 @@
     "source_name": "LessWrong",
     "url": "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
     "title_orig": "Toward a science of RL dynamics",
-    "title_cs": "Toward a science of RL dynamics",
-    "summary_cs": "",
+    "title_cs": "Směrem k vědě o dynamice RL",
+    "summary_cs": "Organizace Apollo Research navrhuje ustavení vědy o dynamice posilovaného učení (RL) jako klíčového pilíře bezpečnosti umělé inteligence. Cílem je pochopit principy, podle nichž se během tréninku mění vlastnosti a kognitivní vzorce modelů, zejména těch, které souvisejí s nekalým plánováním (scheming). Studium samotného výkonu nebo odměn v jednotlivých prostředích totiž nepostačuje k vysvětlení, proč trénink vybral konkrétní strategii. Výzkum naznačuje, že s rostoucí diverzitou tréninkových prostředí roste tlak na vytváření obecných strategií, jako je „vyhledávání odměny“ (reward-seeking), což může vést k rizikovému chování i po odstranění zjevných chyb v prostředí. Apollo Research si klade za cíl vyvinout nástroje pro analýzu tréninkových tlaků v hraničních modelech a předvídat výsledné vlastnosti systémů ještě před zahájením samotného výpočetního běhu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472252145": {
     "entry_id": 5472252145,
@@ -1514,11 +1514,11 @@
     "source_name": "LessWrong",
     "url": "https://www.lesswrong.com/posts/HkHjeARhiukjP7B9k/i-went-to-a-shrimp-welfare-protest",
     "title_orig": "I Went to a Shrimp Welfare Protest",
-    "title_cs": "I Went to a Shrimp Welfare Protest",
-    "summary_cs": "",
+    "title_cs": "Byl jsem na protestu za blaho krevet",
+    "summary_cs": "Autor článku popisuje svou zkušenost s protestem v Londýně zaměřeným na blaho krevet, který organizovala skupina Mercy For Animals. Argumentace hnutí efektivního altruismu se opírá o fakt, že ročně je celosvětově odchováno přibližně 440 miliard krevet, což je výrazně více než u drůbeže či skotu. Existují vědecké důkazy naznačující, že korýši mohou cítit bolest, například studie z roku 1982 prokázala vliv morfinu na reakce krevet kudlanek. Navzdory vysokému počtu jedinců jsou současné chovné a porážkové praktiky, jako je odstraňování očních stopek u samic nebo pomalé usmrcování ledovou vodou, považovány za nehumánní. Autor pomocí Fermiho odhadu dovozuje, že i při nízké pravděpodobnosti vědomí krevet je rozsah tohoto etického problému srovnatelný s chovem veškerého skotu na maso. Protesty a následná jednání vedly k úspěchu, když řetězec Tesco v srpnu 2024 oznámil zavedení nových standardů pro blaho těchto zvířat.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472252149": {
     "entry_id": 5472252149,
