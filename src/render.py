@@ -2,7 +2,7 @@
 
 import json
 import re
-from collections.abc import Iterable
+from collections.abc import Iterable, Sequence
 from datetime import datetime
 from pathlib import Path
 
@@ -10,6 +10,7 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoes
 
 from .cache import DISPLAY_WINDOW, Entry
 from .fetch_feedbin import clean_url
+from .usage import UsageRecord, usage_overview
 
 _TEMPLATES = Path(__file__).with_name("templates")
 _JINJA = Environment(
@@ -18,7 +19,9 @@ _JINJA = Environment(
 )
 
 
-def render_site(entries: Iterable[Entry], output_dir: Path, now: datetime) -> int:
+def render_site(
+    entries: Iterable[Entry], output_dir: Path, now: datetime, *, usage_records: Sequence[UsageRecord] = (),
+) -> int:
     cutoff = now - DISPLAY_WINDOW
     visible = sorted(
         (entry for entry in entries if cutoff <= entry.published_at <= now and not entry.is_promo),
@@ -39,6 +42,7 @@ def render_site(entries: Iterable[Entry], output_dir: Path, now: datetime) -> in
 
     page = _JINJA.get_template("index.html").render(
         updated_at=now.isoformat(), entries_json=entries_json,
+        usage=usage_overview(usage_records),
         css=(_TEMPLATES / "style.css").read_text(encoding="utf-8"),
         js=(_TEMPLATES / "feed.js").read_text(encoding="utf-8"),
     )

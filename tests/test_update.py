@@ -3,11 +3,13 @@ from contextlib import nullcontext
 from datetime import timedelta
 from unittest.mock import Mock
 
+import pytest
 from bs4 import BeautifulSoup
 
 from src.cache import load_cache, save_cache
 from src.main import update_feed
 from src.summarize import VerificationBatch
+from src.usage import GEMINI_MODEL, Usage, load_usage
 
 
 def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_path, now, make_entry, monkeypatch):
@@ -101,3 +103,24 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
     unused.assert_not_called()
     extract.assert_called_once()
     assert load_cache(path) == data
+
+
+def test_failed_build_preserves_measured_cost(tmp_path, now, monkeypatch):
+    usage = Usage(GEMINI_MODEL, requests=1)
+
+    def collect(*args, **kwargs):
+        usage.record(input_tokens=1_000, cached_tokens=0, output_tokens=500)
+        raise RuntimeError("Chyba po volání modelu")
+
+    monkeypatch.setattr("src.main._collect_entries", collect)
+    path = tmp_path / "entries.json"
+    output = tmp_path / "dist"
+    with pytest.raises(RuntimeError, match="Chyba po volání modelu"):
+        update_feed(
+            Mock(), nullcontext(Mock()), excluded_categories="", cache_path=path,
+            output_dir=output, now=now, usage=usage, run=(123, 1),
+        )
+
+    record, = load_usage(tmp_path / "usage.json")
+    assert record.identity == (123, 1) and record.cost_microusd == 2_000
+    assert not path.exists() and not output.exists()

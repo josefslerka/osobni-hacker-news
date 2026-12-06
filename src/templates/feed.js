@@ -318,6 +318,9 @@ for (const category of [...counts.keys()].sort(collator.compare)) {
 }
 
 updated.textContent = formatDate.format(buildTime);
+document.getElementById("show-usage")?.addEventListener("click", () => {
+  document.getElementById("usage-dialog").showModal();
+});
 search.addEventListener("input", applyFilters);
 sortOrder.addEventListener("change", applyOrder);
 markRead.addEventListener("click", markNewsAsRead);

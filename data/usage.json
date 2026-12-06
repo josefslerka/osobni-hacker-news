@@ -1,0 +1,704 @@
+[
+  {
+    "run_id": 47207507569,
+    "attempt": 1,
+    "recorded_at": "2026-12-03T21:32:06.511011Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 1,
+    "measured_requests": 1,
+    "cost_microusd": 5594
+  },
+  {
+    "run_id": 47210872673,
+    "attempt": 1,
+    "recorded_at": "2026-12-03T21:50:22.864976Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 1,
+    "measured_requests": 1,
+    "cost_microusd": 1069
+  },
+  {
+    "run_id": 47214276407,
+    "attempt": 1,
+    "recorded_at": "2026-12-03T22:09:15.822013Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47218267835,
+    "attempt": 1,
+    "recorded_at": "2026-12-03T22:31:49.221015Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47227822638,
+    "attempt": 1,
+    "recorded_at": "2026-12-03T23:30:23.997035Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 4,
+    "measured_requests": 4,
+    "cost_microusd": 21620
+  },
+  {
+    "run_id": 47241651848,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T01:15:17.493598Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 8170
+  },
+  {
+    "run_id": 47245593969,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T01:41:57.836878Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 2878
+  },
+  {
+    "run_id": 47252229136,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T02:31:41.398812Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47259656765,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T03:30:32.292477Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47266773987,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T04:28:25.770647Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 2036
+  },
+  {
+    "run_id": 47274018427,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T05:28:18.626983Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 6101
+  },
+  {
+    "run_id": 47282582703,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T06:36:21.322363Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3506
+  },
+  {
+    "run_id": 47289502053,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T07:29:03.323345Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47294496317,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T08:05:39.801565Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47297976768,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T08:29:48.747431Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3213
+  },
+  {
+    "run_id": 47298546539,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T08:33:31.755127Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47306907280,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T09:29:16.012154Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47316032220,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T10:27:18.010210Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47325162704,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T11:26:16.493175Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 4326
+  },
+  {
+    "run_id": 47335139081,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T12:32:32.813077Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3761
+  },
+  {
+    "run_id": 47343898371,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T13:27:28.632072Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47354247775,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T14:28:29.467030Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 4534
+  },
+  {
+    "run_id": 47364973654,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T15:27:39.688344Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 7936
+  },
+  {
+    "run_id": 47376175167,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T16:27:59.652424Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3233
+  },
+  {
+    "run_id": 47386943692,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T17:26:36.739609Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 4958
+  },
+  {
+    "run_id": 47398371616,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T18:30:41.906694Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 4550
+  },
+  {
+    "run_id": 47400031066,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T18:39:47.429333Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3287
+  },
+  {
+    "run_id": 47408097129,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T19:25:43.368328Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 6236
+  },
+  {
+    "run_id": 47418657042,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T20:27:13.114320Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5306
+  },
+  {
+    "run_id": 47428387689,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T21:25:55.884893Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 6,
+    "measured_requests": 6,
+    "cost_microusd": 34338
+  },
+  {
+    "run_id": 47433533831,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T21:57:54.705922Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 17146
+  },
+  {
+    "run_id": 47433957137,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T22:00:40.476790Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 12830
+  },
+  {
+    "run_id": 47438075917,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T22:26:19.807637Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5323
+  },
+  {
+    "run_id": 47446585019,
+    "attempt": 1,
+    "recorded_at": "2026-12-04T23:25:44.058737Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3712
+  },
+  {
+    "run_id": 47456437961,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T00:43:55.250625Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3288
+  },
+  {
+    "run_id": 47461357281,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T01:26:49.208711Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47467767111,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T02:29:07.833343Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47473458413,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T03:28:59.261799Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3714
+  },
+  {
+    "run_id": 47478807204,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T04:28:29.939410Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47483816327,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T05:26:34.642762Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47489571856,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T06:34:02.694452Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 2629
+  },
+  {
+    "run_id": 47494014031,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T07:26:19.787077Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47499212192,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T08:28:18.814308Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 7128
+  },
+  {
+    "run_id": 47504215519,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T09:26:17.337796Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3146
+  },
+  {
+    "run_id": 47509271631,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T10:25:32.694235Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47514425809,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T11:26:10.391445Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5546
+  },
+  {
+    "run_id": 47519961749,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T12:30:23.513436Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 1561
+  },
+  {
+    "run_id": 47524948484,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T13:25:59.863286Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 2979
+  },
+  {
+    "run_id": 47530406106,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T14:25:22.336303Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 1,
+    "measured_requests": 1,
+    "cost_microusd": 2418
+  },
+  {
+    "run_id": 47536072056,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T15:25:27.239817Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 7242
+  },
+  {
+    "run_id": 47541877508,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T16:25:12.626560Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5347
+  },
+  {
+    "run_id": 47547790710,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T17:26:16.310047Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 1,
+    "measured_requests": 1,
+    "cost_microusd": 7839
+  },
+  {
+    "run_id": 47553819878,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T18:27:58.856609Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 7910
+  },
+  {
+    "run_id": 47559538670,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T19:26:04.220501Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 2944
+  },
+  {
+    "run_id": 47565306002,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T20:25:43.055091Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 1,
+    "measured_requests": 1,
+    "cost_microusd": 2736
+  },
+  {
+    "run_id": 47571093453,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T21:25:51.694908Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5345
+  },
+  {
+    "run_id": 47576810169,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T22:25:52.172019Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 4995
+  },
+  {
+    "run_id": 47582368343,
+    "attempt": 1,
+    "recorded_at": "2026-12-05T23:25:56.051247Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47589548521,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T00:46:41.782105Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47593010786,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T01:25:46.893936Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47598467536,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T02:29:35.744281Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47603463671,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T03:29:14.724069Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47608334164,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T04:28:09.469620Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47613049784,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T05:26:16.859237Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 2808
+  },
+  {
+    "run_id": 47618487827,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T06:33:50.724934Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5743
+  },
+  {
+    "run_id": 47622826975,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T07:26:12.932198Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 2974
+  },
+  {
+    "run_id": 47627996554,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T08:28:03.377755Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3098
+  },
+  {
+    "run_id": 47633083732,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T09:26:14.996647Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47638404455,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T10:26:15.717126Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47643718216,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T11:25:37.625470Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 1804
+  },
+  {
+    "run_id": 47649558961,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T12:30:13.246324Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3054
+  },
+  {
+    "run_id": 47654894888,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T13:25:45.507514Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 0,
+    "measured_requests": 0,
+    "cost_microusd": 0
+  },
+  {
+    "run_id": 47660800028,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T14:26:21.977660Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5228
+  },
+  {
+    "run_id": 47666802816,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T15:25:39.339610Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 5095
+  },
+  {
+    "run_id": 47672920551,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T16:25:38.880062Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 9188
+  },
+  {
+    "run_id": 47678999007,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T17:25:29.804536Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 4512
+  },
+  {
+    "run_id": 47685416620,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T18:28:20.016425Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 1,
+    "measured_requests": 1,
+    "cost_microusd": 3606
+  },
+  {
+    "run_id": 47691323080,
+    "attempt": 1,
+    "recorded_at": "2026-12-06T19:25:34.086663Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 4060
+  }
+]

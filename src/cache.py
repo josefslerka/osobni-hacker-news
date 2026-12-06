@@ -59,6 +59,13 @@ def retain_recent(cache: Cache, now: datetime) -> Cache:
 
 def save_cache(path: Path, cache: Cache) -> None:
     data = {str(key): entry.model_dump(mode="json") for key, entry in sorted(cache.items())}
+    try:
+        write_json(path, data)
+    except OSError:
+        raise CacheError("Cache data/entries.json se nepodařilo zapsat.") from None
+
+
+def write_json(path: Path, data: object) -> None:
     encoded = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     temporary_path = None
     try:
@@ -66,14 +73,12 @@ def save_cache(path: Path, cache: Cache) -> None:
             return
         path.parent.mkdir(parents=True, exist_ok=True)
         with NamedTemporaryFile(
-            dir=path.parent, prefix=".entries-", suffix=".tmp", delete=False,
+            dir=path.parent, prefix=f".{path.stem}-", suffix=".tmp", delete=False,
         ) as temporary:
             temporary_path = Path(temporary.name)
             temporary.write(encoded)
         temporary_path.replace(path)
         temporary_path = None
-    except OSError:
-        raise CacheError("Cache data/entries.json se nepodařilo zapsat.") from None
     finally:
         if temporary_path is not None:
             temporary_path.unlink(missing_ok=True)

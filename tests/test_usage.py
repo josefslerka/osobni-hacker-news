@@ -1,5 +1,6 @@
 import json
 from contextlib import nullcontext
+from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 from types import SimpleNamespace
 from unittest.mock import Mock
@@ -8,7 +9,7 @@ from google import genai
 from google.genai.types import GenerateContentResponseUsageMetadata
 
 from src.summarize import Article, VERIFICATION_INSTRUCTION, llm_generator, summarize_articles
-from src.usage import GEMINI_MODEL, OPENAI_MODEL, Usage
+from src.usage import GEMINI_MODEL, OPENAI_MODEL, Usage, add_usage_record, load_usage, usage_overview
 
 
 def test_gemini_reports_cache_thinking_and_validation_retry(monkeypatch, make_entry):
@@ -55,3 +56,20 @@ def test_usage_reports_partial_estimate_and_unmeasured_calls(tmp_path, capsys):
     assert "Volání bez tokenových údajů **1**" in summary.read_text(encoding="utf-8")
     assert "LLM gpt-4o-mini | volání 2 | s údaji 1" in capsys.readouterr().out
     assert Usage(GEMINI_MODEL).estimated_usd() == 0
+
+
+def test_usage_history_counts_attempts_once_and_uses_prague_dates(tmp_path):
+    path = tmp_path / "usage.json"
+    first_time = datetime(2026, 12, 3, 22, 55, tzinfo=UTC)
+    usage = Usage(GEMINI_MODEL, requests=1)
+    usage.record(input_tokens=1_000, cached_tokens=0, output_tokens=500)
+    first = usage.for_run(123, 1, first_time)
+    second = Usage(GEMINI_MODEL, requests=2).for_run(123, 2, first_time + timedelta(minutes=10))
+
+    records = add_usage_record(path, load_usage(path), first)
+    records = add_usage_record(path, records, second)
+    assert add_usage_record(path, records, first) == load_usage(path) == [first, second]
+    assert usage_overview(records) == {
+        "since": "3. 12. 2026 v 23:55", "day": "4. 12. 2026", "last_at": "4. 12. 2026 v 00:05",
+        "total": "0,002 USD", "day_total": "Nedostupný", "last": "Nedostupný", "unmeasured": 2,
+    }

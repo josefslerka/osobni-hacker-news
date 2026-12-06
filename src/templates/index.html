@@ -12,7 +12,12 @@
   <main class="page">
     <header class="masthead">
       <h1>Osobní Hacker News</h1>
-      <p class="updated">Aktualizováno <time id="updated-at" datetime="{{ updated_at }}"></time></p>
+      <div class="masthead-controls">
+        <p class="updated">Aktualizováno <time id="updated-at" datetime="{{ updated_at }}"></time></p>
+        {% if usage %}
+        <button id="show-usage" class="usage-button" type="button" aria-haspopup="dialog" aria-controls="usage-dialog">Spotřeba</button>
+        {% endif %}
+      </div>
       <p id="reading-progress" class="reading-progress" role="status" aria-atomic="true" tabindex="-1" hidden>
         Od posledního čtení <strong id="new-count"></strong>
       </p>
@@ -41,6 +46,24 @@
     </ol>
     <noscript><p class="empty">Pro zobrazení článků zapněte JavaScript.</p></noscript>
   </main>
+
+  {% if usage %}
+  <dialog id="usage-dialog" class="usage-dialog" aria-labelledby="usage-title">
+    <form class="usage-heading" method="dialog">
+      <h2 id="usage-title">Spotřeba modelu</h2>
+      <button class="usage-button" autofocus>Zavřít</button>
+    </form>
+    <dl class="usage-metrics">
+      <div><dt>Celkem <small>Od {{ usage.since }}</small></dt><dd>{{ usage.total }}</dd></div>
+      <div><dt>Denní součet <small>{{ usage.day }}</small></dt><dd>{{ usage.day_total }}</dd></div>
+      <div><dt>Poslední běh <small>{{ usage.last_at }}</small></dt><dd>{{ usage.last }}</dd></div>
+      {% if usage.unmeasured %}
+      <div><dt>Volání bez tokenových údajů</dt><dd>{{ usage.unmeasured }}</dd></div>
+      {% endif %}
+    </dl>
+    <p class="usage-note">Odhad za vykázané tokeny podle standardního ceníku.</p>
+  </dialog>
+  {% endif %}
 
   <template id="entry-template">
     <li class="entry">

@@ -19,21 +19,19 @@ from .fetch_feedbin import (
 )
 from .render import render_site
 from .summarize import Article, Generate, llm_generator, summarize_articles
-from .usage import MODELS, Usage
+from .usage import MODELS, Usage, UsageError, add_usage_record, load_usage
 
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def update_feed(
+def _collect_entries(
     client: FeedbinClient,
     generator: AbstractContextManager[Generate],
     *,
     excluded_categories: str,
-    cache_path: Path,
-    output_dir: Path,
+    cached: Cache,
     now: datetime,
-) -> tuple[int, int]:
-    cached = retain_recent(load_cache(cache_path), now)
+) -> Cache:
     sources = client.subscriptions()
     folders = feed_folders(client.taggings(), excluded_categories)
     rows = {
@@ -85,7 +83,31 @@ def update_feed(
             for entry in summarize_articles(pending, folders.allowed, generate):
                 updated[entry.entry_id] = entry
 
-    shown = render_site(updated.values(), output_dir, now)
+    return updated
+
+
+def update_feed(
+    client: FeedbinClient,
+    generator: AbstractContextManager[Generate],
+    *,
+    excluded_categories: str,
+    cache_path: Path,
+    output_dir: Path,
+    now: datetime,
+    usage: Usage | None = None,
+    run: tuple[int, int] | None = None,
+) -> tuple[int, int]:
+    usage_path = cache_path.with_name("usage.json")
+    records = load_usage(usage_path)
+    cached = retain_recent(load_cache(cache_path), now)
+    try:
+        updated = _collect_entries(client, generator, excluded_categories=excluded_categories, cached=cached, now=now)
+    finally:
+        if usage is not None and run is not None:
+            record = usage.for_run(*run, at=datetime.now(UTC))
+            records = add_usage_record(usage_path, records, record)
+
+    shown = render_site(updated.values(), output_dir, now, usage_records=records)
     save_cache(cache_path, updated)
     return shown, sum(not entry.summarized for entry in updated.values())
 
@@ -108,6 +130,9 @@ def main() -> int:
             return 1
 
         usage = Usage(MODELS[provider])
+        run_id = os.getenv("GITHUB_RUN_ID")
+        attempt = os.getenv("GITHUB_RUN_ATTEMPT")
+        run = (int(run_id), int(attempt)) if run_id and attempt else None
         with requests.Session() as session:
             shown, pending = update_feed(
                 FeedbinClient(session, os.environ["FEEDBIN_EMAIL"], os.environ["FEEDBIN_PASSWORD"]),
@@ -116,8 +141,10 @@ def main() -> int:
                 cache_path=ROOT / "data" / "entries.json",
                 output_dir=ROOT / "dist",
                 now=datetime.now(UTC),
+                usage=usage,
+                run=run,
             )
-    except (CacheError, FeedbinError) as error:
+    except (CacheError, FeedbinError, UsageError) as error:
         print(str(error), file=sys.stderr)
         return 1
     except Exception:

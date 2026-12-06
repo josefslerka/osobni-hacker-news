@@ -40,6 +40,7 @@ jobs:
         run: python -m pytest -q
 
       - name: Sestavit web
+        id: generate
         env:
           FEEDBIN_EMAIL: ${{ secrets.FEEDBIN_EMAIL }}
           FEEDBIN_PASSWORD: ${{ secrets.FEEDBIN_PASSWORD }}
@@ -48,18 +49,26 @@ jobs:
           EXCLUDED_CATEGORIES: ${{ vars.EXCLUDED_CATEGORIES || 'Lifestyle & Beletrie' }}
         run: python -m src.main
 
-      - name: Uložit změněnou cache
+      - name: Uložit cache a spotřebu
+        if: ${{ !cancelled() && (steps.generate.outcome == 'success' || steps.generate.outcome == 'failure') }}
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          if git diff --quiet -- data/entries.json; then
+          git add -- data/entries.json
+          if test -f data/usage.json; then
+            git add -- data/usage.json
+          fi
+          if git diff --cached --quiet -- data/entries.json data/usage.json; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- data/entries.json
-          git commit -m 'Aktualizace cache Feedbinu [skip ci]'
-          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          git commit -m 'Aktualizace cache a spotřeby [skip ci]'
+          if ! git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+            git fetch origin "$DEFAULT_BRANCH"
+            git rebase "origin/$DEFAULT_BRANCH"
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          fi
 
       - name: Nahrát web pro GitHub Pages
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0
