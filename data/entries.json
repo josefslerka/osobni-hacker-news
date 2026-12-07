@@ -2468,5 +2468,70 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5473159429": {
+    "entry_id": 5473159429,
+    "published_at": "2026-12-07T17:53:07Z",
+    "first_seen_at": "2026-12-07T18:30:36.184513Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+    "title_orig": "Americans Increasingly Say They See AI Summaries in Search Results",
+    "title_cs": "Američané stále častěji uvádějí, že ve výsledcích vyhledávání vidí souhrny AI",
+    "summary_cs": "Přibližně 77 % dospělých ve Spojených státech se ve výsledcích internetového vyhledávání alespoň někdy setkává se souhrny generovanými umělou inteligencí. Tento trend naznačuje rostoucí integraci AI nástrojů do běžného uživatelského prostředí při hledání informací. Data pocházejí z aktuálního průzkumu zaměřeného na využívání technologií v každodenním životě. Rozšíření těchto funkcí mění způsob, jakým lidé konzumují digitální obsah přímo na stránkách vyhledávačů.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473159430": {
+    "entry_id": 5473159430,
+    "published_at": "2026-12-07T17:52:31Z",
+    "first_seen_at": "2026-12-07T18:30:36.184513Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+    "title_orig": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+    "title_cs": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5473159431": {
+    "entry_id": 5473159431,
+    "published_at": "2026-12-07T17:50:41Z",
+    "first_seen_at": "2026-12-07T18:30:36.184513Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/journalism/2026/12/07/search-news-acknowledgments/",
+    "title_orig": "Acknowledgments",
+    "title_cs": "Poděkování",
+    "summary_cs": "Pew Research Center, dceřiná společnost organizace The Pew Charitable Trusts, zveřejnila svou nejnovější zprávu v rámci dlouhodobého výzkumného programu. Tento program se zaměřuje na zkoumání stavu zpráv, informací a žurnalistiky v digitální éře. Celý projekt je financován právě nadací The Pew Charitable Trusts a představuje výsledek kolektivního úsilí výzkumných týmů. Cílem je poskytnout hlubší vhled do proměn mediálního prostředí pod vlivem moderních technologií.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473159432": {
+    "entry_id": 5473159432,
+    "published_at": "2026-12-07T17:50:41Z",
+    "first_seen_at": "2026-12-07T18:30:36.184513Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/journalism/2026/12/07/search-news-methodology/",
+    "title_orig": "Methodology",
+    "title_cs": "Metodologie",
+    "summary_cs": "Zpráva čerpá data z vlny 198 projektu American Trends Panel (ATP), což je reprezentativní panel náhodně vybraných dospělých obyvatel USA spravovaný Pew Research Center. Samotný průzkum probíhal v období od 24. do 30. srpna 2026. Celkově na dotazování odpovědělo 5 166 panelistů z původně vybraného vzorku 5 602 osob. Tato metodologie zajišťuje statistickou významnost výsledků prezentovaných v souvisejících studiích o chování amerických spotřebitelů.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473159433": {
+    "entry_id": 5473159433,
+    "published_at": "2026-12-07T17:50:40Z",
+    "first_seen_at": "2026-12-07T18:30:36.184513Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/",
+    "title_orig": "How Americans Use Search Engines to Get News",
+    "title_cs": "Jak Američané využívají vyhledávače k získávání zpráv",
+    "summary_cs": "Sedm z deseti dospělých v USA uvádí, že alespoň někdy využívají Google nebo jiné internetové vyhledávače jako zdroj aktuálních zpráv. Často k tomuto nástroji sahají v momentě, kdy se chtějí o určitém příběhu dozvědět více podrobností nebo si ověřit pravdivost informací, se kterými se setkali jinde. Vyhledávače tak hrají klíčovou roli nejen v objevování nového obsahu, ale i v procesu ověřování faktů běžnými uživateli. Tento trend potvrzuje dominantní postavení technologických platforem v distribuci informací.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
