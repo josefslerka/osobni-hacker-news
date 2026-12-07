@@ -1584,5 +1584,31 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": false
+  },
+  "5472405248": {
+    "entry_id": 5472405248,
+    "published_at": "2026-12-07T01:05:08Z",
+    "first_seen_at": "2026-12-07T01:27:35.030709Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "title_orig": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+    "title_cs": "Utratil jsem 715 dolarů ve snaze získat odměnu Pangram pomocí korpusu LessWrong",
+    "summary_cs": "Autor se pokusil získat vypsanou odměnu za nalezení falešně pozitivních výsledků u detektoru AI textu Pangram, ale neuspěl. Testování zahrnovalo přes 1 200 úryvků textů z webu LessWrong napsaných před rokem 2020, u kterých Pangram nevykázal žádnou falešnou detekci, a to ani u textů vybraných tak, aby měly nejvyšší šanci detektor zmást. Data ukazují, že podíl příspěvků označených jako AI na LessWrong dramaticky roste, zejména u nových uživatelů, kde v roce 2026 dosahuje 74 % oproti 16 % v roce 2024. Pangram prokázal vysokou přesnost i na vlastních textech autora, kde spolehlivě identifikoval AI zásahy až na úroveň vět. Přestože autor do projektu investoval celkem 850 dolarů a zkoušel i generování textů pomocí modelu Claude, nepodařilo se mu deklarovanou chybovost 0,0090 % zpochybnit.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472405249": {
+    "entry_id": 5472405249,
+    "published_at": "2026-12-07T01:08:10Z",
+    "first_seen_at": "2026-12-07T01:27:35.030709Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning",
+    "title_orig": "Frontier models fold proteins with recall, not reasoning",
+    "title_cs": "Modely na hranici možností skládají proteiny díky paměti, nikoli uvažování",
+    "summary_cs": "Autor na základě testování modelu Mythos (verze 5.1 a 5.2) zpochybňuje tezi, že obecné velké jazykové modely (LLM) nahradí specializované nástroje jako AlphaFold v predikci struktury proteinů. Experimenty ukazují, že ačkoliv LLM dosahují v rozpoznávání sekundárních struktur přesnosti 79 % (oproti 94 % u ESMFold2), jejich úspěch pramení primárně z memorování trénovacích dat a heuristik, nikoliv z fyzikálního uvažování. U proteinů vytvořených po datovém střihu modelu klesá schopnost predikce kontaktů na 42 %, zatímco specializované modely jako Boltz-2 si udržují 92 %. LLM sice excelují v orchestraci jiných nástrojů, ale postrádají vnitřní schopnost vyřešit problém skládání proteinů mimo distribuci svých trénovacích dat. Biologický design tak zůstává pro obecnou AI i nadále tvrdým oříškem, kde inteligence zatím nedokáže plně nahradit experimentální data.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
