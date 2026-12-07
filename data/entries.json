@@ -1636,5 +1636,44 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5472524020": {
+    "entry_id": 5472524020,
+    "published_at": "2026-12-07T05:34:05Z",
+    "first_seen_at": "2026-12-07T06:47:15.286627Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/07/trump-est-presque-aussi-impopulaire-en-europe-que-poutine/",
+    "title_orig": "Trump est presque aussi impopulaire en Europe que Poutine",
+    "title_cs": "Trump est presque aussi impopulaire en Europe que Poutine",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5472546017": {
+    "entry_id": 5472546017,
+    "published_at": "2026-12-07T06:00:00Z",
+    "first_seen_at": "2026-12-07T06:47:15.286627Z",
+    "source_name": "Voxpot",
+    "url": "https://www.voxpot.cz/clanky/stihnout-zivot-dokud-se-sviti-kyjev-vstupuje-do-pate-valecne-zimy/",
+    "title_orig": "Stihnout život, dokud se svítí. Kyjev vstupuje do páté válečné zimy",
+    "title_cs": "Stihnout život, dokud se svítí. Kyjev vstupuje do páté válečné zimy",
+    "summary_cs": "Obyvatelé Kyjeva čelí na prahu páté válečné zimy systematickým ruským útokům na energetickou infrastrukturu, které vedou k řízeným i neřízeným výpadkům proudu. Reportáž Adama Sybery popisuje, jak se místní museli stát experty na záložní baterie, aby zajistili fungování svých domácností. Kromě nedostatku elektřiny se Kyjevané nově připravují i na hrozbu nestability vodohospodářského systému. Situace nutí lidi přizpůsobovat své denní aktivity momentální dostupnosti energií. Neustálý tlak na kritickou infrastrukturu zůstává hlavní strategií Ruska v probíhajícím konfliktu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472546458": {
+    "entry_id": 5472546458,
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-07T06:47:15.286627Z",
+    "source_name": "Our World in Data",
+    "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+    "title_orig": "AI leaders say they want transparency — here’s one metric they could start with",
+    "title_cs": "Lídři AI volají po transparentnosti – zde je jedna metrika, se kterou by mohli začít",
+    "summary_cs": "Klíčem k pochopení pokroku v oblasti umělé inteligence jsou data o výpočetním výkonu vynaloženém na trénování nových modelů. Ačkoliv technologické společnosti tyto parametry interně sledují, veřejnosti nejsou běžně dostupné. Článek navrhuje, aby se publikace těchto čísel stala standardem pro zajištění větší transparentnosti v oboru. Zveřejnění informací o využitém výpočetním výkonu by umožnilo lépe hodnotit efektivitu a směřování vývoje AI. Transparentnost v této oblasti je považována za nezbytný krok pro odpovědný dohled nad rychle se rozvíjejícími technologiemi.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
