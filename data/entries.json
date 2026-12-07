@@ -1805,5 +1805,31 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5472694334": {
+    "entry_id": 5472694334,
+    "published_at": "2026-12-07T09:53:09Z",
+    "first_seen_at": "2026-12-07T10:27:22.491678Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/07/monday-briefing-from-the-balkans-december-7-2026/bi/",
+    "title_orig": "Monday Briefing from the Balkans: December 7, 2026",
+    "title_cs": "Monday Briefing from the Balkans: December 7, 2026",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5472707893": {
+    "entry_id": 5472707893,
+    "published_at": "2026-12-07T10:01:18Z",
+    "first_seen_at": "2026-12-07T10:27:22.491678Z",
+    "source_name": "Pluralistic (Cory Doctorow)",
+    "url": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+    "title_orig": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
+    "title_cs": "Pluralistic: „Home/World“ od Bena Hatkeho (7. prosince 2026)",
+    "summary_cs": "Grafický román Home/World od Bena Hatkeho je hluboce osobní memuár o cestě kolem světa, kterou autor podnikl, aby se vyrovnal s tragickou smrtí své dcery Idy v roce 2019. Hatke, známý tvůrce dětských komiksů, se pokusil oživit žánr obeplutí světa, přičemž jeho původní plán cestovat výhradně po povrchu narazil na geopolitické překážky a změny v námořní dopravě. Kvůli kartelům ovládajícím nákladní lodní dopravu, které po pandemii covidu ukončily osobní přepravu, a uzavřeným pozemním hranicím v Ázerbájdžánu musel autor části trasy absolvovat letecky. Kniha kombinuje techniku akvarelu s úvahami o historii a kultuře, přičemž reflektuje autorův smutek i lidskou touhu po spojení napříč kontinenty. Hatkeho cesta vedla přes Hedvábnou stezku, Kavkaz i moderní evropské železnice a vykresluje svět jako místo, které je zároveň obrovské i důvěrně známé.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
