@@ -1610,5 +1610,31 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5472495066": {
+    "entry_id": 5472495066,
+    "published_at": "2026-12-07T04:39:00Z",
+    "first_seen_at": "2026-12-07T05:29:48.576814Z",
+    "source_name": "Snoop.ro",
+    "url": "https://snoop.ro/aerul-irespirabil-si-afacerea-de-milioane-corporatia-germana-care-sufoca-o-comunitate-si-polueaza-o-arie-protejata-din-romania/",
+    "title_orig": "Aerul irespirabil și afacerea de milioane. Corporația germană care sufocă o comunitate și poluează o arie protejată din România ",
+    "title_cs": "Nedýchatelný vzduch a milionový byznys. Německá korporace, která dusí komunitu a znečišťuje chráněnou oblast v Rumunsku",
+    "summary_cs": "Německá korporace Saria, která v Rumunsku působí prostřednictvím firmy Clean Tech, čelí obviněním z vážného znečišťování životního prostředí v obci Ciulnița. Odpadní vody z továrny na zpracování zbytků z jatek jsou vypouštěny do řeky Ialomița, která je součástí chráněné sítě Natura 2000, přičemž aktivisté zdokumentovali i vypouštění do neupravených jam v okolním lese. Přestože rumunská „zákon o zápachu“ z roku 2020 měl obyvatele chránit, vláda dodnes neschválila prováděcí předpisy, což umožňuje provozovateli popírat nesnesitelný zápach, na který si místní stěžují. Historie korporace Saria zahrnuje podobné incidenty i v jiných evropských zemích, včetně odsouzení vedoucích pracovníků ve Francii za ekologickou katastrofu s úhynem 200 000 ryb v roce 2000. Navzdory těmto problémům úřady v březnu 2023 schválily 80% navýšení kapacity zpracování živočišného odpadu v tomto rumunském závodě.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472515412": {
+    "entry_id": 5472515412,
+    "published_at": "2026-12-07T05:00:00Z",
+    "first_seen_at": "2026-12-07T05:29:48.576814Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/07/le-comptable-du-kremlin/",
+    "title_orig": "Le comptable du Kremlin",
+    "title_cs": "Kremelský účetní",
+    "summary_cs": "„Putinismus“ není definován ucelenou ideologií, nýbrž pragmatickou ekonomickou stabilitou, kterou po ruské platební neschopnosti v roce 1998 zformoval především ministr financí Alexej Kudrin. Kudrinův systém se zaměřil na fiskální disciplínu a budování rezerv v suverénních fondech, což umožnilo snížit veřejný dluh z 95 % HDP v roce 1999 na pouhých 6,5 % v roce 2008. Tato makroekonomická stabilizace byla vykoupena centralizací moci a potlačením konkurence, což vedlo k enormnímu nárůstu nákladů na infrastrukturu a korupci. Například náklady na výstavbu silnic se mezi lety 2000 a 2008 reálně zpětinásobily, přestože objem výstavby klesal. Systém se tak stal nástrojem politické kontroly, kde státní monopoly ovládly strategické sektory a ekonomika se stala závislou na přerozdělování energetických zisků.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
