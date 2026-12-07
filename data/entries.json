@@ -2117,5 +2117,44 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5472859882": {
+    "entry_id": 5472859882,
+    "published_at": "2026-12-07T10:36:28Z",
+    "first_seen_at": "2026-12-07T13:28:06.789104Z",
+    "source_name": "EUvsDisinfo",
+    "url": "https://euvsdisinfo.eu/the-kremlins-sporting-hypocrisy/",
+    "title_orig": "The Kremlin’s sporting hypocrisy",
+    "title_cs": "Sportovní pokrytectví Kremlu",
+    "summary_cs": "Evropská komise navrhla v rámci 22. sankčního balíčku zákaz startu ruských sportovců pod vlastní vlajkou, omezení sponzoringu a vyloučení Rusů z vedení sportovních federací v EU. Kreml na tyto kroky reagoval obviněním ze zpolitizování sportu, perzekuce na národnostním základě a dokonce z neonacismu, přičemž Vladimir Putin označil zákazy za důkaz nepřátelství Západu. Ruská propaganda při své kritice záměrně vynechává klíčový kontext, kterým je plnohodnotná invaze na Ukrajinu, a místo toho se staví do role oběti údajné „rusofobie“. Zároveň se objevují tvrzení, že sankce poškodí více evropský sport než ten ruský, ačkoli Moskva vyvíjí značné úsilí o jejich zrušení. Historicky přitom Kreml sám sport jako politický nástroj využívá, což dokládá státem řízený doping v Soči 2014 nebo zahájení válečných operací krátce po skončení olympijských her v letech 2014 a 2022.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472870344": {
+    "entry_id": 5472870344,
+    "published_at": "2026-12-07T13:00:00Z",
+    "first_seen_at": "2026-12-07T13:28:06.789104Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/lg-energy-cyberattack-factories",
+    "title_orig": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+    "title_cs": "Bateriový gigant LG Energy Solution po kybernetickém útoku, který zastavil výrobu, restartuje některé továrny",
+    "summary_cs": "Jihokorejská společnost LG Energy Solution začala postupně obnovovat provoz ve svých výrobních závodech poté, co byla nucena zastavit produkci po celosvětovém kybernetickém útoku. Incident ochromil výrobní operace firmy po celém světě, což vedlo k dočasnému přerušení dodavatelských řetězců. Společnost nyní pracuje na plném zprovoznění všech systémů, aby minimalizovala dopady na své obchodní partnery. Podrobnosti o rozsahu škod nebo konkrétním původu útoku zatím nebyly plně zveřejněny. Obnova probíhá v několika fázích napříč globální sítí továren.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472870831": {
+    "entry_id": 5472870831,
+    "published_at": "2026-12-07T12:52:24Z",
+    "first_seen_at": "2026-12-07T13:28:06.789104Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/data-centers-deepen-mexicos-dependence-on-fossil-fuels",
+    "title_orig": "Data Centers Deepen Mexico’s Dependence on Fossil Fuels",
+    "title_cs": "Data Centers Deepen Mexico’s Dependence on Fossil Fuels",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
   }
 }
