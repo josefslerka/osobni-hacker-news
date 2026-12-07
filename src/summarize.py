@@ -6,9 +6,11 @@ from collections.abc import Callable, Iterator, Sequence
 from contextlib import contextmanager
 from dataclasses import dataclass
 from itertools import batched
+from time import sleep
 from typing import Literal
 from unicodedata import normalize
 
+import httpx
 from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
 from .cache import OTHER, Entry
@@ -18,6 +20,7 @@ from .usage import MODELS, Usage
 BATCH_SIZE = 10
 MAX_OUTPUT_TOKENS = 8_192
 MAX_VERIFICATION_TOKENS = 2_048
+_RECOVERABLE_STATUS = frozenset({408, 500, 502, 503, 504})
 Generate = Callable[[str, str, type[BaseModel]], str]
 
 SYSTEM_INSTRUCTION = """
@@ -74,7 +77,9 @@ class InvalidOutput(ValueError):
 
 
 class ModelRequestError(RuntimeError):
-    pass
+    def __init__(self, message: str, *, temporary: bool = False):
+        super().__init__(message)
+        self.temporary = temporary
 
 
 class Summary(BaseModel):
@@ -210,12 +215,26 @@ def _call_model[Batch: (SummaryBatch, VerificationBatch)](
     stage = "tvorbě shrnutí" if schema is SummaryBatch else "ověření shrnutí"
     try:
         raw = generate(serialized, instructions, schema)
-    except Exception:
-        raise ModelRequestError(f"Volání modelu selhalo při {stage}.") from None
+    except Exception as error:
+        raise _request_error(error, stage) from None
     try:
         return schema.model_validate_json(raw)
     except ValidationError:
         raise InvalidOutput(f"Model vrátil neplatnou odpověď při {stage}.") from None
+
+
+def _request_error(error: Exception, stage: str) -> ModelRequestError:
+    for status in (getattr(error, "status_code", None), getattr(error, "code", None)):
+        if type(status) is int and 400 <= status <= 599:
+            return ModelRequestError(
+                f"Volání modelu selhalo při {stage}. HTTP {status}.", temporary=status in _RECOVERABLE_STATUS,
+            )
+    causes = (error, error.__cause__)
+    if any(isinstance(cause, (TimeoutError, httpx.TimeoutException)) for cause in causes):
+        return ModelRequestError(f"Při {stage} vypršel časový limit volání modelu.", temporary=True)
+    if any(isinstance(cause, (ConnectionError, httpx.TransportError)) for cause in causes):
+        return ModelRequestError(f"Při {stage} selhalo spojení s modelem.", temporary=True)
+    return ModelRequestError(f"Volání modelu selhalo při {stage}.")
 
 
 def _items_by_id[T: (Summary, Verification)](items: list[T], expected_ids: set[int], stage: str) -> dict[int, T]:
@@ -257,22 +276,28 @@ def _request_verifications(
     return _items_by_id(result.items, {item.entry_id for _, item in candidates}, "ověření shrnutí")
 
 
-def _verify_summaries(
-    candidates: Sequence[tuple[Article, Summary]], generate: Generate,
-) -> dict[int, Verification | str]:
-    if not candidates:
+def _request_with_recovery[Item, Result](
+    items: dict[int, Item], request: Callable[[Sequence[Item]], dict[int, Result]], *, split_on_failure: bool = True,
+) -> dict[int, Result | str]:
+    if not items:
         return {}
-    results: dict[int, Verification | str] = {}
+    results: dict[int, Result | str] = {}
     try:
-        results.update(_request_verifications(candidates, generate))
+        results.update(request(tuple(items.values())))
     except ModelRequestError as error:
-        results.update((item.entry_id, str(error)) for _, item in candidates)
+        if not (error.temporary and split_on_failure and len(items) > 1):
+            return {entry_id: str(error) for entry_id in items}
+        pairs = list(items.items())
+        middle = len(pairs) // 2
+        sleep(1)
+        for half in (pairs[:middle], pairs[middle:]):
+            results.update(_request_with_recovery(dict(half), request, split_on_failure=False))
     except InvalidOutput:
-        for article, item in candidates:
+        for entry_id, item in items.items():
             try:
-                results.update(_request_verifications(((article, item),), generate))
+                results.update(request((item,)))
             except (InvalidOutput, ModelRequestError) as error:
-                results[item.entry_id] = str(error)
+                results[entry_id] = str(error)
     return results
 
 
@@ -299,7 +324,10 @@ def _request_summaries(
         else:
             candidates.append((article, item))
 
-    verified = _verify_summaries(candidates, generate)
+    verified = _request_with_recovery(
+        {item.entry_id: (article, item) for article, item in candidates},
+        lambda group: _request_verifications(group, generate),
+    )
     for article, item in candidates:
         verification = verified[item.entry_id]
         if isinstance(verification, str):
@@ -328,19 +356,8 @@ def summarize_articles(
     *, on_failure: Callable[[int, str], None] | None = None,
 ) -> Iterator[Entry]:
     for batch in batched(articles, BATCH_SIZE):
-        ready = tuple(article for article in batch if article.text.strip())
-        outcomes: dict[int, Entry | str] = {}
-        if ready:
-            try:
-                outcomes = _request_summaries(ready, allowed, generate)
-            except ModelRequestError as error:
-                outcomes.update((article.entry.entry_id, str(error)) for article in ready)
-            except InvalidOutput:
-                for article in ready:
-                    try:
-                        outcomes.update(_request_summaries((article,), allowed, generate))
-                    except (InvalidOutput, ModelRequestError) as error:
-                        outcomes[article.entry.entry_id] = str(error)
+        ready = {article.entry.entry_id: article for article in batch if article.text.strip()}
+        outcomes = _request_with_recovery(ready, lambda group: _request_summaries(group, allowed, generate))
         for article in batch:
             entry_id = article.entry.entry_id
             outcome = outcomes.get(entry_id, "Z Feedbinu se nepodařilo získat použitelný text.")

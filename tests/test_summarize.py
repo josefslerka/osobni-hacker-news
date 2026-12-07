@@ -1,6 +1,8 @@
 import json
 
+import httpx
 import pytest
+from google.genai.errors import ClientError, ServerError
 
 from src.summarize import Article, SummaryBatch, VerificationBatch, summarize_articles
 
@@ -193,3 +195,48 @@ def test_incomplete_review_retries_individual_articles(make_entry):
     supported, rejected = summarize_articles(articles, (), generate)
     assert reviewed == [[1, 2], [1], [2]]
     assert supported.summarized and not rejected.summarized
+
+
+@pytest.mark.parametrize("phase, name", [(SummaryBatch, "tvorbě shrnutí"), (VerificationBatch, "ověření shrnutí")])
+def test_temporary_model_failure_retries_two_smaller_groups(make_entry, monkeypatch, phase, name):
+    articles = [Article(make_entry(entry_id), SOURCE, None) for entry_id in range(1, 5)]
+    phase_calls = []
+    failures = []
+    delays = []
+    monkeypatch.setattr("src.summarize.sleep", delays.append)
+
+    def generate(body, instructions, schema):
+        ids = [row["entry_id"] for row in json.loads(body)["articles"]]
+        if schema is phase:
+            phase_calls.append(ids)
+            if len(ids) == 4:
+                raise httpx.ReadTimeout("Neveřejný obsah chyby")
+            if ids == [3, 4]:
+                raise ServerError(503, {"error": {"message": "Neveřejný obsah odpovědi"}})
+        if schema is VerificationBatch:
+            return json.dumps({"items": [{"entry_id": i, "verdict": "supported"} for i in ids]})
+        return json.dumps({"items": [model_item(i) for i in ids]})
+
+    entries = list(summarize_articles(
+        articles, (), generate, on_failure=lambda entry_id, reason: failures.append((entry_id, reason)),
+    ))
+    assert phase_calls == [[1, 2, 3, 4], [1, 2], [3, 4]] and delays == [1]
+    assert [entry.entry_id for entry in entries if entry.summarized] == [1, 2]
+    assert failures == [(i, f"Volání modelu selhalo při {name}. HTTP 503.") for i in (3, 4)]
+
+
+def test_model_rate_limit_is_logged_without_splitting_batch(make_entry):
+    articles = [Article(make_entry(entry_id), SOURCE, None) for entry_id in (1, 2)]
+    calls = []
+    failures = []
+
+    def generate(body, instructions, schema):
+        calls.append(schema)
+        raise ClientError(429, {"error": {"message": "Neveřejný obsah odpovědi"}})
+
+    entries = list(summarize_articles(
+        articles, (), generate, on_failure=lambda entry_id, reason: failures.append((entry_id, reason)),
+    ))
+    assert calls == [SummaryBatch]
+    assert all(not entry.summarized for entry in entries)
+    assert failures == [(i, "Volání modelu selhalo při tvorbě shrnutí. HTTP 429.") for i in (1, 2)]
