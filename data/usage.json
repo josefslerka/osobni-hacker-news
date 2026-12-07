@@ -754,5 +754,14 @@
     "requests": 1,
     "measured_requests": 1,
     "cost_microusd": 530
+  },
+  {
+    "run_id": 47724593897,
+    "attempt": 1,
+    "recorded_at": "2026-12-07T00:46:30.864131Z",
+    "model": "gemini-3-flash-preview",
+    "requests": 2,
+    "measured_requests": 2,
+    "cost_microusd": 3242
   }
 ]

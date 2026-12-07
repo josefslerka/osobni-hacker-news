@@ -1571,5 +1571,18 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5472365148": {
+    "entry_id": 5472365148,
+    "published_at": "2026-12-06T23:45:29Z",
+    "first_seen_at": "2026-12-07T00:46:25.391657Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/anthropic-continues-to-maintain-its",
+    "title_orig": "Anthropic Continues to Maintain Its Lead in Coding Agents: CHART OF THE DAY",
+    "title_cs": "Anthropic Continues to Maintain Its Lead in Coding Agents: CHART OF THE DAY",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
