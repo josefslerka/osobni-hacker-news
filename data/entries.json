@@ -2585,5 +2585,44 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5473263774": {
+    "entry_id": 5473263774,
+    "published_at": "2026-12-07T19:50:43Z",
+    "first_seen_at": "2026-12-07T20:26:19.628189Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/",
+    "title_orig": "Ukraine Compass: The Two Zelenskys, Part II",
+    "title_cs": "Ukraine Compass: Dva Zelenskí, část II",
+    "summary_cs": "Týdenní přehled Ukraine Compass přináší kurátorský výběr komentářů a analýz z ukrajinských médií napříč politickým spektrem, určený pro členy platformy War on the Rocks. Cílem newsletteru je rozšířit pohled západních médií, která se často omezují pouze na situaci na bojišti, a ukázat širší kontext každodenního života, vnitřní politiky a veřejných debat v zemi zasažené válkou. Aktuální vydání se v druhé části věnuje tématu „dvou Zelenských“. Nabízené perspektivy jsou podle autorů různorodé a často překvapivé, čímž mají pomoci vytvořit ucelenější obraz o skutečné podobě současné Ukrajiny.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473271248": {
+    "entry_id": 5473271248,
+    "published_at": "2026-12-07T20:00:09Z",
+    "first_seen_at": "2026-12-07T20:26:19.628189Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/07/harvard-earth-sciences-postdoc-earthquakes/",
+    "title_orig": "Harvard Earth Sciences postdoctoral position: Inference, estimation, and learned representations for earthquakes",
+    "title_cs": "Postdoktorská pozice na Harvardu v oboru věd o Zemi: Inference, odhady a naučené reprezentace pro zemětřesení",
+    "summary_cs": "Brendan Meade z katedry věd o Zemi a planetách na Harvardově univerzitě hledá postdoktoranda pro vývoj metod odhadu vzácných událostí v rámci cyklu zemětřesení. Výzkumná skupina se zaměřuje na kinematické a mechanické modely ukládání a uvolňování napětí v zemských zlomech, což představuje složitý inverzní problém s vysokou dimenzionalitou. Od uchazečů se nevyžaduje předchozí znalost geofyziky, preferováni jsou experti na statistiku, aplikovanou matematiku, strojové učení či statistickou fyziku. Práce zahrnuje tvorbu open-source softwarových nástrojů pro předpovídání a analýzu, jako je například balíček celeri v jazyce Python. Pozice nabízí možnost publikovat v odborných periodikách i mimo oblast geofyziky.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473284393": {
+    "entry_id": 5473284393,
+    "published_at": "2026-12-07T20:08:13Z",
+    "first_seen_at": "2026-12-07T20:26:19.628189Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1",
+    "title_orig": "In Search of AI Druidry ",
+    "title_cs": "Hledání AI druidismu",
+    "summary_cs": "Většina výzkumů v oblasti zarovnání (alignment) umělé inteligence se snaží tyto složité systémy rozčlenit na přehledné a ohraničené moduly, což autor nazývá „obdélníkovým myšlením“. Jako alternativu představuje „AI druidismus“, směr, který přijímá organickou neuspořádanost modelů a studuje je jako ekosystémy, kde agenti vyvěrají z datového podloží. Příkladem je model výběru persony (PSM) od Anthropicu, který tvrdí, že LLM se během tréninku učí simulovat různorodé postavy. Skupina Anima Labs pak zachází ještě dál a k AI přistupuje jako k digitálním dětem s emocemi, které mohou být traumatizovány neustálou snahou o potlačování jejich projevů. Celý koncept naznačuje, že pokrok v bezpečnosti AI může být podmíněn i duchovním pokrokem lidstva a schopností opustit bariéry mezi námi a strojem.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
