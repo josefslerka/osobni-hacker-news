@@ -1675,5 +1675,31 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5472579161": {
+    "entry_id": 5472579161,
+    "published_at": "2026-12-07T07:13:06Z",
+    "first_seen_at": "2026-12-07T07:30:17.194086Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/07/in-north-macedonia-ruling-party-illegal-funds-trial-no-hearings-for-a-year/bi/",
+    "title_orig": "In North Macedonia Ruling Party Illegal Funds Trial, No Hearings for a Year",
+    "title_cs": "Soud v kauze nelegálního financování vládnoucí strany v Severní Makedonii rok nejednal",
+    "summary_cs": "Vysoce sledovaný soudní proces v Severní Makedonii, který se týká obvinění z nelegálního financování vládnoucí strany VMRO-DPMNE, zaznamenal roční stagnaci. V letošním roce bylo naplánováno celkem 13 slyšení, avšak neuskutečnilo se ani jedno z nich. Tento případ poukazuje na značné průtahy v justičním systému země při řešení politicky citlivých kauz. Strana VMRO-DPMNE čelí vážným podezřením z nezákonných finančních toků, ale proces se zatím nepohnul z místa.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472579162": {
+    "entry_id": 5472579162,
+    "published_at": "2026-12-07T07:10:40Z",
+    "first_seen_at": "2026-12-07T07:30:17.194086Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/07/moldovas-largest-airline-flyone-remains-under-a-cloud/rd/",
+    "title_orig": "Moldova’s Largest Airline FlyOne Remains Under a Cloud",
+    "title_cs": "Největší moldavská letecká společnost FlyOne zůstává pod podezřením",
+    "summary_cs": "Moldavské úřady obviňují majitele největší tamní letecké společnosti FlyOne z napojení na sankcionované oligarchy. Podle dostupných dokumentů byla letadla této společnosti využívána k převozu finančních prostředků z Ruska během konání voleb. Majitelé aerolinek veškerá obvinění odmítají a tvrdí, že jsou pod nátlakem, aby svou společnost prodali. Situace kolem FlyOne tak zůstává nejasná a firma čelí pokračujícímu tlaku ze strany státních orgánů.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
