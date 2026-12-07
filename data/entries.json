@@ -1878,11 +1878,11 @@
     "source_name": "ChinaTalk (Jordan Schneider)",
     "url": "https://www.chinatalk.media/p/decoding-the-taiwanese-election",
     "title_orig": "Decoding the Taiwanese Election",
-    "title_cs": "Decoding the Taiwanese Election",
-    "summary_cs": "",
+    "title_cs": "Rozklíčování tchajwanských voleb",
+    "summary_cs": "Tchajwanské místní volby z 28. listopadu skončily pro vládnoucí Demokratickou pokrokovou stranu (DPP) prezidenta Lai Čching-teho lépe, než se původně očekávalo. Přestože v klíčovém souboji o post starosty Tchaj-peje zvítězil obhajující Wayne Chiang z opoziční strany Kuomintang (KMT), kandidát DPP Puma Shen vedl výraznou kampaň nazvanou „Mořský proud“, která pomohla k překvapivým vítězstvím DPP v jiných částech země. KMT sice ovládá nejvíce municipalit, ale její pozice před prezidentskými volbami v roce 2028 může být oslabena vnitřními rozpory. Analýza zdůrazňuje roli mladé generace, která se identifikuje výhradně jako Tchajwanci, a vliv hluboce zakořeněných lokálních sítí na politickou stabilitu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472746947": {
     "entry_id": 5472746947,
@@ -1943,11 +1943,11 @@
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/what-a-dutch-lawsuit-reveals-about-challenging-data-center-secrecy-in-europe",
     "title_orig": "What a Dutch Lawsuit Reveals About Challenging Data Center Secrecy in Europe",
-    "title_cs": "What a Dutch Lawsuit Reveals About Challenging Data Center Secrecy in Europe",
-    "summary_cs": "",
+    "title_cs": "Co odhaluje nizozemská žaloba o utajování datových center v Evropě",
+    "summary_cs": "Nizozemský soud zamítl žalobu australského developera Goodman, který se domáhal okamžitého připojení k elektrické síti pro své datové centrum u Amsterdamu. Společnost požadovala kapacitu 70 megavoltampérů, což odpovídá spotřebě přibližně 70 % všech domácností v Amsterdamu, navzdory tomu, že provozovatel sítě TenneT má naplněnou kapacitu až do roku 2033. Soud upřednostnil bezpečnost dodávek elektřiny před finančními zájmy developera a odmítl i požadavek na utajení komunikace s místními úřady. Případ vyvolává debatu o digitální autonomii, neboť výzkumy ukazují, že téměř tři čtvrtiny plánované poptávky po elektřině pro datová centra v regionu pocházejí od firem se sídlem mimo EU.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472763641": {
     "entry_id": 5472763641,
@@ -2076,6 +2076,45 @@
     "title_cs": "Šifrování a AI, kryptografie eliptických křivek, znárodnění NSA",
     "summary_cs": "Tento úvod do kryptografie se zabývá aktuálními průlomy v oboru a měnící se rolí americké Národní bezpečnostní agentury (NSA). Text rozebírá, co je i co není známo o nedávném pokroku v šifrování a jak AI ovlivňuje tento segment. Zvláštní pozornost je věnována kryptografii na bázi eliptických křivek. Autor rovněž analyzuje, jak se zásadně mění privilegované postavení NSA v informačním prostoru.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472800276": {
+    "entry_id": 5472800276,
+    "published_at": "2026-12-07T12:03:20Z",
+    "first_seen_at": "2026-12-07T12:32:47.753122Z",
+    "source_name": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+    "title_orig": "Privacy Violations in LLMs",
+    "title_cs": "Porušování soukromí u velkých jazykových modelů (LLM)",
+    "summary_cs": "Rozsáhlý test provedený mezi červencem a listopadem 2026 odhalil závažná selhání v ochraně zákaznických dat u poskytovatelů AI služeb. Výzkumníci odeslali téměř dva miliony promptů obsahujících unikátní sledovatelné údaje, aby zjistili, kde se tato data následně objeví. Zjistili, že u nejméně tří poskytovatelů došlo ke kompromitaci dat, kdy byly testovací údaje zneužity k pokusům o přístup do AWS účtů. Prodejci na AI tržištích navíc mohli běžně prohlížet prompty zákazníků bez nutnosti zneužití zranitelností. Alarmujícím zjištěním je také přenos promptů od amerických firem k čínským organizacím a výskyt tajných odkazů v interních chatech čínských společností.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472814042": {
+    "entry_id": 5472814042,
+    "published_at": "2026-12-07T12:09:19Z",
+    "first_seen_at": "2026-12-07T12:32:47.753122Z",
+    "source_name": "Netzpolitik.org (DE)",
+    "url": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/",
+    "title_orig": "KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten",
+    "title_cs": "AI a kryptografie: Možná krize šifrování – co by uživatelé měli nyní dělat",
+    "summary_cs": "Rozvoj umělé inteligence a kvantových počítačů představuje rostoucí hrozbu pro současné kryptografické standardy, což potvrdil i americký úřad NSA. Zatímco hrozba ze strany kvantových počítačů zůstává spíše teoretickou záležitostí budoucnosti, varování NSA před AI útoky na klasické algoritmy (jako RSA či ECDSA) je urgentnější a vyžaduje rychlý přechod na post-kvantové šifrování. Služby jako iMessage nebo Signal již tyto standardy implementovaly, zatímco WhatsApp na jejich zavedení pracuje. Uživatelům se doporučuje udržovat software aktuální, používat správnou digitální hygienu včetně dvoufázového ověření a preferovat služby s potvrzenou post-kvantovou podporou.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472820826": {
+    "entry_id": 5472820826,
+    "published_at": "2026-12-07T12:24:18Z",
+    "first_seen_at": "2026-12-07T12:32:47.753122Z",
+    "source_name": "Context.ro",
+    "url": "https://context.ro/info-sud-est-si-context-ro-publica-lista-parlamentarilor-care-detin-cei-mai-multi-bani-in-conturi-afla-in-material-cine-este-magistratul-devenit-milionar-doar-din-functii-publice-cine-l-a-imprumut/",
+    "title_orig": "Averile ascunse. Miliionarii din Casa Poporului. Topul parlamentarilor cu cei mai mulți bani în conturi",
+    "title_cs": "Skryté majetky. Milionáři z Lidového domu. Žebříček poslanců s největším množstvím peněz na účtech",
+    "summary_cs": "Analýza serverů Info Sud-Est a Context.ro odhaluje seznam rumunských zákonodárců s největšími finančními úsporami. Mezi sledovanými osobami se objevuje soudce, který zbohatl výhradně díky výkonu veřejných funkcí, i poslanec vlastnící pozemky společně s bývalým ředitelem společnosti Romtehnica. Text dále zmiňuje identitu osoby, která zapůjčila téměř 100 tisíc eur politikovi Nicușoru Danovi, a poukazuje na nadaci generující anonymní příjmy pro bývalého manažera mediálního trustu Dana Voiculesca. Cílem materiálu je zmapovat majetkové poměry vlivných aktérů v rumunském parlamentu.",
+    "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
   }
