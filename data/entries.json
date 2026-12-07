@@ -1579,11 +1579,11 @@
     "source_name": "Grasping Reality (Brad DeLong)",
     "url": "https://braddelong.substack.com/p/anthropic-continues-to-maintain-its",
     "title_orig": "Anthropic Continues to Maintain Its Lead in Coding Agents: CHART OF THE DAY",
-    "title_cs": "Anthropic Continues to Maintain Its Lead in Coding Agents: CHART OF THE DAY",
-    "summary_cs": "",
+    "title_cs": "Anthropic si udržuje náskok v oblasti kódovacích agentů: GRAF DNE",
+    "summary_cs": "Společnost Anthropic upevňuje svou pozici lídra na trhu AI nástrojů pro programování, přičemž její roční obrat by mohl podle odhadů vzrůst z letních 50 miliard dolarů na současných 100 miliard dolarů. Přestože OpenAI v září nakrátko posílila, Anthropic v říjnu získal tržní podíl zpět a nyní obsluhuje přibližně 35 % trhu frontier laboratoří. Zajímavým trendem je ochota firem platit za pokročilé nástroje jako Claude Code výrazně vyšší částky; zatímco běžný uživatel Claude Enterprise utratí pod 75 dolarů měsíčně, uživatelé kódovacích agentů platí v průměru 1 500 dolarů, což připomíná spíše náklady na lidskou práci než na software. Ekonomika odvětví však vykazuje varovné signály, neboť náklady Anthropicu na výpočetní výkon pro výzkum a inferenci vzrostly ve třetím čtvrtletí roku 2026 o 77 %, zatímco tržby jen o 47 %. Ceny za tokeny navíc dramaticky klesají, když úroveň schopností modelu, která koncem roku 2024 stála 17 dolarů za milion tokenů, vyjde koncem roku 2026 na pouhých 0,50 dolaru.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472405248": {
     "entry_id": 5472405248,
