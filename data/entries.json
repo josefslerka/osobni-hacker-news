@@ -1644,11 +1644,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/07/trump-est-presque-aussi-impopulaire-en-europe-que-poutine/",
     "title_orig": "Trump est presque aussi impopulaire en Europe que Poutine",
-    "title_cs": "Trump est presque aussi impopulaire en Europe que Poutine",
-    "summary_cs": "",
+    "title_cs": "Trump je v Evropě téměř stejně nepopulární jako Putin",
+    "summary_cs": "Podle exkluzivního průzkumu Eurobazooka z prosince 2026 je Donald Trump jedním z nejméně oblíbených světových lídrů u evropské veřejnosti, přičemž kladně ho vnímá pouze 16 % respondentů. To je dokonce o tři procentní body méně než v případě Si Ťin-pchinga. Celkem 56 % Evropanů považuje amerického prezidenta za nepřítele Evropy, což je nejvyšší hodnota od jeho návratu k moci v roce 2025. Největší podporu má Trump v Chorvatsku (38 %) a v České republice (34 %), zatímco nejhůře je vnímán v Belgii a Rakousku. Přes tuto hostilitu však 60 % obyvatel EU stále upřednostňuje hledání kompromisu s Washingtonem před otevřenou opozicí, a to zejména v Maďarsku a Itálii.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472546017": {
     "entry_id": 5472546017,
@@ -1699,6 +1699,58 @@
     "title_cs": "Největší moldavská letecká společnost FlyOne zůstává pod podezřením",
     "summary_cs": "Moldavské úřady obviňují majitele největší tamní letecké společnosti FlyOne z napojení na sankcionované oligarchy. Podle dostupných dokumentů byla letadla této společnosti využívána k převozu finančních prostředků z Ruska během konání voleb. Majitelé aerolinek veškerá obvinění odmítají a tvrdí, že jsou pod nátlakem, aby svou společnost prodali. Situace kolem FlyOne tak zůstává nejasná a firma čelí pokračujícímu tlaku ze strany státních orgánů.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472587867": {
+    "entry_id": 5472587867,
+    "published_at": "2026-12-07T07:28:55Z",
+    "first_seen_at": "2026-12-07T08:31:55.055778Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/07/serbias-nis-a-lesson-in-the-limits-of-energy-policy/bi/",
+    "title_orig": "Serbia’s NIS, a Lesson in the Limits of Energy Policy",
+    "title_cs": "Srbská společnost NIS: Lekce o limitech energetické politiky",
+    "summary_cs": "S blížící se zimou bude nová srbská vláda nucena vyřešit budoucnost ropné a plynárenské společnosti NIS, v níž drží většinový podíl Rusko. Rozhodovací prostor kabinetu je však v této otázce značně omezený, což komplikuje formulaci národní energetické strategie. Text stručně uvádí, že situace kolem NIS slouží jako příklad limitů, kterým čelí energetická politika země v kontextu její závislosti na ruských vlastnících v strategickém sektoru.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472610396": {
+    "entry_id": 5472610396,
+    "published_at": "2026-12-07T08:01:50Z",
+    "first_seen_at": "2026-12-07T08:31:55.055778Z",
+    "source_name": "Ukraine's Arms Monitor",
+    "url": "https://www.ukrainesarmsmonitor.com/p/arms-trends-in-ukraine-30-november",
+    "title_orig": "Arms Trends in Ukraine: 30 November - 06 December, 2026",
+    "title_cs": "Trendy ve zbrojení na Ukrajině: 30. listopadu – 6. prosince 2026",
+    "summary_cs": "Spolupráce ukrajinských vojenských jednotek se zahraničními výrobci obranných technologií zůstává výzvou, přičemž konkrétních dohod dosáhne pouze 12 % zájemců. Mykyta Puz z brigády Azov uvádí, že armáda odmítá technologie, které již nejsou aktuální nebo slouží firmám pouze k sběru dat bez oboustranného prospěchu. Ukrajina vyniká v integraci existujících řešení, ale postrádá základní technologie kvůli rozpadu vědecké základny po sovětské éře. Problémem zůstávají zejména interceptory dronů, jejichž účinnost je v reálném boji nízká kvůli náročnosti autonomního řízení a nedostatku věrohodných testovacích dat. Puz proto prosazuje zavedení mechanismů pro hodnocení efektivity vybavení, které Ukrajina získává od mezinárodních dárců, aby se zamezilo neefektivnímu využívání prostředků.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472614544": {
+    "entry_id": 5472614544,
+    "published_at": "2026-12-07T07:56:48Z",
+    "first_seen_at": "2026-12-07T08:31:55.055778Z",
+    "source_name": "Voxpot",
+    "url": "https://www.voxpot.cz/clanky/brifink-nova-vlada-v-izraeli-a-americky-kongres-proti-valce-v-iranu/",
+    "title_orig": "Brífink: Nová vláda v Izraeli a americký Kongres proti válce v Íránu",
+    "title_cs": "Brífink: Nová vláda v Izraeli a americký Kongres proti válce v Íránu",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5472621217": {
+    "entry_id": 5472621217,
+    "published_at": "2026-12-07T08:00:08Z",
+    "first_seen_at": "2026-12-07T08:31:55.055778Z",
+    "source_name": "Global Investigative Journalism Network (GIJN)",
+    "url": "https://gijn.org/stories/2026-editors-picks-bangladesh/",
+    "title_orig": "Sexual Harassment in Women’s Cricket, Personal Data for Sale, and Government Vaccination Failures: 2026’s Best Investigative Stories from Bangladesh",
+    "title_cs": "Sexuální obtěžování v ženském kriketu, prodej osobních údajů a selhání vlády v očkování: Nejlepší investigativní příběhy roku 2026 z Bangladéše",
+    "summary_cs": "Bangladéšská média čelí rostoucímu tlaku a cenzuře, což potvrzuje propad země na 152. místo v Indexu svobody tisku pro rok 2026. Přesto tamní investigativní novináři odhalili závažné kauzy, včetně systémového sexuálního obtěžování v ženském kriketu, kde hráčky musely čelit nevhodným návrhům výměnou za nominaci. Další šetření ukázalo, že na černém trhu jsou běžně k dostání citlivé údaje občanů, včetně polohy a záznamů hovorů, které lze získat během několika minut. V oblasti veřejného zdraví pak novináři z Netra News doložili, že za vlnou úmrtí dětí na spalničky v roce 2026 stojí série administrativních selhání v procurementu vakcín a ignorování včasných varování. Situaci komplikuje fakt, že většinu hlavních médií vlastní provládní podnikatelské skupiny, což snižuje důvěru veřejnosti v tradiční zpravodajství.",
+    "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
   }
