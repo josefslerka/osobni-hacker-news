@@ -2156,5 +2156,44 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": false
+  },
+  "5472888702": {
+    "entry_id": 5472888702,
+    "published_at": "2026-12-07T13:42:22Z",
+    "first_seen_at": "2026-12-07T14:28:13.726207Z",
+    "source_name": "Voxpot",
+    "url": "https://www.voxpot.cz/clanky/videli-jsme-do-utrob-ruske-a-cinske-propagandy-v-cesku/",
+    "title_orig": "Viděli jsme do útrob ruské a čínské propagandy v Česku",
+    "title_cs": "Viděli jsme do útrob ruské a čínské propagandy v Česku",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5472915066": {
+    "entry_id": 5472915066,
+    "published_at": "2026-12-07T14:03:31Z",
+    "first_seen_at": "2026-12-07T14:28:13.726207Z",
+    "source_name": "Robert Lansing Institute",
+    "url": "https://lansinginstitute.org/2026/12/07/rns-financial-scandal-a-threat-to-the-french-far-rights-presidential-ambitions-and-an-exposure-of-guds-legacy/",
+    "title_orig": "RN’s Financial Scandal: A Threat to the French Far Right’s Presidential Ambitions and an Exposure of GUD’s Legacy",
+    "title_cs": "RN’s Financial Scandal: A Threat to the French Far Right’s Presidential Ambitions and an Exposure of GUD’s Legacy",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5472921971": {
+    "entry_id": 5472921971,
+    "published_at": "2026-12-07T14:15:13Z",
+    "first_seen_at": "2026-12-07T14:28:13.726207Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/07/thank-you/",
+    "title_orig": "Thank you.",
+    "title_cs": "Děkuji.",
+    "summary_cs": "Autor u příležitosti svých 60. narozenin bilancuje svou bohatou kariéru a vyjadřuje vděčnost širokému spektru lidí, kteří jej na profesní i osobní cestě doprovázeli. Děkuje svým učitelům z prestižních institucí jako MIT, Harvard či University of Maryland, stejně jako kolegům z univerzit v Chicagu, Kolumbii či pařížské Sciences Po. Zvláštní uznání věnuje komunitě kolem vývojového prostředí Stan a spolupracovníkům z komerční sféry, například z Novartis, Amazonu nebo týmu New York Yankees. Nezapomíná ani na americké daňové poplatníky, kteří podpořili jeho výzkum, a na svou rodinu, kterou označuje za nejdůležitější faktor svého úspěchu.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
