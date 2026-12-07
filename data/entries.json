@@ -2165,10 +2165,10 @@
     "url": "https://www.voxpot.cz/clanky/videli-jsme-do-utrob-ruske-a-cinske-propagandy-v-cesku/",
     "title_orig": "Viděli jsme do útrob ruské a čínské propagandy v Česku",
     "title_cs": "Viděli jsme do útrob ruské a čínské propagandy v Česku",
-    "summary_cs": "",
+    "summary_cs": "Redakce získala přístup ke komunikaci koordinátora ruských dezinformačních kampaní v Evropě, do které byla zapojena i sinoložka pracující pro čínské státní rádio a tajemník Komunistické strany Československa. Zpráva odkrývá metody šíření pročínských informací a způsob, jakým čínské velvyslanectví v Praze tyto aktivity financuje. Text se zaměřuje na propojení mezi ruskými dezinformačními sítěmi a českými aktéry pracujícími v zájmu cizích mocností. Odhalení ukazuje konkrétní příklady spolupráce při ovlivňování veřejného mínění v České republice.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472915066": {
     "entry_id": 5472915066,
@@ -2177,11 +2177,11 @@
     "source_name": "Robert Lansing Institute",
     "url": "https://lansinginstitute.org/2026/12/07/rns-financial-scandal-a-threat-to-the-french-far-rights-presidential-ambitions-and-an-exposure-of-guds-legacy/",
     "title_orig": "RN’s Financial Scandal: A Threat to the French Far Right’s Presidential Ambitions and an Exposure of GUD’s Legacy",
-    "title_cs": "RN’s Financial Scandal: A Threat to the French Far Right’s Presidential Ambitions and an Exposure of GUD’s Legacy",
-    "summary_cs": "",
+    "title_cs": "Finanční skandál RN: Hrozba pro prezidentské ambice francouzské krajní pravice a odhalení odkazu GUD",
+    "summary_cs": "Francouzské úřady vyšetřují finanční pochybení strany Národní sdružení (RN) během volebních kampaní v letech 2022 a 2024, což může ohrozit kandidaturu Marine Le Pen v roce 2027. Podezření zahrnuje nadhodnocené faktury za tisk, fiktivní fakturace a nezákonné financování prostřednictvím soukromých půjček. Do skandálu jsou zapleteni Frédéric Chatillon a Axel Loustau, bývalí blízcí spolupracovníci Le Pen s vazbami na radikální skupinu GUD. Vyšetřování naznačuje existenci paralelní finanční infrastruktury, která mohla zneužívat mechanismus proplácení volebních nákladů státem. Navíc byl u Chatillona nalezen únik z vnitřního dokumentu ministerstva vnitra, což vyvolává obavy o národní bezpečnost a informátorskou síť RN ve státní správě.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5472921971": {
     "entry_id": 5472921971,
@@ -2195,5 +2195,109 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5472933057": {
+    "entry_id": 5472933057,
+    "published_at": "2026-12-07T14:02:50Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "ECFR (European Council on Foreign Relations)",
+    "url": "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/",
+    "title_orig": "Lost in ratification: How to build support for EU enlargement in France",
+    "title_cs": "Ztraceno v ratifikaci: Jak vybudovat podporu pro rozšíření EU ve Francii",
+    "summary_cs": "Francouzští lídři sice strategicky podporují rozšíření EU od invaze na Ukrajinu, ale na domácí scéně o tomto tématu mlčí, což vystavuje proces riziku zamítnutí voliči. Ve Francii panuje značná skepse; podle průzkumu z roku 2025 podporuje další rozšiřování jen 43 % respondentů, zatímco 56 % se obává negativních dopadů na osobní finance či migraci. Ratifikace přístupových smluv, například Černé Hory, vyžaduje ve Francii buď referendum, nebo třípětinovou většinu v parlamentu. Článek varuje, že pokud lídři nezačnou aktivně vyvracet mýty a zdůrazňovat přínosy pro francouzské firmy a bezpečnost, může proces ztroskotat u volebních uren, zejména s ohledem na prezidentské volby v roce 2027. Historické zkušenosti z let 2004 a 2007 přitom ukazují, že dřívější obavy z masové migrace se nenaplnily.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472933880": {
+    "entry_id": 5472933880,
+    "published_at": "2026-12-07T13:38:34Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/for-drone-deliveries-in-flight-local-policy-in-the-us-lives-on-the-ground",
+    "title_orig": "For Drone Deliveries in Flight, Local Policy in the US Lives on the Ground",
+    "title_cs": "Místní regulace dronových doručení v USA se soustředí na pozemní provoz",
+    "summary_cs": "Americká města jako Portland nebo North Myrtle Beach začínají omezovat provoz doručovacích dronů kvůli obavám z hluku, narušení soukromí a bezpečnosti. Přestože společnosti jako Amazon, Walmart a Wing (Alphabet) masivně expandují – Amazon plánuje do konce roku obsluhovat 500 měst – federální úřad FAA zatím plošně nepovoluje lety mimo dohled operátora bez výjimek. V Michiganu nedávno dron Amazonu narazil do elektrického vedení a zřítil se na garáž, což podnítilo další vyšetřování. Místní samosprávy reagují zaváděním moratorií na výstavbu startovacích ploch (drone launch pads), protože současná regulace nestíhá držet krok s rychlostí technologického rozvoje. Například Portland v prosinci hlasuje o nouzovém moratoriu na komerční dronová zařízení po náhlém zrušení plánů Amazonu na nový terminál.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472935500": {
+    "entry_id": 5472935500,
+    "published_at": "2026-12-07T14:27:07Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/07/bosnia-prosecution-criticised-by-watchdog-over-decade-long-dodik-probe/bi/",
+    "title_orig": "Bosnia Prosecution Criticised by Watchdog Over Decade-Long Dodik Probe",
+    "title_cs": "Bosenská prokuratura pod palbou kritiky kvůli desetiletému vyšetřování Dodika",
+    "summary_cs": "Státní zastupitelství v Bosně a Hercegovině čelí ostré kritice ze strany kontrolních orgánů za nedostatečný pokrok v dlouholetém vyšetřování Milorada Dodika. Kauza se týká podezřelého nákupu luxusní vily v Bělehradě, kterou si bývalý prezident Republiky srbské pořídil před více než deseti lety. Prokuratura je nyní vyzývána k jasnému vysvětlení, proč vyšetřování majetkových poměrů tohoto vlivného politika stagnuje tak dlouhou dobu bez konkrétních výsledků.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472936015": {
+    "entry_id": 5472936015,
+    "published_at": "2026-12-07T14:30:00Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/reddit-online-safety-uk-fine",
+    "title_orig": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+    "title_cs": "Reddit souhlasí s pokutou téměř 19 milionů dolarů za údajné porušení online bezpečnosti dětí v Británii",
+    "summary_cs": "Sociální síť Reddit se rozhodla stáhnout své odvolání proti pokutě ve výši téměř 19 milionů dolarů, kterou jí udělil britský úřad pro ochranu osobních údajů. Platforma byla sankcionována za údajné selhání při ochraně dětí před škodlivým obsahem a riziky v online prostředí. Ukončením právního sporu Reddit fakticky akceptuje finanční postih za neschopnost zajistit dostatečnou bezpečnost pro své mladší uživatele na území Spojeného království.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472948232": {
+    "entry_id": 5472948232,
+    "published_at": "2026-12-07T14:32:00Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+    "title_orig": "Greece takes tax portal offline amid investigation into cyberattack",
+    "title_cs": "Řecko dočasně odstavilo daňový portál kvůli vyšetřování kybernetického útoku",
+    "summary_cs": "Řecký online daňový portál myAADE byl v sobotu téměř na tři hodiny preventivně odstaven z provozu v reakci na probíhající vyšetřování kybernetického útoku. Úřady se k tomuto kroku rozhodly v rámci bezpečnostních opatření, přičemž podle dosavadních zjištění neexistují žádné důkazy o tom, že by došlo k úniku osobních údajů občanů. Incident je nadále předmětem zkoumání ze strany kompetentních orgánů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472950770": {
+    "entry_id": 5472950770,
+    "published_at": "2026-12-07T14:29:40Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "Netzpolitik.org (DE)",
+    "url": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/",
+    "title_orig": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
+    "title_cs": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5472954722": {
+    "entry_id": 5472954722,
+    "published_at": "2026-12-07T12:01:06Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "SEO Bulletin (Pavel Ungr)",
+    "url": "https://pavelungr.substack.com/p/pavel-ungr-poradame-mezinarodni-seo",
+    "title_orig": "Pavel Ungr: Pořádáme mezinárodní SEO konferenci v Praze i vaše pravidelná dávka SEO - díl #49",
+    "title_cs": "Pavel Ungr: Pořádáme mezinárodní SEO konferenci v Praze i vaše pravidelná dávka SEO - díl #49",
+    "summary_cs": "V Praze se 23. února 2027 uskuteční mezinárodní konference SEOloger100 u příležitosti stého setkání stejnojmenného meetupů. Akce nabídne řečníky z Googlu, společnosti Moz či Surfer, přičemž hlavním tématem budou aktuální trendy v SEO, umělá inteligence (GEO) a automatizace. Newsletter také přináší výsledky studie Tomáše Béma, která zjistila, že 52 % z 4 452 zkoumaných českých e-shopů správně používá vlastnost sameAs ve strukturovaných datech pro propojení s profily na sociálních sítích. Pavel Ungr v doprovodném podcastu rozebírá vliv AI Overviews na organickou návštěvnost a přípravu e-shopů na éru nákupních asistentů řízených umělou inteligencí. Konference proběhne v angličtině ve Francouzském institutu s možností online streamu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472984200": {
+    "entry_id": 5472984200,
+    "published_at": "2026-12-07T05:00:00Z",
+    "first_seen_at": "2026-12-07T15:27:37.899529Z",
+    "source_name": "The Pudding",
+    "url": "https://pudding.cool/2026/12/santa",
+    "title_orig": "An analysis of 52,109 letters to Santa",
+    "title_cs": "An analysis of 52,109 letters to Santa",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
   }
 }
