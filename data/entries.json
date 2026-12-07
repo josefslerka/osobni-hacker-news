@@ -1753,5 +1753,57 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5472631772": {
+    "entry_id": 5472631772,
+    "published_at": "2026-12-07T08:25:00Z",
+    "first_seen_at": "2026-12-07T09:30:49.207946Z",
+    "source_name": "Netzpolitik.org (DE)",
+    "url": "https://netzpolitik.org/2026/algorithmwatch-studie-das-schufa-monopol-ist-nicht-alternativlos/",
+    "title_orig": "AlgorithmWatch-Studie: Das Schufa-Monopol ist nicht alternativlos",
+    "title_cs": "Studie AlgorithmWatch: Monopol Schufy není bez alternativ",
+    "summary_cs": "Německá úvěrová agentura Schufa čelí dlouhodobé kritice za netransparentnost a chyby v hodnocení bonity klientů, což vedlo organizaci AlgorithmWatch k vypracování návrhu na spravedlivější systém. Studie navrhuje rozbít monopol Schufy oddělením správy dat od samotného výpočtu skóre, přičemž základem by byl veřejný či neziskový datový fond obsahující pouze negativní informace o dluzích. Různí poskytovatelé by pak na tomto základě mohli nabízet odlišné modely hodnocení, čímž by spotřebitelé získali možnost volby. Inspirací pro tento model je Francie, kde již podobná separace funguje. Důležitost reformy podtrhlo i odhalení stínové databáze Schufy v roce 2026, která obsahovala miliony neoprávněně uchovávaných historických údajů.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472638568": {
+    "entry_id": 5472638568,
+    "published_at": "2026-12-07T08:30:03Z",
+    "first_seen_at": "2026-12-07T09:30:49.207946Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
+    "title_orig": "How Iran Adapts to an Increasingly Hostile Iraq",
+    "title_cs": "Jak se Írán přizpůsobuje stále nepřátelštějšímu Iráku",
+    "summary_cs": "Vliv Íránu v Iráku vykazuje známky slábnutí, ačkoliv si Teherán stále udržuje strategickou převahu nad iráckou vládou a svými šíitskými milicemi. Od vypuknutí války mezi USA, Izraelem a Íránem v únoru 2026 čelí íránské milice v Iráku nebývalému tlaku ze strany státu na odzbrojení. Vláda iráckého premiéra Alího al-Zajdího a irácká justice zahájily kampaň zahrnující konfiskaci skladů zbraní, zatýkání milicionářů a vstup do dříve uzavřených zón kontrolovaných těmito skupinami. Teherán se snaží pečlivě balancovat mezi konfrontací a „negativním mírem“ mezi Bagdádem a svými ozbrojenými spojenci. Rostoucí tlak iráckých institucí nutí íránské skupiny k defenzivě a mění dynamiku moci v regionu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472654980": {
+    "entry_id": 5472654980,
+    "published_at": "2026-12-07T09:00:30Z",
+    "first_seen_at": "2026-12-07T09:30:49.207946Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
+    "title_orig": "The Promise and Peril of Underwater Autonomy",
+    "title_cs": "Příslib a nebezpečí podvodní autonomie",
+    "summary_cs": "Americké námořnictvo přehodnocuje rovnováhu mezi platformami s posádkou a bezpilotními systémy, což otevírá prostor pro startupy vyvíjející autonomní podvodní vozidla (UUV). Tato zařízení musí operovat v hlubinách bez GPS a s minimální komunikací, přičemž jejich mise sahají od sběru zpravodajských informací až po klamné operace. Reprezentant Jack Bergman a Nelson Mills ze společnosti Vatn Systems diskutují o integraci těchto strojů do operací po boku tradičních ponorek a lodí. Mezi klíčové výzvy patří zajištění dodavatelských řetězců pro baterie, správa datových práv a navigace v procesech akvizic námořnictva. Startupy v tomto sektoru se snaží překonat technické překážky spojené s nehostinným oceánským prostředím, které vyžaduje vysokou míru autonomie bez lidského zásahu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5472670925": {
+    "entry_id": 5472670925,
+    "published_at": "2026-12-04T15:01:31Z",
+    "first_seen_at": "2026-12-07T09:30:49.207946Z",
+    "source_name": "ECFR (European Council on Foreign Relations)",
+    "url": "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/",
+    "title_orig": "The bear’s new claws: Russia’s military after Ukraine",
+    "title_cs": "Medvědovy nové drápy: Ruská armáda po Ukrajině",
+    "summary_cs": "Ruská armáda prochází v důsledku války na Ukrajině hlubokou transformací z původně štíhlých sil na masovou „dronovou armádu“. Po selhání invazních jednotek v roce 2022 Rusko obnovilo své kapacity prostřednictvím mobilizace a čerpání ze sovětských zásob, přičemž se přizpůsobilo modernímu bojišti ovládanému levnými drony. Ruský obranný průmysl nyní v produkci většiny zbraní překonává Evropskou unii a země si vytváří zásoby pro budoucí konflikty. Podle analýzy se válka na Ukrajině stala prvním střetem digitálně-průmyslových států, kde senzory činí bojiště transparentním a omezují možnosti manévrového válčení. Evropa je na případnou ruskou agresi připravena méně, než se domnívá, neboť se příliš spoléhá na americkou podporu a postrádá kombinaci konvenčních a digitálních schopností potřebných pro moderní válku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
