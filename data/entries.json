@@ -4067,5 +4067,44 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5473605391": {
+    "entry_id": 5473605391,
+    "published_at": "2026-12-08T04:26:52Z",
+    "first_seen_at": "2026-12-08T05:27:42.233193Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+    "title_orig": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+    "title_cs": "[AINews] Top 100 vědeckých prací roku 2026 a zpráva z konference NeurIPS 2026",
+    "summary_cs": "Konference NeurIPS v Sydney zaznamenala rekordních 30 709 příspěvků, což je o 42 % více než loni, a diskuse se opět zaměřují na architektury difuzních modelů a interpretovatelnost. Zásadním tématem je také odhalení kryptografických slabin v základech stávajících systémů modely od OpenAI a Anthropic, což vede prohlížeče Chrome a Edge k ukončení podpory řetězců ECDSA P-256 v roce 2027. Americká agentura NSA údajně požádala o pozastavení tohoto výzkumu, zatímco Dario Amodei z Anthropicu prosazuje povinné audity a bezpečnostní prodlevy při vydávání modelů. Na trhu se prosazuje Gemini 4 Neon, který si Replit zvolil jako výchozí model s očekávanou úsporou nákladů 10–20 %. V legislativní rovině se v Kalifornii připravují zákony ASSURE Act a Keep Human Control of AI Act pro přísnější dohled nad bezpečností.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473621738": {
+    "entry_id": 5473621738,
+    "published_at": "2026-12-08T05:00:51Z",
+    "first_seen_at": "2026-12-08T05:27:42.233193Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/ginekolog-zgwalcil-nastoletnia-pacjentke-15-lat-pozniej-nadal-przyjmuje-w-gabinecie",
+    "title_orig": "Ginekolog zgwałcił nastoletnią pacjentkę. 15 lat później nadal przyjmuje w gabinecie",
+    "title_cs": "Gynekolog znásilnil dospívající pacientku. O 15 let později stále ordinuje v ordinaci",
+    "summary_cs": "Lékař Jan K. v roce 2011 znásilnil devatenáctiletou pacientku a o dva roky později sexuálně obtěžoval další ženu, za což byl pravomocně odsouzen. Přestože má záznam v trestním rejstříku, stále vykonává svou profesi a provozuje soukromou gynekologickou praxi. Profesní samospráva v jeho případě nepodnikla žádné kroky k odebrání licence nebo jinému postihu. Tento případ poukazuje na selhání dozorových orgánů v Polsku, které umožňují odsouzeným pachatelům nadále pracovat s pacienty. Text zdůrazňuje, že i 15 let po prvním incidentu lékař stále přijímá pacientky ve stejném kabinetu.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473630617": {
+    "entry_id": 5473630617,
+    "published_at": "2026-12-08T05:00:00Z",
+    "first_seen_at": "2026-12-08T05:27:42.233193Z",
+    "source_name": "Follow the Money (NL)",
+    "url": "https://www.ftm.nl/artikelen/nepcontroles-op-websites-van-kleine-ondernemers-stelen-wachtwoorden-van-bezoekers",
+    "title_orig": "Nepcontroles op websites van kleine ondernemers stelen wachtwoorden van bezoekers",
+    "title_cs": "Falešné kontroly na webových stránkách malých podnikatelů kradou hesla návštěvníků",
+    "summary_cs": "Webové stránky malých podnikatelů se stávají terčem útoků, při nichž jsou návštěvníci konfrontováni s podvodnými bezpečnostními kontrolami. Tyto falešné prvky slouží k nelegálnímu získávání přístupových hesel uživatelů. Podle dostupných informací vedou digitální stopy k aktivitám na ruskojazyčných hackerských fórech. Malé firmy jsou v tomto případě zneužívány jako platforma pro šíření malwaru nebo phishingových technik kvůli často slabšímu zabezpečení svých webů.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
   }
 }
