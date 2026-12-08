@@ -4309,11 +4309,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/08/gaza-allagamenti-tende/",
     "title_orig": "Nella Striscia di Gaza ci sono 100mila tende allagate",
-    "title_cs": "Nella Striscia di Gaza ci sono 100mila tende allagate",
-    "summary_cs": "",
+    "title_cs": "V Pásmu Gazy je zaplaveno 100 tisíc stanů",
+    "summary_cs": "Extrémní nepřízeň počasí v Pásmu Gazy vedla k zaplavení přibližně 100 000 stanů, které slouží jako přístřeší pro vysídlené obyvatele. Situace se dramaticky zhoršila po deštích z minulého týdne, které navázaly na předchozí bouře z listopadu. Tato kumulace srážek prohlubuje humanitární krizi v oblasti, kde je infrastruktura již tak v kritickém stavu. Zaplavení provizorních obydlí vystavuje tisíce rodin mrazu a vlhkosti bez adekvátní ochrany. Aktuální podmínky značně ztěžují jakoukoli pomoc a zvyšují rizika spojená s nedostatkem bezpečného ubytování.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473720519": {
     "entry_id": 5473720519,
@@ -5089,11 +5089,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/08/alexandria-ocasio-cortez-candidata-senato/",
     "title_orig": "Alexandria Ocasio-Cortez si candiderà al Senato",
-    "title_cs": "Alexandria Ocasio-Cortez si candiderà al Senato",
-    "summary_cs": "",
+    "title_cs": "Alexandria Ocasio-Cortez bude kandidovat do Senátu",
+    "summary_cs": "Americká levicová kongresmanka Alexandria Ocasio-Cortez se pravděpodobně rozhodla kandidovat do amerického Senátu. Tento krok naznačuje změnu v jejích politických ambicích pro nadcházející období. V důsledku tohoto rozhodnutí se považuje za nepravděpodobné, že by se v roce 2028 ucházela o prezidentský úřad. Její kandidatura do Senátu může významně ovlivnit politickou dynamiku v jejím domovském státě i v rámci Demokratické strany. Oficiální potvrzení a další podrobnosti k její kampani budou následovat v rámci volebního cyklu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474010346": {
     "entry_id": 5474010346,
@@ -5154,11 +5154,11 @@
     "source_name": "Causal Inference (Scott Cunningham)",
     "url": "https://causalinf.substack.com/p/a-new-claude-code-use-case-making",
     "title_orig": "A New Claude Code Use Case: Making a Publishable Family Tree Book for Christmas",
-    "title_cs": "A New Claude Code Use Case: Making a Publishable Family Tree Book for Christmas",
-    "summary_cs": "",
+    "title_cs": "Nový případ použití pro Claude Code: Vytvoření publikovatelné knihy o rodokmenu k Vánocům",
+    "summary_cs": "Autor využívá agentní umělou inteligenci Claude Code k vytvoření dokumentované knihy o rodokmenu jako vánočního dárku pro přítele. Projekt kombinuje data z neziskové genealogické stránky Family Search s archivními dokumenty, rodnými a úmrtními listy. K zajištění přesnosti autor používá metodu „red teamingu“, kdy úkoly zadává více modelům současně (např. Claude Fable 5.2 a Astra 6.2), aby se vzájemně kontrolovaly a minimalizovaly chyby. Tento postup zvolil proto, že ruční zpracování takového množství dokumentů by bylo časově neúnosné a náchylné k chybám. Výsledkem je systematicky uspořádaná historie rodiny podložená ověřenými prameny.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474028486": {
     "entry_id": 5474028486,
@@ -5258,11 +5258,11 @@
     "source_name": "Heise Online Top (DE)",
     "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
     "title_orig": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
-    "title_cs": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
-    "summary_cs": "",
+    "title_cs": "Zasaženo mnoho částí koncernu: Tak masivní byl kybernetický útok na Ionos",
+    "summary_cs": "Německá společnost Ionos čelila rozsáhlému kybernetickému útoku, který zasáhl značnou část jejích podnikových struktur. Původní tisková zpráva společnosti již naznačovala značný rozsah incidentu, přičemž postupně vycházejí najevo další detaily o jeho závažnosti. Útok ovlivnil různé divize koncernu, což svědčí o systematickém napadení infrastruktury tohoto poskytovatele internetových služeb a cloudových řešení. Přesný dopad na zákaznická data nebo provoz konkrétních služeb je předmětem probíhajícího vyšetřování a postupného zveřejňování informací ze strany firmy.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474064911": {
     "entry_id": 5474064911,
@@ -5362,11 +5362,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
     "title_orig": "NYC pension fund says vendor incident exposed member data",
-    "title_cs": "NYC pension fund says vendor incident exposed member data",
-    "summary_cs": "",
+    "title_cs": "Penzijní fond v NYC uvádí, že incident u dodavatele odhalil údaje členů",
+    "summary_cs": "NYCERS, největší městský veřejný důchodový systém zaměstnanců v USA, oficiálně potvrdil únik citlivých dat svých členů. K tomuto potvrzení došlo po víkendovém prohlášení ransomwarového gangu, který tvrdil, že získal přístup k informacím prostřednictvím bezpečnostního incidentu u jednoho z externích dodavatelů fondu. Organizace nyní řeší dopady tohoto útoku, který odhalil osobní údaje osob zapojených do penzijního systému. Podrobnosti o rozsahu úniku nebo konkrétním typu zasažených dat nebyly bezprostředně v plném rozsahu specifikovány.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474081673": {
     "entry_id": 5474081673,
@@ -5479,11 +5479,11 @@
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/millions-ask-chatbots-about-their-health-too-many-answers-could-hurt-them",
     "title_orig": "Millions Ask Chatbots About Their Health. Too Many Answers Could Hurt Them.",
-    "title_cs": "Millions Ask Chatbots About Their Health. Too Many Answers Could Hurt Them.",
-    "summary_cs": "",
+    "title_cs": "Miliony lidí se ptají chatbotů na své zdraví. Příliš mnoho odpovědí by jim mohlo ublížit.",
+    "summary_cs": "Lékařské rady generované umělou inteligencí představují významné riziko pro veřejné zdraví, protože jsou často nepřesné nebo neúplné. Studie NOHARM, vedená odborníky ze Stanfordu a Harvardu, zjistila, že rady od běžných modelů jako ChatGPT nebo Gemini mohou způsobit „vážnou újmu“ v 8,9 až 24,5 % případů. Nejlépe v testu dopadl GPT 5.5 s rizikem u téměř každého desátého případu, zatímco Llama 4 Maverick vykázal riziko u čtvrtiny dotazů. Alarmující je, že 77 % nebezpečných odpovědí pramenilo z absence kritických informací spíše než z přímých dezinformací. Přestože existují bezpečnější specializované systémy jako OpenEvidence s mírou rizika pod 5,4 %, jsou dostupné pouze lékařům, nikoliv veřejnosti, která denně pokládá miliony zdravotních dotazů.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474110264": {
     "entry_id": 5474110264,
@@ -5544,11 +5544,11 @@
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/272948/le-gouvernement-officialise-huit-nouveaux-reacteurs-nucleaires-epr2-et-quatre-sites/",
     "title_orig": "Le gouvernement officialise huit nouveaux réacteurs nucléaires EPR2 et quatre sites",
-    "title_cs": "Le gouvernement officialise huit nouveaux réacteurs nucléaires EPR2 et quatre sites",
-    "summary_cs": "",
+    "title_cs": "Vláda oficiálně potvrzuje osm nových jaderných reaktorů EPR2 a čtyři lokality",
+    "summary_cs": "Francouzský prezident Emmanuel Macron oznámil výstavbu osmi nových jaderných reaktorů typu EPR2, které doplní šest již dříve plánovaných bloků. Tyto reaktory budou umístěny po dvojicích v lokalitách Blayais, Chinon, Creys-Mépieu a Nogent-sur-Seine a celkově by měly dosahovat výkonu přes 13 GW. Macron rovněž potvrdil „zelenou“ od Bruselu pro státní půjčku ve výši až 60 miliard eur na výstavbu prvních šesti bloků, ačkoliv finální evropské rozhodnutí se očekává až v roce 2027. Projekt čelí kritice z řad opozice, například Jean-Luca Mélenchona, kvůli chybějícímu definitivnímu financování a nevyřešenému nakládání s odpadem. EDF musí navíc prokázat, že se poučila z problémů a prodlev, které provázely projekt ve Flamanville.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474142147": {
     "entry_id": 5474142147,
@@ -5768,6 +5768,188 @@
     "title_cs": "Příručka pro džungli: Jak se může EU přizpůsobit, aby přežila",
     "summary_cs": "Evropská unie čelí v nebezpečné geopolitické „džungli“ hrozbě postupného úpadku, pokud urychleně nezmění své rozhodovací mechanismy. Analýza navrhuje čtyři scénáře reforem od minimálních oprav až po komplexní změnu smluv, která by EU dodala více pravomocí a finančních prostředků. Současný model založený na právu veta a procedurální strnulosti činí unii zranitelnou vůči válkám, ekonomickému zaostávání a demokratickému regresu. Dokument varuje před „pomalou agonií“, kdy EU ztrácí vliv v oblastech technologií, energetiky a bezpečnosti ve srovnání s USA či dalšími rivaly. Aby unie přežila, musí si vybudovat „nové institucionální svaly“ a přestat spoléhat na improvizaci během krizí.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474190847": {
+    "entry_id": 5474190847,
+    "published_at": "2026-12-08T16:09:09Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/08/albanian-police-and-protesters-clash-on-national-youth-day/bi/",
+    "title_orig": "Albanian Police and Protesters Clash on National Youth Day",
+    "title_cs": "Albánská policie a demonstranti se střetli na Národní den mládeže",
+    "summary_cs": "V ulicích Tirany došlo ke střetům mezi policií a protivládními demonstranty během oslav Národního dne mládeže. Tento svátek připomíná historické protesty z roku 1990, které v Albánii vedly k pádu komunistického režimu. Současné nepokoje odrážejí napětí mezi opozicí a vládními složkami v zemi. Krátká zpráva uvádí, že k potyčkám došlo přímo během připomínkových akcí v hlavním městě.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474197851": {
+    "entry_id": 5474197851,
+    "published_at": "2026-12-08T16:32:00Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/brief-article/openai-microsoft-nvidia-et-notion-veulent-rendre-le-contexte-des-agents-interoperable/",
+    "title_orig": "☕️ OpenAI, Microsoft, NVIDIA et Notion veulent rendre le contexte des agents interopérable",
+    "title_cs": "☕ OpenAI, Microsoft, NVIDIA a Notion chtějí učinit kontext agentů interoperabilním",
+    "summary_cs": "Společnosti OpenAI, Microsoft, NVIDIA a Notion oznámily záměr podporovat interoperabilitu AI agentů, která by uživatelům umožnila přenášet osobní kontext mezi různými nástroji. Cílem je usnadnit přenos preferencí, instrukcí, dovedností a dokumentů, čímž by se zabránilo uzamčení uživatele u jednoho poskytovatele. Signatáři plánují využívat a doplňovat existující standardy jako MCP nebo Agent Plugins a vyzývají k zapojení další firmy. Kritici však upozorňují, že v iniciativě chybí klíčoví hráči jako Google či Anthropic a že přenositelnost se zatím týká spíše statických souborů než dynamické paměti a historie konverzací. Paradoxně jsou to právě neúčastnící se firmy jako Anthropic (Claude) a Google (Gemini), které již určité mechanismy pro export a import paměti nabízejí.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474212131": {
+    "entry_id": 5474212131,
+    "published_at": "2026-12-08T16:41:13Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/08/alberto-marino-ris-parma-rimosso-incarico-indagini-garlasco/",
+    "title_orig": "Il tenente colonnello del RIS Alberto Marino, indagato per le analisi sull’omicidio di Chiara Poggi, è stato rimosso dal suo incarico",
+    "title_cs": "Podplukovník RIS Alberto Marino, vyšetřovaný kvůli analýzám vraždy Chiary Poggi, byl odvolán ze své funkce",
+    "summary_cs": "Podplukovník karabiniérů Alberto Marino byl odvolán z vedení biologické sekce oddělení vědeckého vyšetřování (RIS) v Parmě a přeřazen na administrativní pozici v logistickém úřadu. Marino čelí vyšetřování státního zastupitelství v Pavii kvůli podezření z nepravdivých prohlášení a opomenutí v souvislosti s analýzou pedálů jízdního kola, což byl jeden z klíčových důkazů vedoucích k odsouzení Alberta Stasiho za vraždu Chiary Poggi z roku 2007. K jeho odvolání došlo z moci úřední z důvodu neslučitelnosti s probíhajícím vyšetřováním, které se týká jak pochybení z doby původního šetření, tak z posledního roku. Tyto nesrovnalosti jsou zároveň jedním z pěti hlavních bodů v žádosti o obnovu procesu, kterou podali Stasiho právníci a milánské generální prokuratura. Sbor karabiniérů navíc zřídil speciální komisi, která má prověřit, jakým způsobem bylo vyšetřování vraždy v Garlascu vedeno.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474222977": {
+    "entry_id": 5474222977,
+    "published_at": "2026-12-08T16:52:00Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255402/britse-minderjarigen-verliezen-in-mei-toegang-tot-tweehonderd-sociale-media.html",
+    "title_orig": "Britse minderjarigen verliezen in mei toegang tot tweehonderd sociale media",
+    "title_cs": "Britse minderjarigen verliezen in mei toegang tot tweehonderd sociale media",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474226702": {
+    "entry_id": 5474226702,
+    "published_at": "2026-12-08T14:20:38Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "title_orig": "Nano Banana 3 brings precise creative control to your images",
+    "title_cs": "Nano Banana 3 brings precise creative control to your images",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474226815": {
+    "entry_id": 5474226815,
+    "published_at": "2026-12-08T16:52:58Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/08/morto-fumettista-frank-miller/",
+    "title_orig": "È morto il fumettista Frank Miller",
+    "title_cs": "È morto il fumettista Frank Miller",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474226830": {
+    "entry_id": 5474226830,
+    "published_at": "2026-12-08T17:00:00Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/arte-y-diseno/banksy-homenaje-michael-caine.html",
+    "title_orig": "Banksy reaparece con un sencillo homenaje a Michael Caine en Londres",
+    "title_cs": "Banksy se znovu objevuje s jednoduchou poctou Michaelu Caineovi v Londýně",
+    "summary_cs": "Umělec Banksy vytvořil v noci z 6. na 7. prosince v londýnské čtvrti Whitehall nové dílo, které je poctou nedávno zesnulému herci Michaelu Caineovi. K vytvoření portrétu využil dvojici bezpečnostních kamer, pod které domaloval nos a poloúsměv evokující typický hercův výraz. Autorství potvrdil sám Banksy prostřednictvím své webové stránky a účtu na Instagramu s doprovodným textem „R.I.P. Michael Caine.“ Instalace se nachází na boku budovy Gwydyr House, v blízkosti zahrady se sochami polních maršálů a nedaleko jeho předchozího kritického díla Blind Patriotism. Návštěvníci tak mohou v této lokalitě spatřit obě intervence současně.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474226919": {
+    "entry_id": 5474226919,
+    "published_at": "2026-12-08T16:40:05Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Robert Lansing Institute",
+    "url": "https://lansinginstitute.org/2026/12/08/the-gambias-presidential-election-democratic-consolidation-political-rivalries-and-foreign-influence-in-west-africa/",
+    "title_orig": "The Gambia’s Presidential Election: Democratic Consolidation, Political Rivalries and Foreign Influence in West Africa",
+    "title_cs": "Prezidentské volby v Gambii: demokratická konsolidace, politická rivalita a cizí vliv v západní Africe",
+    "summary_cs": "Prezidentské volby v Gambii v prosinci 2026 skončily vítězstvím stávajícího prezidenta Adamy Barrowa, který získal 39,3 % hlasů a zajistil si mandát až do roku 2032. Přestože mezinárodní pozorovatelé označili volby za konkurenční a klidné, upozornili na nerovné podmínky, kdy Barrow využíval státní zdroje a ovládal až 70 % politického vysílání státní televize. Opozice zůstala roztříštěná a její kandidáti dohromady získali přes 60 % hlasů, což v jednokolovém systému bez limitu funkčních období nahrálo úřadující hlavě státu. Země se nadále potýká s nedokončenými ústavními reformami, vysokou nezaměstnaností mladých a výpadky elektřiny, což v září 2026 vedlo k masovým protestům. Geopoliticky zůstává Gambie orientována na regionální stabilitu a spolupráci se Senegalem a blokem ECOWAS, přičemž vliv Ruska či Číny nebyl v rámci volebního procesu vyhodnocen jako zásadní faktor pro změnu směřování země.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474228399": {
+    "entry_id": 5474228399,
+    "published_at": "2026-12-08T16:33:17Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/are-chatbots-spreading-propaganda-we-need-better-answers",
+    "title_orig": "Are Chatbots Spreading Propaganda? We Need Better Answers.",
+    "title_cs": "Šíří chatboti propagandu? Potřebujeme lepší odpovědi.",
+    "summary_cs": "Výzkum publikovaný v časopise Proceedings of the National Academy of Sciences ukazuje, že přední chatboti s umělou inteligencí šíří kremelskou propagandu mnohem méně, než se dříve předpokládalo. Při testování 6 000 otázek na pěti modelech odpovídaly systémy v souladu s ruskými narativy v méně než 10 % případů, přičemž ve více než polovině případů tyto perspektivy aktivně zpochybňovaly. Google Gemini vyniká tím, že necituje kremelské domény, Claude od Anthropic téměř vždy opravuje ruský úhel pohledu a ChatGPT od OpenAI se jen zřídka s těmito pozicemi shoduje. Autoři studie zdůrazňují potřebu škálovatelných a nezávislých auditů v reálném čase, protože propaganda i modely se neustále mění. Podobné testování v jiných kontextech ukázalo horší výsledky, například při odpovídání na dotazy o volbách v USA ve španělštině.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474231331": {
+    "entry_id": 5474231331,
+    "published_at": "2026-12-08T16:47:40Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "CORRECTIV (DE)",
+    "url": "https://correctiv.org/aktuelles/afd/2026/12/08/afd-sachsen-anhalt-kabinett-siegmund-ueberblick/",
+    "title_orig": "Ex-CDUler, Neonazis, ein DDR-Aktivist: Das ist Ulrich Siegmunds Kabinett",
+    "title_cs": "Bývalí členové CDU, neonacisté, aktivista z NDR: Toto je kabinet Ulricha Siegmundy",
+    "summary_cs": "Potenciální první ministerský předseda za stranu AfD, Ulrich Siegmund, sestavil svůj stínový kabinet, jehož složení analyzuje investigativní server CORRECTIV. Mezi navrženými ministry se nacházejí bývalí členové křesťanskodemokratické CDU, neonacisté i někdejší aktivista z éry NDR. Investigace se zaměřuje na identifikaci jednotlivých aktérů a odhaluje také roli tajemné „pokerové skupiny“, která v pozadí těchto personálních nominací figuruje. Cílem analýzy je poukázat na radikální vazby a politickou minulost osob, které by mohly pod vedením AfD usednout v zemské vládě.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474236174": {
+    "entry_id": 5474236174,
+    "published_at": "2026-12-08T17:00:00Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/critique/2026/12/08/non-reconcilies-sur-fatherland-de-pawel-pawlikowski/",
+    "title_orig": "Non réconciliés – sur Fatherland de Pawel Pawlikowski",
+    "title_cs": "Nesmíření – k filmu Fatherland od Pawła Pawlikowského",
+    "summary_cs": "V roce 1949 se Thomas Mann vrací do Německa, aby převzal Goethovu cenu, šestnáct let poté, co ze země uprchl. Režisér Paweł Pawlikowski v černobílém snímku vykresluje tuto cestu jako strašidelnou pouť zemí v troskách, která se snaží rychle zapomenout na svou vlastní kompromitaci. Zatímco spisovatel Mann chce stále věřit v existenci „dobrého Německa“, jeho děti Erika a Klaus považují vlast za mrtvou. Příběh se zamýšlí nad tím, zda je vůbec možné se vrátit do vlasti, která dříve uzavřela pakt s ďáblem. Text analyzuje napětí mezi nadějí autora a realitou poválečného Německa.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474236175": {
+    "entry_id": 5474236175,
+    "published_at": "2026-12-08T17:00:00Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/opinion/2026/12/08/lextension-de-lantiterrorisme-au-mouvement-social/",
+    "title_orig": "L’extension de l’antiterrorisme au mouvement social",
+    "title_cs": "Rozšíření protiteroristických opatření na sociální hnutí",
+    "summary_cs": "Francouzský ministr vnitra koncem října zaměřil protiteroristická opatření proti desítkám aktivistů v souvislosti se sociálním hnutím iniciovaným studenty. Zatímco v letech 2015 až 2017 byla podobná opatření v rámci výjimečného stavu ospravedlňována potřebou upřednostnit prevenci terorismu před udržením pořádku na demonstracích, nyní jsou přímo činy v rámci těchto protestů klasifikovány jako teroristické. Tato transformace právního rámce stírá hranici mezi běžným udržováním veřejného pořádku a bojem proti terorismu. Ačkoli se zdá, že toto konkrétní rozšíření pravomocí ustupuje, podle autora zanechá v systému trvalé následky.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474236177": {
+    "entry_id": 5474236177,
+    "published_at": "2026-12-08T17:00:00Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/analyse/2026/12/08/technofascisme-retour-sur-une-notion-inflammable/",
+    "title_orig": "Technofascisme, retour sur une notion inflammable",
+    "title_cs": "Technofašismus, ohlédnutí za výbušným pojmem",
+    "summary_cs": "S termínem technofašismus se po znovuzvolení Donalda Trumpa označuje spojenectví mezi Bílým domem a magnáty ze Silicon Valley, avšak přirovnání k fašismu 30. let 20. století naráží na zásadní rozdíly. V současné situaci chybí masové milice, státní kontrola médií i kult sjednocujícího státu, přičemž technologický sektor je mnohem méně homogenní, než se běžně uvádí. I když toto označení pojmenovává současný rozptýlený neklid ve společnosti, hrozí, že zakryje mnohem složitější procesy probíhající v pozadí. Pojem se sice vžil, ale historické paralely jsou podle autora v mnoha ohledech nepřesné a zavádějící.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474236878": {
+    "entry_id": 5474236878,
+    "published_at": "2026-12-08T16:59:54Z",
+    "first_seen_at": "2026-12-08T17:25:59.708343Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/cyberatak-na-kolei",
+    "title_orig": "Cyberatak na kolei",
+    "title_cs": "Kybernetický útok na železnici",
+    "summary_cs": "Hackeři úspěšně napadli polský Úřad pro železniční dopravu (UTK) a získali přístup k citlivým údajům. Během útoku byla zcizena data přibližně 4 500 strojvedoucích, která zahrnují jejich rodná čísla (PESEL) a čísla licencí. Kromě osobních údajů zaměstnanců se útočníkům podařilo získat také část elektronické korespondence úřadu. Incident představuje významné narušení bezpečnosti kritické dopravní infrastruktury v Polsku. Rozsah úniku dat o strojvedoucích může mít vážné důsledky pro dotčené osoby i bezpečnost provozu.",
+    "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
   }
