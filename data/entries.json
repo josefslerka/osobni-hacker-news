@@ -3197,19 +3197,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336803": {
-    "entry_id": 5473336803,
-    "published_at": "2026-12-01T22:37:47Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1114602/",
-    "title_orig": "Когда инженеры играют в инженеров",
-    "title_cs": "Když si inženýři hrají na inženýry",
-    "summary_cs": "Článek zkoumá specifický žánr inženýrských logických her, který se vyvíjel v posledních patnácti letech. Autor zmiňuje úspěšné tituly od malého pětičlenného studia, kde hráči psali kód v assembleru pro fiktivní procesory nebo studovali rozsáhlou tištěnou dokumentaci. Přestože některé z těchto her dosáhly milionových prodejů, čelí žánr problému nízké míry dokončení, která u jednoho titulu činila pouze 2 %. Vývojáři se často snaží reálnou elektroniku zjednodušovat, například nahrazováním tranzistorů logickými hradly, aby hry byly přístupnější. V závěru autor představuje svůj vlastní projekt hry určené přímo pro inženýry.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336804": {
     "entry_id": 5473336804,
     "published_at": "2026-12-02T07:15:29Z",
@@ -3232,19 +3219,6 @@
     "title_orig": "Четыре бита хватало всем",
     "title_cs": "Čtyři bity stačily všem",
     "summary_cs": "Historie domácí výpočetní techniky je obvykle spojována s osmibitovou érou, ale základy mikroprocesorové revoluce položily méně známé čtyřbitové architektury. Tyto systémy se objevily v krátkém období v polovině 70. let těsně před masovým rozšířením 8 a 16 bitů. Text připomíná éru, kdy tyto nízkovýkonné systémy dominovaly v prvních elektronických zařízeních, a popisuje jejich technické limity i praktické využití. Článek se také zabývá vizuální a herní stránkou této zapomenuté technologie a odpovídá na otázku, jak vypadaly první počítačové hry v prostředí s takto omezeným rozlišením a výkonem.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473336806": {
-    "entry_id": 5473336806,
-    "published_at": "2026-12-01T23:10:32Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/habr/articles/1114736/",
-    "title_orig": "Анонимный Дед Мороз на Хабре",
-    "title_cs": "Anonymní Děda Mráz na Habru",
-    "summary_cs": "Komunita Habr zahajuje s příchodem kalendářní zimy 14. sezónu oblíbené vánoční aktivity nazvané Anonymní Děda Mráz. Jedná se o tradiční akci pro uživatele portálu, která je spojená s blížícím se koncem roku a novoročními oslavami. Článek slouží jako oficiální oznámení pro členy komunity, aby se mohli do této interaktivní zábavy zapojit. Detailní informace a pokyny k účasti jsou k dispozici v plném znění textu po rozkliknutí.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -6129,11 +6103,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/08/uomo-accusato-contrabbando-cina-megaspeed-nvidia/",
     "title_orig": "Gli Stati Uniti hanno accusato un uomo di contrabbandare chip di Nvidia in Cina per conto di Megaspeed, l’azienda di Alice Huang",
-    "title_cs": "Gli Stati Uniti hanno accusato un uomo di contrabbandare chip di Nvidia in Cina per conto di Megaspeed, l’azienda di Alice Huang",
-    "summary_cs": "",
+    "title_cs": "USA obvinily muže z pašování čipů Nvidia do Číny pro společnost Megaspeed",
+    "summary_cs": "Americké úřady obvinily manažera Shuweiho „Sama“ Shao z pašování pokročilých čipů Nvidia do Číny pro singapurskou společnost Megaspeed. Shao údajně využíval své firmy k maskování skutečného místa určení serverů obsahujících tyto čipy, aby obešel americké exportní omezení platná od roku 2022. Společnost Megaspeed je spojována s Alicí Huang, kterou USA podezřívají z čínské špionáže a která má osobní vazby na šéfa Nvidie Jensena Huanga. Vyšetřování, které trvá přes rok, se zaměřuje i na zaměstnance americké společnosti vyrábějící servery, kteří se na prodeji Shaoovi podíleli. Čipy Nvidia jsou klíčové pro vývoj umělé inteligence, což je oblast intenzivního konkurenčního boje mezi USA a Čínou.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474344578": {
     "entry_id": 5474344578,
@@ -6362,10 +6336,75 @@
     "first_seen_at": "2026-12-08T22:25:19.093069Z",
     "source_name": "Claude Cowork",
     "url": "https://www.coworkoperator.com/p/claude-just-changed-how-your-work",
-    "title_orig": "Claude just changed how your work is organized. I'd think twice before upgrading.",
+    "title_orig": "Your Claude workspace might be organized for the wrong kind of work.",
     "title_cs": "Claude právě změnil způsob organizace vaší práce. S upgradem bych počkal.",
     "summary_cs": "Společnost Anthropic představila novou verzi Claude Projects, která však přináší zásadní omezení v oblasti týmové spolupráce. Podle oficiální dokumentace v současné době redesignované prostředí Projects nepodporuje nativní sdílení mezi členy organizace. To představuje značné riziko pro uživatele, kteří budují firemní pracovní prostory s rozsáhlou interní dokumentací, protože tato data nebudou v novém systému snadno sdílená v rámci týmu. Před případným upgradem na tuto verzi je tedy nutné zvážit, zda absence sdílení nenaruší zavedené pracovní procesy a dlouhodobě budované znalostní báze. Autor textu varuje, že tato změna může mít negativní dopad na efektivitu práce v organizacích spoléhajících na Claude pro správu dokumentů.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474537241": {
+    "entry_id": 5474537241,
+    "published_at": "2026-12-05T13:01:57Z",
+    "first_seen_at": "2026-12-08T23:25:59.561762Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/ruvds/articles/1100868/",
+    "title_orig": "Китайские аккумуляторы Camel и российские АКОМ. Часть 6: резервная ёмкость",
+    "title_cs": "Китайские аккумуляторы Camel и российские АКОМ. Часть 6: резервная ёмкость",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474538849": {
+    "entry_id": 5474538849,
+    "published_at": "2026-12-08T22:41:57Z",
+    "first_seen_at": "2026-12-08T23:25:59.561762Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/08/regno-unito-inchiesta-abusi-sessuali-pelicot/",
+    "title_orig": "In Regno Unito sono stati identificati centinaia di gruppi online dedicati ad abusi sessuali simili a quelli del caso di Gisèle Pelicot",
+    "title_cs": "Ve Spojeném království byly identifikovány stovky online skupin věnovaných sexuálnímu zneužívání podobnému případu Gisèle Pelicot",
+    "summary_cs": "Britská Národní kriminální agentura (NCA) identifikovala desítky online skupin, v nichž uživatelé plánovali a sdíleli záznamy sexuálního zneužívání žen omámených drogami. Vyšetřování vedlo k zatčení 55 osob, z toho 25 ve Spojeném království a 30 v Evropě i jinde ve světě. Tento typ zločinu, označovaný jako organizované sexuální napadení usnadněné návykovými látkami (ODFSA), připomíná známý francouzský případ Gisèle Pelicot. Policie nyní přechází od modelu vyšetřování založeného na oznámeních k aktivnímu vyhledávání těchto skupin na internetu. NCA zdůrazňuje, že technologie sice tyto činy usnadňuje, ale zároveň umožňuje pachatele efektivněji vystopovat.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474542363": {
+    "entry_id": 5474542363,
+    "published_at": "2026-12-08T22:34:04Z",
+    "first_seen_at": "2026-12-08T23:25:59.561762Z",
+    "source_name": "Google Research Blog",
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "title_orig": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "title_cs": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474556529": {
+    "entry_id": 5474556529,
+    "published_at": "2026-12-08T23:00:17Z",
+    "first_seen_at": "2026-12-08T23:25:59.561762Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/kegZdYeJvivn78cEc/on-blue",
+    "title_orig": "On blue",
+    "title_cs": "O modré barvě",
+    "summary_cs": "Autor analyzuje symboliku modré barvy v systému barev hry Magic: The Gathering (MTG) jako abstrakci lidských hodnot, jako jsou racionalita, věda a zvídavost. Modrá je podle něj barvou sebereflexe a neustálé nespokojenosti se sebou samým, což reflektuje i v kontextu komunity LessWrong. Text zkoumá, jak se tyto ideály přenášejí na děti prostřednictvím literatury, a jako klíčový příklad uvádí sérii „Řada nešťastných příhod“ od Daniela Handlera. Hlavní hrdinové Baudelaireovi zde ztělesňují modré ctnosti, jako je vynalézavost a využívání rozsáhlých znalostí k překonávání překážek. Autor se zároveň zamýšlí nad tím, zda není modrá filozofie v éře pokročilých technologií sebedestruktivní.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474556868": {
+    "entry_id": 5474556868,
+    "published_at": "2026-12-08T23:04:29Z",
+    "first_seen_at": "2026-12-08T23:25:59.561762Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/juegos-y-diversion/frogger-256-bytes.html",
+    "title_orig": "Una versión de Frogger en 256 bytes",
+    "title_cs": "Verze Froggeru o velikosti 256 bajtů",
+    "summary_cs": "Cross My Heart je minimalistická verze klasické hry Frogger, která demonstruje schopnost kreativity překonávat technická omezení. Hráč ovládá miniaturní srdce, které musí přecházet silnici plnou bloků znázorňujících auta, přičemž celá hra v prohlížeči zabírá pouhých 256 bajtů. Pokud se postavičce podaří dosáhnout horního okraje, úroveň se zvýší a auta zrychlí. Autor KilledByAPixel hru publikoval v roce 2024 jako součást své působivé sbírky miniprogramů. Ovládání je realizováno pomocí kurzorových kláves, avšak autor varuje před opuštěním hrací plochy do stran, což vede k nepředvídatelným chybám.",
+    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   }
