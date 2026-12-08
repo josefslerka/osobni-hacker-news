@@ -2891,7 +2891,7 @@
     "first_seen_at": "2026-12-07T20:26:19.628189Z",
     "source_name": "War on the Rocks",
     "url": "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/",
-    "title_orig": "Ukraine Compass: The Two Zelenskys, Part II",
+    "title_orig": "The Two Zelenskys, Part II",
     "title_cs": "Ukraine Compass: Dva Zelenskí, část II",
     "summary_cs": "Týdenní přehled Ukraine Compass přináší kurátorský výběr komentářů a analýz z ukrajinských médií napříč politickým spektrem, určený pro členy platformy War on the Rocks. Cílem newsletteru je rozšířit pohled západních médií, která se často omezují pouze na situaci na bojišti, a ukázat širší kontext každodenního života, vnitřní politiky a veřejných debat v zemi zasažené válkou. Aktuální vydání se v druhé části věnuje tématu „dvou Zelenských“. Nabízené perspektivy jsou podle autorů různorodé a často překvapivé, čímž mají pomoci vytvořit ucelenější obraz o skutečné podobě současné Ukrajiny.",
     "category": "Ekonomie & Geopolitika",
@@ -3035,11 +3035,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
     "title_orig": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-    "title_cs": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-    "summary_cs": "",
+    "title_cs": "Pod tlakem Austrálie společnost Meta uvádí, že odstranila 1,5 milionu účtů osob mladších 16 let",
+    "summary_cs": "Společnost Meta oznámila, že zablokovala více než milion účtů uživatelů mladších 16 let. K tomuto kroku došlo v reakci na australský zákaz používání sociálních sítí dětmi pod touto věkovou hranicí. Austrálie se tímto průkopnickým opatřením snaží zvýšit bezpečnost nezletilých v digitálním prostředí. Meta tak reaguje na rostoucí legislativní tlak ze strany australských úřadů, které prosazují přísnější pravidla pro přístup k sociálním platformám. Celkově mělo být takto odstraněno přibližně 1,5 milionu účtů, které nesplňovaly věková kritéria.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473336775": {
     "entry_id": 5473336775,
@@ -3139,11 +3139,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/articles/1114164/",
     "title_orig": "Гидравлический абсурд в панельных многоэтажках: почему 9 из 10 радиаторов в России меняют вопреки физике и инструкциям",
-    "title_cs": "Гидравлический абсурд в панельных многоэтажках: почему 9 из 10 радиаторов в России меняют вопреки физике и инструкциям",
-    "summary_cs": "",
+    "title_cs": "Hydraulický absurd v panelových domech: proč se 9 z 10 radiátorů v Rusku mění v rozporu s fyzikou a návody",
+    "summary_cs": "Autor s osmnáctiletou praxí v montáži a údržbě topných systémů upozorňuje na kritickou situaci při výměně radiátorů v ruských panelových domech. Nájemníci se často mylně spoléhají na kmenové instalatéry ze správcovských firem v domnění, že znají systém nejlépe. Ve skutečnosti však neodborné zásahy vedou k vážným problémům v celých vchodech, jako jsou hlučné trubky, studené radiátory v horních patrech a přetápění v nižších podlažích. Text varuje, že nízká úroveň pochopení hydrauliky u pracovníků správcovských společností způsobuje korozi nových bimetalových radiátorů již po několika letech provozu. Tato systémová chyba postihuje novostavby i starší byty po celém moskevském regionu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473336795": {
     "entry_id": 5473336795,
@@ -4028,5 +4028,18 @@
     "category": "Historie & Vzdělávání",
     "is_promo": false,
     "summarized": true
+  },
+  "5473487332": {
+    "entry_id": 5473487332,
+    "published_at": "2026-12-08T01:00:00Z",
+    "first_seen_at": "2026-12-08T01:27:19.704326Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/08/eurobazooka/",
+    "title_orig": "L’opinion publique européenne existe : nous l’avons mesurée",
+    "title_cs": "L’opinion publique européenne existe : nous l’avons mesurée",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
