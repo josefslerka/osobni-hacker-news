@@ -6116,11 +6116,11 @@
     "source_name": "Yascha Mounk",
     "url": "https://writing.yaschamounk.com/p/postwar-germany-ended-today",
     "title_orig": "Postwar Germany Ended Today",
-    "title_cs": "Postwar Germany Ended Today",
-    "summary_cs": "",
+    "title_cs": "Poválečné Německo dnes skončilo",
+    "summary_cs": "Historický model poválečného Německa, založený na stabilitě a odmítání politických experimentů, podle autora textu definitivně skončil 8. prosince 2026. Stalo se tak poté, co byl Ulrich Siegmund z krajně pravicové strany AfD zvolen premiérem Saska-Anhaltska díky hlasům pěti anonymních poslanců z jiných stran. Ačkoliv má premiér omezené pravomoci a Sasko-Anhaltsko nepatří k nejvýznamnějším státům, jde o první případ od roku 1945, kdy v části Německa vládne krajní pravice. Článek argumentuje, že německé elity jsou paralyzovány vlastní historií a neschopností inovovat tváří v tvář hospodářské krizi a rozpadající se infrastruktuře. Původní Adenauerovo heslo „žádné experimenty“ se tak z největší síly země stalo její největší slabinou, která nyní ohrožuje přežití demokratických institucí.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474337688": {
     "entry_id": 5474337688,
@@ -6261,6 +6261,45 @@
     "title_orig": "AI-agent Muse van Meta verschijnt in Nederland en België",
     "title_cs": "AI agent Muse od společnosti Meta se objevuje v Nizozemsku a Belgii",
     "summary_cs": "Bezplatná aplikace Muse, která funguje jako AI agent společnosti Meta (vlastníka platforem WhatsApp a Instagram), byla oficiálně spuštěna v Nizozemsku, Belgii a dalších zemích Evropské unie. Nástroj vyžaduje od uživatelů přístup k jejich osobním údajům, na jejichž základě následně provádí různé úkoly s využitím umělé inteligence. Jedná se o součást širšího zavádění AI služeb společnosti Meta na evropském trhu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474433154": {
+    "entry_id": 5474433154,
+    "published_at": "2026-12-08T20:30:05Z",
+    "first_seen_at": "2026-12-08T21:26:14.044554Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/flashes/enrico-mentana-comunicato-tg-la7/",
+    "title_orig": "Enrico Mentana ha risposto dal Tg La7 a un comunicato di La7 contro di lui",
+    "title_cs": "Enrico Mentana ha risposto dal Tg La7 a un comunicato di La7 contro di lui",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474433219": {
+    "entry_id": 5474433219,
+    "published_at": "2026-12-08T20:06:21Z",
+    "first_seen_at": "2026-12-08T21:26:14.044554Z",
+    "source_name": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "title_orig": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "title_cs": "SPECTER3: Embeddingové modely pro vědecké vyhledávání a patenty",
+    "summary_cs": "Tým Semantic Scholar představil SPECTER3, novou rodinu embeddingových modelů určených pro zpracování vědeckých prací a patentů. Na rozdíl od svého předchůdce SPECTER2 dokáže nová verze zpracovat celé dokumenty o délce až 32 000 tokenů a místo adaptérů využívá instrukce pro konkrétní úlohy. Modely jsou dostupné ve čtyřech velikostech od 270 milionů do 4 miliard parametrů, což vývojářům umožňuje volit mezi výpočetní náročností a přesností vyhledávání. Trénink probíhal na grafech citací, reálných vyhledávacích dotazech z asistenta Asta a nově také na datech z patentů. Součástí vydání je i SPECTER-Bench, sada datasetů pro hodnocení systémů vědeckého vyhledávání.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474468407": {
+    "entry_id": 5474468407,
+    "published_at": "2026-12-08T18:00:00Z",
+    "first_seen_at": "2026-12-08T21:26:14.044554Z",
+    "source_name": "OpenAI News",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "title_orig": "Scaling a coordinated response to critical vulnerabilities",
+    "title_cs": "Škálování koordinované reakce na kritické zranitelnosti",
+    "summary_cs": "Společnost OpenAI využívá svůj model Codex ke zefektivnění procesů spojených s řešením kritických softwarových zranitelností. Nástroj pomáhá koordinovat reakce napříč různými týmy, posuzovat míru rizika u jednotlivých softwarových produktů a simulovat útoky k otestování obranných mechanismů ještě předtím, než jsou k dispozici oficiální opravné balíčky (patche). Tato metodika umožňuje organizaci rychleji reagovat na nově objevené hrozby a lépe chránit svou infrastrukturu i uživatelská data v reálném čase.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
