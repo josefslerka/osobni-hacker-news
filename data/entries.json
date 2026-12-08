@@ -2359,11 +2359,11 @@
     "source_name": "Pew Research Center",
     "url": "https://www.pewresearch.org/global/2026/12/07/appendix-a-detailed-table-soft-power/",
     "title_orig": "Appendix A: Detailed table",
-    "title_cs": "Appendix A: Detailed table",
-    "summary_cs": "",
+    "title_cs": "Příloha A: Podrobná tabulka",
+    "summary_cs": "Průzkum Pew Research Center mezi dospělými Američany zjišťoval jejich vnímání vybraných zemí G20 v pěti kategoriích: jídlo, sportovci, hudba, kvalita života a politický systém. Itálie a Mexiko dominují v oblíbenosti kuchyně, přičemž italské jídlo hodnotí pozitivně 81 % a mexické 77 % dotázaných. Naopak nejhorší hodnocení politických systémů získalo Rusko (69 % negativních ohlasů a čisté skóre -66) a Čína (-53). V kvalitě života si nejlépe vede Kanada s 59 % pozitivních ohlasů, následovaná Japonskem a Austrálií (obě 52 %). U některých zemí, jako je například Saúdská Arábie nebo Argentina, vyjádřila velká část respondentů neznalost (kolem 50 % „nevím“ u většiny kategorií). Spojené království vykazuje rozporuplné výsledky u jídla, které vnímá kladně i záporně shodně 20–23 % Američanů, ale těší se vysokému uznání v oblasti hudby (42 % pozitivních).",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473039082": {
     "entry_id": 5473039082,
@@ -4037,6 +4037,19 @@
     "url": "https://legrandcontinent.eu/fr/2026/12/08/eurobazooka/",
     "title_orig": "L’opinion publique européenne existe : nous l’avons mesurée",
     "title_cs": "L’opinion publique européenne existe : nous l’avons mesurée",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5473510648": {
+    "entry_id": 5473510648,
+    "published_at": "2026-12-08T01:34:59Z",
+    "first_seen_at": "2026-12-08T02:29:42.631338Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/",
+    "title_orig": "Les grandes tendances de l’opinion européenne dans les 27 États membres : sondage exclusif",
+    "title_cs": "Les grandes tendances de l’opinion européenne dans les 27 États membres : sondage exclusif",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
