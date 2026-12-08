@@ -5388,11 +5388,11 @@
     "source_name": "Latent Space / AINews",
     "url": "https://latent.space/p/time-travel/",
     "title_orig": "How Web Time Travel Helps Post-Train Models in Forecasting",
-    "title_cs": "How Web Time Travel Helps Post-Train Models in Forecasting",
-    "summary_cs": "",
+    "title_cs": "Jak cestování časem na webu pomáhá modelům při předpovídání po tréninku",
+    "summary_cs": "Novým trendem v post-tréninku modelů umělé inteligence, zejména pro účely předpovídání budoucnosti (forecasting), se stává využívání historických dat z webu pomocí nástrojů jako Parallel Lookback, Perplexity Time Machine či Epochal Time Portal. Tyto nástroje umožňují agentům vyhledávat na internetu v konkrétním bodě minulosti, čímž vytvářejí kontrolované prostředí pro učení s posilováním (RL) bez rizika „podvádění“ skrze aktuální data. Společnost Parallel nabízí přístup k indexu za 1 dolar za 1 000 požadavků, zatímco Perplexity účtuje 5 dolarů. Startupy jako Mantic již tyto metody využívají k trénování specializovaných předpovídacích agentů, kteří vykazují lepší výsledky než běžné rozhodovací modely.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474092335": {
     "entry_id": 5474092335,
@@ -5466,11 +5466,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/08/new-york-times-causa-spacex/",
     "title_orig": "Il New York Times ha fatto causa a SpaceX accusandola di aver usato milioni di suoi articoli per addestrare il modello di AI Grok",
-    "title_cs": "Il New York Times ha fatto causa a SpaceX accusandola di aver usato milioni di suoi articoli per addestrare il modello di AI Grok",
-    "summary_cs": "",
+    "title_cs": "New York Times žaluje SpaceX za zneužití milionů článků k tréninku AI Grok",
+    "summary_cs": "Deník New York Times zahájil právní kroky proti společnosti SpaceX Elona Muska, kterou obviňuje z neoprávněného využití milionů svých článků pro vývoj modelu umělé inteligence Grok. Žalobce požaduje miliardy dolarů jako náhradu škody za porušení autorských práv a tvrdí, že SpaceX Super Intelligence propaguje Grok jako náhradu zpravodajských webů. Podle žaloby model kopíruje obsah deníku slovo od slova, shrnuje jej a napodobuje jeho styl, čímž odvádí návštěvnost z oficiálních stránek NYT na sociální síť X, kde je Grok integrován.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474108572": {
     "entry_id": 5474108572,
@@ -6025,11 +6025,11 @@
     "source_name": "ECFR (European Council on Foreign Relations)",
     "url": "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/",
     "title_orig": "Shockwaves from Saxony-Anhalt: The AfD in power and Europe’s German question",
-    "title_cs": "Shockwaves from Saxony-Anhalt: The AfD in power and Europe’s German question",
-    "summary_cs": "",
+    "title_cs": "Otřesy ze Saska-Anhaltska: AfD u moci a německá otázka v Evropě",
+    "summary_cs": "Parlament v Sasku-Anhaltsku zvolil Ulricha Siegmund ze strany Alternativa pro Německo (AfD) novým zemským premiérem, což představuje první krajně pravicovou vládu v Německu od roku 1945. Přestože jde o malou spolkovou zemi, vítězství AfD se 44 % hlasů vyvolává obavy z destabilizace celoněmecké politiky a ohrožení tzv. „firewallu“, tedy odmítání spolupráce mainstreamových stran s krajní pravicí. Siegmundova vláda získala hlasy i od zákonodárců jiných stran, což naznačuje trhliny v jednotě CDU pod vedením Friedricha Merze. Evropští lídři by se měli připravit na více dovnitř hledící a unilateralistické Německo a snažit se snížit závislost evropského systému na berlínském vedení, například skrze formát Výmarského trojúhelníku plus.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474262898": {
     "entry_id": 5474262898,
@@ -6103,11 +6103,11 @@
     "source_name": "OpenAI News",
     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "title_orig": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "title_cs": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "summary_cs": "",
+    "title_cs": "Perplexity buduje a zabezpečuje vyhledávání pomocí AI s modely Codex a Daybreak",
+    "summary_cs": "Uživatelé platformy Perplexity využívají pokročilé modely GPT-6 Astra a GPT-6 Sol k řešení komplexních úkolů, zatímco inženýři společnosti vyvíjejí software pomocí nástrojů Codex a Daybreak. Text naznačuje technologický posun v oblasti vyhledávání s využitím nejnovějších generací jazykových modelů, které mají zvýšit efektivitu vývoje i kvalitu výsledků pro koncové uživatele.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474319753": {
     "entry_id": 5474319753,
@@ -6155,11 +6155,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/08/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/",
     "title_orig": "Plus des deux tiers des Européens veulent le retour du Royaume-Uni dans l’Union",
-    "title_cs": "Plus des deux tiers des Européens veulent le retour du Royaume-Uni dans l’Union",
-    "summary_cs": "",
+    "title_cs": "Více než dvě třetiny Evropanů si přejí návrat Spojeného království do Unie",
+    "summary_cs": "Podle průzkumu Eurobazooka si 70 % obyvatel EU přeje návrat Spojeného království do Evropské unie, přičemž nejsilnější podporu má tento krok v Portugalsku (86 %) a Španělsku (81 %). Nejnižší podporu naopak vykazuje Česko, kde je pro návrat pouze 48 % respondentů, což je pod průměrem Unie. Ekonomické dopady brexitu jsou značné, v roce 2025 se odhaduje propad britského HDP o 6 až 8 % oproti scénáři bez vystoupení. Britský premiér Andy Burnham vyjádřil ochotu znovu otevřít debatu o návratu poté, co v listopadu 2025 podepsal s EU dohody o mobilitě mládeže a emisních kvótách. Postoje se liší i politicky; zatímco evropská umírněná levice návrat podporuje z více než 90 %, krajní pravice (např. AfD v Německu) je často proti.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474351657": {
     "entry_id": 5474351657,
@@ -6170,6 +6170,97 @@
     "title_orig": "Raspberry Pi 5 krijgt suspend-to-ram en gebruikt daarmee minder dan 0,6W",
     "title_cs": "Raspberry Pi 5 získává funkci suspend-to-ram a spotřebuje méně než 0,6 W",
     "summary_cs": "Počítač Raspberry Pi 5 přichází s novou funkcí suspend-to-ram, která je aktuálně dostupná v beta verzi i pro modely Compute Module 5, Pi 500 a 500+. Tento režim funguje jako druh spánku, při kterém zůstává aktivní pouze operační paměť RAM, což výrazně snižuje energetickou náročnost zařízení. Cílem této aktualizace je dosáhnout v klidovém stavu spotřeby pod hranici 0,6 W. Uživatelé tak mohou šetřit energii, aniž by museli zařízení zcela vypínat. Funkce představuje významné vylepšení pro úsporný provoz těchto populárních jednodeskových počítačů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474375012": {
+    "entry_id": 5474375012,
+    "published_at": "2026-12-08T19:18:46Z",
+    "first_seen_at": "2026-12-08T20:27:03.918244Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/crosspost-cantoni-and-al-the-societal",
+    "title_orig": "CROSSPOST: Cantoni & al.: The Societal Costs of Michela Giorcelli",
+    "title_cs": "Společenské náklady Michely Giorcelli: Retrakce a dopady vědeckých podvodů",
+    "summary_cs": "Prestižní časopis American Economic Review stáhl studii ekonomky Michely Giorcelli o poválečném managementu v Itálii poté, co forenzní analýza prokázala falšování archivních dokumentů. Nezávislý expert identifikoval, že deset zkoumaných snímků dokumentů obsahovalo text vysázený moderními digitálními fonty, které v 50. letech neexistovaly. Podvod má dalekosáhlé následky pro akademickou obec: znehodnocuje navazující výzkum, nespravedlivě ovlivňuje pracovní trh a odrazuje poctivé badatele, kteří nedokážou dosáhnout stejně „dokonalých“ výsledků s reálnými, neúplnými daty. Případ podkopal důvěryhodnost celého pododvětví a vedl k volání po přísnějších institucionálních kontrolách a povinném sdílení originálních datových sad.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474380513": {
+    "entry_id": 5474380513,
+    "published_at": "2026-12-08T19:23:00Z",
+    "first_seen_at": "2026-12-08T20:27:03.918244Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+    "title_orig": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+    "title_cs": "Zákon o sdílení kybernetických informací získá v návrhu sněmovního rozpočtu krátký odklad",
+    "summary_cs": "Součástí provizorního zákona o výdajích americké Sněmovny reprezentantů je prodloužení platnosti zákona CISA 2015. Tento legislativní rámec poskytuje průmyslovým odvětvím právní ochranu při sdílení dat o kybernetických hrozbách s federální vládou a jinými organizacemi. Opatření má zajistit kontinuitu v oblasti kybernetické bezpečnosti a informační výměny mezi veřejným a soukromým sektorem během období rozpočtového provizoria.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474388882": {
+    "entry_id": 5474388882,
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-08T20:27:03.918244Z",
+    "source_name": "Anthropic Research",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "title_orig": "A new dwarf planet, hidden in public data",
+    "title_cs": "Nový trpasličí planeta, skrytá ve veřejných datech",
+    "summary_cs": "Doktorand astrofyziky na University of Toronto Nolan Koblischke využil model umělé inteligence Claude k objevení kandidáta na novou jasnou trpasličí planetu. Tento objev učinil prostřednictvím analýzy veřejných archivů teleskopických dat, přičemž na stejném cíli pracoval paralelně s vědeckým týmem z MIT. Projekt demonstruje rostoucí význam velkých jazykových modelů při zpracování rozsáhlých astronomických datových sad a identifikaci vesmírných těles, která dříve unikala pozornosti. Úspěšné nasazení AI v tomto případě potvrzuje potenciál automatizace při vědeckém výzkumu a zpracování archivních záznamů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474393143": {
+    "entry_id": 5474393143,
+    "published_at": "2026-12-08T19:45:23Z",
+    "first_seen_at": "2026-12-08T20:27:03.918244Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/inflation-3-is-the-new-2-chart-of",
+    "title_orig": "Inflation: 3% Is the New 2%: CHART OF THE DAY",
+    "title_cs": "Inflace: 3 % jsou nová 2 % – Graf dne",
+    "summary_cs": "Ekonom Brad DeLong a analytik Tim Duy argumentují, že dvouprocentní inflační cíl Federálního rezervního systému je v současné realitě přežitý a škodlivý. Podle Duyho již došlo k režimové změně, kterou si Fed odmítá přiznat, protože by to znamenalo uznání selhání Powellova vedení. DeLong tvrdí, že trvání na 2 % zvyšuje riziko destruktivních finančních krizí a že profesní důvěryhodnost instituce by měla stát na kvalitním rozhodování, nikoliv na lpění na špatně zvolených historických cílech. Navrhují uznat realitu tříprocentní inflace, aby se předešlo bolestivým a zbytečným ekonomickým zásahům.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474395537": {
+    "entry_id": 5474395537,
+    "published_at": "2026-12-08T19:45:51Z",
+    "first_seen_at": "2026-12-08T20:27:03.918244Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/",
+    "title_orig": "Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal",
+    "title_cs": "Drony jsou jen jedním z nástrojů v rozšiřujícím se smrtícím arsenálu kartelů",
+    "summary_cs": "Kriminální skupiny v Latinské Americe vykazují mimořádně vysoké tempo inovací v používání dronů a další techniky, přičemž se často přizpůsobují novým podmínkám v řádu týdnů. Henry Ziemer v návaznosti na svou dřívější analýzu uvádí, že technologický strop pro inovace v této oblasti zůstává stále velmi vysoko. Mezi sledované trendy patří například drony řízené optickými vlákny nebo bezpilotní „narkoponorky“, které kartely využívají k pašování a boji. Text naznačuje, že drony tvoří pouze část komplexnějšího arsenálu, který zločinecké organizace neustále zdokonalují.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474406903": {
+    "entry_id": 5474406903,
+    "published_at": "2026-12-08T20:00:32Z",
+    "first_seen_at": "2026-12-08T20:27:03.918244Z",
+    "source_name": "404 Media",
+    "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
+    "title_orig": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
+    "title_cs": "Laureát Nobelovy ceny za jaderné odzbrojení tvrdí, že firmy vyvíjející AI opakují chyby projektu Manhattan",
+    "summary_cs": "Doktor Ira Helfand, spoluzakladatel organizací oceněných Nobelovou cenou za mír, varuje před nekontrolovaným závodem ve vývoji umělé inteligence, který přirovnává k projektu Manhattan. Podle Helfanda lidstvo opakuje chybu z dob vývoje atomové bomby a riskuje vznik zbraně, kterou nebude schopno ovládat. Poukazuje na to, že AI je již integrována do systémů velení jaderných států, což může vést k neúmyslnému rozpoutání konfliktu v důsledku halucinací nebo zkreslených dat. Helfand spolu s dalšími vědci v otevřeném dopise vyzývá pracovníky v technologickém průmyslu, aby si stanovili „červené linie“, za které při vývoji nebezpečných technologií nezajdou. Kritizuje také přístup Trumpovy administrativy, která se snaží vývoj AI maximálně urychlit namísto prosazování potřebné regulace.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474416495": {
+    "entry_id": 5474416495,
+    "published_at": "2026-12-08T19:48:00Z",
+    "first_seen_at": "2026-12-08T20:27:03.918244Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255406/ai-agent-muse-van-meta-verschijnt-in-nederland-en-belgie.html",
+    "title_orig": "AI-agent Muse van Meta verschijnt in Nederland en België",
+    "title_cs": "AI agent Muse od společnosti Meta se objevuje v Nizozemsku a Belgii",
+    "summary_cs": "Bezplatná aplikace Muse, která funguje jako AI agent společnosti Meta (vlastníka platforem WhatsApp a Instagram), byla oficiálně spuštěna v Nizozemsku, Belgii a dalších zemích Evropské unie. Nástroj vyžaduje od uživatelů přístup k jejich osobním údajům, na jejichž základě následně provádí různé úkoly s využitím umělé inteligence. Jedná se o součást širšího zavádění AI služeb společnosti Meta na evropském trhu.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
