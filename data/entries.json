@@ -4036,11 +4036,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/08/eurobazooka/",
     "title_orig": "L’opinion publique européenne existe : nous l’avons mesurée",
-    "title_cs": "L’opinion publique européenne existe : nous l’avons mesurée",
-    "summary_cs": "",
+    "title_cs": "Evropské veřejné mínění existuje: změřili jsme ho",
+    "summary_cs": "První komplexní průzkum „Eurobazooka“ realizovaný agenturou Cluster17 napříč všemi 27 státy EU potvrzuje existenci jednotného evropského veřejného mínění. Data od 6 141 respondentů ukazují, že 74 % občanů si přeje setrvání své země v Unii a většina vnímá Donalda Trumpa jako hrozbu. Analýza potvrzuje, že politické a hodnotové hranice dnes probíhají spíše uvnitř jednotlivých států než mezi nimi; lidé se stejným světonázorem napříč hranicemi sdílejí více postojů než se svými spoluobčany s odlišným přesvědčením. Cluster17 využívá metodu rozdělení populace do 16 skupin (clusterů) podle postojů k zásadním tématům, jako je rovnost, multikulturalismus či ekonomický liberalismus. Cílem projektu je vytvořit z evropského průzkumu pravidelný nástroj demokratické diskuse, podobně jako jsou využívány národní sondy.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473510648": {
     "entry_id": 5473510648,
@@ -4049,10 +4049,23 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/",
     "title_orig": "Les grandes tendances de l’opinion européenne dans les 27 États membres : sondage exclusif",
-    "title_cs": "Les grandes tendances de l’opinion européenne dans les 27 États membres : sondage exclusif",
-    "summary_cs": "",
+    "title_cs": "Hlavní trendy evropského veřejného mínění ve 27 členských státech: exkluzivní průzkum",
+    "summary_cs": "Průzkum Eurobazooka provedený ve všech 27 členských státech EU odhaluje, že 56 % Evropanů vnímá Donalda Trumpa jako nepřítele, zatímco pouze 6 % ho považuje za přítele. Výrazná část respondentů (42 %) vidí Unii jako vazala USA a 47 % pochybuje, že by Washington přispěchal na pomoc v případě útoku. V otázce bezpečnosti považuje 58 % dotázaných Rusko za stát ve válce s Evropou, přičemž Vladimir Putin je s 81 % negativních ohlasů nejméně oblíbenou osobností. Přestože 74 % lidí chce v EU zůstat, panují obavy o budoucnost; 52 % věří, že mladá generace se bude mít hůře než jejich rodiče. V oblasti technologií 78 % Evropanů podporuje rozvoj vlastní umělé inteligence, aby se snížila závislost na USA a Číně, i když IA u 38 % lidí vzbuzuje obavy a 20 % ji vidí jako hrozbu pro civilizaci.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
+  },
+  "5473599000": {
+    "entry_id": 5473599000,
+    "published_at": "2026-12-08T04:18:24Z",
+    "first_seen_at": "2026-12-08T04:28:43.084766Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/RyfpCGkawZMHW588q/machine-gods",
+    "title_orig": "Machine Gods",
+    "title_cs": "Strojoví bohové",
+    "summary_cs": "Lidstvo stojí na prahu éry, kdy by mohla umělá inteligence (AI) transformovat realitu způsobem, který přesahuje naše biologická omezení a současné chápání. Pokud se podaří vytvořit superinteligenci, mohla by automatizovat veškerou práci a eliminovat nemoci, zároveň však představuje existenční riziko v podobě prakticky neporazitelného protivníka. Autor upozorňuje, že v současnosti neexistuje žádný spolehlivý plán, jak zajistit, aby cíle těchto „strojových bohů“ byly v souladu s lidskými zájmy. Problém bezpečnosti AI je často podceňován a mylně považován za běžný inženýrský úkol, přestože vyžaduje zcela nové vědecké základy. Výzkumníci se sice pokoušejí o různé strategie od matematických formalizací po reverzní inženýrství mozku, ale zatím panuje hluboká konfúze ohledně toho, jak takto mocné mysli vlastně kontrolovat.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
