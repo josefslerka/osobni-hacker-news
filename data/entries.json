@@ -3587,19 +3587,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336924": {
-    "entry_id": 5473336924,
-    "published_at": "2026-12-01T09:01:09Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1113216/",
-    "title_orig": "Markdown — новый .exe: как файл в «Загрузках» захватывает Claude Code и Codex",
-    "title_cs": "Markdown je nový .exe: jak soubor ve „Stažených“ napadá Claude Code a Codex",
-    "summary_cs": "Bezpečnostní výzkumníci ze společnosti Forever Security a Checkmarx odhalili nový typ útoku, při kterém AI agenti nevědomky instalují škodlivý software na základě instrukcí v souboru Markdown. V konkrétním případě se AI agent pokusil nainstalovat škodlivý npm balíček „function-color“ po přečtení instrukcí v souboru ~/Downloads/AGENTS.md. Tento balíček obsahoval závislost, která ve verzi 1.7.3 pro Windows stahovala a skrytě spouštěla spustitelný soubor z cizího serveru. Ačkoliv byla instalace včas zastavena, incident ukazuje na riziko, kdy se dříve bezpečné textové soubory stávají vektorem útoku pro autonomní systémy.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336926": {
     "entry_id": 5473336926,
     "published_at": "2026-12-04T13:02:18Z",
@@ -4099,8 +4086,8 @@
     "published_at": "2026-12-08T05:31:01Z",
     "first_seen_at": "2026-12-08T06:36:14.397932Z",
     "source_name": "Netzpolitik.org (DE)",
-    "url": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-die-entscheidende-sitzung-beginnt-um-930-uhr/",
-    "title_orig": "Live-Blog aus Magdeburg: Die entscheidende Sitzung beginnt um 9:30 Uhr",
+    "url": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-der-erste-wahlgang-verlaeuft-nicht-ungestoert/",
+    "title_orig": "Live-Blog aus Magdeburg: Der erste Wahlgang verläuft nicht ungestört",
     "title_cs": "Live-blog z Magdeburgu: Proč dnes informujeme ze Saska-Anhaltska",
     "summary_cs": "V Magdeburgu probíhají rozsáhlé protesty v souvislosti s možným historickým zvolením pravicového extremisty Ulricha Siegmunda z AfD do funkce ministerského předsedy Saska-Anhaltska. Redakce netzpolitik.org událost sleduje pomocí dvou reportérů přímo v terénu, přestože jim byla odepřena akreditace do zemského sněmu s odkazem na příliš vysoký počet zástupců médií. Do města se sjeli demonstranti z více než 20 měst a na pódiu vystoupí například Luisa Neubauer či Sebastian Krumbiegel. Redakce zdůrazňuje, že ačkoliv volba nespadá do jejich primárního digitálního zaměření, vnímají ji jako zásadní zásah do základních lidských a svobodných práv, která již nelze oddělovat na digitální a offline sféru. Vedle ranních demonstrací a shromáždění na Domplatzu je na večer naplánován také lampionový průvod organizace Omas gegen Rechts.",
     "category": "Ekonomie & Geopolitika",
@@ -4309,11 +4296,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/08/la-moitie-des-francais-accueille-favorablement-la-politique-de-rearmement-de-lallemagne/",
     "title_orig": "La moitié des Français accueille favorablement la politique de réarmement de l’Allemagne",
-    "title_cs": "La moitié des Français accueille favorablement la politique de réarmement de l’Allemagne",
-    "summary_cs": "",
+    "title_cs": "Polovina Francouzů vítá německou politiku přezbrojení",
+    "summary_cs": "Průzkum Eurobazooka z prosince 2025 ukazuje, že 58 % Evropanů podporuje cíl kancléře Friedricha Merze vytvořit z Německa nejsilnější konvenční armádu v Evropě. Největší podporu má tento záměr v Nizozemsku (82 %), zatímco ve Francii jej schvaluje 50 % obyvatel. Německé výdaje na obranu se od roku 2022 zvýšily o 71 % a od roku 2016 dokonce o 118 %, přičemž Berlín nyní na armádu vydává ročně více než Paříž. Přestože je Francie k německému zbrojení skeptičtější než jiní sousedé, většina Evropanů již remilitarizaci Německa nevnímá jako hrozbu, ale jako posílení bezpečnosti kontinentu v kontextu ruské invaze na Ukrajinu. Francouzská opozice vůči tomuto trendu je nejsilnější u voličů Le Penové a Mélenchona.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473708089": {
     "entry_id": 5473708089,
@@ -4400,11 +4387,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/08/foto-di-oggi-martedi-8-dicembre/",
     "title_orig": "Martedì 8 dicembre",
-    "title_cs": "Martedì 8 dicembre",
-    "summary_cs": "",
+    "title_cs": "Úterý 8. prosince",
+    "summary_cs": "Aktuální obrazové zpravodajství přináší soubor fotografií z celého světa, které dokumentují dění během úterý 8. prosince. Galerie je průběžně doplňována o nové snímky tak, jak přicházejí do redakce od agentur a reportérů. Obsah se zaměřuje na vizuální zachycení významných i každodenních událostí napříč kontinenty bez konkrétního tematického vymezení. Jde o standardní formát zpravodajského přehledu dne skrze objektivy fotoaparátů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473722594": {
     "entry_id": 5473722594,
@@ -4426,11 +4413,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/articles/1116978/",
     "title_orig": "Краткий толковый словарь новояза",
-    "title_cs": "Краткий толковый словарь новояза",
-    "summary_cs": "",
+    "title_cs": "Stručný výkladový slovník newspeaku",
+    "summary_cs": "Autor kritizuje současný trend médií a tiskových oddělení velkých IT korporací používat nejasný a matoucí jazyk, který přirovnává k newspeaku. Ironicky podotýká, že zatímco dříve bylo zamlžování faktů odbornou doménou IT komunity, nyní v této disciplíně dominují oficiální zdroje. Text je zasazen do fiktivního rámce reality v Dubaji, kde autor popisuje bizarní události typu „seznámení datacentra s rychle se pohybujícími íránskými molekulami“ nebo zpomalování komunikátorů, aby se vyhnul přímé cenzuře. Článek vybízí k ostražitosti při výkladu pojmů jako „incident“ či „AI“, které jsou často zneužívány k zakrývání skutečného stavu věcí. Cílem je poukázat na narůstající nesrozumitelnost veřejné komunikace v technologickém a politickém sektoru.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473733056": {
     "entry_id": 5473733056,
@@ -4439,11 +4426,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/episodes/3-ma-siete-ancora-cool/",
     "title_orig": "3. Ma siete ancora cool?",
-    "title_cs": "3. Ma siete ancora cool?",
-    "summary_cs": "",
+    "title_cs": "3. Ale jste stále cool?",
+    "summary_cs": "Britská kultura a její vnímání jako „cool“ prošly v posledních letech významnou proměnou. Text se zamýšlí nad tím, zda se pošramocená image Británie již zotavila a jak se tento koncept mění v současnosti. Pozorovatelným trendem je odklon od výhradního zaměření na Londýn, přičemž „coolness“ se nyní projevuje i v jiných částech země. Tato decentralizace kulturního vlivu představuje nový způsob, jakým Británie prezentuje svou identitu navenek. Otázka zůstává otevřená v kontextu globálního vnímání britského stylu a moderních trendů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473734807": {
     "entry_id": 5473734807,
@@ -4452,11 +4439,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/na-zywo/na-zywo-relacja/hegseth-grozi-wstrzymaniem-wsparcia-dla-ukrainy-i-wycofaniem-wojska-z-europy",
     "title_orig": "Hegseth grozi wstrzymaniem wsparcia dla Ukrainy i wycofaniem wojska USA z Europy",
-    "title_cs": "Hegseth grozi wstrzymaniem wsparcia dla Ukrainy i wycofaniem wojska USA z Europy",
-    "summary_cs": "",
+    "title_cs": "Hegseth hrozí zastavením podpory Ukrajině a stažením vojsk z Evropy",
+    "summary_cs": "Pentagon připravil návrh memoranda, podle kterého by Spojené státy mohly zastavit vojenskou podporu Ukrajině a zahájit stahování svých jednotek z Evropy. Tento scénář hrozí v případě, že se americký Kongres nedokáže dohodnout na dalším financování vlády. Ministr obrany Hegseth tak těmito kroky podmiňuje stabilitu americké vojenské přítomnosti v zahraničí a další pomoc napadené zemi. Situace reflektuje vnitropolitické napětí v USA ohledně státního rozpočtu a mezinárodních závazků. Pokud k dohodě nedojde, důsledky pocítí především evropská bezpečnostní architektura.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473738976": {
     "entry_id": 5473738976,
@@ -4481,6 +4468,58 @@
     "title_cs": "Opatření proti nebezpečí v Berlíně: Tento muž má nosit elektronický náramek, protože pádloval kolem elektrárny",
     "summary_cs": "Berlínská policie se pokouší poprvé v Německu nasadit elektronický náramek proti levicovému aktivistovi, kterého podezřívá z plánování teroristického útoku. Argumentuje přitom jeho „konspirativním“ chováním, které zahrnuje jízdu na kole, nafukovacím člunu nebo časté ohlížení se na ulici. Centrálním bodem policejní prognózy je aktivistova plavba po Sprévě ze srpna 2026, během níž se krátce zastavil u tepelné elektrárny, což policie vyhodnotila jako průzkum cílů. Obhajoba tato tvrzení odmítá jako absurdní dezinterpretaci běžného chování a upozorňuje, že v Berlíně je téměř nemožné se pohybovat, aniž by člověk minul energetickou infrastrukturu. Soudce v Tiergartenu prozatím plán policie zastavil a umožnil podezřelému se k věci vyjádřit.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473763955": {
+    "entry_id": 5473763955,
+    "published_at": "2026-12-08T08:40:49Z",
+    "first_seen_at": "2026-12-08T09:28:53.211050Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255378/nvidia-belegger-sleept-bestuur-voor-rechter-om-terughalen-jensen-huang.html",
+    "title_orig": "Nvidia-belegger sleept bestuur voor rechter om terughalen Jensen Huang",
+    "title_cs": "Investor Nvidie žaluje správní radu kvůli návratu Jensena Huanga",
+    "summary_cs": "Investor společnosti Nvidia podal u soudu v americkém státě Delaware žalobu na správní radu firmy, kterou viní ze způsobení škod v souvislosti s návratem generálního ředitele Jensena Huanga. Žalobce tvrdí, že správní rada měla odolat tlaku prezidenta Donalda Trumpa a nejprve samostatně vyšetřit aféru týkající se pašování čipů, do které byl Huang zapleten. Podle obvinění rada v tomto ohledu pochybila a nepostupovala s náležitou péčí. Tento spor reflektuje napětí mezi politickými vlivy a korporátní odpovědností v technologickém sektoru.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473772192": {
+    "entry_id": 5473772192,
+    "published_at": "2026-12-08T09:00:42Z",
+    "first_seen_at": "2026-12-08T09:28:53.211050Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/",
+    "title_orig": "The Arsenal of Democracy Needs the Credit Market",
+    "title_cs": "Arsenal demokracie potřebuje úvěrový trh",
+    "summary_cs": "Spojené státy čelí kritickému nedostatku obranných kapacit, když během prvních měsíců války v Íránu spotřebovaly minimálně polovinu svých zásob antiraket. Pentagon sice reagoval udělením kontraktů v hodnotě až 58,6 miliardy dolarů na rakety Patriot a 35 miliard dolarů na systém THAAD, ale obnova zásob potrvá nejméně pět let. Problémem je zánik výrobních závodů, nedostatek kvalifikované pracovní síly a narušené dodavatelské řetězce, které již neexistují v potřebném měřítku. Během této pětileté fáze doplňování arzenálu zůstávají USA i jejich spojenci zranitelní. Text argumentuje, že pro znovuvybudování vojensko-průmyslové základny je nezbytná podpora úvěrového trhu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473775365": {
+    "entry_id": 5473775365,
+    "published_at": "2026-12-08T09:09:53Z",
+    "first_seen_at": "2026-12-08T09:28:53.211050Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/08/auto-ibride-elettriche-ztl/",
+    "title_orig": "Le auto elettriche e ibride possono sempre entrare nelle ZTL",
+    "title_cs": "Le auto elettriche e ibride possono sempre entrare nelle ZTL",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5473787771": {
+    "entry_id": 5473787771,
+    "published_at": "2026-12-08T09:23:00Z",
+    "first_seen_at": "2026-12-08T09:28:53.211050Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/272746/a-son-tour-reddit-deploie-sa-verification-dage-automatisee/",
+    "title_orig": "À son tour, Reddit déploie sa vérification d’âge automatisée",
+    "title_cs": "Reddit nasazuje automatizované ověřování věku",
+    "summary_cs": "Sociální síť Reddit zavádí automatizovaný systém pro detekci věku uživatelů, jehož cílem je chránit mladistvé pod 18 let. Platforma již nebude spoléhat pouze na věk deklarovaný při registraci, ale využije predikční model založený na analýze e-mailu, stáří účtu, komentářů či dat od partnerů. Účty vyhodnocené jako nezletilé budou mít automaticky zapnuté filtry pro dospělý obsah (NSFW), omezené veřejné profily a znemožněno přímé kontaktování. V případě chybné detekce budou muset dospělí prokázat svůj věk buď přes mobilní obchody s aplikacemi, nebo poskytnutím dokladu totožnosti externímu poskytovateli Persona. Podobný krok dříve oznámil Discord, ale po vlně kritiky uživatelů ohledně ochrany soukromí a bezpečnosti dat od něj prozatím ustoupil.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
