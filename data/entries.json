@@ -3431,19 +3431,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336898": {
-    "entry_id": 5473336898,
-    "published_at": "2026-12-01T13:02:28Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1112016/",
-    "title_orig": "Кто будет управлять миллионами Wi-Fi роутеров в РФ? Разбираем Axiros, Ternex, Eltex и причём тут «Леший»",
-    "title_cs": "Kdo bude spravovat miliony Wi-Fi routerů v Rusku? Rozebíráme Axiros, Ternex, Eltex a jakou roli hraje „Lešij“",
-    "summary_cs": "Článek se věnuje technologiím a systémům, které umožňují poskytovatelům internetového připojení v Rusku vzdáleně spravovat klientská zařízení. Autor se zaměřuje na servery pro automatickou konfiguraci a fungování protokolu TR-069 i jeho modernějších verzí. Text slibuje podrobný přehled konkrétních řešení dostupných na současném ruském trhu, mezi které patří platformy Axiros, Ternex, Eltex a také projekt s názvem „Lešij“. Cílem je osvětlit mechanismy, díky kterým mají operátoři kontrolu nad miliony Wi-Fi routerů, často bez přímého vědomí koncových uživatelů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336899": {
     "entry_id": 5473336899,
     "published_at": "2026-12-05T09:01:37Z",
@@ -4060,8 +4047,8 @@
     "published_at": "2026-12-08T05:31:01Z",
     "first_seen_at": "2026-12-08T06:36:14.397932Z",
     "source_name": "Netzpolitik.org (DE)",
-    "url": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-die-demokratie-hat-verloren/",
-    "title_orig": "Live-Blog aus Magdeburg: Die Demokratie hat verloren",
+    "url": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-angespannte-lage-vor-der-staatskanzlei/",
+    "title_orig": "Live-Blog aus Magdeburg: Angespannte Lage vor der Staatskanzlei",
     "title_cs": "Live-blog z Magdeburgu: Proč dnes informujeme ze Saska-Anhaltska",
     "summary_cs": "V Magdeburgu probíhají rozsáhlé protesty v souvislosti s možným historickým zvolením pravicového extremisty Ulricha Siegmunda z AfD do funkce ministerského předsedy Saska-Anhaltska. Redakce netzpolitik.org událost sleduje pomocí dvou reportérů přímo v terénu, přestože jim byla odepřena akreditace do zemského sněmu s odkazem na příliš vysoký počet zástupců médií. Do města se sjeli demonstranti z více než 20 měst a na pódiu vystoupí například Luisa Neubauer či Sebastian Krumbiegel. Redakce zdůrazňuje, že ačkoliv volba nespadá do jejich primárního digitálního zaměření, vnímají ji jako zásadní zásah do základních lidských a svobodných práv, která již nelze oddělovat na digitální a offline sféru. Vedle ranních demonstrací a shromáždění na Domplatzu je na večer naplánován také lampionový průvod organizace Omas gegen Rechts.",
     "category": "Ekonomie & Geopolitika",
@@ -4543,11 +4530,11 @@
     "source_name": "Context.ro",
     "url": "https://context.ro/afacerile-familiei-presedintelui-comisiei-care-acrediteaza-furnizorii-de-cursuri-pentru-fizioterapeuti-sotia-vinde-cursuri-el-avizeaza-fizioterapeutul-care-a-criticat-public-situatia-a-fost-su/",
     "title_orig": "Afacerile familiei președintelui comisiei care acreditează furnizorii de cursuri pentru fizioterapeuți: Soția vinde cursuri, el avizează. Fizioterapeutul care a criticat public situația a fost suspendat",
-    "title_cs": "Afacerile familiei președintelui comisiei care acreditează furnizorii de cursuri pentru fizioterapeuți: Soția vinde cursuri, el avizează. Fizioterapeutul care a criticat public situația a fost suspendat",
-    "summary_cs": "",
+    "title_cs": "Podnikání rodiny předsedy komise, která akredituje poskytovatele kurzů pro fyzioterapeuty: Manželka kurzy prodává, on je schvaluje. Fyzioterapeut, který situaci veřejně kritizoval, byl suspendován",
+    "summary_cs": "Předseda komise odpovědné za akreditaci povinných kurzů pro fyzioterapeuty čelí podezření ze střetu zájmů, neboť je přímo zapojen do podnikání nabízejícího tyto vzdělávací programy. Zatímco on sám o akreditacích rozhoduje a schvaluje je, jeho manželka se věnuje prodeji těchto kurzů. Situace vyvolala kontroverzi v odborných kruzích, zejména poté, co byl jeden z fyzioterapeutů, který na tento střet zájmů veřejně upozornil, suspendován. Tento případ poukazuje na možné korupční riziko v systému profesního vzdělávání fyzioterapeutů v Rumunsku. Celý systém povinného vzdělávání je tak zpochybněn vazbami mezi kontrolním orgánem a komerčními subjekty.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473812148": {
     "entry_id": 5473812148,
@@ -4972,11 +4959,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/08/nuove-vetrate-notre-dame-controversia-claire-tabouret/",
     "title_orig": "Le nuove vetrate di Notre-Dame, contemporanee e contestate",
-    "title_cs": "Le nuove vetrate di Notre-Dame, contemporanee e contestate",
-    "summary_cs": "",
+    "title_cs": "Nová vitrážová okna v Notre-Dame, současná i kontroverzní",
+    "summary_cs": "Francouzský prezident Emmanuel Macron představil nové vitráže pro katedrálu Notre-Dame v Paříži, které vznikly navzdory dlouholeté kritice a odporu veřejnosti i odborníků. Současný design oken byl odhalen po letech diskusí o tom, jakým způsobem by měla být památka po ničivém požáru obnovena. Ačkoliv se projekt setkal s výrazným nesouhlasem zastánců tradiční podoby katedrály, Macron nakonec prosadil svou vizi moderního uměleckého zásahu. Tyto nové prvky mají do historického objektu vnést prvek současné kultury, což je téma, které rozdělovalo francouzskou společnost od počátku rekonstrukce. Výsledek byl oficiálně prezentován včera jako finální rozhodnutí hlavy státu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473931320": {
     "entry_id": 5473931320,
@@ -4998,11 +4985,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/na-zywo/na-zywo-relacja/tajemnicze-ladowanie-amerykanskiego-samolotu-w-rosji",
     "title_orig": "Tajemnicze lądowanie amerykańskiego samolotu w Rosji",
-    "title_cs": "Tajemnicze lądowanie amerykańskiego samolotu w Rosji",
-    "summary_cs": "",
+    "title_cs": "Tajemné přistání amerického letadla v Rusku",
+    "summary_cs": "V úterý 8. prosince přistál na letišti v Petrohradu americký vládní letoun, který předtím strávil přibližně hodinu v Moskvě. Účel cesty ani totožnost cestujících nejsou veřejnosti známy. Je však potvrzeno, že stroj s těmito konkrétními registračními čísly využívá Ministerstvo spravedlnosti USA. Tato neobvyklá událost vzbuzuje otázky ohledně diplomatických či jiných aktivit mezi USA a Ruskem v daném termínu. Krátký pobyt v obou klíčových ruských městech podtrhuje nejasnost celé mise.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5473940744": {
     "entry_id": 5473940744,
@@ -5065,6 +5052,32 @@
     "title_orig": "What Apple Knows About Its Users",
     "title_cs": "Co Apple ví o svých uživatelích",
     "summary_cs": "Každý počítač Mac údajně obsahuje dvojici systémových procesů (daemons), které vytvářejí detailní graf sociálních a osobních vazeb uživatele. Tento systém shromažďuje data o tom, kdo jste, s kým se znáte, jaký je váš vztah k ostatním, jak komunikujete a kam chodíte. Graf je vytvářen přímo v zařízení křížovým odkazováním dat z aplikací Kontakty, Kalendář, Fotky, Zprávy, Mail a údajů o poloze či Času u obrazovky. Tyto informace jsou následně uloženy v prohledávatelném úložišti, ze kterého pravděpodobně čerpají velké jazykové modely (LLM). Podle dostupných informací všechna tato data zůstávají lokálně v počítači a nejsou sdílena se společností Apple, přestože mechanismus fungování těchto procesů není oficiálně dokumentován.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473961003": {
+    "entry_id": 5473961003,
+    "published_at": "2026-12-08T06:35:47Z",
+    "first_seen_at": "2026-12-08T13:27:25.214903Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1117170/",
+    "title_orig": "Яндекс Забота, или Франшиза в шестьсот тысяч",
+    "title_cs": "Yandex Péče, neboli franšíza za šest set tisíc",
+    "summary_cs": "Aplikace Yandex Mapy, konkrétně její navigace, zavádí novou funkci prodeje pojištění, která je v rozhraní dostupná pod novou ikonou. Autor kritizuje způsob, jakým je tato služba prezentována uživatelům, a naznačuje, že za zdánlivě výhodnou nabídkou se skrývají nevýhodné podmínky. Text poukazuje na to, že ačkoliv jsou náklady pro jednotlivce prezentovány jako nezatěžující, v celonárodním měřítku přinesou společnosti Yandex značné zisky. Kritika směřuje i k nejasným detailům ve smluvních dokumentech, které si běžný uživatel pravděpodobně nepřečte. Celkový tón příspěvku je skeptický vůči skutečnému přínosu této novinky pro koncové řidiče.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5473975514": {
+    "entry_id": 5473975514,
+    "published_at": "2026-12-08T12:48:20Z",
+    "first_seen_at": "2026-12-08T13:27:25.214903Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255392/windows-11-maakt-duidelijk-welke-app-ervoor-zorgt-dat-verwijderen-map-niet-lukt.html",
+    "title_orig": "Windows 11 maakt duidelijk welke app ervoor zorgt dat verwijderen map niet lukt",
+    "title_cs": "Windows 11 jasně ukáže, která aplikace brání smazání složky",
+    "summary_cs": "Operační systém Windows 11 zavádí novou funkci, která uživatelům přímo v Průzkumníku souborů zobrazí, která konkrétní aplikace blokuje smazání vybrané složky. Microsoft tuto novinku integroval do experimentálního sestavení verze 26H2, čímž řeší častý problém, kdy systém odmítá manipulaci se soubory bez vysvětlení příčiny. Funkce byla dříve dostupná pouze v rámci sady nástrojů PowerToys, nyní se však stává nativní součástí systému. Cílem je zvýšit uživatelský komfort a usnadnit správu souborů bez nutnosti instalace dalších doplňků. Tato změna umožní uživatelům rychleji identifikovat a případně ukončit procesy, které se složkou pracují.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
