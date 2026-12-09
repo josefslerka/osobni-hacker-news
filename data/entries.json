@@ -5947,11 +5947,11 @@
     "source_name": "LinuxFr.org (FR)",
     "url": "https://linuxfr.org/news/nouveautes-de-decembre-2026-de-la-communaute-scenari",
     "title_orig": "Nouveautés de décembre 2026 de la communauté Scenari",
-    "title_cs": "Nouveautés de décembre 2026 de la communauté Scenari",
-    "summary_cs": "",
+    "title_cs": "Novinky komunity Scenari za prosinec 2026",
+    "summary_cs": "Komunita Scenari představila aktualizace svého open source softwaru pro kolaborativní tvorbu a publikaci dokumentů v různých formátech, jako jsou PDF, weby či diapozitivy. Mezi klíčové novinky patří prosincové mini-webináře zaměřené na scénář „pas à pas“ (krok za krokem) v modelu Progress’ a diskuse o možnostech jeho personalizace. Zkušenosti z praxe sdílel Laurent Ratineau z francouzského úřadu pro biodiverzitu (OFB), který popsali využití modelů Opale a Dokiel pro školení v geomatice a policejní dokumentaci. Komunita rovněž vyhlásila soutěž pro nadcházející setkání Rencontres Scenari v květnu 2027, která ocení projekty v kategoriích osobního užití, využití API či skinů. Uživatelé jsou také vyzýváni k účasti v průzkumu o podobě informačního bulletinu a k aktualizaci svých profilů na fóru.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474261288": {
     "entry_id": 5474261288,
@@ -6678,6 +6678,19 @@
     "title_cs": "Společnost mrtvých básníků",
     "summary_cs": "Tento text nastoluje provokativní otázku, zda je masová demokracie schopna produkovat kvalitní poezii. Autor se zamýšlí nad vztahem mezi demokratickým společenským uspořádáním a vysokou kulturou, konkrétně básnickou tvorbou. Vzhledem k extrémní stručnosti vstupu nelze uvést podrobnější argumenty nebo konkrétní zjištění nad rámec této základní filozofické teze o literární produkci v demokratickém systému.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474646206": {
+    "entry_id": 5474646206,
+    "published_at": "2026-12-09T01:15:48Z",
+    "first_seen_at": "2026-12-09T02:30:18.358225Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/vJ3ohbbGSvGsAGT2J/there-is-no-consensus-intro-to-ai-safety-reading-list",
+    "title_orig": "There Is No Consensus Intro to AI Safety Reading List",
+    "title_cs": "Neexistuje shoda na úvodním seznamu četby pro bezpečnost AI",
+    "summary_cs": "Obor bezpečnosti umělé inteligence (AI safety) se nachází v tzv. preparadigmatické fázi, což dokládá analýza patnácti různých seznamů doporučené literatury. Mezi 895 identifikovanými unikátními tituly vykazuje překryv pouhých 18 %, přičemž i ty nejpopulárnější texty se objevují jen v polovině zkoumaných seznamů. Nejdoporučovanějšími materiály jsou strategické texty jako „What Failure Looks Like“ od Paula Christiana nebo „AI 2027“ od Daniela Kokotajla. Autor doporučuje začínajícím zájemcům soustředit se na tituly s nejvyšším hodnocením (6–8 doporučení) a následně sledovat konkrétní autory či seznamy, které odpovídají jejich profesnímu zaměření, například technickému landscape přehledu „Shallow Review of Technical AI Safety“. Tato roztříštěnost ukazuje na chybějící konsenzus o tom, co by měli nováčci v oboru prioritně studovat.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
