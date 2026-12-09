@@ -6693,5 +6693,18 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5474676588": {
+    "entry_id": 5474676588,
+    "published_at": "2026-12-09T02:11:30Z",
+    "first_seen_at": "2026-12-09T03:34:37.521146Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/y9ze2fgxeJtkhmWEC/massive-multiscale-simulation-running-humans-on-your-laptop",
+    "title_orig": "Massive Multiscale Simulation: Running Humans On Your Laptop",
+    "title_cs": "Masivní multiscalární simulace: Spouštění lidí na vašem notebooku",
+    "summary_cs": "Simulace lidské bytosti včetně mozku, těla a bezprostředního okolí v reálném čase na běžném notebooku je pravděpodobně fyzikálně možná díky využití líných datových struktur. Autor tvrdí, že klíčem k efektivitě je fakt, že většina mikroskopických detailů fyzikálních systémů se chová jako náhodný šum, a proto je lze počítat pouze v případě potřeby pro makroskopické výstupy. Navrhovaný inženýrský projekt spočívá v multiscalární simulaci, kde data z nižších úrovní, jako je molekulární dynamika či kvantové simulace reakčních míst, slouží jako parametry pro vyšší úrovně, například chemickou kinetiku buněk. Cílem je nahradit simulaci bilionů atomů vzorkováním z distribucí makroskopických proměnných, což by umožnilo modelovat toky metabolitů a elektrické vlastnosti neuronů bez neúnosných nároků na výpočetní výkon. Autor považuje běh simulovaných lidí za nejhodnotnější možné využití pokročilé AI typu LLM.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
