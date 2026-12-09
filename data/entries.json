@@ -3444,19 +3444,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336921": {
-    "entry_id": 5473336921,
-    "published_at": "2026-12-02T13:01:34Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1108018/",
-    "title_orig": "Сложно о простом. Ничего не понимаю в ИБ. Часть 2. Российские NGFW: как работают, и что проверить перед внедрением",
-    "title_cs": "Složitě o jednoduchém. Nerozumím informační bezpečnosti. Část 2. Ruské NGFW: jak fungují a co prověřit před nasazením",
-    "summary_cs": "Síťový inženýr Kirill se v druhé části svého seriálu věnuje problematice ruských firewalů nové generace (NGFW) a jejich nasazení v podnikových sítích. Autor kriticky reflektuje vlastní omezené zkušenosti s různými typy zařízení a rozhodl se přímo oslovit výrobce, aby objasnil klíčové rozdíly a omezení jejich řešení. Pro IT oddělení je zásadní schopnost těchto zařízení identifikovat aplikace, řídit přístup podle uživatelských skupin a provádět inspekci souborů v šifrovaném provozu HTTPS. Síťoví specialisté se pak musí zaměřit na reálnou propustnost zařízení při zapnutí všech bezpečnostních funkcí, kterou nelze vyčíst pouze z nominální rychlosti portu. Článek slouží jako praktický průvodce pro výběr a testování firewallu před jeho integrací do firemní infrastruktury.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336926": {
     "entry_id": 5473336926,
     "published_at": "2026-12-04T13:02:18Z",
@@ -4971,7 +4958,7 @@
     "first_seen_at": "2026-12-08T13:27:25.214903Z",
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/articles/1117170/",
-    "title_orig": "Яндекс Забота, или Франшиза в шестьсот тысяч",
+    "title_orig": "«Яндекс Забота», или когда КАСКО оказывается с франшизой в 600 тыс. рублей",
     "title_cs": "Yandex Péče, neboli franšíza za šest set tisíc",
     "summary_cs": "Aplikace Yandex Mapy, konkrétně její navigace, zavádí novou funkci prodeje pojištění, která je v rozhraní dostupná pod novou ikonou. Autor kritizuje způsob, jakým je tato služba prezentována uživatelům, a naznačuje, že za zdánlivě výhodnou nabídkou se skrývají nevýhodné podmínky. Text poukazuje na to, že ačkoliv jsou náklady pro jednotlivce prezentovány jako nezatěžující, v celonárodním měřítku přinesou společnosti Yandex značné zisky. Kritika směřuje i k nejasným detailům ve smluvních dokumentech, které si běžný uživatel pravděpodobně nepřečte. Celkový tón příspěvku je skeptický vůči skutečnému přínosu této novinky pro koncové řidiče.",
     "category": "AI & Tech",
@@ -7260,11 +7247,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/kirsty-coventry-reintegrazione-atleti-paesi-in-guerra-russia-bielorussia/",
     "title_orig": "Secondo Kirsty Coventry gli atleti non dovrebbero essere penalizzati per le decisioni dei loro governi",
-    "title_cs": "Secondo Kirsty Coventry gli atleti non dovrebbero essere penalizzati per le decisioni dei loro governi",
-    "summary_cs": "",
+    "title_cs": "Podle Kirsty Coventryové by sportovci neměli být trestáni za rozhodnutí svých vlád",
+    "summary_cs": "Předsedkyně komise sportovců Mezinárodního olympijského výboru Kirsty Coventryová se vyjádřila k otázce účasti sportovců z Ruska a Běloruska na mezinárodních soutěžích. Naznačila možnost jejich rehabilitace a návratu do velkých klání s argumentem, že sportovci by neměli nést následky za činy a rozhodnutí vlád svých zemí. Tento postoj přichází v době probíhajících diskusí o omezeních, kterým tito atleti čelí v důsledku invaze na Ukrajinu. Text poukazuje na snahu oddělit politickou odpovědnost států od sportovní kariéry jednotlivců.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474920175": {
     "entry_id": 5474920175,
@@ -7312,11 +7299,11 @@
     "source_name": "The Disinformation Observer",
     "url": "https://thedisinformationobserver.substack.com/p/useful-disinformation-terms-2",
     "title_orig": "Useful Disinformation Terms 2",
-    "title_cs": "Useful Disinformation Terms 2",
-    "summary_cs": "",
+    "title_cs": "Užitečné dezinformační pojmy 2",
+    "summary_cs": "Článek definuje klíčové termíny z oblasti dezinformací a informační války, jako je kompromat, hack-and-leak, praní informací a popíratelná odpovědnost. Kompromat pochází ze sovětské éry a označuje škodlivé informace využívané jako nátlakový prostředek. Strategie hack-and-leak, známá především z amerických voleb 2016, kombinuje ukradená data s padělky pro zvýšení důvěryhodnosti úniku. Praní informací popisuje proces, kdy se pochybná tvrzení šíří řetězcem webů, až v mainstreamových médiích získají zdání pravdy. Koncept popíratelné odpovědnosti (plausible deniability) se datuje k americké direktivě z roku 1948 a umožňuje zadavatelům operací popírat spojitost s akcemi pomocí prostředníků a krycích skupin.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474933317": {
     "entry_id": 5474933317,
@@ -7650,11 +7637,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/sachsen-anhalt-gelassenheit-ist-keine-option/",
     "title_orig": "Sachsen-Anhalt: Gelassenheit ist keine Option",
-    "title_cs": "Sachsen-Anhalt: Gelassenheit ist keine Option",
-    "summary_cs": "",
+    "title_cs": "Sasko-Anhaltsko: Klid není řešením",
+    "summary_cs": "Zvolení Ulricha Siegmunda z AfD premiérem Saska-Anhaltska představuje historický zlom, který vyvolal masové protesty po celém Německu. Siegmund získal 44 hlasů, což je o pět více, než má jeho vlastní frakce, a do kabinetu jmenuje kontroverzní postavy s vazbami na extremistické skupiny. Kritika míří především na kancléře Friedricha Merze, jehož výzvy ke „klidu“ a „návratu k normálu“ jsou vnímány jako ignorování strachu občanů o demokracii a bezpečnost menšin. Komentář zdůrazňuje, že za situace, kdy nová vláda označuje školní inkluzi za „selhaný experiment“, musí převzít iniciativu občanská společnost prostřednictvím demonstrací, darů neziskovým organizacím (např. rádio CORAX) či aktivním odporem proti protiprávním administrativním nařízením.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475024176": {
     "entry_id": 5475024176,
@@ -7702,11 +7689,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/na-zywo/na-zywo-relacja/usa-wciaz-zagrozone-shutdownem-co-z-wojskami-w-europie",
     "title_orig": "USA wciąż zagrożone shutdownem. Co z wojskami w Europie?",
-    "title_cs": "USA wciąż zagrożone shutdownem. Co z wojskami w Europie?",
-    "summary_cs": "",
+    "title_cs": "USA jsou stále ohroženy shutdownem. Co bude s vojsky v Evropě?",
+    "summary_cs": "Spojené státy americké čelí pokračující hrozbě zastavení financování vládních úřadů, tzv. shutdownu, kvůli chybějící dohodě o prodloužení rozpočtového zákona. Donald Trump se v této situaci snaží vyvinout tlak na demokraty a vynutit si kompromis prostřednictvím kontroverzních hrozeb. Mezi ně patří varování před možným stažením amerických jednotek z Evropy a úplným zastavením vojenské i finanční pomoci Ukrajině. Tato rétorika vyvolává nejistotu ohledně budoucí stability bezpečnostních záruk v regionu a dalšího vývoje konfliktu na východě. Situace zůstává napjatá, neboť obě politické strany zatím nenašly společnou řeč v klíčových rozpočtových otázkách.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475041369": {
     "entry_id": 5475041369,
@@ -7728,11 +7715,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/messaggi-open-ai-sparatoria-tumbler-ridge-canada/",
     "title_orig": "Cosa scriveva a ChatGPT l’autrice della strage di Tumbler Ridge",
-    "title_cs": "Cosa scriveva a ChatGPT l’autrice della strage di Tumbler Ridge",
-    "summary_cs": "",
+    "title_cs": "Co psala ChatGPT autorka masakru v Tumbler Ridge",
+    "summary_cs": "Byly zveřejněny konverzace osmnáctileté Kanaďanky, která v únoru letošního roku zavraždila osm lidí. Tyto záznamy jsou nyní součástí soudního sporu vedeného proti společnosti OpenAI. Text naznačuje, že komunikace s chatbotem ChatGPT může hrát roli v probíhajícím vyšetřování tragédie v Tumbler Ridge a v posuzování odpovědnosti technologické firmy za interakce uživatele s její umělou inteligencí. Vzhledem k extrémně stručnému zdrojovému textu nejsou k dispozici další podrobnosti o obsahu zpráv ani o konkrétních nárocích žalující strany.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475056075": {
     "entry_id": 5475056075,
@@ -7741,11 +7728,11 @@
     "source_name": "Latent Space / AINews",
     "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
     "title_orig": "[AINews] Nano Banana 3: Editability is All You Need",
-    "title_cs": "[AINews] Nano Banana 3: Editability is All You Need",
-    "summary_cs": "",
+    "title_cs": "[AINews] Nano Banana 3: Editovatelnost je vše, co potřebujete",
+    "summary_cs": "Google DeepMind vydal model Nano Banana 3 (NB3), který se zaměřuje na precizní úpravy obrázků namísto prostého generování. Model umožňuje práci s editovatelnými vrstvami, izolaci objektů a vytváření transparentních pozadí, přičemž v testech LMArena obsadil druhé místo v kategorii úprav více obrázků. Mezi klíčové funkce patří podpora vrstveného SVG výstupu, přesné ovládání HEX barev a možnost exportu až v rozlišení 8K. Google model integroval napříč svými produkty včetně Gemini, Search a Google Docs, a zpřístupnil jej vývojářům skrze API za cenu od 0,034 USD za 1000 snímků. Podle prvních testů Roboflow je NB3 sice o něco méně přesný než modely Astra či Argon, ale vyniká rychlostí a nižšími provozními náklady.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475058940": {
     "entry_id": 5475058940,
@@ -7767,11 +7754,11 @@
     "source_name": "Schneier on Security",
     "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
     "title_orig": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-    "title_cs": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-    "summary_cs": "",
+    "title_cs": "Průlomy AI v kryptografii představují nebezpečí i příležitost",
+    "summary_cs": "Umělá inteligence dosáhla v posledním týdnu významných pokroků v kryptoanalýze, když dokázala prolomit určité matematické algoritmy, což vyvolává otázky o bezpečnosti digitálních transakcí. Kryptografové však uklidňují, že moderní systémy jsou předimenzované a teoretické útoky AI zatím vyžadují nereálný výpočetní výkon. Například útok společnosti Anthropic na mřížkové algoritmy (lattice-based) je sice vědecky významný, ale v praxi pomalejší než stávající metody a vyžaduje neexistující počítač. Skutečné riziko AI spočívá spíše v automatizaci hackingu a softwarových zranitelností než v samotném rozbití matematických základů šifer. Obor kryptografie se historicky vyvíjí v reakci na nové hrozby, což dokládá postupný přechod od standardů jako DES k AES nebo vývoj post-kvantového šifrování.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475062707": {
     "entry_id": 5475062707,
@@ -7793,11 +7780,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/kto-zostanie-sekretarzem-generalnym-onz-usa-zachecaly-viktora-orbana",
     "title_orig": "Kto zostanie Sekretarzem Generalnym ONZ? USA zachęcały Viktora Orbána",
-    "title_cs": "Kto zostanie Sekretarzem Generalnym ONZ? USA zachęcały Viktora Orbána",
-    "summary_cs": "",
+    "title_cs": "Kdo se stane generálním tajemníkem OSN? USA povzbuzovaly Viktora Orbána",
+    "summary_cs": "Volba nástupce Antónia Guterrese v čele OSN se stává předmětem geopolitického vyjednávání, do kterého USA zapojily i Viktora Orbána. Aktuálně jsou ve hře dvě vážné kandidátky, přičemž jedna vede v počtu hlasů, zatímco druhá čelí menšímu odporu ze strany států s právem veta. Spor se nevede pouze o jméno, ale o budoucí míru nezávislosti OSN v éře globálních konfliktů a soupeření mocností. USA se snaží skrze diplomacii s Maďarskem ovlivnit proces výběru v rámci širší strategie.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475074272": {
     "entry_id": 5475074272,
@@ -7819,11 +7806,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/omar-schillaci-nuovo-direttore-sky-sport/",
     "title_orig": "Il giornalista Omar Schillaci sarà il nuovo direttore di Sky Sport",
-    "title_cs": "Il giornalista Omar Schillaci sarà il nuovo direttore di Sky Sport",
-    "summary_cs": "",
+    "title_cs": "Novým ředitelem Sky Sport se stane novinář Omar Schillaci",
+    "summary_cs": "Italská pobočka Sky oznámila jmenování padesátiletého Omara Schillaciho novým ředitelem stanice Sky Sport. Schillaci ve funkci nahrazuje Federica Ferriho, který odchází vést deník Gazzetta dello Sport. Schillaci má s médii bohaté zkušenosti; ve Sky Sport působil již v letech 2004 až 2010 jako reportér a editor, později pracoval pro tituly jako GQ nebo Wired Italia. Před svým aktuálním povýšením zastával pozici zástupce ředitele Sky TG24 a vedl divizi Sky Content Factory zaměřenou na dokumentární tvorbu a hloubkové analýzy.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475082405": {
     "entry_id": 5475082405,
@@ -7835,6 +7822,149 @@
     "title_cs": "Pokud to dokáže každý, není to vzácné",
     "summary_cs": "Generativní AI narušuje hodnotu textové komunikace jako signálu schopností, protože technologie umožňuje komukoli vytvářet výstupy bez vynaložení lidského času a úsilí. Studie Arjuna Ramaniho a Whitney Zhang ukazuje, že AI zhoršuje prediktivní schopnost textu v profilech na LinkedIn pro odhad kvality pracovníků. Firmy a náboráři se v důsledku toho začínají spoléhat na „analogové“ faktory, jako jsou reference headhunterů a prokazatelná praxe, což znevýhodňuje talentované uchazeče bez konexí. Pro vzdělávací systém to představuje hrozbu, neboť nadměrné využívání AI studenty brání akumulaci lidského kapitálu. Pokud trh přestane na signály vylepšené AI reagovat, ocitnou se absolventi bez reálných dovedností i bez možnosti zaujmout zaměstnavatele.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475088326": {
+    "entry_id": 5475088326,
+    "published_at": "2026-12-09T12:31:55Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/09/eisenkot-israele-giustizia-riforma/",
+    "title_orig": "Il primo successo parlamentare della nuova maggioranza in Israele",
+    "title_cs": "První parlamentní úspěch nové většiny v Izraeli",
+    "summary_cs": "Nová vládní většina v izraelském parlamentu dosáhla svého prvního významného vítězství, když zrušila reformu jmenování soudců prosazenou Benjaminem Netanjahuem. K úspěchu hlasování přispěla i podpora ze strany arabských stran, což naznačuje nové politické spojenectví. Reforma původně měnila způsob výběru soudců ve prospěch vládní moci, což vyvolávalo značnou kontroverzi. Zrušení tohoto opatření je vnímáno jako zásadní obrat v právní politice země.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475092246": {
+    "entry_id": 5475092246,
+    "published_at": "2026-12-09T12:00:00Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "OSW – Ośrodek Studiów Wschodnich (PL)",
+    "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-09/niemcy-pierwszy-premier-landu-z-afd",
+    "title_orig": "Niemcy: pierwszy premier landu z AfD",
+    "title_cs": "Německo: první zemský premiér z AfD",
+    "summary_cs": "Zemský sněm v Magdeburku zvolil 8. prosince Ulricha Siegmunda ze strany Alternativa pro Německo (AfD) premiérem Saska-Anhaltska. Siegmund získal ve druhém kole tajné volby 44 hlasů z celkových 83, což je o pět více, než kolika mandáty disponuje samotná AfD (39 křesel). K vítězství mu stačilo minimálně 42 hlasů, přičemž pět poslanců se zdrželo. Výsledek je překvapivý, protože před volbou všechny ostatní parlamentní strany deklarovaly, že kandidáta AfD nepodpoří. Vzhledem k tajnosti procedury zůstává nejasné, kteří konkrétní poslanci Siegmundovi dopomohli k moci.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475109679": {
+    "entry_id": 5475109679,
+    "published_at": "2026-12-09T12:55:12Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Volksverpetzer (DE)",
+    "url": "https://volksverpetzer.de/aktuelles/bundesrat-mehrheit-afd-verbot/",
+    "title_orig": "Im Bundesrat steht die Mehrheit für die Prüfung des AfD-Verbots",
+    "title_cs": "Ve Spolkové radě existuje většina pro přezkum zákazu AfD",
+    "summary_cs": "Deset německých spolkových zemí oznámilo společný návrh v Bundesratu na vytvoření pracovní skupiny, která má posoudit šance na úspěch případného zákazu strany AfD. Tyto země disponují 42 ze 69 hlasů, přičemž ke schválení je potřeba 35 hlasů. Oznámení přichází v den, kdy byl Ulrich Siegmund zvolen prvním ministerským předsedou za AfD v Sasku-Anhaltsku. Cílem skupiny je prověřit právní podklady pro zahájení procesu u ústavního soudu.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475116856": {
+    "entry_id": 5475116856,
+    "published_at": "2026-12-09T09:17:18Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/yandex/articles/1107098/",
+    "title_orig": "Запас прочности. Октябрь в Yandex Cloud глазами команды облачной инфраструктуры",
+    "title_cs": "Rezerva stability. Říjnový Yandex Cloud očima týmu cloudové infrastruktury",
+    "summary_cs": "Tým cloudové infrastruktury Yandex Cloud analyzuje náročné období v říjnu, kdy platforma během pouhých tří dnů přišla o dvě zóny dostupnosti. Článek se zaměřuje na proces budování odolných systémů, které se nepřipravují na konkrétní havárie, ale na celé třídy selhání. Přestože byla zavedena řada ochranných mechanismů, realita ukázala, že ani dobrá příprava nemůže předvídat všechny scénáře. Text popisuje, které obranné systémy zafungovaly, ve kterých momentech bylo nutné ustoupit od standardních protokolů a jakou roli sehrála lidská rozhodnutí při řešení krize.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475116858": {
+    "entry_id": 5475116858,
+    "published_at": "2026-12-07T21:48:00Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1117150/",
+    "title_orig": "Strata — Qwen4-35B‑A3B на RTX 3070 8 ГБ (102 t/s)",
+    "title_cs": "Strata — Qwen4-35B-A3B na RTX 3070 8 GB (102 t/s)",
+    "summary_cs": "Autor popisuje překvapivé zjištění při testování modelu Qwen4 v rámci frameworku Strata na grafické kartě NVIDIA RTX 3070 s 8 GB paměti. Na tomto hardwaru se mu podařilo dosáhnout rychlosti generování textu až 102 tokenů za sekundu. Text zdůrazňuje, že ne všechny modely jsou stejně užitečné a efektivní, přičemž tento konkrétní případ překonal autorovo původní očekávání. Příspěvek slouží jako praktická ukázka výkonu specifických modelů na běžně dostupném spotřebitelském hardwaru. Čtenář je vybízen k dalšímu podrobnému studiu celého případu v navazujícím textu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475118034": {
+    "entry_id": 5475118034,
+    "published_at": "2026-12-09T13:01:36Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255424/spotify-ontslaat-400-mensen-en-wil-nederlands-kantoor-sluiten.html",
+    "title_orig": "Spotify ontslaat 400 mensen en wil Nederlands kantoor sluiten",
+    "title_cs": "Spotify ontslaat 400 mensen en wil Nederlands kantoor sluiten",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5475120815": {
+    "entry_id": 5475120815,
+    "published_at": "2026-12-09T12:59:00Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Heise Online Top (DE)",
+    "url": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "title_orig": "Linux-Lücke lässt lokale Apps fremde TCP-Ports kapern",
+    "title_cs": "Chyba v Linuxu umožňuje lokálním aplikacím ovládnout cizí TCP porty",
+    "summary_cs": "V jádrech operačního systému Linux byla identifikována bezpečnostní trhlina, která existuje již od roku 2017. Tato chyba umožňuje lokálně spuštěným aplikacím převzít síťový provoz (TCP porty) jiných procesů běžících ve stejném systému. Útočník by mohl tuto zranitelnost zneužít k odposlechu nebo manipulaci s daty jiných programů. Pro dotčená jádra je již k dispozici opravná záplata (patch), kterou by správci systémů měli neprodleně aplikovat.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475124807": {
+    "entry_id": 5475124807,
+    "published_at": "2026-12-09T13:00:00Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/china-anthropic-mythos-kimi",
+    "title_orig": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+    "title_cs": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5475125367": {
+    "entry_id": 5475125367,
+    "published_at": "2026-12-09T13:19:55Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/09/spotify-anima-gemella-musicale-ricerca/",
+    "title_orig": "Tantissimi utenti di Spotify sono in cerca del loro “Audio Twin”",
+    "title_cs": "Mnoho uživatelů Spotify hledá své „Audio Twin“",
+    "summary_cs": "Letošní funkce Spotify Wrapped vyvolala mezi uživateli vlnu zájmu o nalezení jejich anonymního „zvukového dvojčete“, tedy člověka s velmi podobným hudebním vkusem. V reakci na tuto funkci vznikly externí webové stránky, které se snaží tyto anonymní shody identifikovat a propojit. Původní funkce v aplikaci pouze naznačovala existenci takového uživatele bez možnosti přímého kontaktu. Fenomén ukazuje na silnou sociální dynamiku spojenou s personalizovanými daty o poslechu hudby.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475131375": {
+    "entry_id": 5475131375,
+    "published_at": "2026-12-09T13:13:41Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "Netzpolitik.org (DE)",
+    "url": "https://netzpolitik.org/2026/bundespolizei-bfdi-warnt-vor-ueberwachung-mit-kommerziellen-handy-standortdaten/",
+    "title_orig": "Bundespolizei: BfDI warnt vor Überwachung mit kommerziellen Handy-Standortdaten",
+    "title_cs": "Spolková policie: BfDI varuje před sledováním pomocí komerčních lokalizačních dat z mobilů",
+    "summary_cs": "Německý spolkový zmocněnec pro ochranu osobních údajů (BfDI) varuje před využíváním komerčních lokalizačních dat z mobilních aplikací pro účely sledování policií. Podle zpráv by německá policie mohla využívat nástroj Webloc k nákupu dat od brokerů, což BfDI považuje za právně nepřípustné, neboť k takovému postupu neexistuje platný zákonný základ. Tato data, původně sbíraná pro marketingové účely, umožňují vytvářet detailní pohybové profily zahrnující bydliště, pracoviště či návštěvy nemocnic. Ministerstvo vnitra odmítlo potvrdit či vyvrátit používání softwaru Webloc s odkazem na efektivitu vyšetřování. BfDI zdůrazňuje, že nákupem datových balíků dochází k zásahu do práv i u osob, které nejsou z ničeho podezřelé.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475131439": {
+    "entry_id": 5475131439,
+    "published_at": "2026-12-09T13:27:35Z",
+    "first_seen_at": "2026-12-09T13:31:15.253191Z",
+    "source_name": "LinuxFr.org (FR)",
+    "url": "https://linuxfr.org/news/dons-aux-associations-episode-15",
+    "title_orig": "Dons aux associations, épisode 15",
+    "title_cs": "Dary asociacím, 15. epizoda",
+    "summary_cs": "Podpora neziskových organizací zaměřených na svobodný software a digitální práva vyžaduje pravidelné finanční příspěvky, zejména pokud tyto subjekty zaměstnávají stálé pracovníky. Článek upozorňuje, že neziskové organizace s personálem čelí podobným rizikům jako podnikatelé a musí plánovat výdaje na mzdy a odvody několik měsíců dopředu. Mezi doporučené organizace s možností odpočtu daně ve Francii patří například Framasoft, Reporters Sans Frontières či Wikimédia France, zatímco u jiných, jako jsou April nebo La Quadrature du Net, odpočet možný není. Prosinec je pro tyto subjekty kritickým obdobím, kdy probíhá většina fundraisingových kampaní před koncem fiskálního roku. Autor rozlišuje mezi čistým darem bez protiplnění a crowdfundingem s odměnami.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
