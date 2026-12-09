@@ -5817,11 +5817,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/08/morto-fumettista-frank-miller/",
     "title_orig": "È morto Frank Miller",
-    "title_cs": "È morto Frank Miller",
-    "summary_cs": "",
+    "title_cs": "Zemřel Frank Miller",
+    "summary_cs": "Ve věku (neuvedeno) zemřel Frank Miller, který patřil k nejvýznamnějším komiksovým tvůrcům všech dob. Proslul především jako autor zásadních a vysoce oceňovaných příběhů o Batmanovi a Daredevilovi, které pomohly redefinovat moderní superhrdinský žánr. Mezi jeho nejznámější autorská díla patří kultovní série „Sin City“, známá svým specifickým vizuálním stylem. Jeho práce měla hluboký vliv nejen na svět komiksu, ale i na kinematografii. Zpráva o úmrtí této legendy zasáhla fanoušky i odbornou veřejnost po celém světě.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474226830": {
     "entry_id": 5474226830,
@@ -6703,6 +6703,19 @@
     "title_orig": "Massive Multiscale Simulation: Running Humans On Your Laptop",
     "title_cs": "Masivní multiscalární simulace: Spouštění lidí na vašem notebooku",
     "summary_cs": "Simulace lidské bytosti včetně mozku, těla a bezprostředního okolí v reálném čase na běžném notebooku je pravděpodobně fyzikálně možná díky využití líných datových struktur. Autor tvrdí, že klíčem k efektivitě je fakt, že většina mikroskopických detailů fyzikálních systémů se chová jako náhodný šum, a proto je lze počítat pouze v případě potřeby pro makroskopické výstupy. Navrhovaný inženýrský projekt spočívá v multiscalární simulaci, kde data z nižších úrovní, jako je molekulární dynamika či kvantové simulace reakčních míst, slouží jako parametry pro vyšší úrovně, například chemickou kinetiku buněk. Cílem je nahradit simulaci bilionů atomů vzorkováním z distribucí makroskopických proměnných, což by umožnilo modelovat toky metabolitů a elektrické vlastnosti neuronů bez neúnosných nároků na výpočetní výkon. Autor považuje běh simulovaných lidí za nejhodnotnější možné využití pokročilé AI typu LLM.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474727369": {
+    "entry_id": 5474727369,
+    "published_at": "2026-12-09T04:13:45Z",
+    "first_seen_at": "2026-12-09T04:33:24.866803Z",
+    "source_name": "Simon Willison's Newsletter",
+    "url": "https://simonw.substack.com/p/a-web-app-for-running-live-transcription",
+    "title_orig": "A web app for running live transcription through Cohere Transcribe 2",
+    "title_cs": "Webová aplikace pro živý přepis pomocí modelu Cohere Transcribe 2",
+    "summary_cs": "Společnost Cohere vydala novou rodinu modelů pro převod řeči na text Transcribe 2, která zahrnuje plnou verzi o velikosti 4,32 GB a variantu Nano o velikosti 933 MB pod licencí Apache 2.0. Autor Simon Willison s pomocí AI modelu Claude Opus 5.5 vytvořil webovou aplikaci, která tyto modely rozšiřuje o funkci živého přepisu. Aplikace simuluje reálný čas detekcí krátkých pauz v audiu a následným kontinuálním zpracováním segmentů až do délky 20 sekund. Díky komunitnímu úsilí se navíc podařilo zprovoznit kvantizovanou verzi modelu Nano ve WebAssembly, což umožňuje spouštět živý přepis přímo v prohlížeči. Modely dosahují výborných výsledků v žebříčku Hugging Face OpenASR a aplikace simonw/cohere-transcribe-ui je k dispozici na GitHubu.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
