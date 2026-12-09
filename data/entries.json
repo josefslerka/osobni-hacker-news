@@ -9133,10 +9133,10 @@
     "url": "https://vladafoltan.substack.com/p/breaking-nyt-trumpuv-rezim-nezverejnil",
     "title_orig": "‼️💥 Breaking: NYT: Trumpův režim nezveřejnil zásadní části Epstein Files",
     "title_cs": "‼️💥 Breaking: NYT: Trumpův režim nezveřejnil zásadní části Epstein Files",
-    "summary_cs": "",
+    "summary_cs": "Investigativní tým The New York Times zjistil, že archiv dokumentů k případu Jeffreyho Epsteina, který zveřejnilo Trumpovo ministerstvo spravedlnosti (DOJ), je neúplný a postrádá miliony stran. Ačkoliv režim deklaroval splnění úkolu publikováním 3,5 milionu stran, v archivu chybí klíčové materiály, jako jsou výslechy Epsteinovy asistentky Lesley Groff z roku 2007 nebo záznamy o lidech z jeho soukromých ostrovů. Zcela vynecháno bylo také vyšetřování úřadu DEA týkající se drog a prostituce a většina z dvanáctihodinového videozáznamu Steva Bannona s Epsteinem. Mezi chybějícími důkazy jsou i finanční dokumenty odkazující na platby mladým ženám a návrh dohody se Saúdskou Arábií z roku 2016. Žurnalisté identifikovali mezery pomocí křížových odkazů v již zveřejněných spisech a e-mailové komunikaci.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475473733": {
     "entry_id": 5475473733,
@@ -9223,10 +9223,88 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/andrew-tate-accusato-crimini-sessuali-minore-regno-unito/",
     "title_orig": "Andrew Tate è stato accusato nel Regno Unito di reati sessuali contro una ragazza minorenne",
-    "title_cs": "Andrew Tate è stato accusato nel Regno Unito di reati sessuali contro una ragazza minorenne",
+    "title_cs": "Andrew Tate byl ve Velké Británii obviněn ze sexuálních deliktů proti nezletilé dívce",
+    "summary_cs": "Britská prokuratura obvinila kontroverzního influencera Andrewa Tatea ze čtyř sexuálních deliktů proti dívce, které bylo v době činů v roce 2012 pouhých 15 let. Tate již ve Spojeném království čelí více než 40 dalším obviněním, včetně deseti případů znásilnění, obchodu s lidmi a šíření dětské pornografie. Aktuálně se nachází ve vazbě v USA, kde se svým bratrem Tristanem čeká na rozhodnutí o vydání, přičemž oba jsou vyšetřováni i v Rumunsku. Andrew Tate je předním představitelem tzv. „manosféry“ a je znám pro své misogynní postoje a radikální odpor k feminismu. Bratři Tateovi veškerá obvinění dlouhodobě odmítají.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475527890": {
+    "entry_id": 5475527890,
+    "published_at": "2026-12-09T19:30:35Z",
+    "first_seen_at": "2026-12-09T20:30:26.920418Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/what-surprised-us-in-2026/",
+    "title_orig": "What Surprised Us in 2026",
+    "title_cs": "Co nás překvapilo v roce 2026",
+    "summary_cs": "Rok 2026 přinesl v mezinárodních vztazích zásadní události, včetně odstranění venezuelského prezidenta Nicoláse Madura silami USA a vypuknutí války s Íránem. Pokračovaly konflikty mezi Ruskem a Ukrajinou i mezi Pákistánem a Afghánistánem, zatímco Čína a Severní Korea své vztahy utužovaly. Na poli technologií a politiky dominoval skandál Jensena Huanga a rychlý rozvoj umělé inteligence. Významným diplomatickým milníkem byl historický trilaterální summit mezi USA, Čínou a Ruskem. Magazín War on the Rocks tyto události podrobně analyzoval během celého roku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475535310": {
+    "entry_id": 5475535310,
+    "published_at": "2026-12-09T19:50:00Z",
+    "first_seen_at": "2026-12-09T20:30:26.920418Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/newsletter/religion-weekly/religion-weekly-update-dec-9-2026/",
+    "title_orig": "What is your civic personality?",
+    "title_cs": "What is your civic personality?",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": false
+  },
+  "5475536324": {
+    "entry_id": 5475536324,
+    "published_at": "2026-12-09T19:42:17Z",
+    "first_seen_at": "2026-12-09T20:30:26.920418Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/09/lia-pourrait-devenir-une-arme-contre-le-chiffrement-des-banques-selon-frank-elderson/",
+    "title_orig": "L’IA pourrait devenir une arme contre le chiffrement des banques, selon Frank Elderson",
+    "title_cs": "L’IA pourrait devenir une arme contre le chiffrement des banques, selon Frank Elderson",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5475547800": {
+    "entry_id": 5475547800,
+    "published_at": "2026-12-09T19:57:28Z",
+    "first_seen_at": "2026-12-09T20:30:26.920418Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/dwa-lata-nowej-syrii-asz-szara-nie-jest-zainteresowany-demokracja",
+    "title_orig": "Dwa lata nowej Syrii. „Asz-Szar'a nie jest zainteresowany demokracją”",
+    "title_cs": "Dwa lata nowej Syrii. „Asz-Szar'a nie jest zainteresowany demokracją”",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5475552074": {
+    "entry_id": 5475552074,
+    "published_at": "2026-12-09T19:51:56Z",
+    "first_seen_at": "2026-12-09T20:30:26.920418Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+    "title_orig": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+    "title_cs": "Obránci varují před zranitelností „NemesIIS“, Microsoft láme další rekord v rámci Patch Tuesday",
+    "summary_cs": "Bezpečnostní experti varují před závažnou zranitelností známou jako „NemesIIS“, která se týká webového serverového softwaru Internet Information Services (IIS) pro operační systém Windows. Tato chyba se stala prioritou pro firmy zabývající se reakcí na kybernetické incidenty. Microsoft v rámci aktuálního cyklu pravidelných oprav Patch Tuesday opět překonal rekordy v počtu řešených nedostatků. Zranitelnost představuje kritické riziko pro infrastruktury využívající IIS k provozu webových služeb.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475557764": {
+    "entry_id": 5475557764,
+    "published_at": "2026-12-09T20:04:00Z",
+    "first_seen_at": "2026-12-09T20:30:26.920418Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html",
+    "title_orig": "Hackers stelen patiëntengegevens van epilepsie- en slaapcentrum SEIN",
+    "title_cs": "Hackeři ukradli data pacientů z centra pro epilepsii a spánek SEIN",
+    "summary_cs": "Nizozemské expertní centrum pro epilepsii a spánkovou medicínu SEIN nahlásilo únik dat u jednoho ze svých dodavatelů. Během incidentu došlo ke zkopírování osobních údajů pacientů a rezidentů, které zahrnují jména, adresy a identifikační čísla občanů (BSN). Podle dostupných informací se útočníkům nepodařilo získat žádná zdravotní data. Instituce o narušení bezpečnosti informovala své klienty v rámci transparentního řešení datového úniku.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
