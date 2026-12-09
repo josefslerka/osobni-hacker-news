@@ -6441,11 +6441,11 @@
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/azar/numeros-pseudoaleatorios-solucion-ultima.html",
     "title_orig": "Los números aleatorios que no son tan aleatorios, aunque científicamente sí que hay una solución última",
-    "title_cs": "Los números aleatorios que no son tan aleatorios, aunque científicamente sí que hay una solución última",
-    "summary_cs": "",
+    "title_cs": "Náhodná čísla, která nejsou tak náhodná, ačkoliv věda nabízí konečné řešení",
+    "summary_cs": "Generátory náhodných čísel v herních automatech či šifrovacích systémech jsou často založeny na algoritmech, které lze při dostatečných znalostech předpovědět. Příkladem je Mersenne Twister u výherních automatů, jehož sekvenci dokázali podvodníci v casinech v San Luis odhadnout pomocí nahrávek z mobilního telefonu a získat tak vysoké výhry. Článek rozebírá historický vývoj od simulací neutronů metodou Monte Carlo až po moderní metody využívající k navýšení entropie fyzikální jevy, jako jsou lávové lampy ve společnosti Cloudflare nebo světlo z kvasarů. Skutečně certifikovanou náhodnost však nabízí až kvantový svět. Americký institut NIST v Coloradu například generuje 512 bitů certifikované náhodnosti měřením provázaných fotonů, čímž eliminuje jakoukoli možnost predikce.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474605713": {
     "entry_id": 5474605713,
@@ -6584,11 +6584,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/",
     "title_orig": "The year that local news becomes an investable asset",
-    "title_cs": "The year that local news becomes an investable asset",
-    "summary_cs": "",
+    "title_cs": "Rok, kdy se místní zpravodajství stává investičním aktivem",
+    "summary_cs": "Místní zpravodajství v USA prochází transformací z krizového sektoru v investiční příležitost. Od roku 2005 zanikla třetina novin, avšak rok 2027 přináší změnu díky vzniku fondů, jako je Local News Impact Investment Fund se základním kapitálem 21 milionů dolarů. Knight Foundation k tomuto posunu přispívá investicemi typu „program-related investment“, například půjčkou ve výši 5 milionů dolarů pro firmu Indiegraf nebo přímým majetkovým vstupem do Village Media. Knight Foundation v tomto případě drží 50% podíl v amerických pobočkách s cílem následně převést vlastnictví na lokální subjekty. Cílem těchto iniciativ je vytvořit udržitelný model, který přiláká tradiční kapitál a zajistí rozvoj technologií pro komunitní žurnalistiku.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474605724": {
     "entry_id": 5474605724,
