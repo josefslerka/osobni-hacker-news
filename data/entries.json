@@ -3132,19 +3132,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336797": {
-    "entry_id": 5473336797,
-    "published_at": "2026-12-02T11:21:07Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1115054/",
-    "title_orig": "IT, каким мы его знали, больше не существует",
-    "title_cs": "IT, jak jsme ho znali, již neexistuje",
-    "summary_cs": "Ruský trh s informačními technologiemi čelí bezprecedentnímu převisu nabídky práce nad poptávkou, přičemž v listopadu dosáhl index hh hodnoty 32,6 aktivních životopisů na jednu volnou pozici. Pro srovnání, v lednu 2025 byla tato hodnota pouze 10,3, což znamená trojnásobný nárůst konkurence za necelé dva roky. Podle metodiky portálu hh.ru je přitom za extrémně vysokou konkurenci považována již hodnota nad 12. Text varuje, že se nejedná o dočasný cyklus, ze kterého by měl přijít rychlý odraz, ale o hlubší strukturální změnu trhu, který již tolik IT specialistů nepotřebuje. Situaci pohánějí dvě vzájemně se posilující negativní smyčky.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336798": {
     "entry_id": 5473336798,
     "published_at": "2026-12-03T13:01:32Z",
@@ -6272,11 +6259,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
     "title_orig": "UK unveils rules to ban children under 16 from social media starting in May",
-    "title_cs": "UK unveils rules to ban children under 16 from social media starting in May",
-    "summary_cs": "",
+    "title_cs": "Velká Británie představila pravidla pro zákaz sociálních sítí dětem do 16 let od května",
+    "summary_cs": "Britská vláda oficiálně představila nová nařízení, která mají od května zakázat dětem mladším 16 let přístup k sociálním sítím. Tyto předložené předpisy jsou výsledkem několikaměsíční práce britské exekutivy, která přípravu návrhu oznámila již v červnu letošního roku. Iniciativa reaguje na rostoucí obavy o bezpečnost dětí online a jejich duševní zdraví. Pravidla by měla definovat odpovědnost platforem za ověřování věku uživatelů. Detaily o vymáhání a sankcích za nedodržování budou součástí finální implementace.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474511002": {
     "entry_id": 5474511002,
@@ -7156,11 +7143,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/regno-unito-divieto-social-minori-16-anni-maggio-2027/",
     "title_orig": "Il Regno Unito vieterà i social ai minori di 16 anni da maggio",
-    "title_cs": "Il Regno Unito vieterà i social ai minori di 16 anni da maggio",
-    "summary_cs": "",
+    "title_cs": "Spojené království zakáže sociální sítě nezletilým do 16 let od května",
+    "summary_cs": "Britská vláda stanovila oficiální datum pro zavedení zákazu přístupu k sociálním sítím pro děti mladší 16 let na květen příštího roku. Přestože je již znám termín účinnosti tohoto opatření, úřady zatím nezveřejnily konkrétní seznam platforem, kterých se bude regulace týkat. Cílem tohoto kroku je zvýšit ochranu nezletilých v digitálním prostředí. Očekává se, že seznam dotčených služeb bude upřesněn v nadcházejících měsících před samotným spuštěním omezení. Celý proces přípravy doprovází diskuse o vymahatelnosti a dopadu na technologické giganty.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474875372": {
     "entry_id": 5474875372,
@@ -7260,11 +7247,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/trieste-uomo-pakistano-arrestato-violenza-domestica-sessuale-moglie-figlie/",
     "title_orig": "A Trieste un uomo è stato arrestato con l’accusa di aver segregato per anni la moglie e le figlie e di aver violentato una di loro",
-    "title_cs": "A Trieste un uomo è stato arrestato con l’accusa di aver segregato per anni la moglie e le figlie e di aver violentato una di loro",
-    "summary_cs": "",
+    "title_cs": "V Terstu byl zatčen muž obviněný z toho, že roky věznil svou manželku a dcery a jednu z nich znásilňoval",
+    "summary_cs": "V italském Terstu byl zatčen padesátiletý Pákistánec, který je obviněn z dlouholetého věznění své manželky a dcer a opakovaného znásilňování jedné z nich. Podle výpovědí obětí jim muž dovoloval opustit dům jen jednou měsíčně a od roku 2023 je vybavoval mikrofonem, aby mohl sledovat jejich konverzace. Dvěma starším dcerám zakázal studovat střední školu a jedné z nich se pokusil vnutit domluvený sňatek. Případ vyšel najevo poté, co se ženám podařilo uprchnout na nedalekou policejní stanici, načež byl aktivován krizový protokol „Codice Rosso“. Obviněný, který je nyní ve vazbě, veškeré násilí popírá a omezování svobody se snaží bagatelizovat.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474918451": {
     "entry_id": 5474918451,
@@ -7455,11 +7442,11 @@
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/273020/nextcloud-va-integrer-tchap-et-visio-dariane-dans-sa-suite/",
     "title_orig": "Nextcloud va intégrer Tchap et Visio d’Ariane dans sa suite",
-    "title_cs": "Nextcloud va intégrer Tchap et Visio d’Ariane dans sa suite",
-    "summary_cs": "",
+    "title_cs": "Nextcloud integruje Tchap a Visio od Ariane do svého balíku",
+    "summary_cs": "Německá společnost Nextcloud oznámila integraci francouzských státních nástrojů pro komunikaci Tchap a Visio do své platformy Nextcloud Hub. Tato integrace je určena výhradně pro orgány veřejné správy, jejichž zaměstnanci mají k těmto službám přístup, a vzniká ve spolupráci s partnery jako Sopra Steria či Smile. Cílem je nabídnout plnohodnotnou svobodnou alternativu k řešení „La Suite Numérique“ od vládní agentury Ariane (dříve DINUM). Projekt podporuje i francouzské ministerstvo vnitra, které v Nextcloudu vidí cestu, jak se vymanit ze závislosti na velkých technologických gigantech. První kroky integrace jsou naplánovány na únor 2027.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474953605": {
     "entry_id": 5474953605,
@@ -7506,8 +7493,8 @@
     "first_seen_at": "2026-12-09T10:31:26.483693Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/newsletter/1735ff5ed1bd2db4210921537c5574d2/",
-    "title_orig": "-16 🎄 Un regalo al giorno",
-    "title_cs": "-16 🎄 Un regalo al giorno",
+    "title_orig": "Un regalo al giorno -16",
+    "title_cs": "Un regalo al giorno -16",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
@@ -7533,10 +7520,153 @@
     "source_name": "Tweakers (NL)",
     "url": "https://tweakers.net/nieuws/255418/anthropic-blokkeert-claude-voor-onderzoek-naar-kraken-van-encryptie.html",
     "title_orig": "Anthropic blokkeert Claude voor onderzoek naar kraken van encryptie",
-    "title_cs": "Anthropic blokkeert Claude voor onderzoek naar kraken van encryptie",
-    "summary_cs": "",
+    "title_cs": "Anthropic blokuje Claude pro výzkum prolamování šifrování",
+    "summary_cs": "Společnost Anthropic upravila svůj AI model Claude tak, aby aktivně blokoval kryptografický výzkum, který by mohl vést k prolamování šifrování. Toto opatření je cílené na prevenci zneužití umělé inteligence k aktivitám ohrožujícím digitální bezpečnost. Firma však zároveň zdůrazňuje, že standardní výukové a vědecké aktivity v oblasti kryptografie zůstávají povoleny. Claude tak může nadále pomáhat s učením, vysvětlováním, implementací či vývojem zcela nových kryptografických metod, pokud tyto nevedou k destrukci stávajících šifrovacích standardů.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
+  },
+  "5474981820": {
+    "entry_id": 5474981820,
+    "published_at": "2026-12-09T10:24:35Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Pluralistic (Cory Doctorow)",
+    "url": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
+    "title_orig": "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
+    "title_cs": "Pluralistic: Veřejná doména roku 2027 je MONSTRUM (9. prosince 2026)",
+    "summary_cs": "Autor kritizuje zákon Sonny Bono Copyright Act z roku 1998, který zpětně prodloužil autorská práva v USA o 20 let, čímž podle něj způsobil kulturní katastrofu a zmrazení kolektivní paměti. Hlavním hybatelem této legislativy byla společnost Disney, která se snažila ochránit své rané kreslené filmy s Mickey Mousem, přestože sama zbohatla na remixování děl z veřejné domény. K obratu došlo až 1. ledna 2019, kdy se po desetiletích aktivismu veřejná doména znovu otevřela díly z roku 1923. Od té doby se každoročně uvolňují další práce a rok 2027 slibuje obzvlášť bohatou úrodu děl z roku 1931 a zvukových nahrávek z roku 1926. Text vyzdvihuje práci badatelů z Duke University, kteří pomohli zvýšit povědomí o škodlivosti neustálého prodlužování autorských práv.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474985091": {
+    "entry_id": 5474985091,
+    "published_at": "2026-12-09T10:32:47Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/posiedzenie-parlamentarnego-zespolu-praw-kobiet",
+    "title_orig": "Które aborcje są legalne? Wiemy, co działo się na posiedzeniu Zespołu Praw Kobiet w Sejmie",
+    "title_cs": "Které potraty jsou legální? Víme, co se dělo na zasedání týmu pro práva žen v Sejmu",
+    "summary_cs": "Polské ministerstvo zdravotnictví plánuje zřídit tým odborníků, který má jasně definovat legálnost potratů v případech indukce asystolie plodu. Na zasedání parlamentního týmu pro práva žen zdůraznil profesor Maciej Socha, že lékaři by měli jednat „s pacientkou, a nikoli za ni“. Debata se soustředí na vyjasnění právních nejasností, které v současnosti komplikují práci lékařů a přístup žen k legálnímu přerušení těhotenství. Server OKO.press informuje, že cílem resortu je odstranit nejistotu ohledně konkrétních medicínských zákroků. Toto jednání je součástí širší snahy o reformu a zpřesnění pravidel v oblasti reprodukčních práv v Polsku.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474985724": {
+    "entry_id": 5474985724,
+    "published_at": "2026-12-09T10:43:36Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Eurozine",
+    "url": "https://www.eurozine.com/open-letter-from-european-cultural-journals-on-freedom-of-expression-in-the-czech-cultural-field/",
+    "title_orig": "Open letter from European cultural journals on freedom of expression in the Czech cultural field",
+    "title_cs": "Otevřený dopis evropských kulturních časopisů o svobodě projevu v české kultuře",
+    "summary_cs": "Skupina evropských kulturních časopisů vyjádřila v otevřeném dopise znepokojení nad rozhodnutím Ministerstva kultury ČR vyloučit ze státní podpory periodika, která publikují politické zpravodajství a komentáře. Signatáři dopisu tento krok považují za formu finančního nátlaku, který má ochlazující účinek na svobodu projevu v české kulturní sféře. Kritizují nové podmínky, které znemožňují čerpat dotace titulům věnujícím se aktuálnímu politickému dění. Podle autorů dopisu je takové rozdělování kultury a politiky umělé a ohrožuje nezávislou žurnalistiku. Výzva apeluje na zachování plurality názorů a podporu děl, která reflektují společenskou realitu.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474990638": {
+    "entry_id": 5474990638,
+    "published_at": "2026-12-09T10:40:39Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/09/battaglia-come-abitiamo-gli-alberghi/",
+    "title_orig": "Come abitiamo gli alberghi",
+    "title_cs": "Jak obýváme hotely",
+    "summary_cs": "Italský text se zamýšlí nad tím, jakým způsobem lidé tráví čas v hotelích a jak se tento zážitek v průběhu let proměnil. Autor vychází z vlastní zkušenosti, kdy mu z jedné dovolené nezůstaly žádné vzpomínky kromě jediné fotografie, a rozhodl se proto pátrat u profesionálů v oboru. Zpovídal recepční, pokojské a správce hotelů, aby zjistil, jak se chování a návyky hostů změnily v čase. Rozhovory nabízejí pohled do zákulisí ubytovacích služeb a odkrývají proměny lidské interakce v anonymním prostředí hotelových pokojů. Článek je sondou do historie cestování a proměny kultury volného času optikou těch, kteří o turisty pečují.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474991992": {
+    "entry_id": 5474991992,
+    "published_at": "2026-12-09T10:43:39Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Übermedien (DE)",
+    "url": "https://uebermedien.de/123208/druck-mir-den-fake-vom-tod/",
+    "title_orig": "Druck mir den Fake vom Tod",
+    "title_cs": "Vytiskni mi ten podvod o smrti",
+    "summary_cs": "Vydavatelství Alles Gute Verlag z Wolfsburgu uplatňuje podle článku vysoce neetický obchodní model založený na šíření nepravdivých informací o úmrtí celebrit. Mezi oběti jejich dezinformačních titulků patří například známý moderátor Florian Silbereisen, bývalý kancléř Gerhard Schröder nebo princezna Beatrix. Časopisy jsou graficky upraveny tak, aby u čtenářů vyvolaly klamný dojem, že daná osobnost zemřela, což má za cíl zvýšit prodej výtisků. Text tento postup označuje za obzvláště zákeřný způsob podnikání, který parazituje na známosti veřejných figur. Autor upozorňuje na opakující se vzorec těchto falešných zpráv v německém bulvárním prostředí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474994657": {
+    "entry_id": 5474994657,
+    "published_at": "2026-12-09T10:47:22Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255414/uwv-ai-kost-banen-bij-klantenservice-en-creatieve-beroepen.html",
+    "title_orig": "UWV: AI kost banen bij klantenservice en creatieve beroepen",
+    "title_cs": "UWV: AI stojí pracovní místa v zákaznickém servisu a kreativních profesích",
+    "summary_cs": "Nizozemský úřad pro zaměstnanost (UWV) na základě analýzy dávek v nezaměstnanosti, volných pracovních míst a vývoje zaměstnanosti identifikoval sektory nejvíce ohrožené umělou inteligencí. Podle závěrů studie AI již nyní stojí pracovní místa zejména v oblasti zákaznického servisu, reklamy, marketingu a ve finančních odděleních. Navzdory těmto lokálním dopadům však úřad uvádí, že k masivním vlnám propouštění na celostátní úrovni zatím nedochází. Zpráva se soustředí na konkrétní profesní skupiny, kde automatizace nahrazuje lidskou práci nejrychleji. Výzkum ukazuje, že proměna trhu práce pod vlivem AI je postupný proces zasahující specifické administrativní a kreativní pozice.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475002217": {
+    "entry_id": 5475002217,
+    "published_at": "2026-12-09T11:01:00Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Aeon",
+    "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+    "title_orig": "The mystery of ‘Green Arabia’",
+    "title_cs": "Záhada „Zelené Arábie“",
+    "summary_cs": "Krátký dokumentární snímek z produkce Aeon Video zkoumá oblast „Empty Quarter“ na Arabském poloostrově a její historický význam. Tato dnes nehostinná pouštní oblast nabízí archeologické a environmentální důkazy o tom, že se zde v minulosti nacházela zelená krajina. Výzkum naznačuje, že dávní lidé při migraci nehledali pouze příznivé klima, ale řídili se i dalšími faktory, které formovaly jejich osídlení. Video přibližuje poznatky o pravěké Arábii a snaží se rozkrýt, jak tehdejší populace reagovala na proměnlivé přírodní podmínky. Snímek je dostupný ke shlédnutí přímo na platformě Aeon.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475002671": {
+    "entry_id": 5475002671,
+    "published_at": "2026-12-09T11:01:30Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/09/iran-chiusure-risparmio-carburante/",
+    "title_orig": "In Iran oggi è tutto chiuso, per risparmiare carburante",
+    "title_cs": "V Íránu je dnes vše zavřené, aby se ušetřilo palivo",
+    "summary_cs": "Íránská vláda vyhlásila den pracovního klidu a uzavřela veřejné instituce v reakci na kritický nedostatek zemního plynu v zemi. Tato situace je důsledkem dlouhodobých energetických problémů, které se vyostřily v souvislosti s probíhajícím konfliktem s Izraelem a Spojenými státy. Opatření má za cíl snížit spotřebu paliva v době, kdy země bojuje s vážnými výpadky v dodávkách energie. Přestože je Írán bohatý na suroviny, chronický nedostatek plynu nutí vedení státu k těmto drastickým krokům k úspoře zdrojů. Krátká zpráva zdůrazňuje, že se jedná o přímý důsledek geopolitického napětí a hospodářské zátěže způsobené válkou.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475009180": {
+    "entry_id": 5475009180,
+    "published_at": "2026-12-09T11:00:00Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Stratechery (Ben Thompson)",
+    "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+    "title_orig": "iOS and AI, The App Inversion, AI Abstraction",
+    "title_cs": "iOS a AI, inverze aplikací, abstrakce AI",
+    "summary_cs": "Technologický analytik Mark Gurman tvrdí, že operační systém iOS vyžaduje zásadní přehodnocení z hlediska integrace umělé inteligence. Autor příspěvku s tímto názorem souhlasí a jde ještě dále, když označuje softwarovou pozici společnosti Apple za kritičtější, než si uvědomuje samotná firma. Hlavním tématem je tzv. inverze aplikací a abstrakce pomocí AI, které by měly změnit způsob, jakým uživatelé interagují s mobilními zařízeními. Text naznačuje, že stávající model iOS nemusí být pro nadcházející éru umělé inteligence dostatečně flexibilní. Apple podle autora čelí výzvě, jak integrovat AI funkce tak, aby nezůstal pozadu za konkurencí.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475011819": {
+    "entry_id": 5475011819,
+    "published_at": "2026-12-09T11:15:35Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "ChinaTalk (Jordan Schneider)",
+    "url": "https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter",
+    "title_orig": "The Rare Earths Industry Has a Grifter Problem",
+    "title_cs": "Odvětví vzácných zemin má problém s podvodníky",
+    "summary_cs": "Průmysl vzácných zemin, kritický pro technologie od iPhonů po elektromobily, čelí podle autora anonymního příspěvku vlně podvodného jednání. Příkladem je společnost Evolution Metals, která se prezentuje jako patriotický podnik s dodavatelským řetězcem nezávislým na Číně, ačkoliv ji údajně řídí usvědčení zločinci zapletení do Ponziho schémat. Analýza Capybara Research odhalila v Evolution Metals rozsáhlé podvody s cennými papíry i zneužívání vnitřních informací. Autor varuje, že sektor je zaplaven „griftery“, kteří lžou o svých schopnostech a ložiscích, což zneužívá neznalost amatérských investorů. Srovnání například ukazuje, že projekt Round Top Mountain v Texasu má sice deklarovanou hodnotu 1,56 miliardy dolarů, ale jeho koncentrace vzácných prvků je ve skutečnosti stovkykrát nižší než u fungujících dolů, jako je australský Mt. Weld.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475022217": {
+    "entry_id": 5475022217,
+    "published_at": "2026-12-09T11:01:10Z",
+    "first_seen_at": "2026-12-09T11:30:46.334622Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/the-abundance-left-is-flirting-with",
+    "title_orig": "The Abundance Left Is Flirting With Trump's Theory of Power",
+    "title_cs": "Levice hojnosti koketuje s Trumpovou teorií moci",
+    "summary_cs": "Schválení zákona BAAJA (Bipartisan American Affordability and Jobs Act) představuje nečekané spojenectví mezi americkou pravicí a částí levice, které usiluje o zrychlení velkých infrastrukturních projektů. Zatímco konzervativci vidí v zákoně nástroj k odstranění regulačních překážek pro podnikání, progresivní křídlo pod heslem „hojnosti“ prosazuje růst a nižší náklady na energie jako alternativu k regulacím Green New Deal. Zákon získal podporu 249 hlasů ve Sněmovně reprezentantů, včetně 46 demokratů, což je v silně polarizovaném Kongresu neobvyklý výsledek. Mezi navrhovaná opatření patří například omezení soudních žalob proti vládním rozhodnutím, reforma veřejné služby pro snazší propouštění zaměstnanců či omezení veřejné účasti na územních rozhodnutích. Tento posun levice k politice zaměřené na produkci a růst může být strategií pro prezidentské volby v roce 2028.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
