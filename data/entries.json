@@ -3197,19 +3197,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336804": {
-    "entry_id": 5473336804,
-    "published_at": "2026-12-02T07:15:29Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/pt/articles/1097392/",
-    "title_orig": "Секретный рецепт крабсбургера: AES под особым соусом в RTL87xx",
-    "title_cs": "Tajný recept na Krabsburger: AES pod speciální omáčkou v RTL87xx",
-    "summary_cs": "Autor se věnuje problematice reverzního inženýrství u zařízení s čipy Realtek řady RTL87xx, kde výrobce používá nedokumentovanou modifikaci šifrovacího algoritmu AES. Přestože může mít analytik k dispozici veškerá data včetně zašifrovaného firmwaru, kódu ROM i všech klíčů a hesel k ladění přes JTAG, nad zařízením nelze získat plnou kontrolu. Problém tkví v tom, že modifikovaný algoritmus je implementován přímo v křemíku jako hardwarový blok mikročipu. To znemožňuje běžnou softwarovou analýzu a reprodukci algoritmu, což vyvolává otázku, jakým způsobem lze takto skrytý mechanismus efektivně analyzovat.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336805": {
     "entry_id": 5473336805,
     "published_at": "2026-12-04T07:01:47Z",
@@ -6805,11 +6792,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/vevo-chiusura/",
     "title_orig": "Vevo, noto servizio di distribuzione di video musicali, ha annunciato che chiuderà",
-    "title_cs": "Vevo, noto servizio di distribuzione di video musicali, ha annunciato che chiuderà",
-    "summary_cs": "",
+    "title_cs": "Vevo, známá služba pro distribuci hudebních videí, oznámila ukončení činnosti",
+    "summary_cs": "Platforma Vevo, která byla založena v prosinci před 17 lety společnostmi Universal a Sony, ukončí k 30. březnu svůj provoz. Služba vznikla v roce 2009 s cílem sjednotit distribuci videoklipů a příjmů z reklamy u velkých vydavatelství. Ačkoliv již v roce 2018 zrušila své vlastní aplikace a přesunula většinu aktivit na YouTube, kde má její kanál 20 milionů odběratelů, nyní dozorčí rada rozhodla o úplném ukončení servisu. Důvody tohoto kroku nebyly specifikovány, nicméně firma ujistila uživatele, že všechna dosud nahraná videa zůstanou na YouTube i nadále dostupná. Warner se k platformě připojil v roce 2016, ale svá videa na YouTube spravoval nezávisle.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474777847": {
     "entry_id": 5474777847,
@@ -6831,11 +6818,11 @@
     "source_name": "Journal du Hacker (FR)",
     "url": "https://blog.hoppr.tech/blogs/2026-12-08-retour-devfest-lyon-2026-12",
     "title_orig": "Retour DevFest Lyon 2026 1/2",
-    "title_cs": "Retour DevFest Lyon 2026 1/2",
-    "summary_cs": "",
+    "title_cs": "Návrat z DevFest Lyon 2026 1/2",
+    "summary_cs": "V pátek 4. prosince se v prostorách Palais de la Bourse uskutečnil druhý ročník technologické konference DevFest Lyon. Společnost HoppR, která se zúčastnila již prvního ročníku, letos vystoupila v roli sponzora. Cílem této podpory je rozvoj technologického ekosystému v Lyonu a posílení místní komunity. Text stručně informuje o konání akce a zapojení konkrétního partnera bez dalších technických podrobností.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474782024": {
     "entry_id": 5474782024,
@@ -6844,11 +6831,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/wir-befreien-informationen-den-ueberwachern-auf-der-spur/",
     "title_orig": "Wir befreien Informationen: Den Überwachern auf der Spur",
-    "title_cs": "Wir befreien Informationen: Den Überwachern auf der Spur",
-    "summary_cs": "",
+    "title_cs": "Osvobozujeme informace: Na stopě slídilům",
+    "summary_cs": "Německá policie a bezpečnostní složky, jako například LKA Mecklenburg-Vorpommern, využívají nelegální data z reklamních sítí ke sledování občanů. Podle zjištění serveru netzpolitik.org dochází k masivnímu zneužívání údajů z běžných aplikací pro počasí, seznamování či her, které uživatelé poskytli pouze pro účely marketingu. Datoví brokeři tyto informace o pohybu osob prodávají úřadům, což umožňuje sledovat návštěvy nemocnic, demonstrací či náboženských míst. Vláda a devět spolkových zemí odmítají o těchto praktikách poskytovat informace s odkazem na bezpečnost státu. Redakce netzpolitik.org proto žádá veřejnost o finanční podporu ve výši 334 722 eur pro pokračování v nezávislém vyšetřování.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474789181": {
     "entry_id": 5474789181,
@@ -6896,11 +6883,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/09/houthi-attacco-kingdom-tower-riyad/",
     "title_orig": "Gli Houthi hanno colpito un noto grattacielo di Riyad",
-    "title_cs": "Gli Houthi hanno colpito un noto grattacielo di Riyad",
-    "summary_cs": "",
+    "title_cs": "Húthíové zasáhli známý mrakodrap v Rijádu",
+    "summary_cs": "Jeden ze symbolů hlavního města Saúdské Arábie, mrakodrap Kingdom Tower, se stal terčem útoku jemenských povstalců Húthíů. Incident si podle dostupných informací vyžádal 13 zraněných osob. Útok představuje další eskalaci napětí v regionu a útok na významnou civilní dominantu Rijádu. Podrobnosti o rozsahu škod na samotné budově nebyly bezprostředně po útoku v textu specifikovány.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474798120": {
     "entry_id": 5474798120,
@@ -6909,11 +6896,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/episodes/ep-532-1-140-possibilita-di-essere-umani-come-minimo/",
     "title_orig": "Ep. 532 – 1.140 possibilità di essere umani (come minimo)",
-    "title_cs": "Ep. 532 – 1.140 possibilità di essere umani (come minimo)",
-    "summary_cs": "",
+    "title_cs": "Ep. 532 – Minimálně 1 140 možností, jak být člověkem",
+    "summary_cs": "Kniha „Iperdiversità“ od Francesca Billariho, vydaná nakladatelstvím Sellerio, se zabývá revolucemi, které zásadně proměnily lidský způsob soužití. Autor v díle zkoumá koncept hyperdiverzity a různé cesty lidské existence v moderním světě. Text odkazuje na konkrétní epizodu podcastu či pořadu, který tuto publikaci a její pohled na sociální změny představuje. Zaměřuje se na demografické a společenské proměny, které formují současnou identitu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5474798121": {
     "entry_id": 5474798121,
@@ -6953,5 +6940,148 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": false
+  },
+  "5474812916": {
+    "entry_id": 5474812916,
+    "published_at": "2026-12-08T09:55:46Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1117338/",
+    "title_orig": "«Орды орков у ворот. Нужно удержать оборону»: SQLite 3.54.1 стала последней, полностью написанной человеком",
+    "title_cs": "„Hordy skřetů u bran. Musíme udržet obranu“: SQLite 3.54.1 je poslední verzí napsanou zcela člověkem",
+    "summary_cs": "Tvůrce SQLite Richard Hipp oznámil, že verze databázového systému SQLite 3.54.1 je posledním vydáním vytvořeným výhradně lidmi. Vývojářský tým se rozhodl nasadit agenty s umělou inteligencí kvůli extrémnímu nárůstu automaticky generovaných hlášení o chybách. Zatímco dříve projekt dostával přibližně 3 až 4 hlášení denně, nyní jich přichází až 40 za den. Toto rozhodnutí je reakcí na nutnost zvládnout neúměrnou pracovní zátěž spojenou s filtrováním podnětů z AI nástrojů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474816155": {
+    "entry_id": 5474816155,
+    "published_at": "2026-12-09T06:30:00Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "El Orden Mundial (ES)",
+    "url": "https://elordenmundial.com/israel-gobierno-eisenkot-politica-exterior-oriente-proximo/",
+    "title_orig": "Israel, ¿hacia una nueva política exterior con Eisenkot?",
+    "title_cs": "Izrael, k nové zahraniční politice s Eisenkotem?",
+    "summary_cs": "Navrhovaná opoziční vláda vedená bývalým náčelníkem generálního štábu izraelské armády Gadi Eisenkotem by mohla zbavit Benjamina Netanjahua moci. Ačkoliv se očekává změna v metodách izraelské politiky za hranicemi státu, samotná podstata a cíle zahraničního směřování země by podle analýzy zůstaly v zásadě nezměněny. Eisenkotův nástup by tedy představoval spíše taktický a personální obrat než zásadní revizi dlouhodobé izraelské strategie.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474816156": {
+    "entry_id": 5474816156,
+    "published_at": "2026-12-09T06:00:00Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "El Orden Mundial (ES)",
+    "url": "https://elordenmundial.com/vox-alianzas-internacionales-politica-exterior-espana/",
+    "title_orig": "Las alianzas de Vox: una internacional conservadora para influir en España",
+    "title_cs": "Aliance strany Vox: konzervativní internacionála pro vliv ve Španělsku",
+    "summary_cs": "Španělská pravicová strana Vox se připravuje na možnou účast v koaliční vládě vedené Lidovou stranou (PP). V případě úspěchu hodlá Vox využít svou rozsáhlou síť zahraničních partnerů, kterou budoval několik let, k posílení svého vlivu. Realizace těchto plánů však nebude snadná, neboť strana bude muset čelit soupeření s lidovci a rizikům vnitřních rozporů. Článek naznačuje, že mezinárodní vazby mají sloužit jako nástroj k prosazování konzervativní agendy na domácí scéně.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474825648": {
+    "entry_id": 5474825648,
+    "published_at": "2026-12-09T06:52:51Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255412/gta-vi-nu-speelbaar-op-samsung-smart-tvs-console-niet-nodig.html",
+    "title_orig": "GTA VI nu speelbaar op Samsung-smart-tv’s, console niet nodig",
+    "title_cs": "GTA VI je nyní hratelné na chytrých televizorech Samsung, konzole není potřeba",
+    "summary_cs": "Společnost Microsoft zpřístupnila hru Grand Theft Auto VI prostřednictvím aplikace XBOX na moderních chytrých televizorech značky Samsung. Tato novinka umožňuje majitelům kompatibilních zařízení hrát titul bez nutnosti vlastnit herní konzoli, čímž se rozšiřuje dostupnost této populární série pro širší publikum. Ačkoliv fyzický hardware v podobě konzole odpadá, hráči si musí samotnou hru stále zakoupit. Služba využívá cloudové nebo digitální distribuce integrované přímo do televizního rozhraní.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474829562": {
+    "entry_id": 5474829562,
+    "published_at": "2026-12-09T07:07:32Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/272989/la-contrebande-de-puces-nvidia-vers-la-chine-passe-de-plus-en-plus-par-leurope/",
+    "title_orig": "La contrebande de puces NVIDIA vers la Chine passe de plus en plus par l’Europe",
+    "title_cs": "Pašování čipů NVIDIA do Číny probíhá stále častěji přes Evropu",
+    "summary_cs": "Čínské společnosti obcházejí americké restrikce na vývoz pokročilých AI čipů využíváním nových pašeráckých tras vedoucích přes Německo, Velkou Británii, Dánsko a Francii. Poté, co úřady v USA zpřísnily kontroly v jihovýchodní Asii, začali prostředníci využívat evropské kanály, kde jsou kontroly prodeje méně přísné než u asijských zákazníků. Čipy jsou odesílány do Evropy, následně do Hongkongu a odtud do pevninské Číny. Tento komplikovanější způsob dopravy, kdy se místo hotových serverů často posílají jednotlivé čipy, přispěl k tomu, že se cena nejžádanějších komponent za šest měsíců zdvojnásobila. Situaci komplikují i podezření vůči singapurské firmě Megaspeed, která je od 23. listopadu na americkém sankčním seznamu kvůli údajnému napojení na čínské rozvědky.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474831297": {
+    "entry_id": 5474831297,
+    "published_at": "2026-12-09T07:08:00Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/episodes/ep-1344-in-germania-e-caduto-un-altro-muro-e-le-altre-storie-di-oggi/",
+    "title_orig": "Ep. 1344 – In Germania è caduto un altro muro e le altre storie di oggi",
+    "title_cs": "Ep. 1344 – In Germania è caduto un altro muro e le altre storie di oggi",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474831298": {
+    "entry_id": 5474831298,
+    "published_at": "2026-12-09T07:07:57Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/09/mercoledi-9-dicembre-3/",
+    "title_orig": "Mercoledì 9 dicembre",
+    "title_cs": "Mercoledì 9 dicembre",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5474831299": {
+    "entry_id": 5474831299,
+    "published_at": "2026-12-09T07:00:12Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/09/peanuts-2026-dicembre-09/",
+    "title_orig": "Peanuts 2026 dicembre 09",
+    "title_cs": "Peanuts 9. prosince 2026",
+    "summary_cs": "Peanuts, nejslavnější komiksový strip na světě, vytvořený Charlesem Schulzem, je i po autorově smrti v roce 2000 stále celosvětově populární. Postavy jako Charlie Brown, Snoopy či Linus se staly kulturními ikonami, jejichž obavy a nejistoty rezonují u dospělých čtenářů, zatímco děti oceňují jejich dětskou něhu. V Itálii jsou tyto stripy denně publikovány v deníku Il Post. Samotný název komiksu vybral distributor podle dětského publika v televizní show, ačkoliv Schulzovi se údajně nikdy nelíbil. Článek připomíná hluboký vliv aforismů a consuetudinis těchto postav na každodenní život a média po celém světě.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474831538": {
+    "entry_id": 5474831538,
+    "published_at": "2026-12-09T06:57:41Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/09/violence-at-albanias-protests-wont-bring-change-closer/bi/",
+    "title_orig": "Violence at Albania’s Protests Won’t Bring Change Closer",
+    "title_cs": "Násilí při albánských protestech změnu nepřiblíží",
+    "summary_cs": "Násilné akce během protestů v Albánii, zahrnující házení kamenů a Molotovových koktejlů, paradoxně oslabují pozici demonstrantů volajících po změně. Tato agresivita totiž podle textu legitimizuje tvrdé policejní zásahy proti účastníkům. Autor argumentuje, že mnohem efektivnějším způsobem, jak dosáhnout skutečného společenského nebo politického posunu, je nenásilný odpor. Text varuje, že eskalace násilí v ulicích spíše nahrává silovým složkám, než aby vedla k naplnění požadavků protestujících.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474831539": {
+    "entry_id": 5474831539,
+    "published_at": "2026-12-09T06:55:06Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/09/nationalists-without-borders-how-europes-far-right-found-an-american-megaphone/rd/",
+    "title_orig": "Nationalists Without Borders: How Europe’s Far Right Found an American Megaphone",
+    "title_cs": "Nacionalisté bez hranic: Jak evropská krajní pravice našla americký megafon",
+    "summary_cs": "Vlivní stoupenci hnutí MAGA a někteří američtí představitelé poskytují evropským krajně pravicovým stranám významný prostor v médiích a přístup ke svým sítím. Tato spolupráce se zaměřuje především na podporu myšlenek remigrace a získávání politického vlivu. Zvláštní pozornost je věnována regionu střední Evropy, který tito aktéři vykreslují jako poslední baštu evropské civilizace. Americká podpora tak slouží jako zesilovač pro radikální narativy, které by jinak mohly mít v rámci evropského politického mainstreamu omezenější dosah.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5474831540": {
+    "entry_id": 5474831540,
+    "published_at": "2026-12-09T06:46:55Z",
+    "first_seen_at": "2026-12-09T07:32:01.913523Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/09/no-ordinary-tabloid-serbian-media-owners-arrest-highlights-role-as-vucics-cheerleader/bi/",
+    "title_orig": "No Ordinary Tabloid: Serbian Media Owner’s Arrest Highlights Role as Vucic’s Cheerleader",
+    "title_cs": "Žádný obyčejný bulvár: Zatčení majitele srbského média zdůrazňuje roli Vučićova roztleskávače",
+    "summary_cs": "Zatčení Dragana Vučićeviće, majitele bulvárního média „Informer“, vyvolalo v Srbsku značné pobouření mezi vládními představiteli. Tento list sloužil po celou čtrnáctiletou éru vlády Aleksandara Vučiće a Srbské pokrokové strany jako jejich hlavní mediální hlásná trouba. Reakce vládních kruhů na incident potvrzuje klíčovou roli, kterou „Informer“ v srbském mediálním a politickém prostoru sehrává při podpoře současného režimu. Text zdůrazňuje úzké sepětí mezi tímto konkrétním médiem a politickou mocí v zemi.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
