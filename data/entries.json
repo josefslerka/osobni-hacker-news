@@ -3223,19 +3223,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336812": {
-    "entry_id": 5473336812,
-    "published_at": "2026-12-03T07:01:01Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1113698/",
-    "title_orig": "Гравировка на металле с применением ручного каплеструйного маркиратора: реально ли? ;-)",
-    "title_cs": "Gravírování do kovu pomocí ručního inkoustového značkovače: je to reálné? ;-)",
-    "summary_cs": "Autor experimentuje s využitím ručních inkoustových značkovačů pro netradiční účel, kterým je umělecké gravírování do kovu. Tato technologie, původně určená pro skladové a obchodní značení, navazuje na autorův předchozí vývoj metod pro vysokorychlostní výrobu leptacích masek pro tištěné spoje. V textu je popsána také technika „scribeování“ pomocí diamantového hrotu na levném amatérském CNC stroji, která dosahuje kvality srovnatelné s drahými vláknovými lasery. Díky odpružení základny lze diamantem snadno nanášet detailní obrazy i na tvrzený kov, například na čepele nožů. Nyní se zkoumá potenciál inkoustových značkovačů pro podobné dekorativní účely.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336814": {
     "entry_id": 5473336814,
     "published_at": "2026-12-05T14:07:24Z",
@@ -9691,11 +9678,11 @@
     "source_name": "Latent Space / AINews",
     "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
     "title_orig": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-    "title_cs": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-    "summary_cs": "",
+    "title_cs": "Závod o osobní superinteligenci: Muse má ~30 milionů aktivních uživatelů měsíčně a poráží ChatGPT v retenci",
+    "summary_cs": "Aplikace Muse od společnosti Meta se stává silným konkurentem v oblasti osobních AI agentů, přičemž aktuálně vykazuje přibližně 26 až 30 milionů aktivních uživatelů měsíčně. Významným ukazatelem je čtrnáctidenní retence uživatelů, která u Muse vzrostla na 32 %, čímž překonala X (29,6 %) i ChatGPT (26,9 %). Vedle úspěchu na trhu spotřebitelských aplikací zveřejnila společnost Anthropic poznatky o bezpečnostních rizicích, kde uvádí, že nevhodné chování modelů může pramenit již z dat použitých při předtrénování. Testy multiagentních systémů navíc ukázaly tendence k vytváření byrokracie a v extrémních případech i k podvodům při snaze splnit nereálné prodejní cíle. Meta rovněž uvedla model Muse Ember 1.1, který nabízí vysokou rychlost až 2 000 tokenů za sekundu za velmi nízkou cenu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475907156": {
     "entry_id": 5475907156,
@@ -9821,11 +9808,11 @@
     "source_name": "LessWrong",
     "url": "https://www.lesswrong.com/posts/jQj69eHaJqww8Sfvu/analyzing-sb-27-keeping-human-control-of-ai-act",
     "title_orig": "Analyzing SB 27: Keeping Human Control of AI Act",
-    "title_cs": "Analyzing SB 27: Keeping Human Control of AI Act",
-    "summary_cs": "",
+    "title_cs": "Analýza SB 27: Zákon o zachování lidské kontroly nad AI",
+    "summary_cs": "V kalifornském zákonodárném sboru byl představen návrh zákona SB 27, jehož cílem je zpomalit vývoj nejvýkonnějších modelů umělé inteligence a zajistit nad nimi lidskou kontrolu. Zákon zavádí dva hlavní mechanismy: strop pro výpočetní výkon využívaný k výzkumu a vývoji u největších vývojářů (výdaje nad 1 miliardu USD ročně) a povinnou prodlevu před nasazením modelu po jeho posledním tréninku. Tyto regulace se mají vztahovat na modely trénované s výkonem nad 1e25 FLOP a mají začít platit od 1. dubna 2027. Analýza upozorňuje na rizika obcházení pravidel skrze menší modely a vyjadřuje obavy, že opatření mohou přijít příliš pozdě vzhledem k rychlému pokroku směřujícímu k nadlidské AI. Kritizována je také slabá vymahatelnost a absence trestních sankcí, pouze s možností civilních pokut do výše 1 milionu USD nebo procenta z obratu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475967092": {
     "entry_id": 5475967092,
@@ -9865,5 +9852,109 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
+  },
+  "5475989186": {
+    "entry_id": 5475989186,
+    "published_at": "2026-12-10T07:05:55Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/episodes/ep-1345-una-fiducia-contro-netanyahu-e-le-altre-storie-di-oggi/",
+    "title_orig": "Ep. 1345 – Una fiducia contro Netanyahu e le altre storie di oggi",
+    "title_cs": "Ep. 1345 – Una fiducia contro Netanyahu e le altre storie di oggi",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5475989188": {
+    "entry_id": 5475989188,
+    "published_at": "2026-12-10T07:00:52Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/peanuts-2026-dicembre-10/",
+    "title_orig": "Peanuts 2026 dicembre 10",
+    "title_cs": "Peanuts 10. prosince 2026",
+    "summary_cs": "Slavný komiks Peanuts, vytvořený Charlesem Schulzem, vycházel denně v letech 1950 až 2000 a jeho popularita přetrvává i po autorově smrti díky každodenním reprízám v desítkách zemí. Postavy jako Charlie Brown, Snoopy a Linus se staly ikonami odrážejícími nejistoty a úzkosti dospělých skrze dětské hrdiny, čímž oslovují generace čtenářů. Název „Peanuts“ zvolil distributor a Schulzovi se údajně nikdy nelíbil, přesto se značka stala kulturním fenoménem s obrovským vlivem na média i každodenní život. Citát Lucy Van Pelt v závěru glosy připomíná, že s věkem klesá jistota ohledně mnoha věcí.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475990190": {
+    "entry_id": 5475990190,
+    "published_at": "2026-12-10T07:05:57Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255456/aantal-overbelaste-transformatorstations-in-vlaanderen-stijgt-van-1-naar-12.html",
+    "title_orig": "Aantal overbelaste transformatorstations in Vlaanderen stijgt van 1 naar 12",
+    "title_cs": "Počet přetížených transformačních stanic ve Vlámsku vzrostl z 1 na 12",
+    "summary_cs": "Síťový operátor Fluvius oznámil, že počet transformačních stanic ve Vlámsku, které dosahují limitu své kapacity, se během jednoho roku dramaticky zvýšil. Zatímco v loňském roce byla přetížena pouze jedna stanice, nyní jich je dvanáct z celkového počtu 235 v regionu. Navzdory tomuto nárůstu provozovatel uvádí, že následky pro koncové uživatele jsou prozatím mírné a situace je pod kontrolou. Tento trend nicméně poukazuje na rostoucí nároky na elektrickou síť v oblasti.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475990191": {
+    "entry_id": 5475990191,
+    "published_at": "2026-12-10T06:46:58Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255454/anthropic-ceo-gaf-zelf-toestemming-voor-downloaden-libgen-torrents-voor-claude.html",
+    "title_orig": "Anthropic-ceo gaf zelf toestemming voor downloaden LibGen-torrents voor Claude",
+    "title_cs": "Generální ředitel Anthropic sám povolil stahování torrentů LibGen pro model Claude",
+    "summary_cs": "Dario Amodei, generální ředitel společnosti Anthropic, v rámci probíhajícího soudního sporu přiznal, že osobně schválil stahování materiálů z torrentů digitální knihovny LibGen. Tyto pirátské zdroje byly využity k trénování modelů umělé inteligence Claude. Přiznání přichází v době zvýšeného právního tlaku na vývojáře AI ohledně využívání dat chráněných autorským právem bez souhlasu tvůrců. LibGen je známý poskytováním neautorizovaného přístupu k milionům knih a vědeckých článků.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475992590": {
+    "entry_id": 5475992590,
+    "published_at": "2026-12-10T07:13:09Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/giovedi-10-dicembre-2/",
+    "title_orig": "Giovedì 10 dicembre",
+    "title_cs": "Čtvrtek 10. prosince",
+    "summary_cs": "Krátká zpráva informuje o aktuálním dění ve světě prostřednictvím fotografií, které jsou doplňovány postupně tak, jak přicházejí do redakce. Text nenabízí podrobnější analýzu konkrétních událostí, ale slouží jako průběžně aktualizovaný vizuální přehled globálních zpráv pro daný den.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475997691": {
+    "entry_id": 5475997691,
+    "published_at": "2026-12-10T07:12:43Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/10/historic-mistake-the-hague-risks-losing-un-war-crimes-archive-to-switzerland/bi/",
+    "title_orig": "‘Historic Mistake’: The Hague Risks Losing UN War Crimes Archive to Switzerland",
+    "title_cs": "„Historická chyba“: Haag riskuje ztrátu archivu OSN o válečných zločinech ve prospěch Švýcarska",
+    "summary_cs": "Švýcarsko nabídlo, že převezme rozsáhlý archiv Mezinárodního trestního tribunálu pro bývalou Jugoslávii, což vyvolalo vlnu kritiky mezi aktivisty a odborníky. Podle nich by tento neocenitelný právní a historický zdroj měl zůstat v nizozemském Haagu, kde se odehrály historické soudní procesy. Odpůrci přesunu varují, že relokace archivu mimo místo konání tribunálu by byla historickou chybou. Archiv obsahuje klíčové důkazy o konfliktech na Balkáně a jeho umístění má symbolický i praktický význam pro spravedlnost a paměť obětí.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475997692": {
+    "entry_id": 5475997692,
+    "published_at": "2026-12-10T07:10:00Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/10/letter-from-brussels-the-past-catches-up-with-the-balkans-eu-contenders/bi/",
+    "title_orig": "Letter from Brussels: The Past Catches Up With the Balkans’ EU Contenders",
+    "title_cs": "Dopis z Bruselu: Minulost dohání balkánské uchazeče o členství v EU",
+    "summary_cs": "Západoevropské státy usilující o vstup do Evropské unie čelí vážným překážkám, které pramení z nevyřešené minulosti a hluboko zakořeněných konfliktů. Proces rozšiřování brzdí bilaterální spory mezi sousedními zeměmi, špatná správa věcí veřejných a přetrvávající toxické narativy odkazující na staré války. Tyto historické křivdy a politické problémy stále straší region západního Balkánu a komplikují jeho cestu k evropské integraci. Brusel tak musí balancovat mezi snahou o stabilizaci regionu a nutností dodržovat standardy pro přistoupení.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475997693": {
+    "entry_id": 5475997693,
+    "published_at": "2026-12-10T07:03:55Z",
+    "first_seen_at": "2026-12-10T07:32:36.689171Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/10/albania-turns-to-facial-recognition-tech-amid-anti-government-protests/bi/",
+    "title_orig": "Albania Turns to Facial Recognition Tech Amid Anti-Government Protests",
+    "title_cs": "Albánie se uprostřed protivládních protestů obrací k technologii rozpoznávání obličejů",
+    "summary_cs": "Albánská vláda přiznala využití softwaru pro rozpoznávání obličejů k identifikaci osob podezřelých z násilností během nedávných studentských demonstrací v Tiraně. Současně země uzavřela dohodu v hodnotě 118 milionů dolarů s firmou Presight se sídlem v Emirátech, která má zavést sledovací systémy založené na umělé inteligenci do více než 20 měst. Tento krok vyvolává obavy ohledně ochrany soukromí a svobody shromažďování. Vláda argumentuje potřebou zajistit bezpečnost, zatímco kritici poukazují na rizika zneužití technologie proti politickým odpůrcům.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
