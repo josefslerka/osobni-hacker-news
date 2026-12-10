@@ -12108,8 +12108,8 @@
     "first_seen_at": "2026-12-10T18:34:28.788854Z",
     "source_name": "Valigia Blu (IT)",
     "url": "https://www.valigiablu.it/processo-duterte-maria-ressa-cambridge-analytica/",
-    "title_orig": "Processo all’Aja contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
-    "title_cs": "Processo all’Aja contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
+    "title_orig": "Processo all’Aia contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
+    "title_cs": "Processo all’Aia contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
     "summary_cs": "",
     "category": "Média & Dezinformace",
     "is_promo": false,
@@ -12837,11 +12837,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
     "title_orig": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-    "title_cs": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-    "summary_cs": "",
+    "title_cs": "Vědci objevili nový spyware Paragon, který umožňuje unikátní „trvalé“ sledování",
+    "summary_cs": "Výzkumníci identifikovali nebezpečný nový kmen špionážního softwaru, který napadl telefon thajského opozičního politika Natthaphonga Ruengpanyawuta. Tento spyware pochází od společnosti Paragon a vyznačuje se schopností udržovat trvalý dohled nad infikovaným zařízením. Incident podtrhuje rostoucí riziko využití pokročilých sledovacích technologií proti politickým aktérům v regionu. Podrobnější technické parametry nebo konkrétní mechanismus šíření softwaru nejsou v krátké zprávě specifikovány.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476815324": {
     "entry_id": 5476815324,
@@ -12853,6 +12853,45 @@
     "title_cs": "Zemřel Don McLean, zpěvák a autor písně „American Pie“",
     "summary_cs": "Ve věku 81 let zemřel v nemocnici v Palm Springs americký písničkář Don McLean, jehož proslavil především hit „American Pie“ z roku 1971. Příčinou úmrtí byla zástava srdce, jak potvrdil jeho manažer Kirt Webster. McLeanova nejslavnější devítiminutová skladba, obsahující ikonickou frázi „The day the music died“, odkazovala na tragickou smrt rock'n'rollových hvězd Buddyho Hollyho a Richieho Valense při letecké havárii v roce 1959. Během své více než padesátileté kariéry vydal přes dvacet alb a napsal další úspěšné písně jako „Vincent“ či „And I Love You So“. Rodák z New Rochelle vystupoval naživo až do pozdního věku.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476837468": {
+    "entry_id": 5476837468,
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-10T23:29:51.286210Z",
+    "source_name": "Anthropic Research",
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "title_orig": "Understanding the acceleration in AI capabilities",
+    "title_cs": "Pochopení zrychlení schopností umělé inteligence",
+    "summary_cs": "Analýza se zabývá podmínkami, za kterých lze očekávat pokračování současného zrychleného vývoje v oblasti umělé inteligence. Zkoumá faktory, které tento pokrok pohánějí, a pokouší se predikovat globální dopady, pokud bude tento trend pokračovat i v budoucnu. Autor si klade klíčovou otázku, kam až může současná trajektorie technologického vývoje svět posunout. Text slouží jako úvod k širší diskusi o akceleraci AI a jejích důsledcích pro společnost. Tato problematika je zásadní pro pochopení budoucího směřování technologického sektoru.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476844385": {
+    "entry_id": 5476844385,
+    "published_at": "2026-12-10T22:43:13Z",
+    "first_seen_at": "2026-12-10T23:29:51.286210Z",
+    "source_name": "Noahpinion (Noah Smith)",
+    "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
+    "title_orig": "Roundup #92: China, India, and more",
+    "title_cs": "Roundup #92: Čína, Indie a další",
+    "summary_cs": "Souhrn se věnuje třem hlavním tématům: nákladům na zdravotní péči v USA, čínskému průmyslu a vlivu AI na nábor. Matthew Yglesias upozorňuje, že náklady na zdravotnictví v USA před 15 lety přestaly růst vzhledem k příjmům, což vyvrací tezi o nevyhnutelném růstu těchto výdajů s rostoucím bohatstvím země. V případě Číny autor zpochybňuje tvrzení magazínu The Economist, že se zemi daří udržet nízkonákladovou výrobu; data podle něj ukazují na postupnou ztrátu tržního podílu v nejméně komplexních odvětvích. Třetí téma rozebírá vliv generativní AI na trh práce, kde podle studie Ramaniho a Zhanga dochází ke zpomalení náboru na vstupní pozice. AI v tomto procesu figuruje spíše jako nástroj pro zahlcení firem automatizovanými žádostmi, což tvoří až pětinu relativního zpomalení náboru nováčků.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476861529": {
+    "entry_id": 5476861529,
+    "published_at": "2026-12-10T23:20:48.200126Z",
+    "first_seen_at": "2026-12-10T23:29:51.286210Z",
+    "source_name": "Asterisk Magazine",
+    "url": "https://asteriskmag.com/issues/16/against-against-against-handover",
+    "title_orig": "Against “Against ‘Against Handover’”",
+    "title_cs": "Proti „Proti ‚Proti předání‘“",
+    "summary_cs": "Text se staví proti argumentům ohledně nevyhnutelnosti předání moci umělé inteligenci. Autor zastává tezi, že liberální demokracie je schopna přežít i technologickou singularitu. Článek se tak řadí do širší debaty o kontrole AI a stabilitě politických systémů v éře prudkého technologického rozvoje. Vzhledem k extrémně krátkému rozsahu zdrojového textu nelze uvést podrobnější faktografické údaje či konkrétní data.",
+    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   }
