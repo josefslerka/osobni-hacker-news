@@ -1,17 +1,4 @@
 {
-  "5469595676": {
-    "entry_id": 5469595676,
-    "published_at": "2026-12-03T21:32:14Z",
-    "first_seen_at": "2026-12-03T21:50:22Z",
-    "source_name": "Pew Research Center",
-    "url": "https://www.pewresearch.org/newsletter/the-briefing/the-briefing-12-3-2026/",
-    "title_orig": "How Americans followed the 2026 midterm results",
-    "title_cs": "Jak Američané sledovali výsledky průběžných voleb 2026",
-    "summary_cs": "Průzkum Pew Research Center ukázal, že 90 % dospělých Američanů se dozvědělo alespoň něco o výsledcích listopadových voleb v roce 2026. Informace cíleně vyhledalo 60 % respondentů a 29 % na ně narazilo mimochodem. Televizi jako hlavní zdroj uvedlo 29 %, zpravodajské weby nebo aplikace 20 % a sociální sítě 16 %. Polovina respondentů uvedla, že výsledkům rozumí velmi nebo mimořádně dobře.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5469833684": {
     "entry_id": 5469833684,
     "published_at": "2026-12-04T00:53:47Z",
@@ -11602,11 +11589,11 @@
     "source_name": "Grasping Reality (Brad DeLong)",
     "url": "https://braddelong.substack.com/p/partial-crosspost-heather-boushey",
     "title_orig": "(PARTIAL-)CROSSPOST: HEATHER BOUSHEY: What We Got Right on Economic Policy During the Biden Administration & What We Got Wrong",
-    "title_cs": "(PARTIAL-)CROSSPOST: HEATHER BOUSHEY: What We Got Right on Economic Policy During the Biden Administration & What We Got Wrong",
-    "summary_cs": "",
+    "title_cs": "(ČÁSTEČNÝ-)CROSSPOST: HEATHER BOUSHEY: Co jsme udělali správně v hospodářské politice během Bidenovy administrativy a co jsme udělali špatně",
+    "summary_cs": "Ekonomická politika Bidenovy administrativy se vyznačovala ambiciózním přístupem „Going Big“, který podle autorky v zásadě fungoval, ačkoliv selhal v informování voličů o dosažených výsledcích. V červnu 2022 dosáhla inflace v USA maxima 9,1 %, což byla nejvyšší úroveň od roku 1981, avšak analýza naznačuje, že tento nárůst byl způsoben faktory vnějšími, jako byly následky útoku Vladimira Putina na Ukrajinu, a nikoliv nadměrnou velikostí záchranného plánu American Rescue Plan. Od července 2022 se jádrová inflace PCE ustálila na průměrných 3,0 % ročně, což autorka nepovažuje za zásadní problém ve srovnání s výhodami strukturálních reforem. Klíčovým úspěchem bylo schválení osekané verze Build Back Better, díky níž USA začaly investovat do čisté energie a výroby technologií jako větrné turbíny či elektromobily. Naopak za neúspěch je považována neschopnost prosadit řešení krize v péči o děti a placené rodinné dovolené, které senátor Joe Manchin z finální dohody vynechal kvůli úsporám nákladů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476450818": {
     "entry_id": 5476450818,
@@ -12121,8 +12108,8 @@
     "first_seen_at": "2026-12-10T18:34:28.788854Z",
     "source_name": "Valigia Blu (IT)",
     "url": "https://www.valigiablu.it/processo-duterte-maria-ressa-cambridge-analytica/",
-    "title_orig": "Processo all’Aia contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
-    "title_cs": "Processo all’Aia contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
+    "title_orig": "Processo all’Aja contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
+    "title_cs": "Processo all’Aja contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
     "summary_cs": "",
     "category": "Média & Dezinformace",
     "is_promo": false,
@@ -12174,11 +12161,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/flashes/bagarre-senato-meloni-comunicazioni-movimento-5-stelle/",
     "title_orig": "La baruffa al Senato tra Meloni e alcuni senatori del Movimento 5 Stelle",
-    "title_cs": "La baruffa al Senato tra Meloni e alcuni senatori del Movimento 5 Stelle",
-    "summary_cs": "",
+    "title_cs": "Potyčka v Senátu mezi Meloniovou a senátory Hnutí pěti hvězd",
+    "summary_cs": "V italském Senátu došlo k ostrému konfliktu mezi premiérkou Giorgiou Meloniovou a zástupci Hnutí pěti hvězd (M5S), který vyústil v předčasné ukončení premiérčina vystoupení. Roztržku vyvolala senátorka Dolores Bevilacqua, když připomněla kontroverzní vazby členů Meloniové strany na kriminální kauzy a neofašistického teroristu Ciavardiniho. Meloniová reagovala protiútokem na senátora M5S Roberta Scarpinata v souvislosti s vyšetřováním masakru ve Via d’Amelio a prohlásila, že opozice nemá morální autoritu nikoho poučovat. Během následné vřavy, doprovázené křikem a létajícími papíry, byl ze sálu vykázán senátor Ettore Licheri. Předseda Senátu Ignazio La Russa musel opakovaně sjednávat pořádek.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476619039": {
     "entry_id": 5476619039,
@@ -12330,11 +12317,11 @@
     "source_name": "Hugging Face Blog",
     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "title_orig": "The Open Data Behind Nemotron Models",
-    "title_cs": "The Open Data Behind Nemotron Models",
-    "summary_cs": "",
+    "title_cs": "Otevřená data v pozadí modelů Nemotron",
+    "summary_cs": "Zveřejnění syntetických dat k modelům Nemotron od společnosti NVIDIA je kritizováno jako převážně marketingový tah, který neřeší skutečný původ informací. Autor textu upozorňuje, že tyto modely byly trénovány na neprůhledných datech od jiných subjektů (např. GPT-OSS, Mistral či Qwen), takže výsledná „otevřená“ data v sobě nesou tuto netransparentnost. NVIDIA navíc čelí žalobě kvůli využívání sady Books3 v NeMo, přičemž aktuální prohlášení o datech neobsahují žádné záruky ohledně autorských práv či právní prověrky. Skutečný původ dat zůstává neověřitelný, protože jde o deriváty výstupů třetích stran, u nichž není jasné, odkud původně pocházejí.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476662680": {
     "entry_id": 5476662680,
@@ -12590,11 +12577,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/",
     "title_orig": "Regional AI powers on the rise",
-    "title_cs": "Regional AI powers on the rise",
-    "summary_cs": "",
+    "title_cs": "Vzestup regionálních mocností v oblasti AI",
+    "summary_cs": "Rok 2026 se nesl ve znamení slábnoucí geopolitické spolupráce a nástupu regionálního tribalismu, kde je umělá inteligence využívána jako politická a ekonomická zbraň. Ernest Kung z Associated Press předpovídá, že v roce 2027 tento trend omezí schopnost novinářů sdílet osvědčené postupy napříč hranicemi a zpomalí adopci technologií. Státy se stále více spoléhají na vlastní, „domácí“ technologie AI, což vytváří riziko nekonečných závodů ve zbrojení. Kung navrhuje, aby zpravodajský průmysl usiloval o spravedlivé přijetí AI modelů po celém světě, ideálně prostřednictvím sdílené rodiny modelů, které by vyhovovaly potřebám novinářů bez nutnosti vlastnit nejvýkonnější systémy. Cílem by měla být globální dohoda ku prospěchu publika.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476711021": {
     "entry_id": 5476711021,
@@ -12694,11 +12681,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/10/eisenkot-primo-ministro-israele/",
     "title_orig": "Gadi Eisenkot è il nuovo primo ministro di Israele",
-    "title_cs": "Gadi Eisenkot è il nuovo primo ministro di Israele",
-    "summary_cs": "",
+    "title_cs": "Gadi Eisenkot je novým izraelským premiérem",
+    "summary_cs": "Gadi Eisenkot se stal novým předsedou vlády Státu Izrael poté, co získal důvěru parlamentu. V čele země nahrazuje Benjamina Netanjahua a povede menšinový kabinet, který je popisován jako velmi různorodý a křehký. Tato politická změna přichází v období hledání stability v rámci izraelské vnitrostátní scény. Eisenkotova role bude klíčová pro udržení soudržnosti heterogenní vládní koalice.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476735848": {
     "entry_id": 5476735848,
@@ -12813,6 +12800,58 @@
     "title_orig": "How Americans use search engines to get news",
     "title_cs": "Jak Američané využívají vyhledávače k získávání zpráv",
     "summary_cs": "Krátký přehled zpráv The Briefing se věnuje aktuálnímu vývoji v oblasti médií a technologií. Pew Research Center zveřejnilo nová data o tom, jak lidé využívají vyhledávače, shrnutí generovaná umělou inteligencí a chatboty k informování o aktuálním dění. Mezi další významné novinky patří plán New York Times na koupi sociální sítě Letterboxd zaměřené na filmové fanoušky a diskuse o budoucnosti modelu financování britské BBC.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476800052": {
+    "entry_id": 5476800052,
+    "published_at": "2026-12-10T21:51:50Z",
+    "first_seen_at": "2026-12-10T22:29:32.236309Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/lovable/",
+    "title_orig": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "title_cs": "Uvnitř Lovable: Vývoj 13miliardového stroje na „Vibe Coding“",
+    "summary_cs": "Spoluzakladatel a technický ředitel společnosti Lovable Fabian Hedin v rozhovoru přiblížil, jak jejich systém vybírá nejlepší kód z mnoha variant vygenerovaných AI agenty. Jedním z klíčových kritérií pro výběr vítězného řešení může být okamžitý test využití paměti v náhledech, nebo dlouhodobější potvrzení zájmu platícího zákazníka. Hedin také popsal zkušenost s vývojářem, který během týdne úspěšně přepsal nástroj Vite do jazyka Rust. Lovable experimentuje s multi-agentními systémy, forkováním počítačového prostředí společně s agentem a nástroji pro paralelní zkoumání různých směrů vývoje. Diskutovány byly i ekonomické aspekty, například situace, kdy fixní cena za zprávu vedla k finanční ztrátě firmy.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476800080": {
+    "entry_id": 5476800080,
+    "published_at": "2026-12-09T23:00:00Z",
+    "first_seen_at": "2026-12-10T22:29:32.236309Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/newsletter/e81851762d0ed7991fb3045377cc5f61/",
+    "title_orig": "Le canzoni",
+    "title_cs": "Le canzoni",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476812825": {
+    "entry_id": 5476812825,
+    "published_at": "2026-12-10T22:01:00Z",
+    "first_seen_at": "2026-12-10T22:29:32.236309Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+    "title_orig": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+    "title_cs": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476815324": {
+    "entry_id": 5476815324,
+    "published_at": "2026-12-10T22:12:00Z",
+    "first_seen_at": "2026-12-10T22:29:32.236309Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
+    "title_orig": "È morto Don McLean, cantante e autore di “American Pie”",
+    "title_cs": "Zemřel Don McLean, zpěvák a autor písně „American Pie“",
+    "summary_cs": "Ve věku 81 let zemřel v nemocnici v Palm Springs americký písničkář Don McLean, jehož proslavil především hit „American Pie“ z roku 1971. Příčinou úmrtí byla zástava srdce, jak potvrdil jeho manažer Kirt Webster. McLeanova nejslavnější devítiminutová skladba, obsahující ikonickou frázi „The day the music died“, odkazovala na tragickou smrt rock'n'rollových hvězd Buddyho Hollyho a Richieho Valense při letecké havárii v roce 1959. Během své více než padesátileté kariéry vydal přes dvacet alb a napsal další úspěšné písně jako „Vincent“ či „And I Love You So“. Rodák z New Rochelle vystupoval naživo až do pozdního věku.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
