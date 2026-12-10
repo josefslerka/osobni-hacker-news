@@ -3366,19 +3366,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336900": {
-    "entry_id": 5473336900,
-    "published_at": "2026-12-03T02:59:01Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1115300/",
-    "title_orig": "Anthropic заблокировал аккаунт? Верни свои деньги за подписку Claude",
-    "title_cs": "Anthropic zablokoval účet? Získejte své peníze za předplatné Claude zpět",
-    "summary_cs": "Mnoho uživatelů služby Claude od společnosti Anthropic čelí v posledních měsících blokacím účtů pro údajné porušení pravidel, přičemž firma standardně nevrací peníze za nevyužité předplatné. Autor článku popisuje vlastní zkušenost s banem po zaplacení 100 USD za tarif Max a nabízí návod, jak získat prostředky zpět prostřednictvím reklamace u banky. Úspěšnost vrácení peněz závisí na způsobu platby; největší šanci mají lidé využívající vlastní platební karty zahraničních bank nebo platby přes Apple. Naopak platby přes anonymní služby typu „plati-po-miru“ jsou v těchto případech prakticky nevymahatelné. Návod se zaměřuje na proces podání reklamace (chargeback) pro držitele karet Visa.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336904": {
     "entry_id": 5473336904,
     "published_at": "2026-12-06T13:50:47Z",
@@ -9681,6 +9668,19 @@
     "title_cs": "Tři zkušenosti, ze kterých jsem se nic nenaučil",
     "summary_cs": "Autor reflektuje tři životní oblasti – cestování, užívání psychedelik a rodičovství – a dochází k závěru, že mu nepřinesly očekávaný hluboký osobní rozvoj ani změnu postojů. Navzdory návštěvě čtyřiceti zemí a dlouhodobému pobytu v Irsku a Japonsku autor nepociťuje, že by mu cestování odhalilo nezprostředkovatelnou pravdu o lidstvu; jedinou výjimkou byly silné emoce při charitativních misích na Haiti. Podobně u psychedelik popisuje vizuální halucinace v podobě spirál, které mu však neposkytly žádný mystický vhled ani motivaci ke změně životního stylu. V případě otcovství autor odmítá klišé o okamžitém nalezení smyslu života a konstatuje, že jeho city k dětem i politické názory přesně odpovídají racionálním modelům, které si vytvořil už dříve.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5475847757": {
+    "entry_id": 5475847757,
+    "published_at": "2026-12-06T13:01:30Z",
+    "first_seen_at": "2026-12-10T03:35:31.336301Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/ruvds/articles/1086856/",
+    "title_orig": "Короткомензурная электрогитара Jackson JS Series RR Minion JS1X",
+    "title_cs": "Elektrická kytara s krátkou menzurou Jackson JS Series RR Minion JS1X",
+    "summary_cs": "Elektrická kytara Jackson JS Series RR Minion JS1X je i přes svou menší velikost plnohodnotným hudebním nástrojem vhodným pro metalové žánry. Nabízí výbornou hratelnost, která umožňuje pohodlné hraní doprovodných riffů i rychlých sól. Přestože jde o kvalitní kus, po několika měsících intenzivního používání se u nástroje objevily technické problémy vyžadující opravu. Článek se podrobně zaměřuje na konstrukční detaily této kytary a řešení vzniklých potíží.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
