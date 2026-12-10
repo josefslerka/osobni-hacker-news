@@ -3626,19 +3626,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473385420": {
-    "entry_id": 5473385420,
-    "published_at": "2026-12-03T04:17:09Z",
-    "first_seen_at": "2026-12-07T22:26:03.118458Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1115308/",
-    "title_orig": "[Перевод] Написал x86 с внеочередным исполнением для ПЛИС: Windows NT, Quake и почти Pentium Pro 200",
-    "title_cs": "Napsal jsem x86 s mimořadným prováděním pro FPGA: Windows NT, Quake a téměř Pentium Pro 200",
-    "summary_cs": "Autor vytvořil otevřené superskalární jádro x86 nazvané z86 s architekturou Out-of-Order (OoO), které vychází z modelu Intel P6. Projekt implementovaný na FPGA desce ZCU104 při taktu 150 MHz dokáže spustit Windows NT 4.0, Linux 6.18 a dosahuje v benchmarku Quake výkonu 35,2 FPS, čímž se blíží procesoru Pentium Pro 200. Vývoj zahrnoval psaní mikrokódu od nuly a využívání emulátoru 86Box pro ověřování správnosti instrukcí krok za krokem. Autor musel při návrhu RTL řešit i nezdokumentované chování reálných procesorů Pentium Pro, které měl k dispozici pro fyzické testování. Výsledné jádro je unikátní tím, že doposud neexistovala otevřená implementace x86 s takto pokročilým prováděním instrukcí.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473407006": {
     "entry_id": 5473407006,
     "published_at": "2026-12-07T22:44:03Z",
@@ -9683,5 +9670,18 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5475883268": {
+    "entry_id": 5475883268,
+    "published_at": "2026-12-09T13:01:15Z",
+    "first_seen_at": "2026-12-10T04:33:59.357100Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/ruvds/articles/1117464/",
+    "title_orig": "[Перевод] Почему мы так и не стали меньше работать?",
+    "title_cs": "[Перевод] Почему мы так и не стали меньше работать?",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
   }
 }
