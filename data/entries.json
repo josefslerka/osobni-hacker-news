@@ -3145,19 +3145,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336800": {
-    "entry_id": 5473336800,
-    "published_at": "2026-12-03T09:22:38Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1115424/",
-    "title_orig": "«Бюро 1440»: состоялся третий пакетный запуск космических аппаратов низкоорбитальной группировки «Рассвет»",
-    "title_cs": "„Buro 1440“: proběhlo třetí hromadné vypuštění kosmických aparátů nízkoorbitální konstelace „Rassvet“",
-    "summary_cs": "Ruská aerokosmická společnost „Buro 1440“, která je součástí „IKS Holdingu“, úspěšně realizovala třetí hromadný start své nízkoorbitální satelitní konstelace. Cílem projektu je vytvoření sítě družic pro poskytování širokopásmového přenosu dat s globálním pokrytím a služby spojení nové generace. Vynesení aparátů na oběžnou dráhu zajistila nosná raketa „Sojuz-2.1b“. Start se uskutečnil z kosmodromu Pleseck v Archangelské oblasti. Společnost se tak postupně snaží vybudovat infrastrukturu pro vlastní satelitní internet.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336802": {
     "entry_id": 5473336802,
     "published_at": "2026-12-04T14:27:29Z",
@@ -3323,19 +3310,6 @@
     "title_orig": "Я купил 3 дешевых API к Claude и поймал подмену",
     "title_cs": "Koupil jsem 3 levné API ke Claude a odhalil podvrh",
     "summary_cs": "Při testování levných klíčů k vlajkovým modelům umělé inteligence z neoficiálních zdrojů byla odhalena praxe podvrhování modelů. Autor využil metodiku založenou na otisku tokenizeru, distribuci náhodných čísel a fungování mezipaměti promptů k prokázání nesrovnalostí. Analýza ukázala reálné ztráty výkonu u dlouhých sezení a chyby v bránách služeb jako NewAPI či AWS Kiro. Součástí je také skript o 25 řádcích, který umožňuje komukoli provést audit koncového bodu API a ověřit, zda skutečně komunikuje s deklarovaným modelem Claude, nebo levnější alternativou.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473336895": {
-    "entry_id": 5473336895,
-    "published_at": "2026-12-03T09:01:13Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1115088/",
-    "title_orig": "Поднимаем собственный XMPP‑сервер на VPS",
-    "title_cs": "Zprovozňujeme vlastní XMPP server na VPS",
-    "summary_cs": "Většina uživatelů používá komerční messengery, což přináší závislost na pravidlech a možnostech konkrétního poskytovatele. Alternativou je provozování vlastního komunikačního řešení na virtuálním privátním serveru (VPS) pomocí otevřeného protokolu XMPP. Tento protokol existuje mnoho let a je podporován řadou serverových i klientských aplikací. Návod popisuje instalaci XMPP serveru ejabberd na VPS, nastavení šifrování, registraci uživatelů a přenos souborů. Uživatel tak získává plnou kontrolu nad tím, kde služba běží a jak jsou ukládána jeho data.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -9782,11 +9756,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/10/nvidia-rapporti-megaspeed/",
     "title_orig": "Nvidia era già tenuta d’occhio per i suoi rapporti con Megaspeed",
-    "title_cs": "Nvidia era già tenuta d’occhio per i suoi rapporti con Megaspeed",
-    "summary_cs": "",
+    "title_cs": "Nvidia byla již dříve sledována kvůli vztahům s Megaspeed",
+    "summary_cs": "Společnost Nvidia čelila pozornosti úřadů již rok předtím, než vypukl současný skandál. V Kalifornii byla předvolána před velkou porotu v souvislosti se svými obchodními vazbami na firmu Megaspeed. Toto vyšetřování naznačuje, že pochybnosti o spolupráci mezi těmito subjekty nejsou nového data. Aktuální vývoj pouze prohlubuje dřívější podezření, která byla předmětem právního zkoumání. Případ podtrhuje rostoucí tlak na transparentnost v technologickém sektoru a kontrolu dodavatelských řetězců.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475957615": {
     "entry_id": 5475957615,
@@ -9977,11 +9951,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/polizeiregister-indexsystem-epris-eu-strafverfolger-vernetzen-jetzt-auch-akten-zu-verdaechtigen/",
     "title_orig": "Polizeiregister-Indexsystem EPRIS: EU-Strafverfolger vernetzen jetzt auch Akten zu Verdächtigen",
-    "title_cs": "Polizeiregister-Indexsystem EPRIS: EU-Strafverfolger vernetzen jetzt auch Akten zu Verdächtigen",
-    "summary_cs": "",
+    "title_cs": "Rejstřík policejních záznamů EPRIS: Evropští vyšetřovatelé nyní propojují i spisy o podezřelých",
+    "summary_cs": "Evropská unie spustila systém EPRIS (European Police Record Index System), který policistům umožňuje jedním dotazem zjistit, zda jiný členský stát vede záznamy o konkrétní osobě. Systém, vyvinutý pod vedením německého BKA a Fraunhoferova institutu, propojuje národní policejní databáze bez nutnosti vytvářet centrální úložiště. Právním základem je nařízení Prüm II z března 2024, které rozšiřuje výměnu dat o otisky prstů, snímky obličejů a údaje o vozidlech. Kritici a experti z EWSA však varují, že neexistence jednotných evropských standardů pro definici podezřelého může vést ke kriminalizaci humanitárních organizací pomáhajících uprchlíkům, zejména v zemích jako Řecko či Itálie. Dotazy v systému jsou omezeny na trestné činy s trestní sazbou nejméně jeden rok a probíhají v šifrovaném režimu SIENA.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476013075": {
     "entry_id": 5476013075,
@@ -10015,7 +9989,7 @@
     "first_seen_at": "2026-12-10T08:36:02.713083Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/10/ragazzo-accoltellato-milano-cosa-sappiamo/",
-    "title_orig": "Cosa sappiamo sul 16enne ucciso a coltellate a Milano",
+    "title_orig": "Cosa sappiamo sul 16enne ucciso a Milano",
     "title_cs": "Co víme o šestnáctiletém mladíkovi ubitém v Miláně",
     "summary_cs": "Vyšetřování násilné smrti šestnáctiletého mladíka v Miláně, který byl ubodán k smrti, se momentálně soustředí na jednu konkrétní stopu. Kriminalisté prověřují teorii, že čin souvisí s drobným prodejem drog (tzv. „piccolo spaccio“). Zatím jde o jedinou konkrétní hypotézu, se kterou policie pracuje. Případ vzbudil v italské metropoli značnou pozornost kvůli nízkému věku oběti a brutalitě útoku. Další podrobnosti o pachatelích nebo přesném motivu jsou předmětem probíhajícího vyšetřování.",
     "category": "Ekonomie & Geopolitika",
@@ -10120,11 +10094,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/10/warsh-trump-fed-tassi/",
     "title_orig": "La Fed ha dato un’altra delusione a Trump",
-    "title_cs": "La Fed ha dato un’altra delusione a Trump",
-    "summary_cs": "",
+    "title_cs": "Fed připravil Trumpovi další zklamání",
+    "summary_cs": "Prezident Federálního rezervního systému (Fed) Kevin Warsh se ukázal být méně ovlivnitelným, než Donald Trump doufal, když rozhodl o zvýšení úrokových sazeb. Tento krok představuje pro Trumpovu administrativu další zklamání v rámci očekávaného směřování měnové politiky. Warshovo rozhodnutí potvrzuje nezávislost centrální banky na politických tlacích exekutivy. Situace ilustruje napětí mezi Bílým domem a vedením Fedu ohledně ekonomických priorit a kontroly nad finančními trhy.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476042805": {
     "entry_id": 5476042805,
@@ -10133,11 +10107,11 @@
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/273311/tf1-relance-les-grandes-manoeuvres-pour-racheter-m6/",
     "title_orig": "TF1 relance les grandes manœuvres pour racheter M6",
-    "title_cs": "TF1 relance les grandes manœuvres pour racheter M6",
-    "summary_cs": "",
+    "title_cs": "TF1 obnovuje snahy o převzetí M6",
+    "summary_cs": "Francouzské mediální skupiny TF1, Bouygues a RTL Group zahájily exkluzivní jednání o prodeji skupiny M6, která by měla být integrována pod křídla TF1. Cílem této transakce, odhadované na základě výsledků roku 2025 na obrat 3,5 miliardy eur, je vytvořit silného evropského hráče schopného konkurovat americkým digitálním obrům jako Google či Meta v oblasti streamování a reklamy. Předchozí pokus o fúzi z roku 2021 ztroskotal na nesouhlasu antimonopolního úřadu, ale aktéři nyní věří, že se trh s televizní reklamou zásadně změnil ve prospěch online platforem. Pokud bude obchod schválen, Bouygues se stane většinovým vlastníkem s 45% podílem a k dokončení by mělo dojít ve druhé polovině roku 2028. Společnosti očekávají roční synergie ve výši přibližně 300 milionů eur.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476043135": {
     "entry_id": 5476043135,
@@ -10151,5 +10125,174 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5476050136": {
+    "entry_id": 5476050136,
+    "published_at": "2026-12-10T08:00:57Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Global Investigative Journalism Network (GIJN)",
+    "url": "https://gijn.org/stories/2026-editors-picks-pakistan/",
+    "title_orig": "‘Rigged’ Elections, Crypto Fueling Migration, Gerrymandering in Karachi, Spread of HIV in Children: 2026’s Best Investigative Stories from Pakistan ",
+    "title_cs": "„Zmanipulované“ volby, kryptoměny pohánějící migraci, gerrymandering v Karáčí: Nejlepší pákistánské investigativní reportáže roku 2026",
+    "summary_cs": "Pákistánští novináři navzdory rostoucí cenzuře v roce 2026 publikovali zásadní odhalení týkající se korupce a špatné správy země. Investigace serveru Lok Sujag upozornila na selhávající vládní a armádní projekt korporátního zemědělství v poušti Cholistan, který vedl k zablokování webu média. Deník Dawn odhalil systém, v němž zkorumpovaní úředníci v Karáčí nelegálně prodávají státní pozemky soukromníkům navzdory soudnímu zákazu z roku 2012. Dokumentární kanál Raftar čelí žalobě o 10 miliard rupií od vládní strany PPP za reportáž o gerrymanderingu a nepotismu. Zprávy WHO navíc v roce 2025 varovaly před šířením viru HIV mezi dětmi v Pákistánu, způsobeným mimo jiné opakovaným používáním injekčních stříkaček v nemocnicích.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476050305": {
+    "entry_id": 5476050305,
+    "published_at": "2026-12-10T08:35:12Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/macellazione-elefante-antico-etiopia/",
+    "title_orig": "Qui abbiamo macellato un elefante 2,6 milioni di anni fa",
+    "title_cs": "Zde jsme před 2,6 miliony let poráželi slona",
+    "summary_cs": "V Etiopii bylo objeveno archeologické naleziště, které představuje výjimečný doklad o nejstarším známém případu porážky a zpracování slona lidskými předky. Tento nález posouvá hranice našeho chápání raných praktik hominidů a jejich stravovacích návyků před 2,6 miliony let. Lokalita poskytuje unikátní dokumentaci činností, které byly pro přežití tehdejších populací klíčové. Objev je považován za zásadní příspěvek k výzkumu pravěkých dějin a evoluce člověka.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476066996": {
+    "entry_id": 5476066996,
+    "published_at": "2026-12-10T09:00:34Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255466/datalek-bij-belgische-verzekeraar-raakt-ook-rekening-en-rijksregisternummers.html",
+    "title_orig": "Datalek bij Belgische verzekeraar raakt ook rekening- en rijksregisternummers",
+    "title_cs": "Únik dat v belgické pojišťovně zasáhl i čísla účtů a rodná čísla",
+    "summary_cs": "Belgická pojišťovna AG Insurance potvrdila únik citlivých osobních údajů u malé skupiny svých klientů. Kromě běžných informací se v tomto případě únik týkal i bankovních spojení a národních identifikačních čísel (obdoba rodných čísel), což je v kontextu běžných datových incidentů považováno za vysoce rizikové. U mnohem širšího okruhu zákazníků došlo k úniku méně senzitivních dat. Společnost na situaci upozornila a zdůraznila, že únik takto specifických identifikátorů není obvyklý. Incident vyvolává obavy z možného zneužití těchto údajů k finančním podvodům nebo krádežím identity.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476066998": {
+    "entry_id": 5476066998,
+    "published_at": "2026-12-10T08:46:45Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255464/motorola-verhoogt-prijs-van-signature-27-met-500-euro.html",
+    "title_orig": "Motorola verhoogt prijs van Signature 27 met 500 euro",
+    "title_cs": "Motorola zvyšuje cenu modelu Signature 27 o 500 eur",
+    "summary_cs": "Společnost Motorola přistoupila k výraznému zdražení svého chytrého telefonu Signature 27 na trzích v Nizozemsku a Belgii. Doporučená maloobchodní cena se zde zvýšila z původních 1399 eur na 1899 eur, což představuje nárůst o 500 eur. V sousedním Německu byla tato vyšší cenovka nastavena již od uvedení přístroje na trh v minulém měsíci. Trend zdražování potvrzují i data z cenového srovnávače Pricewatch, kde jsou aktuální částky vyšší než před několika týdny.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476071083": {
+    "entry_id": 5476071083,
+    "published_at": "2026-12-10T09:00:26Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/episodes/la-fine-del-neoliberismo/",
+    "title_orig": "La fine del neoliberismo?",
+    "title_cs": "Konec neoliberalismu?",
+    "summary_cs": "Marco Simoni ve svém zamyšlení argumentuje ve prospěch teze, že éra neoliberalismu se chýlí ke konci. Autor předkládá řadu argumentů podporujících toto tvrzení, zároveň však upozorňuje na nezbytnost nejprve jasně definovat, co přesně termín „neoliberalismus“ v dnešním kontextu znamená. Bez shody na významu tohoto pojmu je podle něj diskuse o jeho zániku či transformaci neúplná. Text vybízí k hlubší reflexi současného ekonomického a politického směřování a zpochybňuje udržitelnost dosavadních dogmat. Jde o teoretický příspěvek do debaty o proměnách globálního řádu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476071355": {
+    "entry_id": 5476071355,
+    "published_at": "2026-12-10T09:01:00Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/273331/plus-de-2-300-failles-colmatees-dans-le-noyau-linux-dont-plusieurs-importantes-ou-critiques/",
+    "title_orig": "Plus de 2 300 failles colmatées dans le noyau Linux, dont plusieurs importantes ou critiques",
+    "title_cs": "Plus de 2 300 failles colmatées dans le noyau Linux, dont plusieurs importantes ou critiques",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476073264": {
+    "entry_id": 5476073264,
+    "published_at": "2026-12-10T09:10:35Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "LinuxFr.org (FR)",
+    "url": "https://linuxfr.org/news/term-gtk4",
+    "title_orig": "TERM-GTK4",
+    "title_cs": "TERM-GTK4",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476074077": {
+    "entry_id": 5476074077,
+    "published_at": "2026-12-10T09:00:36Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/",
+    "title_orig": "How the Pentagon Opened Its Doors to Commercial Technology",
+    "title_cs": "Jak Pentagon otevřel dveře komerčním technologiím",
+    "summary_cs": "V exkluzivním rozhovoru pro Cogs of War popisuje Victor Deal svůj podíl na transformaci akvizičních procesů v Pentagonu. Jako první zastánce inovací v zadávání veřejných zakázek vyvinul přístup „commercial solutions opening“, který ministerstvu obrany usnadňuje nákup moderních technologií od soukromých firem. Deal, který nyní vede sekci jiných transakcí v divizi Mission Technologies společnosti HII, reflektuje dozrávání těchto metod a budoucí směřování integrace civilních inovací do vojenského prostředí. Článek se zaměřuje na počáteční podněty ke změně a na to, jak se Pentagon snaží překonat tradiční bariéry v byrokratickém systému zakázek.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476077975": {
+    "entry_id": 5476077975,
+    "published_at": "2026-12-10T09:18:08Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "title_orig": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "title_cs": "QVAC TranscribePsy2: Přesnější vícejazyčné rozpoznávání řeči od telefonů po GPU",
+    "summary_cs": "Společnost Tether AI Research vydala TranscribePsy2, druhou generaci otevřených modelů pro rozpoznávání řeči. Větší model TranscribePsy2-0.6B podporuje 25 evropských jazyků včetně češtiny a slovenštiny a v testech Open ASR Leaderboard překonává konkurenční NVIDIA Parakeet-TDT-0.6B-v3 s o 17 % nižší chybovostí v multilingvální části. Menší model 250M-EU-sub je určen pro 8 jazyků a vykazuje o čtvrtinu méně chyb než jeho předchůdce. Oba modely jsou optimalizovány pro běh na široké škále zařízení od chytrých telefonů (ve formátu GGUF) až po výkonná GPU v rámci TensorRT. Modely byly vytrénovány na rozsáhlých datasetech jako Common Voice 25.0 či Multilingual LibriSpeech a jsou uvolněny pod licencí Apache 2.0.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476080105": {
+    "entry_id": 5476080105,
+    "published_at": "2026-12-10T09:18:15Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Übermedien (DE)",
+    "url": "https://uebermedien.de/123453/interessanter-als-neuers-neue-das-wochenbett/",
+    "title_orig": "Interessanter als Neuers Neue: das Wochenbett",
+    "title_cs": "Interessanter als Neuers Neue: das Wochenbett",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476081472": {
+    "entry_id": 5476081472,
+    "published_at": "2026-12-10T09:26:22Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/pinochet-20-anni-morte-politica/",
+    "title_orig": "La normalizzazione di Pinochet, vent’anni dopo",
+    "title_cs": "Normalizace Pinocheta o dvacet let později",
+    "summary_cs": "Chilský diktátor Augusto Pinochet zemřel 10. prosince 2006, aniž by byl kdy odsouzen za své zločiny. Článek se zabývá fenoménem, kdy je podpora jeho osoby a tehdejšího režimu v dnešní společnosti stále více akceptována. Navzdory historickým faktům o represích se Pinochetův odkaz dočkává určité formy normalizace v politickém i společenském diskurzu. Text reflektuje vývoj vnímání jeho postavy dvě desetiletí po jeho smrti. Ukazuje se, že absence právního postihu za jeho života může přispívat k současné rehabilitaci jeho autoritářského stylu vládnutí.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476081473": {
+    "entry_id": 5476081473,
+    "published_at": "2026-12-10T09:19:15Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/colombia-elicottero-attacco-drone-abelardo-de-la-espriella/",
+    "title_orig": "Il presidente della Colombia dice di essere stato l’obiettivo di un attacco con un drone in cui è stata uccisa una persona",
+    "title_cs": "Kolumbijský prezident tvrdí, že byl terčem útoku dronem, při kterém zemřel jeden člověk",
+    "summary_cs": "Kolumbijský pravicový prezident Abelardo de la Espriella tvrdí, že byl terčem teroristického útoku dronem ve městě Pasto, při němž zahynula jedna žena. Podle prezidenta měl dron zasáhnout jeho vrtulník, ale nakonec dopadl na budovu, což on sám označuje za neúspěšný atentát. Ačkoliv pro cílený útok na hlavu státu zatím neexistují důkazy, de la Espriella úder připsal disidentské frakci FARC. V reakci na incident nařídil od čtvrtka nasazení 300 příslušníků ozbrojených sil ve městě. Prezident, který do úřadu nastoupil v srpnu, prosazuje politiku nulové tolerance po vzoru Salvádoru a v oblasti Nariño jsou útoky kriminálních skupin pomocí dronů běžným jevem.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476081474": {
+    "entry_id": 5476081474,
+    "published_at": "2026-12-10T09:15:24Z",
+    "first_seen_at": "2026-12-10T09:32:43.328457Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/successo-cinema-film-italia-cinetel/",
+    "title_orig": "Un conto sono gli incassi, un conto i biglietti venduti",
+    "title_cs": "Un conto sono gli incassi, un conto i biglietti venduti",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
