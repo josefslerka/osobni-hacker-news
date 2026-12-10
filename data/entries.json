@@ -8222,11 +8222,11 @@
     "source_name": "Tweakers (NL)",
     "url": "https://tweakers.net/nieuws/255430/microsoft-dicht-1329-kwetsbaarheden-waaronder-twee-actief-misbruikte-zerodays.html",
     "title_orig": "Microsoft dicht 1329 kwetsbaarheden, waaronder twee actief misbruikte zerodays",
-    "title_cs": "Microsoft dicht 1329 kwetsbaarheden, waaronder twee actief misbruikte zerodays",
-    "summary_cs": "",
+    "title_cs": "Microsoft opravil 1329 zranitelností, včetně dvou aktivně zneužívaných zero-day chyb",
+    "summary_cs": "Společnost Microsoft v rámci pravidelného úterního vydávání oprav (Patch Tuesday) odstranila celkem 1329 bezpečnostních chyb. Z tohoto celkového počtu se 811 zranitelností týkalo přímo operačního systému Windows. Ačkoli počet nalezených chyb v posledních měsících prudce rostl, prosincová statistika vykazuje mírný pokles oproti listopadu. Kromě bezpečnostních záplat Microsoft rovněž vylepšil funkci vyhledávání v nabídce Start. Součástí aktualizací jsou i opravy dvou kritických zero-day zranitelností, které byly v době vydání již aktivně zneužívány útočníky.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475201934": {
     "entry_id": 5475201934,
@@ -8898,11 +8898,11 @@
     "source_name": "Quanta Magazine",
     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
     "title_orig": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-    "title_cs": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-    "summary_cs": "",
+    "title_cs": "AI si brousí zuby na kvantovou teorii pole a částečně řeší problém milénia Yang-Mills",
+    "summary_cs": "Všechna hmota a světlo kolem nás jsou ve své podstatě vlněním v kvantovém poli, což je koncept, jehož počátky sahají až k experimentům Michaela Faradaye z 50. let 19. století. Faraday tehdy pomocí magnetu a železných pilin na voskovaném papíře vizualizoval siločáry magnetického pole. Současný vědecký pokrok nyní využívá umělou inteligenci k řešení složitých otázek v rámci kvantové teorie pole. Konkrétně se AI snaží o částečné vyřešení jednoho z takzvaných problémů milénia, kterým je Yangova-Millsova teorie. Tento vývoj představuje významný krok v propojování pokročilé výpočetní techniky a fundamentální fyziky.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475400520": {
     "entry_id": 5475400520,
