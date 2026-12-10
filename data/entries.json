@@ -3106,19 +3106,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336798": {
-    "entry_id": 5473336798,
-    "published_at": "2026-12-03T13:01:32Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1115494/",
-    "title_orig": "LLM для всех, даром: мощи RTX 3080 хватит на 1,5T-модель — и чем это грозит ИИ-гигантам",
-    "title_cs": "LLM pro každého a zdarma: výkon RTX 3080 stačí na 1,5T model – a čím to hrozí AI gigantům",
-    "summary_cs": "Grafické karty z roku 2020, jako je RTX 3080, mohou při generování textu zahálet kvůli čekání na data, ačkoliv disponují dostatečným výpočetním výkonem. Analýza ukazuje teoretické limity této karty pro modely od 8 miliard po 1,5 bilionu parametrů při předpokladu nekonečné rychlosti paměti. Článek se zabývá příčinami akutního nedostatku operační paměti a tím, jak by pokročilé algoritmy pro kompresi vah LLM modelů mohly zásadně narušit ekonomické modely velkých technologických firem. Právě efektivní komprese by totiž umožnila provozovat obří modely na běžně dostupném hardwaru místo drahých serverových řešení.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336799": {
     "entry_id": 5473336799,
     "published_at": "2026-12-06T21:36:35Z",
@@ -9808,11 +9795,11 @@
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/273306/ubisoft-compte-a-nouveau-sur-tencent-pour-refinancer-sa-dette/",
     "title_orig": "Ubisoft compte à nouveau sur Tencent pour refinancer sa dette",
-    "title_cs": "Ubisoft compte à nouveau sur Tencent pour refinancer sa dette",
-    "summary_cs": "",
+    "title_cs": "Ubisoft opět spoléhá na Tencent při refinancování svého dluhu",
+    "summary_cs": "Herní vydavatel Ubisoft uzavřel dohodu s čínským gigantem Tencent o investici ve výši 448 milionů eur, aby zvládl splatit své dluhy. Ubisoft se potýká s finančními problémy, kdy jeho volný peněžní tok v prvním pololetí fiskálního roku 2026–2027 klesl na záporných 338 milionů eur oproti loňským 251 milionům a čisté ztráty se prohloubily na 255 milionů eur. Investice je rozdělena do tří tranší, přičemž 350 milionů eur směřuje do dceřiné společnosti Vantage Studios, která spravuje klíčové značky jako Assassin’s Creed a Far Cry. Součástí restrukturalizace bylo také snížení fixních nákladů o 6 % a propuštění 1 100 zaměstnanců během šesti měsíců. Cílem firmy pod vedením Yvese Guillemota je návrat k zisku v období 2027–2028.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5475989186": {
     "entry_id": 5475989186,
@@ -10796,11 +10783,11 @@
     "source_name": "ECFR (European Council on Foreign Relations)",
     "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport/",
     "title_orig": "Benefit 2: More resilient transport networks",
-    "title_cs": "Benefit 2: More resilient transport networks",
-    "summary_cs": "",
+    "title_cs": "Přínos 2: Odolnější dopravní sítě",
+    "summary_cs": "Rozšíření EU o kandidátské země na jižní a východní hranici by výrazně posílilo odolnost evropských dopravních koridorů. Tyto oblasti propojují síť TEN-T s novými trasami, jako je Střední koridor ze Střední Asie a plánovaný IMEC z Indie přes řecký přístav Pireus. Členství by umožnilo sjednotit dopravní předpisy pod jurisdikci EU, čímž by se omezil vliv konkurenčních mocností v infrastruktuře a odstranily se úzká hrdla na hranicích. Strategickým přínosem je také snížení závislosti na jednotlivých přístavech; například Bulharsko a Rumunsko jsou mezi lety 2019 a 2025 závislé na jediném černomořském přístavu pro více než 90 % námořního dovozu. Zapojení kandidátů by umožnilo efektivní přesměrování zboží přes jadranské či egejské přístavy v případě narušení provozu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476200384": {
     "entry_id": 5476200384,
@@ -10848,11 +10835,11 @@
     "source_name": "ECFR (European Council on Foreign Relations)",
     "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu/scorecard/",
     "title_orig": "A scorecard for the neighbourhood",
-    "title_cs": "A scorecard for the neighbourhood",
-    "summary_cs": "",
+    "title_cs": "Bodování pro sousedství",
+    "summary_cs": "Rozšíření EU je klíčovým nástrojem v geopolitickém soupeření s USA, Čínou, Rusko a Tureckem v oblasti obchodu, dopravy, energetiky a investic. Čína sice v přímých investicích zaostává, ale dominuje v infrastruktuře a zelených technologiích, což by EU měla řešit přísným prověřováním investic. Rusko ztrácí ekonomický vliv, ale zůstává hrozbou díky dodávkám plynu a schopnosti sabotovat infrastrukturu; řešením je propojení energetických sítí. Turecko figuruje jako ambiciózní regionální mocnost, s níž je třeba spolupracovat zejména v průmyslu. USA jsou vnímány spíše jako partner než rival, zejména v digitální infrastruktuře a dodávkách LNG, které pomáhají snižovat ruský vliv. Úspěšné rozšíření by posílilo pozici EU vůči všem těmto aktérům.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476200388": {
     "entry_id": 5476200388,
@@ -10861,11 +10848,11 @@
     "source_name": "ECFR (European Council on Foreign Relations)",
     "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry/",
     "title_orig": "Benefit 4: A sturdier industrial base",
-    "title_cs": "Benefit 4: A sturdier industrial base",
-    "summary_cs": "",
+    "title_cs": "Přínos 4: Robustnější průmyslová základna",
+    "summary_cs": "Rozšíření EU nabízí řešení pro evropský průmysl čelící vysokým cenám energií a konkurenci, zejména z Číny. Kandidátské země, zejména na západním Balkáně, jsou již nyní hluboce integrovány do výrobních řetězců EU v oblastech strojírenství a chemie, přičemž jejich obchod s EU je vyváženější než s jinými mocnostmi. Například v roce 2024 byl čínský export elektrických strojů do Albánie 680krát vyšší než dovoz z ní, což svědčí o jednostranné závislosti. Čína však rychle dohání v čistých technologiích, dodává 38 % solárních panelů v regionu a buduje v Srbsku základnu pro elektromobily. Členství by tyto ekonomiky plně ukotvilo v pravidlech EU, zamezilo vykořisťování mezer v dodavatelských řetězcích rivaly a umožnilo kandidátům čerpat ze společných průmyslových fondů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476200404": {
     "entry_id": 5476200404,
@@ -10913,11 +10900,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/bedrohung-eines-stillgelegten-kraftwerks-gericht-will-linkem-aktivisten-elektronische-fussfessel-aufzwingen/",
     "title_orig": "Bedrohung eines stillgelegten Kraftwerks: Gericht will linkem Aktivisten elektronische Fußfessel aufzwingen",
-    "title_cs": "Bedrohung eines stillgelegten Kraftwerks: Gericht will linkem Aktivisten elektronische Fußfessel aufzwingen",
-    "summary_cs": "",
+    "title_cs": "Ohrožení odstavené elektrárny: Soud chce levicovému aktivistovi vnutit elektronický náramek",
+    "summary_cs": "Obvodní soud v Berlíně-Tiergarten poprvé nařídil levicovému aktivistovi povinnost nosit po dobu tří měsíců elektronický náramek kvůli údajnému teroristickému nebezpečí. Policie podezřívá dotyčného z plánování útoku na teplárnu, kolem které v srpnu 2026 proplouval na gumovém člunu. Paradoxem případu je, že dotčená elektrárna je již více než rok mimo provoz, což je veřejně dostupná informace, a nepředstavuje tedy kritickou infrastrukturu. Soudce rozhodnutí odůvodnil „celkovým obrazem“ a aktivistovým zakotvením v levicové scéně, což podle něj činí účast na útoku pravděpodobnou. Právní zástupce Einar Aufurth podal proti rozhodnutí stížnost a usiluje o pozastavení výkonu s tím, že politické přesvědčení je legální a chráněné svobodou projevu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476205977": {
     "entry_id": 5476205977,
@@ -11020,6 +11007,175 @@
     "title_cs": "Malý stát s velkým dosahem: Transnacionální represe Tádžikistánu",
     "summary_cs": "Tádžikistán aktivně pronásleduje své kritiky i v zahraničí, přičemž mu v tomto úsilí paradoxně pomáhají deportace z evropských zemí. Od roku 2023 Německo, Rakousko a Polsko vyhostily několik opozičních představitelů, kteří byli následně ve své vlasti odsouzeni k trestům odnětí svobody v délce 7 až 23 let. Německé úřady jsou kritizovány za to, že často přehlížejí hrozící nebezpečí a nevěnují aktivitám malého středoasijského státu dostatečnou pozornost. Tento fenomén ukazuje na efektivitu transnacionální represe, kterou autoritářské režimy využívají k umlčení disentu i mimo své hranice.",
     "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476249647": {
+    "entry_id": 5476249647,
+    "published_at": "2026-12-10T12:39:05Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/economia/euro-digital-union-europea-pagos.html",
+    "title_orig": "La Unión Europea pacta un «euro digital» para que podamos pagar las compras sin depender de redes extranjeras",
+    "title_cs": "Evropská unie schválila „digitální euro“, abychom mohli platit bez závislosti na zahraničních sítích",
+    "summary_cs": "Evropský parlament a Rada EU uzavřely dohodu o pravidlech pro digitální euro, měnu emitovanou Evropskou centrální bankou (ECB), která má snížit závislost na amerických kartových sítích typu Visa či Mastercard. Na rozdíl od kryptoměn bude mít digitální euro pevnou vazbu 1:1 k fyzickému euru a bude zákonným platidlem, které budou muset obchodníci přijímat do 18 měsíců od spuštění. Mezi hlavní výhody patří nulové základní poplatky pro fyzické osoby a možnost provádět platby i bez internetového připojení. ECB pravděpodobně stanoví limit pro držení v digitální peněžence kolem 3 000 eur, aby se předešlo masivnímu odlivu vkladů z komerčních bank. Pilotní projekt za účasti 36 poskytovatelů platebních služeb by měl odstartovat v druhé polovině roku 2027 s cílem zahájit plnou emisi v roce 2029.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476250596": {
+    "entry_id": 5476250596,
+    "published_at": "2026-12-10T12:35:22Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/brief-article/sony-precise-le-calendrier-de-la-fin-des-disques-playstation/",
+    "title_orig": "☕️ Sony précise le calendrier de la fin des disques PlayStation",
+    "title_cs": "Sony upřesňuje harmonogram konce disků pro PlayStation",
+    "summary_cs": "Společnost Sony informovala vydavatele, že mají čas do 1. prosince 2027 na objednání fyzických disků pro nové hry pro konzole PlayStation. Po tomto datu budou hry distribuovány výhradně digitálně, přičemž konec fyzických nosičů je definitivně stanoven na leden 2028. Výjimku tvoří pouze dodatečné objednávky her, které již svou první várku disků do prosincového termínu stihly. Sony bude i nadále nabízet krabicová balení, ta však budou obsahovat pouze kódy ke stažení, podobně jako v případě chystaného hitu GTA VI. Rozhodnutí přichází v době, kdy podíl digitálního prodeje na PS4 a PS5 dosáhl v posledním čtvrtletí 78 %, zatímco fyzické prodeje tvořily pouze 22 % z celkových 88,2 milionu prodaných kopií. Tato změna vyvolala značnou vlnu nevole mezi sběrateli a hráči preferujícími vlastnictví fyzických médií.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476252811": {
+    "entry_id": 5476252811,
+    "published_at": "2026-12-10T12:03:58Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "ECFR (European Council on Foreign Relations)",
+    "url": "https://ecfr.eu/article/where-does-the-afd-go-next/",
+    "title_orig": "Where does the AfD go next?",
+    "title_cs": "Where does the AfD go next?",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476252812": {
+    "entry_id": 5476252812,
+    "published_at": "2026-12-10T11:40:12Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "ECFR (European Council on Foreign Relations)",
+    "url": "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/",
+    "title_orig": "How Beijing drowned out Tusk’s “voice of Europe”",
+    "title_cs": "Jak Peking přehlušil Tuskův „hlas Evropy“",
+    "summary_cs": "Polský premiér Donald Tusk navštívil Čínu s ambicí prezentovat se jako „hlas Evropy“, jeho mise však skončila podepsáním skromných bilaterálních dohod, které spíše vyhovovaly Pekingu. Jednalo se o spolupráci v dodavatelských řetězcích a exportu živočišných proteinů, což podle analýzy neposiluje dlouhodobé zájmy EU. Zatímco polská strana zdůrazňovala bezpečnost a budoucnost Ukrajiny, čínské oficiální výstupy o Ukrajině zcela pomlčely a soustředily se na iniciativu Pás a cesta a „zelenou tranzici“. Čína dovedně využívá bilaterálních zisků k oddálení jednotné evropské reakce a udržování zdání „normálního obchodu“. EU by měla na podobné návštěvy reagovat koordinovanou strategickou komunikací a navázat přístup na trh na širší evropské zájmy, aby zabránila Pekingu v rozmělňování klíčových poselství.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476254357": {
+    "entry_id": 5476254357,
+    "published_at": "2026-12-10T12:28:42Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255472/nestle-bevestigt-dat-hackers-data-van-klanten-en-werknemers-hebben-gestolen.html",
+    "title_orig": "Nestlé bevestigt dat hackers data van klanten en werknemers hebben gestolen",
+    "title_cs": "Nestlé potvrdilo, že hackeři ukradli data zákazníků a zaměstnanců",
+    "summary_cs": "Společnost Nestlé oficiálně potvrdila kybernetický útok, při kterém došlo k odcizení dat týkajících se zákazníků, partnerů i zaměstnanců. Přesný rozsah a konkrétní typ ukradených informací zatím firma nezveřejnila. V reakci na incident byla přijata bezpečnostní opatření k omezení následků a probíhá podrobné vyšetřování hacku. I přes toto narušení bezpečnosti společnost deklaruje, že její běžné obchodní a provozní aktivity pokračují bez přerušení. Zpráva neuvádí, zda jsou v ohrožení platební údaje nebo jiná citlivá data, šetření je v rané fázi.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476255393": {
+    "entry_id": 5476255393,
+    "published_at": "2026-12-10T12:26:28Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/10/le-pdg-de-harmattan-ai-juge-logique-dechanger-de-la-souverainete-sur-la-dissuasion-francaise-contre-des-investissements-allemands-dans-la-defense/",
+    "title_orig": "Le PDG de Harmattan AI juge « logique » d’échanger de la souveraineté sur la dissuasion française contre des investissements allemands dans la défense",
+    "title_cs": "Generální ředitel Harmattan AI považuje za „logické“ vyměnit suverenitu nad francouzským odstrašováním za německé investice do obrany",
+    "summary_cs": "Mouad M'Ghari, šéf startupu Harmattan AI, na summitu Grand Continent navrhl, aby Francie sdílela suverenitu nad svým jaderným odstrašováním výměnou za masivní německé investice do nových obranných kapacit. Podle M'Ghariho je to jediné logické řešení v situaci, kdy Evropě hrozí konflikt vysoké intenzity v horizontu 12 až 24 měsíců. Zatímco Francie má vyspělý zbrojní průmysl a jaderné zbraně, Německo je jedinou zemí schopnou investovat stovky miliard dolarů. M'Ghari varuje, že Evropa zaostává za Čínou a USA ve vývoji masově vyráběných autonomních robotů, kteří budou klíčoví pro budoucí války. Přestože prezident Macron již zahájil program „rozšířeného odstrašování“ za účasti osmi zemí včetně Německa, konečné rozhodnutí o použití jaderných zbraní zůstává výhradně v rukou francouzského prezidenta. M'Ghari zdůrazňuje, že nečinnost tváří v tvář ruské hrozbě a pádům dronů na území NATO povede k selhání.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476274968": {
+    "entry_id": 5476274968,
+    "published_at": "2026-12-10T13:01:59Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Construction Physics (Brian Potter)",
+    "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+    "title_orig": "The Structure of Technological Search",
+    "title_cs": "Struktura technologického hledání",
+    "summary_cs": "Vytváření nových technologií lze chápat jako problém vyhledávání v prostoru možných řešení, který lze efektivně řešit zužováním možností. Frank Whittle takto v roce 1928 dospěl k vynálezu proudového motoru, když v disertační práci analyzoval limity vrtulových pohonů a systematicky zkoumal alternativy. Každou technologii lze rozložit do stromové struktury subtechnologií – například proudový motor se skládá z kompresoru, spalovacích komor a turbíny, které se dále dělí na součásti jako oběžná kola či ložiska. Při hledání řešení je užitečné použít metodu Ed Boydena, která spočívá v mapování všech myslitelných způsobů implementace dané myšlenky. Tento přístup umožňuje pokrýt celé spektrum možností od mechanických principů až po tepelné cykly či elektromagnetické pohony.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476283731": {
+    "entry_id": 5476283731,
+    "published_at": "2026-12-10T13:17:10Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/aziende-simulate-per-estrarre-dati-mercor/",
+    "title_orig": "Inventare dati di società che non esistono",
+    "title_cs": "Vymýšlení dat o neexistujících společnostech",
+    "summary_cs": "Některé technologické firmy se začínají specializovat na vytváření syntetických dat o neexistujících společnostech. Tento proces slouží k generování většího množství materiálu pro vývojáře, kteří na těchto datech trénují modely umělé inteligence. Cílem je poskytnout AI systémům bohatší a rozmanitější soubory informací, aniž by docházelo k narušení soukromí skutečných subjektů. Tato praxe se stává novým odvětvím v oblasti datové vědy a strojového učení.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476283732": {
+    "entry_id": 5476283732,
+    "published_at": "2026-12-10T13:14:12Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/10/sunderland-milan-mackem/",
+    "title_orig": "Il coro che ha portato a Milano oltre 10mila tifosi del Sunderland",
+    "title_cs": "Il coro che ha portato a Milano oltre 10mila tifosi del Sunderland",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476286992": {
+    "entry_id": 5476286992,
+    "published_at": "2026-12-10T07:16:54Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/skazany-za-gwalt-nadal-leczy-po-tekscie-oko-press-fala-krytyki-pod-adresem-izb-lekarskich",
+    "title_orig": "Skazany za gwałt, nadal leczy. Po tekście OKO.press fala krytyki pod adresem izb lekarskich",
+    "title_cs": "Skazany za gwałt, nadal leczy. Po tekście OKO.press fala krytyki pod adresem izb lekarskich",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476289438": {
+    "entry_id": 5476289438,
+    "published_at": "2026-12-10T13:15:00Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/uk-labour-party-cyberattack",
+    "title_orig": "UK’s governing Labour Party hit by cyber incident",
+    "title_cs": "Vládnoucí britská Labouristická strana byla zasažena kybernetickým incidentem",
+    "summary_cs": "Britská vládnoucí Labouristická strana musela po blíže nespecifikovaném kybernetickém útoku odstavit své digitální nástroje určené pro kampaň a správu členstva. Incident vedl k dočasnému znefunkčnění on-line systémů, které strana využívá ke komunikaci a organizaci svých aktivit. Přesná povaha útoku ani rozsah případného úniku dat nebyly bezprostředně po události zveřejněny. Opatření má zabránit dalším škodám a umožnit vyšetření bezpečnostního narušení vládních digitálních struktur.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476290358": {
+    "entry_id": 5476290358,
+    "published_at": "2026-12-10T13:02:33Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "NewsGuard's Reality Check",
+    "url": "https://www.newsguardrealitycheck.com/p/141-top-brands-wasting-ad-dollars",
+    "title_orig": "141 Top Brands Wasting Ad Dollars on AI Slop",
+    "title_cs": "141 Top Brands Wasting Ad Dollars on AI Slop",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5476294732": {
+    "entry_id": 5476294732,
+    "published_at": "2026-12-10T13:25:44Z",
+    "first_seen_at": "2026-12-10T13:31:17.291325Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/10/montenegro-croatia-dispute-escalates-as-accession-talks-near-closure/bi/",
+    "title_orig": "Montenegro-Croatia Dispute Escalates as Accession Talks Near Closure",
+    "title_cs": "Spor mezi Černou Horou a Chorvatskem eskaluje s blížícím se koncem přístupových rozhovorů",
+    "summary_cs": "Vztahy mezi Černou Horou a Chorvatskem se vyostřují v kritické fázi jednání o vstupu Černé Hory do Evropské unie. Černohorský prezident obvinil Chorvatsko z vznášení ultimát a prohlásil, že jeho země neustoupí již „ani o milimetr“. Chorvatsko naopak důrazně varuje, že před dokončením přístupového procesu k EU musí být vyřešeny veškeré bilaterální spory. Napětí roste v době, kdy se rozhovory o členství blíží ke svému uzavření a obě strany zaujímají nekompromisní postoje k dosud nevyřešeným otázkám.",
+    "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
   }
