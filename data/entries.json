@@ -2937,19 +2937,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336912": {
-    "entry_id": 5473336912,
-    "published_at": "2026-12-04T08:40:53Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/k2tech/articles/1114492/",
-    "title_orig": "MongoDB – система для всего",
-    "title_cs": "MongoDB – systém pro všechno",
-    "summary_cs": "Cloudová platforma K2 Cloud využívá MongoDB jako klíčový prvek své infrastruktury pro zajištění bezpečnosti, odolnosti a rychlého vývoje. Systém, který vznikl v roce 2009 jako fork projektu Eucalyptus, se postupně transformoval z původní architektury postavené na Javě a PostgreSQL na řešení využívající Python a MongoDB. Přechod začal již v roce 2010 v oblasti síťových služeb, tedy krátce po vydání první verze této databáze. Autor, vedoucí vývoje v K2 Cloud, vysvětluje, že volba moderních technologií jim umožňuje udržet se na špici trhu veřejných cloudů v Rusku a efektivně reagovat na potřeby byznysu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336915": {
     "entry_id": 5473336915,
     "published_at": "2026-12-07T08:38:36Z",
@@ -12914,8 +12901,8 @@
     "first_seen_at": "2026-12-11T06:43:39.181111Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/jensen-huang-controlli-contrabbando-chip/",
-    "title_orig": "Jensen Huang si è impegnato a evitare che i suoi chip siano contrabbandati",
-    "title_cs": "Jensen Huang si è impegnato a evitare che i suoi chip siano contrabbandati",
+    "title_orig": "Jensen Huang si è impegnato a evitare che i chip di Nvidia siano contrabbandati",
+    "title_cs": "Jensen Huang si è impegnato a evitare che i chip di Nvidia siano contrabbandati",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
@@ -13006,11 +12993,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/canada-istituzione-agencia-intelligence-estero/",
     "title_orig": "Il Canada si è fatto la sua agenzia di intelligence per l’estero",
-    "title_cs": "Il Canada si è fatto la sua agenzia di intelligence per l’estero",
-    "summary_cs": "",
+    "title_cs": "Kanada si založila vlastní zahraniční zpravodajskou službu",
+    "summary_cs": "Kanadský premiér Mark Carney nečekaně oznámil zřízení nové vládní agentury zaměřené na zahraniční špionáž. Až do tohoto rozhodnutí se Kanada v oblasti zahraničního zpravodajství spoléhala především na úzkou spolupráci se Spojenými státy. Tento krok představuje zásadní posun v kanadské bezpečnostní politice a snahu o větší nezávislost při získávání strategických informací mimo vlastní území. Oznámení vyvolalo překvapení, neboť země doposud vlastní dedikovanou službu pro špionáž v zahraničí postrádala.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477126500": {
     "entry_id": 5477126500,
@@ -13123,11 +13110,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/venerdi-11-dicembre-3/",
     "title_orig": "Venerdì 11 dicembre",
-    "title_cs": "Venerdì 11 dicembre",
-    "summary_cs": "",
+    "title_cs": "Pátek 11. prosince",
+    "summary_cs": "Tato položka obsahuje pouze stručné oznámení o průběžně aktualizované fotogalerii událostí z celého světa pro pátek 11. prosince. Neobsahuje žádný rozšiřující text, konkrétní fakta ani výčet zobrazených událostí či aktérů. Jedná se o servisní příspěvek pro čtenáře, který slouží jako rozcestník k vizuálnímu zpravodajství daného dne. Vzhledem k absenci obsahu nelze poskytnout podrobnější shrnutí.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477147930": {
     "entry_id": 5477147930,
@@ -13147,7 +13134,7 @@
     "published_at": "2026-12-11T07:25:29Z",
     "first_seen_at": "2026-12-11T07:31:34.899584Z",
     "source_name": "Le Grand Continent (FR)",
-    "url": "https://legrandcontinent.eu/fr/2026/12/11/comment-edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+    "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
     "title_orig": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
     "title_cs": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
     "summary_cs": "",
@@ -13162,11 +13149,11 @@
     "source_name": "ECFR (European Council on Foreign Relations)",
     "url": "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision/",
     "title_orig": "The new right’s geopolitical vision",
-    "title_cs": "The new right’s geopolitical vision",
-    "summary_cs": "",
+    "title_cs": "Geopolitická vize nové pravice",
+    "summary_cs": "Podcast ELECTIONS 2027 s Markem Leonardem analyzuje dopady volebních výsledků v evropských zemích na budoucnost celého projektu EU. Hosty epizody jsou Jeremy Cliffe, Balázs Orbán z maďarské strany Fidesz a Hermann Tertsch ze španělské strany Vox. Diskuse se zaměřuje na vzestup populismu a fragmentaci politických systémů, které mění proces mezinárodního rozhodování. Účastníci reflektují absenci Evropy na klíčovém setkání Trumpa, Si Ťin-pchinga a Putina v Šen-čenu. Tématem je také očekávaná zahraniční politika strany Vox v nové španělské vládě, její vztahy k Izraeli a administrativě Donalda Trumpa.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477157240": {
     "entry_id": 5477157240,
@@ -13188,11 +13175,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/mondiali-femminili-calcio-cina-corea-del-nord-malawi/",
     "title_orig": "I Mondiali di calcio con Italia, Cina, Malawi e Corea del Nord",
-    "title_cs": "I Mondiali di calcio con Italia, Cina, Malawi e Corea del Nord",
-    "summary_cs": "",
+    "title_cs": "Mistrovství světa ve fotbale s Itálií, Čínou, Malawi a Severní Koreou",
+    "summary_cs": "Nadcházející mistrovství světa ve fotbale žen v roce 2027 se dočká účasti mnoha týmů, které chyběly na posledním mužském šampionátu. Mezi účastníky budou reprezentace Itálie, Číny, Malawi či Severní Koreje. Právě dnes probíhá losování základních skupin, které určí soupeře pro jednotlivé národní týmy. Turnaj v roce 2027 slibuje širší mezinárodní zastoupení a potvrzuje rostoucí úroveň ženského fotbalu v zemích, které v mužské kategorii nepatří mezi světovou špičku. Krátká zpráva se zaměřuje především na informování o dnešním losu a výčtu zajímavých účastnických zemí, které se na turnaj kvalifikovaly.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477159547": {
     "entry_id": 5477159547,
@@ -13239,7 +13226,7 @@
     "first_seen_at": "2026-12-11T08:33:39.497360Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/scherzo-rasmus-wallbridge-tv-2-danimarca-indagine-interna/",
-    "title_orig": "La tv danese fece pressioni sul comico per trasmettere il suo contestato scherzo",
+    "title_orig": "C’è stata un’indagine interna sul contestato scherzo della tv danese a un comico",
     "title_cs": "Dánská televize nutila komika k odvysílání jeho kontroverzního žertu",
     "summary_cs": "Interní vyšetřování dánské televize potvrdilo, že nejmenovaný komik byl de facto donucen dát souhlas k odvysílání televizního pořadu, ve kterém se stal obětí podvodu. Komik byl klamán po dobu čtyř měsíců v rámci připravovaného skeče či reality formátu, a přestože měl vůči výslednému materiálu výhrady, televizní stanice na něj vyvíjela nátlak, aby s produkcí souhlasil. Případ vyvolal diskusi o etických hranicích v dánské televizní tvorbě a ochraně účinkujících před manipulativním jednáním ze strany velkých mediálních domů.",
     "category": "Ekonomie & Geopolitika",
@@ -13253,11 +13240,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/prenotare-biglietti-sicilia-express/",
     "title_orig": "Dalle 10 di stamattina si possono prenotare i posti sui treni “Sicilia Express”, per tornare al Sud durante le feste natalizie",
-    "title_cs": "Dalle 10 di stamattina si possono prenotare i posti sui treni “Sicilia Express”, per tornare al Sud durante le feste natalizie",
-    "summary_cs": "",
+    "title_cs": "Dnes od 10:00 lze rezervovat místa ve vlacích „Sicilia Express“ pro vánoční návrat na jih",
+    "summary_cs": "Sicilský region spustil rezervace pro speciální vánoční vlaky „Sicilia Express“, které mají usnadnit cestu lidem žijícím na severu Itálie zpět na ostrov. Letos jsou naplánovány dva spoje z Turína na Sicílii (19. a 27. prosince) a dva v opačném směru v lednu, každý s kapacitou přibližně 1 100 míst. Ceny jízdenek začínají na 29,90 EUR, což je reakce na prudké zdražování běžných letenek a vlaků během svátků. Projekt však čelí kritice ze strany Výboru sicilských dojíždějících, který upozorňuje na vysoké náklady přesahující 1,2 milionu eur. Výbor tvrdí, že tyto prostředky by byly efektivněji využity formou částečných refundací za běžné letenky, než na pronájem souprav s doprovodným zábavním programem.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477171646": {
     "entry_id": 5477171646,
@@ -13278,8 +13265,8 @@
     "first_seen_at": "2026-12-11T08:33:39.497360Z",
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/273532/six-pays-ont-expose-les-donnees-de-millions-de-passeports-et-visa/",
-    "title_orig": "Six pays ont exposé les données de millions de passeports et visa",
-    "title_cs": "Six pays ont exposé les données de millions de passeports et visa",
+    "title_orig": "Six pays ont exposé les données de millions de passeports et visas",
+    "title_cs": "Six pays ont exposé les données de millions de passeports et visas",
     "summary_cs": "",
     "category": "AI & Tech",
     "is_promo": false,
@@ -13292,11 +13279,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/articles/1118542/",
     "title_orig": "Meshtastic без иллюзий: 355 узлов в Москве и вокруг, почему высота важнее мощности и где эта связь выручает",
-    "title_cs": "Meshtastic без иллюзий: 355 узлов в Москве и вокруг, почему высота важнее мощности и где эта связь выручает",
-    "summary_cs": "",
+    "title_cs": "Meshtastic bez iluzí: 355 uzlů v Moskvě a okolí, proč je výška důležitější než výkon a kde toto spojení pomáhá",
+    "summary_cs": "V souvislosti s častými výpadky mobilního internetu v Rusku roste zájem o otevřený firmware Meshtastic, který umožňuje vytvořit mesh síť bez nutnosti SIM karet nebo operátorů. Tato technologie využívá levné moduly LoRa k přenosu textových zpráv, souřadnic a dat ze senzorů, avšak nehodí se pro přenos hlasu či fotografií. Analýza veřejných map ukazuje, že v Moskvě a okolí se nachází přibližně 355 aktivních uzlů. Pro efektivní dosah sítě je kritickým faktorem výška umístění antény, která má na kvalitu spojení větší vliv než samotný vysílací výkon zařízení. Systém nabízí alternativní komunikační kanál pro sousedské komunity v chatových oblastech, turistické skupiny v přírodě nebo rodiny v místech bez mobilního signálu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477175167": {
     "entry_id": 5477175167,
@@ -13318,11 +13305,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/episodes/londra-29-e-30-settembre-1888-seconda-parte/",
     "title_orig": "Londra – 8 settembre 1888 – Seconda parte",
-    "title_cs": "Londra – 8 settembre 1888 – Seconda parte",
-    "summary_cs": "",
+    "title_cs": "Londýn – 8. září 1888 – Druhá část",
+    "summary_cs": "Tento stručný text se vrací k historické události v Londýně z 8. září 1888, která je spojena s řáděním Jacka Rozparovače. Zaměřuje se na takzvanou noc „dvojité události“ a na analýzu dvou tajemných dopisů, které jsou tomuto nechvalně známému vrahovi připisovány. Příspěvek pravděpodobně tvoří součást širší historické či kriminologické rekonstrukce dobových událostí v londýnském Whitechapelu. Vzhledem k extrémně krátkému rozsahu neuvádí žádné nové vědecké závěry ani současné aktéry, ale odkazuje na klasické prvky legendy o Rozparovači. Článek je zařazen do série pojednávající o kriminální historii konce 19. století.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477179480": {
     "entry_id": 5477179480,
@@ -13357,11 +13344,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/amante-matteo-messina-denaro-condannata/",
     "title_orig": "Un’ex amante di Matteo Messina Denaro è stata condannata a quasi 5 anni di carcere per averlo coperto nella latitanza",
-    "title_cs": "Un’ex amante di Matteo Messina Denaro è stata condannata a quasi 5 anni di carcere per averlo coperto nella latitanza",
-    "summary_cs": "",
+    "title_cs": "Bývalá milenka Mattea Messiny Denara byla odsouzena k téměř pěti letům vězení za to, že ho kryla na útěku",
+    "summary_cs": "Floriana Calcagno, učitelka a neteř mafiánského bosse Francesca Luppina, byla odsouzena ke 4 letům a 8 měsícům vězení za napomáhání Matteu Messinu Denarovi. Soud ji uznal vinnou z toho, že mu pomáhala v závěrečných fázích jeho třicetiletého úkrytu před spravedlností, který skončil až v roce 2023. Ačkoliv Calcagno po zatčení Denara tvrdila, že se seznámili náhodou v roce 2022 v supermarketu a považovala ho za lékaře v důchodu, obžaloba prokázala dlouhodobější vztah. K usvědčení přispěly kamerové záznamy a poznámky další Denarovy milenky, Laury Bonafede, která již byla dříve odsouzena. Calcagno byla shledána vinnou z nadržování a maření výkonu trestu s přitěžující okolností napomáhání organizaci Cosa nostra.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477189509": {
     "entry_id": 5477189509,
@@ -13386,6 +13373,149 @@
     "title_cs": "Conferenza stampa di fine anno: Putin rilancia sulla guerra, minaccia la NATO e invoca l’Impero Romano",
     "summary_cs": "",
     "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477200764": {
+    "entry_id": 5477200764,
+    "published_at": "2026-12-11T08:39:39Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/governo-accordo-condono-legge-bilancio-ministro-giuli/",
+    "title_orig": "La questione sul condono su cui il governo non riesce a mettersi d’accordo",
+    "title_cs": "Otázka amnestie, na které se vláda nedokáže shodnout",
+    "summary_cs": "Italská vláda čelí vnitřnímu konfliktu ohledně zavedení principu „tichého souhlasu“ pro stavební úpravy v oblastech s krajinnými a kulturními omezeními. Tento spor znovu vyvolal napětí mezi ministry Giuliem a Salvinim, kteří mají na problematiku odlišné pohledy. Zatímco jedna strana prosazuje zjednodušení administrativy pro majitele nemovitostí v památkově chráněných zónách, druhá vyjadřuje obavy z dopadů na ochranu kulturního dědictví a krajiny. Tato neshoda blokuje schválení konkrétních opatření týkajících se stavebních amnestií, což je v italské politice dlouhodobě citlivé téma s ekonomickými i environmentálními přesahy.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477202807": {
+    "entry_id": 5477202807,
+    "published_at": "2026-12-11T08:30:45Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
+    "title_orig": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
+    "title_cs": "Palebná síla, signatura, vytrvalost: Hlavní faktory v konstrukci námořních platforem",
+    "summary_cs": "Americká námořní dominance se ocitla na nejnižším bodě za posledních 80 let, přičemž Čína v současnosti disponuje největší flotilou na světě. Čínské námořnictvo je navíc podporováno protilodními balistickými střelami, které zásadně změnily povahu námořního válčení. Schopnost USA udržet moře otevřená pro obchod a vojenské síly slábne, což přímo ohrožuje americkou bezpečnost i ekonomickou prosperitu. Jako řešení se nejčastěji doporučuje generační rozšíření obranné průmyslové základny pro vybudování větší a modernější flotily. Článek zdůrazňuje, že při návrhu nových lodí jsou klíčovými faktory palebná síla, nenápadnost (signatura) a operační vytrvalost.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477210813": {
+    "entry_id": 5477210813,
+    "published_at": "2026-12-11T08:52:44Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "Valigia Blu (IT)",
+    "url": "https://www.valigiablu.it/giornalisti-orrore-guerra-ucraina/",
+    "title_orig": "Noi giornalisti e l’orrore in Ucraina",
+    "title_cs": "Noi giornalisti e l’orrore in Ucraina",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477217652": {
+    "entry_id": 5477217652,
+    "published_at": "2026-12-11T08:56:22Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255506/journalist-frank-west-keert-terug-als-hoofdpersoon-in-dead-rising-wreckoning.html",
+    "title_orig": "Journalist Frank West keert terug als hoofdpersoon in Dead Rising: Wreckoning",
+    "title_cs": "Novinář Frank West se vrací jako hlavní hrdina v Dead Rising: Wreckoning",
+    "summary_cs": "Společnost Capcom oficiálně oznámila vývoj nového titulu Dead Rising: Wreckoning během akce The Game Awards. V této zombie akci se do hlavní role vrací původní protagonista série, novinář Frank West. Vydání hry je naplánováno na rok 2028 a titul bude dostupný na široké škále platforem, konkrétně pro PC, PlayStation 5, Xbox Series X/S a také pro připravovanou konzoli Nintendo Switch 2. Fanoušci se tak mohou těšit na návrat ke kořenům značky s moderním technickým zpracováním.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477218911": {
+    "entry_id": 5477218911,
+    "published_at": "2026-12-11T09:00:23Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/episodes/la-lunga-marcia-della-cina-nello-spazio/",
+    "title_orig": "La lunga marcia della Cina nello Spazio",
+    "title_cs": "Dlouhý pochod Číny do vesmíru",
+    "summary_cs": "Čínská vesmírná technologie dosáhla během několika málo let mimořádného pokroku a její ambice směřující k Měsíci se stávají stále reálnějšími. Text stručně konstatuje, že čínské kapacity v oblasti průzkumu vesmíru se dynamicky rozvíjejí, čímž země posiluje své postavení v globální geopolitické a technologické soutěži. Čína se soustředí na postupné kroky, které ji přibližují k dosažení lunárního povrchu, což symbolizuje její rostoucí moc a technologickou vyspělost v mezinárodním měřítku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477218913": {
+    "entry_id": 5477218913,
+    "published_at": "2026-12-10T23:00:00Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/newsletter/111529a21ede036ac24c75c8d3261f3f/",
+    "title_orig": "Scelte difficili",
+    "title_cs": "Scelte difficili",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477222419": {
+    "entry_id": 5477222419,
+    "published_at": "2026-12-11T08:56:59Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/meta-przegrala-w-tsue",
+    "title_orig": "Meta przegrała w TSUE. Komisja Europejska ma prawo sprawdzać dokumenty giganta",
+    "title_cs": "Meta prohrála u Soudního dvora EU. Evropská komise má právo kontrolovat dokumenty giganta",
+    "summary_cs": "Soudní dvůr Evropské unie (SDEU) zamítl dvě žaloby společnosti Meta, kterými se technologický gigant bránil požadavku na zpřístupnění interních dokumentů sociální sítě Facebook. Soud potvrdil, že Evropská komise má v rámci vyšetřování možného porušování pravidel hospodářské soutěže právo tyto informace vyžadovat. Rozhodnutí představuje důležitý precedens pro dozorové orgány EU při dohledu nad velkými digitálními platformami a jejich tržním chováním. Meta argumentovala proti rozsahu požadovaných dat, ale soud uznal oprávněnost postupu Komise při zajišťování spravedlivého konkurenčního prostředí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477234964": {
+    "entry_id": 5477234964,
+    "published_at": "2026-12-11T09:15:27Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255502/saber-interactive-onthult-star-wars-knights-of-the-old-republic-remake-opnieuw.html",
+    "title_orig": "Saber Interactive onthult Star Wars: Knights of the Old Republic-remake opnieuw",
+    "title_cs": "Saber Interactive znovu odhaluje remake Star Wars: Knights of the Old Republic",
+    "summary_cs": "Vývojářské studio Saber Interactive během udílení cen The Game Awards znovu představilo dlouho očekávaný remake kultovní hry Star Wars: Knights of the Old Republic. V rámci prezentace byly k vidění krátké záběry přímo z hraní, které potvrzují, že projekt je stále v aktivním vývoji. Hra je plánována pro platformy PlayStation 5, Xbox Series X/S a PC. Navzdory novým ukázkám však tvůrci zatím neoznámili konkrétní datum vydání, což ponechává fanoušky v očekávání dalšího postupu prací na tomto významném titulu ze světa Star Wars.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477235150": {
+    "entry_id": 5477235150,
+    "published_at": "2026-12-11T09:26:32Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
+    "title_orig": "Mattel : il n’y aura pas de Barbie IA sous le sapin",
+    "title_cs": "Mattel: pod stromečkem žádná Barbie s AI nebude",
+    "summary_cs": "Hračkářský gigant Mattel oznámil, že v současné době nevyvíjí ani neprodává žádné hračky pro děti s integrovanou umělou inteligencí, přestože před 18 měsíci uzavřel partnerství s OpenAI. Společnost se nyní soustředí na bezpečnost a ochranu soukromí dětí, k čemuž ji pravděpodobně přiměly kontroverze ohledně bezpečnosti interaktivních hraček a pětileté moratorium na prodej hraček s AI chatboty vyhlášené státem New York. Mattel sice generativní AI využívá interně pro zrychlení vývoje a zvýšení efektivity, ale přímé zapojení do produktů pro děti prozatím odkládá. Evropská regulace v podobě Aktu o AI (AI Act) a nových pravidel pro bezpečnost hraček začne v plné míře platit až v letech 2028 a 2030, do té doby zůstává dohled na národních orgánech a prodejcích. Před riziky varují i desítky neziskových organizací a francouzská vysoká komisařka pro děti, kteří upozorňují na nedostatečnou kontrolu nad tím, co hračky dětem říkají a kam odcházejí jejich data.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477237094": {
+    "entry_id": 5477237094,
+    "published_at": "2026-12-11T08:15:13Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/trump-grozi-wycofaniem-wojsk-z-europy-co-shutdown-i-plany-pentagonu-naprawde-oznaczaja-dla-polski",
+    "title_orig": "Trump grozi wycofaniem wojsk z Europy. Co shutdown i plany Pentagonu naprawdę oznaczają dla Polski?",
+    "title_cs": "Trump hrozí stažením vojsk z Evropy. Co shutdown a plany Pentagonu skutečně znamenají pro Polsko?",
+    "summary_cs": "Článek se zabývá nejistotou ohledně přítomnosti amerických vojsk v Polsku v souvislosti s hrozbami Donalda Trumpa a plány Pentagonu na redukci sil. Zatímco zástupci polských institucí dříve hovořili o možnosti posílení kontingentu až o 5 000 vojáků, aktuální kroky USA naznačují spíše oslabování východního křídla NATO. Situaci komplikuje hrozící vládní shutdown v USA a probíhající revize vojenských strategií ve Washingtonu. Text analyzuje vyjádření polského ministerstva obrany a expertů na mezinárodní bezpečnost, kteří se snaží rozklíčovat skutečné záměry americké administrativy. Polsko tak čelí riziku, že místo očekávaného posílení bezpečnosti dojde k faktickému snížení počtu amerických vojáků na jeho území.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477237310": {
+    "entry_id": 5477237310,
+    "published_at": "2026-12-11T09:18:23Z",
+    "first_seen_at": "2026-12-11T09:32:18.556741Z",
+    "source_name": "LinuxFr.org (FR)",
+    "url": "https://linuxfr.org/news/les-journaux-linuxfr-org-les-mieux-notes-de-novembre-2026",
+    "title_orig": "🪶 Les journaux LinuxFr.org les mieux notés de novembre 2026",
+    "title_cs": "🪶 Les journaux LinuxFr.org les mieux notés de novembre 2026",
+    "summary_cs": "",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
   }
