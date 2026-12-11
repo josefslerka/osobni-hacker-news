@@ -1,30 +1,4 @@
 {
-  "5470356027": {
-    "entry_id": 5470356027,
-    "published_at": "2026-12-04T13:08:15Z",
-    "first_seen_at": "2026-12-04T14:28:21.843959Z",
-    "source_name": "Robert Lansing Institute",
-    "url": "https://lansinginstitute.org/2026/12/04/war-until-2029-an-information-and-psychological-operation-against-france-britain-and-europes-deterrence-architecture/",
-    "title_orig": "“War Until 2029”: An Information and Psychological Operation Against France, Britain and Europe’s Deterrence Architecture",
-    "title_cs": "„Válka až do roku 2029“: Informační a psychologická operace proti Francii, Británii a evropské architektuře odstrašení",
-    "summary_cs": "Ruské státní agentury a pro-váleční blogeři zahájili koordinovanou dezinformační kampaň využívající údajný přepis rozhovoru mezi Emmanuelem Macronem a britským premiérem. Cílem této operace je obrátit vinu za pokračování války na Ukrajině na evropské mocnosti a diskreditovat snahy NATO o posílení obrany. Kampaň pracuje s horizontem roku 2029, což je termín, který si Rusko vypůjčilo z reálných německých obranných odhadů o obnově ruských sil, ale překroutilo ho jako termín plánovaného útoku na Rusko. K šíření využili model „praní informací“ přes jihoafrická média a anonymní účty na platformě Medium, aby budili dojem nezávislých zdrojů. Celá operace má za cíl legitimizovat ruské jaderné vydírání a vysvětlit domácímu publiku nutnost pokračování konfliktu jako formu sebeobrany.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5470362920": {
-    "entry_id": 5470362920,
-    "published_at": "2026-12-04T13:15:00Z",
-    "first_seen_at": "2026-12-04T14:28:21.843959Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/china-hackers-russia-belarus",
-    "title_orig": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-    "title_cs": "Čínsky mluvící hackeři špehovali desítky organizací v Rusku a Bělorusku",
-    "summary_cs": "Podle výzkumníků ze společnosti Kaspersky se desítky organizací v Rusku a Bělorusku staly terčem kybernetické špionážní operace vedené čínsky mluvícími hackery. Tato kampaň trvá minimálně od roku 2022 a zaměřuje se na sběr citlivých informací v obou zemích. Odhalení ukazuje na pokračující digitální aktivity směřující proti státním i nestátním entitám v regionu, přestože jsou tyto země považovány za partnery Číny.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5470377464": {
     "entry_id": 5470377464,
     "published_at": "2026-12-04T13:57:52Z",
@@ -73,19 +47,6 @@
     "title_orig": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
     "title_cs": "111 tezí: Takto by mohlo vypadat digitální sociálně tržní hospodářství",
     "summary_cs": "Německá SPD představila návrh nového základního programu obsahujícího 111 tezí, kterými chce definovat sociálnědemokratický přístup k digitálnímu světu a umělé inteligenci. Dokument kritizuje současný stav, kdy digitální prostor ovládají monpoly s libertariánskými či neoliberálními kořeny, a varuje před „techno-fašismem“ bez demokratické legitimity. SPD navrhuje přechod od pouhého „technokratického managementu“ k aktivnímu politickému řízení, které zajistí spravedlivé rozdělení bohatství a ochranu lidské důstojnosti. Cílem je vytvořit nový regulační rámec pro éru AI, který by překonal asymetrii digitální ekonomiky, kde monopolizace dat není náhodou, ale vestavěnou logikou digitálního kapitalismu.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5470408761": {
-    "entry_id": 5470408761,
-    "published_at": "2026-12-04T13:03:48Z",
-    "first_seen_at": "2026-12-04T15:27:26.439489Z",
-    "source_name": "Co hýbe Amerikou (Vladimír Foltán)",
-    "url": "https://vladafoltan.substack.com/p/skandal-nvidia-neverim-jedinemu-slovu",
-    "title_orig": "🔥🍿 Skandál Nvidia: “Nevěřím jedinému slovu.” Šéf Nvidie dostal v Senátu ze všech stran těžce naloženo",
-    "title_cs": "🔥🍿 Skandál Nvidia: “Nevěřím jedinému slovu.” Šéf Nvidie dostal v Senátu ze všech stran těžce naloženo",
-    "summary_cs": "Šéf společnosti Nvidia Jensen Huang čelil tříhodinovému slyšení v americkém Senátu kvůli podezření z obcházení exportních omezení čipů do Číny. Senátoři z obou politických táborů zpochybnili Huangovu důvěryhodnost, zejména v souvislosti s jeho vztahem s Alicí Huang, jejíž firma Megaspeed měla čipy do Číny přeposílat a která je podezřelá z vazeb na čínskou rozvědku. Huang se hájil složitostí dodavatelského řetězce a neznalostí těchto vazeb, což republikán Pete Ricketts otevřeně označil za lživé. Kontroverzi budí také Huangův návrat do čela firmy, který podpořil Donald Trump, i Huangův argument, že prodej starších technologií do Číny je pro USA strategicky výhodný.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
@@ -2790,19 +2751,6 @@
     "title_orig": "Ритмика и мелодика нейротекстов, или…",
     "title_cs": "Rytmika a melodika neurotextů aneb…",
     "summary_cs": "Redaktor blogu MTS se zamýšlí nad tím, jak čtenáři rozpoznávají texty generované umělou inteligencí a proč k nim často chovají negativní emoce. Autor přechází od technického „určování“ k intuitivnímu „cítění“ AI stylu, což ho vede ke zkoumání na pomezí filologie, neurobiologie a programování. Článek slibuje pohled do historie řeči i využití klasické sovětské filologie zaměřené na rytmiku a melodiku textů k analýze AI výstupů. Představeny jsou také konkrétní prompty, které umožňují automaticky vytvářet rytmicko-intonační vzorce textu. Cílem je pochopit, čím se neurální styl liší od lidského a jak tyto rozdíly ovlivňují vnímání obsahu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473336926": {
-    "entry_id": 5473336926,
-    "published_at": "2026-12-04T13:02:18Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1115356/",
-    "title_orig": "[Перевод] Перестройка индустрии чипов: как госинвестиции развивают открытую микроэлектронику",
-    "title_cs": "[Překlad] Přestavba čipového průmyslu: jak státní investice rozvíjejí otevřenou mikroelektroniku",
-    "summary_cs": "Tradičně uzavřený čipový průmysl prochází transformací díky vzniku otevřených projektů, které umožňují navrhovat mikročipy pomocí veřejně dostupného softwaru. Klíčový zlom nastal v roce 2019, kdy byly bez dohody o mlčenlivosti (NDA) sdíleny tajné dokumenty typu Process Design Kit (PDK), které dříve podléhaly nejpřísnějšímu utajení. Během následujících sedmi let se rozvinul ekosystém otevřené mikroelektroniky financovaný převážně z rozpočtu Evropské unie, ačkoliv si to veřejnost často neuvědomuje. Tato změna demokratizuje přístup k technologiím a mění pravidla hry v oblasti, kde byla dříve výroba omezena na úzký okruh klientů velkých továren.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -12863,11 +12811,11 @@
     "source_name": "Heise Online Top (DE)",
     "url": "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
     "title_orig": "NASA: Voyager 1 sendet dank Notizen aus dem Jahr 1981 wieder Daten",
-    "title_cs": "NASA: Voyager 1 sendet dank Notizen aus dem Jahr 1981 wieder Daten",
-    "summary_cs": "",
+    "title_cs": "NASA: Voyager 1 opět odesílá data díky poznámkám z roku 1981",
+    "summary_cs": "Vesmírná sonda Voyager 1, která se nachází ve vzdálenosti více než jednoho světelného dne od Země, obnovila odesílání vědeckých dat. K opravě technických problémů s komunikací pomohly inženýrům poznámky staré více než čtyři desetiletí. Sonda předtím přestala se Zemí komunikovat, což ohrozilo její dlouholetou misi v mezihvězdném prostoru. Úspěšný restart datových přenosů dokazuje odolnost technologií ze 70. a 80. let minulého století. Voyager 1 tak pokračuje ve své cestě i po desetiletích provozu v extrémních podmínkách.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477132908": {
     "entry_id": 5477132908,
@@ -13630,11 +13578,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/furto-dati-sensibili-passaporti-principe-harry-bill-gates/",
     "title_orig": "Un ricercatore informatico ha ottenuto i dati dei passaporti di molte persone famose, tra cui il principe Harry e Bill Gates",
-    "title_cs": "Un ricercatore informatico ha ottenuto i dati dei passaporti di molte persone famose, tra cui il principe Harry e Bill Gates",
-    "summary_cs": "",
+    "title_cs": "Počítačový výzkumník získal údaje z pasů mnoha slavných osobností, včetně prince Harryho a Billa Gatese",
+    "summary_cs": "Americký bezpečnostní expert Eaton Zveare odhalil závažné zranitelnosti v imigračních systémech několika zemí, díky nimž získal přístup k pasovým údajům milionů lidí. Mezi zasaženými jsou osobnosti jako princ Harry, Bill Gates, Sam Altman, Emmanuel Macron či Narendra Modi. Zveare napadl systémy Nigérie, Etiopie, Fidži, Srí Lanky, Zambie a Ghany, což mu umožnilo nahlížet do čísel pasů, dat jejich platnosti i žádostí o víza. Britské úřady již zahájily vyšetřování, neboť únik se týká i bývalých premiérů Tonyho Blaira a Borise Johnsona. Výzkumník tvrdí, že útok provedl bez zlých úmyslů, aby upozornil na chyby, a dodal, že s moderní AI by podobná operace trvala pouze jeden den.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477321585": {
     "entry_id": 5477321585,
@@ -13773,11 +13721,11 @@
     "source_name": "ChinaTalk (Jordan Schneider)",
     "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens",
     "title_orig": "Why are more of China’s sharpest teens choosing the PLA?",
-    "title_cs": "Why are more of China’s sharpest teens choosing the PLA?",
-    "summary_cs": "",
+    "title_cs": "Proč si více nejchytřejších čínských teenagerů vybírá čínskou armádu?",
+    "summary_cs": "Zájem nejtalentovanějších čínských studentů o studium na vojenských akademiích (PLA) dosahuje rekordních úrovní, přičemž v roce 2026 bylo přijato historických 17 500 studentů, což je 35% nárůst oproti roku 2019. Úspěšní uchazeči patří mezi 6 % nejlepších v rámci národních zkoušek Gaokao, přičemž někteří upřednostňují armádu před elitními univerzitami jako Tsinghua. Hlavním motivem je snaha o získání stabilního zaměstnání v kontextu vysoké nezaměstnanosti mladých, ačkoliv data z Národní univerzity obranné technologie (NUDT) ukazují, že u těch úplně nejlepších se trend v posledních dvou letech zastavil. Zatímco průměrné výsledky přijatých rostou a blíží se elitním školám, minimální hranice pro přijetí v některých programech naopak klesly (z rozmezí 621–686 v roce 2021 na 566–625 v roce 2022), což naznačuje snahu naplnit kvóty. Státní politika aktivně podporuje tyto volby prostřednictvím garantovaných pracovních míst, avšak bohatší rodiny v městských centrech jako Peking se armádě stále vyhýbají kvůli ztrátě autonomie.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477356718": {
     "entry_id": 5477356718,
@@ -13799,11 +13747,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/na-zywo/na-zywo-relacja/netanjahu-wzywa-do-wyjscia-na-ulice",
     "title_orig": "Benjamin Netanjahu wzywa do wyjścia na ulice. Chce protestów przeciw Eizenkotowi",
-    "title_cs": "Benjamin Netanjahu wzywa do wyjścia na ulice. Chce protestów przeciw Eizenkotowi",
-    "summary_cs": "",
+    "title_cs": "Benjamin Netanjahu vyzývá k odchodu do ulic. Chce protesty proti Eizenkotovi",
+    "summary_cs": "Bývalý izraelský premiér Benjamin Netanjahu mobilizuje své příznivce k masové účasti na sobotní demonstraci v Tel Avivu. Jeho cílem je boj za svržení nové vlády vedené Gadim Eizenkotem. Netanjahu ve svém prohlášení přímo vyzývá k občanskému odporu a aktivnímu vystupování proti současnému kabinetu. Protesty mají demonstrovat nesouhlas s politickým směřováním země pod Eizenkotovým vedením a vytvořit tlak na jeho odstoupení. Situace odráží hlubokou politickou polarizaci v Izraeli a neutuchající snahu bývalého lídra o návrat k moci.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477362514": {
     "entry_id": 5477362514,
@@ -13877,11 +13825,11 @@
     "source_name": "Schneier on Security",
     "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
     "title_orig": "Stealing Cryptocurrency Using Look-Alike Addresses",
-    "title_cs": "Stealing Cryptocurrency Using Look-Alike Addresses",
-    "summary_cs": "",
+    "title_cs": "Krádeže kryptoměn pomocí vizuálně podobných adres",
+    "summary_cs": "Podvodníci využívají nevratnosti kryptoměnových transakcí a kradou miliony prostřednictvím takzvaných „look-alike“ adres. Útočník vygeneruje adresu, jejíž první a poslední znaky se shodují s adresou, na kterou oběť v minulosti skutečně posílala peníze, a následně jí z tohoto falešného účtu zašle bezcennou transakci. Oběť pak při příští platbě často zkopíruje falešnou adresu přímo ze své historie. Během necelých tří let bylo tímto způsobem zcizeno nejméně 89 milionů USDT v rámci téměř 4 000 plateb. Zatímco v roce 2024 bylo zaznamenáno 2 155 plateb v hodnotě 33,9 milionu USDT, v roce 2026 do listopadu klesl počet plateb na 449, ale celková suma zůstala téměř stejná (26,9 milionu USDT), což značí přechod na větší cíle. Největší jednotlivá ztráta činila 4,5 milionu USDT, přičemž medián ztráty se pohybuje kolem 3 200 USDT.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477387079": {
     "entry_id": 5477387079,
@@ -13919,6 +13867,97 @@
     "title_cs": "Komunikace s AI v jiném jazyce než v angličtině dramaticky zvyšuje spotřebu energie",
     "summary_cs": "Používání generativní umělé inteligence v jiných jazycích než v angličtině výrazně zvyšuje energetickou náročnost a náklady na výpočetní výkon. Podle studie University of Michigan vyžaduje generování textu v neanglických jazycích 1,4 až 180krát více energie, přičemž u většiny evropských jazyků je spotřeba dvojnásobná. Extrémní nárůst nastává u jazyků jako hindština nebo bengálština, kde je spotřeba elektřiny 8 až 15krát vyšší kvůli složité tokenizaci komplexních abeced. Tento jev znevýhodňuje přibližně 5,2 miliardy lidí, kteří za stejné služby platí více skrze vyšší účty za elektřinu a chlazení datových center. Autoři studie navrhují jako řešení trénování specifických modelů pro jednotlivé jazyky nebo efektivnější metody překladu dotazů do angličtiny před samotným zpracováním.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477412635": {
+    "entry_id": 5477412635,
+    "published_at": "2026-12-11T12:38:51Z",
+    "first_seen_at": "2026-12-11T13:31:39.310869Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255526/discord-brengt-nieuwe-rust-apps-die-veel-minder-ram-gebruiken-uit-voor-abonnees.html",
+    "title_orig": "Discord brengt nieuwe Rust-apps die veel minder ram gebruiken uit voor abonnees",
+    "title_cs": "Discord vydává pro předplatitele nové aplikace v Rustu, které využívají mnohem méně paměti RAM",
+    "summary_cs": "Komunikační platforma Discord zpřístupnila svým předplatitelům nového klientského softwaru s kódovým označením Phoenix. Tato verze byla kompletně přepsána do programovacího jazyka Rust, který nahrazuje dosavadní aplikace postavené na frameworku Electron. Podle vyjádření společnosti přináší tato změna výrazné zefektivnění provozu, zejména v podobě mnohem nižší spotřeby operační paměti RAM. Kromě šetření paměti by nový klient měl také méně zatěžovat procesor (CPU), což by mělo vést k celkově plynulejšímu chodu aplikace.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477414362": {
+    "entry_id": 5477414362,
+    "published_at": "2026-12-11T12:54:57Z",
+    "first_seen_at": "2026-12-11T13:31:39.310869Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/mundoreal/contaminacion-luminica-ver-via-lactea-lugares.html",
+    "title_orig": "La contaminación lumínica sigue amenazando el cielo nocturno, pero se pueden encontrar otros sitios donde ver hasta la Vía Láctea",
+    "title_cs": "Světelné znečištění nadále ohrožuje noční oblohu, ale lze najít i místa k pozorování Mléčné dráhy",
+    "summary_cs": "Interaktivní mapa světelného znečištění byla aktualizována o data pro rok 2025 a nabízí nové funkce pro astronomy amatéry. Aplikace nyní obsahuje 360stupňový simulátor jasu oblohy, který umožňuje „vypnout“ Měsíc pro přesnější modelování jasu a porovnávat historický vývoj oblohy od roku 2012. K měření viditelnosti astronomických objektů se využívá Bortleova stupnice od 1 (absolutní tma) do 9 (městské osvětlení), přičemž Mléčná dráha je pozorovatelná již při hodnotě 3,5. Novinkou je beta vrstva predikující pravděpodobnost výskytu polární záře na základě dat NOAA. Pro plánování výletů vyhledávač navrhuje až deset vhodných lokalit v okruhu 100 kilometrů a automaticky odfiltrovává nepřístupná místa na moři.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477420859": {
+    "entry_id": 5477420859,
+    "published_at": "2026-12-11T12:53:17Z",
+    "first_seen_at": "2026-12-11T13:31:39.310869Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/ursula-von-der-leyen-trzecia-kadencja",
+    "title_orig": "Von der Leyen nie będzie starać się o trzecią kadencję na stanowisku Przewodniczącej KE",
+    "title_cs": "Von der Leyenová se nebude ucházet o třetí funkční období v čele Evropské komise",
+    "summary_cs": "Ursula von der Leyenová oznámila, že po skončení stávajícího mandátu již nebude usilovat o pozici předsedkyně Evropské komise. Po završení svého druhého funkčního období plánuje uvolnit místo svému nástupci či nástupkyni. Tato zpráva byla zveřejněna polským serverem oko.press, který uvádí, že politička nehodlá kandidovat potřetí. Text nepředkládá žádné bližší podrobnosti o důvodech jejího rozhodnutí ani o případných kandidátech na tuto funkci. Jedná se o zásadní personální změnu ve vedení unijních institucí po skončení současného cyklu.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477423226": {
+    "entry_id": 5477423226,
+    "published_at": "2026-12-10T13:40:58Z",
+    "first_seen_at": "2026-12-11T13:31:39.310869Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1115114/",
+    "title_orig": "Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 1",
+    "title_cs": "Trénujeme od nuly ruskojazyčný MoE model 0.5B s moderní hybridní architekturou MTP na hardwaru za 50k. Část 1",
+    "summary_cs": "Vytvoření vlastní jazykové lokální modelové architektury nemusí být vždy záležitostí obrovských týmů a rozpočtů, pokud se využijí specifické architektonické postupy. Autor v článku popisuje praktické zkušenosti s budováním modelu o velikosti 0.5B parametrů typu Mixture of Experts (MoE) s hybridní architekturou MTP. Text se zaměřuje na výběr datasetu, vytvoření vlastního tokenizéru a využití nízkoúrovňového softwarového zásobníku pro efektivní trénink na omezeném hardwaru v ceně přibližně 50 tisíc. Cílem je dosáhnout vyšší rychlosti generování textu, než jakou nabízejí modely od velkých technologických gigantů. Tento přístup ukazuje, že s vhodným nastavením lze tréninkový proces realizovat i v amatérských podmínkách.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477428697": {
+    "entry_id": 5477428697,
+    "published_at": "2026-12-11T13:02:36Z",
+    "first_seen_at": "2026-12-11T13:31:39.310869Z",
+    "source_name": "NewsGuard's Reality Check",
+    "url": "https://www.newsguardrealitycheck.com/p/did-white-house-replace-christmas",
+    "title_orig": "Did White House Replace Christmas Tree With a Menorah?",
+    "title_cs": "Did White House Replace Christmas Tree With a Menorah?",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477440416": {
+    "entry_id": 5477440416,
+    "published_at": "2026-12-11T13:15:35Z",
+    "first_seen_at": "2026-12-11T13:31:39.310869Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/this-week-at-persuasion-4c0",
+    "title_orig": "This Week at Persuasion",
+    "title_cs": "This Week at Persuasion",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477441642": {
+    "entry_id": 5477441642,
+    "published_at": "2026-12-11T13:24:54Z",
+    "first_seen_at": "2026-12-11T13:31:39.310869Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
+    "title_orig": "☕️ Le vol de données du FBI par ShinyHunters concernerait 100 000 personnes",
+    "title_cs": "☕️ Krádež dat z FBI skupinou ShinyHunters se má týkat 100 000 osob",
+    "summary_cs": "Skupina hackerů ShinyHunters v září oznámila krádež dat několika tisíc zaměstnanců FBI, přičemž aktuální informace předané americkému Kongresu potvrzují, že únik zasáhl nejméně 100 000 osob. Demokratický poslanec Jamie Raskin kritizoval vedení FBI a Kashyapa Patela za údajnou snahu zakrýt závažná kybernetická selhání, včetně hackerského útoku na systém National Crime Information Center (NCIC). Tento systém je klíčový pro každodenní práci agentů při identifikaci uprchlíků a ověřování zatykačů, přičemž kompromitace dat může přímo ohrozit bezpečnost veřejnosti. Raskin obviňuje vedení z toho, že nařídilo agentům nepořizovat o vyšetřování žádné písemné záznamy, což by znemožnilo analýzu způsobu proniknutí do systémů. FBI obvinění zatajování odmítá s tím, že Kongres informovala v zákonném termínu.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
