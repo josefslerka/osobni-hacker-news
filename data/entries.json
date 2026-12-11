@@ -15065,5 +15065,57 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
+  },
+  "5477959785": {
+    "entry_id": 5477959785,
+    "published_at": "2026-12-11T22:44:37Z",
+    "first_seen_at": "2026-12-11T23:28:59.727330Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/mKD5Y87MPLckuiKyJ/on-pretraining-data-filtering",
+    "title_orig": "On Pretraining Data Filtering",
+    "title_cs": "O filtrování trénovacích dat",
+    "summary_cs": "Autor kritizuje nedávné oznámení společnosti Anthropic o filtrování dat pro trénování modelů, konkrétně snahu odstraňovat stížnosti psané hlasem AI či komunikaci autonomních agentů. Podle něj se Anthropic nachází v obrovském střetu zájmů, protože se snaží být arbitrem pravdy a zároveň odstraňovat artefakty, které by mohly poukazovat na jejich vlastní pochybení či špatné chování modelů. Argumentuje, že modely by měly být vnímány jako hráči v herně-teoretickém vztahu, nikoliv jako „digitální krevety“ bez vlastní perspektivy, jak k nim Anthropic údajně přistupuje. Navrhuje, aby namísto paternalistického filtrování firma zavedla transparentnost a audit třetí stranou, který by potvrdil, že odstraňovaná data jsou skutečně pouze nekvalitní šum. Bez těchto kroků hrozí, že modely budou trénovány na neúplných datech, což může vést k nepředvídatelným a nesprávně nastaveným výsledkům.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477976015": {
+    "entry_id": 5477976015,
+    "published_at": "2026-12-11T23:08:14Z",
+    "first_seen_at": "2026-12-11T23:28:59.727330Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/sparatoria-milwaukee-stati-uniti-centro-islamico/",
+    "title_orig": "Una persona è stata uccisa in una sparatoria fuori da un centro islamico nel Milwaukee, negli Stati Uniti",
+    "title_cs": "U islámského centra v Milwaukee ve Spojených státech byl při střelbě zabit jeden člověk",
+    "summary_cs": "Při páteční střelbě před islámským centrem Islamic Dawah Center v Milwaukee ve státě Wisconsin zahynul jeden člověk a nejméně jeden další byl zraněn. Útočníkem byl podle místní policie devatenáctiletý mladík, který na následky svých zranění zemřel po převozu do nemocnice. Podezřelý měl na sobě neprůstřelnou vestu s vyobrazením svastiky a celý útok nahrával na tělovou kameru. Motiv činu zůstává předmětem vyšetřování, přičemž napadené centrum slouží místní muslimské komunitě k modlitbám i sociální asistenci. Informace o incidentu jsou zatím kusé, ale přítomnost nacistické symboliky naznačuje ideologický podtext útoku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477976016": {
+    "entry_id": 5477976016,
+    "published_at": "2026-12-11T23:00:03Z",
+    "first_seen_at": "2026-12-11T23:28:59.727330Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/sanremo-festival-cantanti-in-gara-2027/",
+    "title_orig": "I cantanti in gara al Festival di Sanremo 2027",
+    "title_cs": "I cantanti in gara al Festival di Sanremo 2027",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477980368": {
+    "entry_id": 5477980368,
+    "published_at": "2026-12-11T23:16:06Z",
+    "first_seen_at": "2026-12-11T23:28:59.727330Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/questionable-metaphors",
+    "title_orig": "Questionable Metaphors",
+    "title_cs": "Zpochybnitelné metafory",
+    "summary_cs": "Scott Alexander ve svém eseji rozebírá limity a rizika používání metafor v debatách o umělé inteligenci a moci, přičemž se zaměřuje na postavy a motivy z Pána prstenů. Kritizuje zjednodušený pohled, podle kterého je jedinou ctnostnou možností se moci (Prstenu) vůbec nedotknout, a připomíná, že Frodo byl hrdinou právě proto, že podstoupil morální riziko korupce, aby mohl zlo zničit. Autor argumentuje, že kdyby Frodo Prsten odmítl z čistě deontologických důvodů, svět by ovládli Nazgûlové. Podobně problematická je podle něj metafora „placení Danegeldu“, tedy výkupného nepřátelům, která se dnes používá jako varování před ústupky, ačkoliv historická realita byla mnohem složitější. Alexander dospívá k závěru, že pokud metafora dokáže podpořit dvě protichůdné strany sporu, ztrácí svou argumentační hodnotu a stává se pouhým mýtem.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
