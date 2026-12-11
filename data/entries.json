@@ -1,17 +1,4 @@
 {
-  "5469944709": {
-    "entry_id": 5469944709,
-    "published_at": "2026-12-04T04:16:07Z",
-    "first_seen_at": "2026-12-04T04:28:25Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-    "title_orig": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-    "title_cs": "Proč Grok Bot vítězí — Lauren Tan & Matt Palmer",
-    "summary_cs": "Grok Bot představuje novou formu AI agenta, který disponuje vlastním počítačem, dokáže se připojit k týmovým hovorům a spolupracovat s dalšími agenty. Vývojáři Lauren Tan a Matt Palmer vysvětlují, že bot jako formát funguje díky své schopnosti integrovat se přímo do komunikačních nástrojů jako Slack, kde dokáže autonomně zpracovávat úkoly. Během jediného měsíce tento systém zvládl odbavit 11 000 schválených pull requestů, přičemž klíčem k úspěchu je povinnost agenta nejprve zopakovat zadaný úkol před zahájením práce. K optimalizaci a hodnocení dovedností agentů tým využívá nástroj SkillOpt a slepé porovnávání výsledků podle stanovených rubrik. Vlastní dedikovaný hardware pak botovi umožňuje být neustále online a vykonávat náročné pracovní postupy, které se následně promítají do automatizovaných videí o změnách v produktu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5469954825": {
     "entry_id": 5469954825,
     "published_at": "2026-12-04T04:47:10Z",
@@ -12915,11 +12902,11 @@
     "source_name": "Astral Codex Ten",
     "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
     "title_orig": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
-    "title_cs": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
-    "summary_cs": "",
+    "title_cs": "„Paradoxy utilitarismu“ nejsou výhradně utilitaristické",
+    "summary_cs": "Konvenční moudrost tvrdí, že utilitarismus trpí mnoha paradoxy, jako je Repugnant Conclusion (odporný závěr) nebo dilema mučení versus prach v oku, což vede kritiky k jeho odmítání. Autor však argumentuje, že tyto paradoxy nejsou specifické pro utilitarismus, ale pramení z nekonzistentnosti našeho obecného chápání pojmu „lepší“. Například u Repugnant Conclusion se postupnými logickými kroky dostáváme od světa s 5 miliardami velmi šťastných lidí ke světu s bilionem lidí, kteří jsou jen těsně nad hranicí nesnesitelnosti, přičemž každý krok se zdá být morálně správný. Tento problém musí řešit kdokoli, kdo má názor na hodnotu života, nikoli jen utilitaristé. Paradox odhaluje hlubší zmatek v tom, jak agregujeme štěstí a srovnáváme různé stavy světa, což je výzva pro jakýkoli morální systém.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476945346": {
     "entry_id": 5476945346,
@@ -12941,10 +12928,10 @@
     "source_name": "El Orden Mundial (ES)",
     "url": "https://elordenmundial.com/afd-alemania-ultraderecha-sajonia-anhalt-politica-europa/",
     "title_orig": "Cómo la ultraderecha en el poder cambiará la política en Alemania",
-    "title_cs": "Cómo la ultraderecha en el poder cambiará la política en Alemania",
-    "summary_cs": "",
+    "title_cs": "Jak krajní pravice u moci změní politiku v Německu",
+    "summary_cs": "V Sasku-Anhaltsku se očekává vznik první německé zemské vlády s účastí krajně pravicové strany AfD od roku 1945. Došlo k definitivnímu prolomení takzvaného sanitárního kordonu, tedy politické izolace extremistických stran, kterou dosud ostatní demokratické síly dodržovaly. Voličům ani koaličním partnerům již zřejmě nevadí neonacistická minulost některých členů strany. AfD hodlá prosazovat radikální protiimigrační program, který má sloužit jako precedens pro zbytek Německa. Tento krok představuje zásadní výzvu pro stabilitu německé demokracie a signalizuje posun v politické kultuře země.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   }
 }
