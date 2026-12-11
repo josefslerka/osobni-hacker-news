@@ -14475,11 +14475,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/na-zywo/na-zywo-relacja/andrew-tate-oskarzony-popelnienie-o-czterech-przestepstw-seksualnych-wobec-maloletnich",
     "title_orig": "Andrew Tate oskarżony o popełnienie czterech przestępstw seksualnych wobec małoletnich",
-    "title_cs": "Andrew Tate oskarżony o popełnienie czterech przestępstw seksualnych wobec małoletnich",
-    "summary_cs": "",
+    "title_cs": "Andrew Tate obviněn ze čtyř sexuálních deliktů na nezletilých",
+    "summary_cs": "Známý influencer Andrew Tate čelí ve Velké Británii čtyřem novým obviněním ze sexuálních trestných činů spáchaných na nezletilých osobách. V souvislosti s těmito závažnými obviněními již britské úřady oficiálně požádaly Spojené státy o jeho vydání (extradici). Případ doplňuje řadu dřívějších právních problémů, kterým Tate čelí v několika zemích.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477622920": {
     "entry_id": 5477622920,
@@ -14723,10 +14723,10 @@
     "url": "https://kulturaliberalna.pl/2026/12/11/stan-wojenny-ocalil-legende-solidarnosci-friszke-leszczynski-skrzydlowska-kalukin/",
     "title_orig": "Stan wojenny ocalił legendę Solidarności? | Friszke, Leszczyński, Skrzydłowska-Kalukin",
     "title_cs": "Stan wojenny ocalił legendę Solidarności? | Friszke, Leszczyński, Skrzydłowska-Kalukin",
-    "summary_cs": "",
+    "summary_cs": "U příležitosti 45. výročí vyhlášení výjimečného stavu v Polsku (13. prosince 1981) diskutují historici Andrzej Friszke a Adam Leszczyński o odkazu této události. Debata se zaměřuje na otázku, zda rozhodnutí Wojciecha Jaruzelského nechtěně neposílilo legendu hnutí Solidarita a jaký význam má tento symbol v současné polarizované polské politice. Hosté analyzují život v Polské lidové republice v 80. letech, úspěch transformace režimu a schopnost polské společnosti se znovu sjednotit.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477742094": {
     "entry_id": 5477742094,
@@ -14792,5 +14792,70 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5477769267": {
+    "entry_id": 5477769267,
+    "published_at": "2026-12-11T18:45:32Z",
+    "first_seen_at": "2026-12-11T19:28:29.750866Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/gadis-gamble",
+    "title_orig": "Gadi’s Gamble",
+    "title_cs": "Gadiho hazard",
+    "summary_cs": "Gadi Eisenkot se stal 15. izraelským premiérem poté, co Kneset 10. prosince 2026 vyslovil jeho vládě důvěru poměrem hlasů 58 ku 50. Eisenkotovi se podařilo naplnit svůj hlavní volební slib a sesadit Benjamina Netanjahua, přičemž se mohl opřít zejména o hlasy stran s arabskou většinou. Navzdory politickým tlakům a abstencím některých spojenců, jako byl Naftali Bennett, nová vláda uspěla. Eisenkotovým cílem je nyní transformovat izraelskou politiku, rozbít Netanjahuův voličský tábor a vytvořit trvalou koalici schopnou obnovit stát v domácím i mezinárodním měřítku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477779296": {
+    "entry_id": 5477779296,
+    "published_at": "2026-12-11T18:51:38Z",
+    "first_seen_at": "2026-12-11T19:28:29.750866Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255554/hack-op-fbi-trof-veel-meer-slachtoffers-waaronder-ambtenaren-en-rechters.html",
+    "title_orig": "Hack op FBI trof veel meer slachtoffers, waaronder ambtenaren en rechters",
+    "title_cs": "Hackerský útok na FBI zasáhl mnohem více obětí, včetně úředníků a soudců",
+    "summary_cs": "Při kybernetickém útoku na americký Federální úřad pro vyšetřování (FBI), ke kterému došlo na začátku letošního roku, unikla citlivá data výrazně většího počtu osob, než se původně předpokládalo. Kromě dříve uváděných 100 000 policistů se únik dotkl také politiků, soudců a státních úředníků. Celkový počet obětí je podle nových informací mnohem vyšší, což podtrhuje závažnost tohoto bezpečnostního incidentu v rámci vládních struktur.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477779297": {
+    "entry_id": 5477779297,
+    "published_at": "2026-12-11T18:31:51Z",
+    "first_seen_at": "2026-12-11T19:28:29.750866Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255552/netflix-bemachtigt-in-amerika-de-uitzendrechten-voor-wk-mannenvoetbal.html",
+    "title_orig": "'Netflix bemachtigt in Amerika de uitzendrechten voor WK mannenvoetbal'",
+    "title_cs": "Netflix získal v Americe vysílací práva na MS ve fotbale mužů",
+    "summary_cs": "Streamovací gigant Netflix pravděpodobně získal exkluzivní práva na vysílání mistrovství světa ve fotbale mužů v letech 2030 a 2034 pro trh ve Spojených státech. Za tuto akvizici by měl zaplatit částku pohybující se mezi 3,5 a 4 miliardami dolarů. Pro diváky v Nizozemsku a Belgii tato dohoda zřejmě nebude mít přímý dopad, nicméně z mezinárodního hlediska jde o zásadní krok Netflixu v jeho strategii stále více se zaměřovat na živé sportovní přenosy.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477794765": {
+    "entry_id": 5477794765,
+    "published_at": "2026-12-11T18:55:00Z",
+    "first_seen_at": "2026-12-11T19:28:29.750866Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "title_orig": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+    "title_cs": "Americké ministerstvo práce koordinuje s jednotlivými státy postup po kybernetických útocích na systémy v nezaměstnanosti",
+    "summary_cs": "Americké ministerstvo práce (Department of Labor) spolupracuje s úřady v několika státech na řešení výpadků systémů pro podporu v nezaměstnanosti, které byly zasaženy kybernetickými útoky. Problémy byly poprvé hlášeny ve čtvrtek, přičemž ministerstvo aktuálně koordinuje kroky směřující k obnovení provozu a zabezpečení dotčených agentur. Rozsah škod ani identita útočníků zatím nebyly oficiálně zveřejněny.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477800142": {
+    "entry_id": 5477800142,
+    "published_at": "2026-12-11T19:13:16Z",
+    "first_seen_at": "2026-12-11T19:28:29.750866Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+    "title_orig": "Ambitious mechanistic estimation",
+    "title_cs": "Ambitious mechanistic estimation",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
   }
 }
