@@ -1,17 +1,4 @@
 {
-  "5470066220": {
-    "entry_id": 5470066220,
-    "published_at": "2026-12-04T06:30:00Z",
-    "first_seen_at": "2026-12-04T21:25:17.364335Z",
-    "source_name": "ECFR (European Council on Foreign Relations)",
-    "url": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/",
-    "title_orig": "The new right’s vision for Europe",
-    "title_cs": "Vize nové pravice pro Evropu",
-    "summary_cs": "Podcast ze série ELECTIONS 2027 zkoumá dopady nadcházejících voleb v klíčových evropských zemích, jako jsou Španělsko, Francie, Itálie a Polsko, na budoucnost Evropské unie. Hostem epizody je Balázs Orbán, maďarský europoslanec za stranu Fidesz, který prezentuje pohled nové pravice na směřování evropského projektu. Diskuse se zaměřuje na to, jak vzestup populismu a politická fragmentace ovlivňují mezinárodní politiku, migraci a klimatická opatření. Pořad je součástí širšího výzkumného projektu ECFR, jenž od února 2026 analyzuje proměny politických systémů napříč Evropou.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5470071284": {
     "entry_id": 5470071284,
     "published_at": "2026-12-04T07:41:22Z",
@@ -12946,5 +12933,109 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5477085824": {
+    "entry_id": 5477085824,
+    "published_at": "2026-12-11T05:30:00Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/11/lia-inquiete-bien-plus-la-gauche-que-la-droite-europeenne/",
+    "title_orig": "L’IA inquiète bien plus la gauche que la droite européenne",
+    "title_cs": "L’IA inquiète bien plus la gauche que la droite européenne",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477093623": {
+    "entry_id": 5477093623,
+    "published_at": "2026-12-11T06:00:00Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "Voxpot",
+    "url": "https://www.voxpot.cz/clanky/rusko-mohlo-byt-na-urovni-kanady-ale-sanci-propaslo-rika-autor-knihy-diagnoza-rusko/",
+    "title_orig": "Rusko mohlo být na úrovni Kanady, ale šanci propáslo, říká autor knihy Diagnóza: Rusko",
+    "title_cs": "Rusko mohlo být na úrovni Kanady, ale šanci propáslo, říká autor knihy Diagnóza: Rusko",
+    "summary_cs": "Rusko podle polského politologa Jakuba Benedyczaka promarnilo příležitost stát se zemí s vysokou životní úrovní, když se kvůli invazi na Ukrajinu izolovalo od vyspělého světa. V knize „Diagnóza: Rusko“, jejíž český překlad aktuálně vydalo nakladatelství Absynt, autor zkoumá kořeny ruského imperialismu a kritizuje západní země za to, že kroky Kremlu interpretují dlouhodobě chybně. Benedyczak argumentuje, že Rusko mělo potenciál dosáhnout socioekonomické úrovně srovnatelné s Kanadou, ale zvolená politická cesta tyto ambice zhatila.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477097144": {
+    "entry_id": 5477097144,
+    "published_at": "2026-12-11T06:03:24Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/jensen-huang-controlli-contrabbando-chip/",
+    "title_orig": "Jensen Huang si è impegnato a evitare che i suoi chip siano contrabbandati",
+    "title_cs": "Jensen Huang si è impegnato a evitare che i suoi chip siano contrabbandati",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477097145": {
+    "entry_id": 5477097145,
+    "published_at": "2026-12-11T06:00:01Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/episodes/ep-533-putin-moltiplicato-per-cento/",
+    "title_orig": "Ep. 533 – Putin moltiplicato per cento",
+    "title_cs": "Ep. 533 – Putin znásobený stem",
+    "summary_cs": "Tato epizoda se věnuje knize „Tváří v tvář Putinovi“ (Faccia a faccia con Putin), kterou napsal Stefano Polli a vydalo nakladatelství Rubbettino. Text stručně odkazuje na publikaci, která pravděpodobně analyzuje osobnost ruského prezidenta a jeho politické působení. Vzhledem k rozsahu vstupních informací jde o stručnou anotaci titulu v rámci širšího podcastového nebo informačního cyklu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477097146": {
+    "entry_id": 5477097146,
+    "published_at": "2026-12-11T05:56:03Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/hadi-matar-attentato-salman-rushdie-10-anni-carcere/",
+    "title_orig": "L’aggressore dello scrittore Salman Rushdie è stato condannato ad altri dieci anni di carcere, per sostegno al terrorismo",
+    "title_cs": "Útočník na spisovatele Salmana Rushdieho byl odsouzen k dalším deseti letům vězení za podporu terorismu",
+    "summary_cs": "Americký federální soud poslal Hadiho Matara, který v roce 2022 vážně pobodal spisovatele Salmana Rushdieho, na dalších deset let do vězení za podporu libanonské skupiny Hizballáh. Tento trest následuje po dřívějším odsouzení k 25 letům vězení za pokus o vraždu, které obdržel v květnu loňského roku. Podle žalobců Matar jednal pod vlivem fatvy vyhlášené íránskými představiteli v roce 1989 kvůli Rushdieho románu Satanské verše. V důsledku brutálního útoku v Chautauqua spisovatel přišel o zrak na pravém oku a má částečně ochrnutou levou ruku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477097495": {
+    "entry_id": 5477097495,
+    "published_at": "2026-12-11T05:57:00Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "CORRECTIV (DE)",
+    "url": "https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/11/russische-kriegsmaschinerie-schweizer-metallhaendler-sanktioniert/",
+    "title_orig": "Russische Kriegsmaschinerie: Schweizer Metallhändler sanktioniert",
+    "title_cs": "Ruská válečná mašinerie: švýcarský obchodník s kovy sankcionován",
+    "summary_cs": "Velká Británie uvalila sankce na švýcarského spolumajitele turecké firmy, která navzdory existujícím sankcím Evropské unie dodávala zboží do Ruska. Tento podnikatel, působící v sektoru obchodu s kovy, řídí také dvě společnosti v kantonu Zug. Opatření je součástí širší snahy omezit zdroje pro ruský válečný průmysl a postihnout subjekty, které využívají prostředníky ve třetích zemích k obcházení mezinárodních restrikcí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477106618": {
+    "entry_id": 5477106618,
+    "published_at": "2026-12-11T05:55:03Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/le-prime-pagine-di-oggi-4760/",
+    "title_orig": "Le prime pagine di oggi",
+    "title_cs": "Dnešní titulní strany",
+    "summary_cs": "Hlavní zprávy italského tisku se zaměřují na vyhrocený střet v Senátu mezi premiérkou Giorgiou Meloniovou a opozičním Hnutím pěti hvězd. Mezi další významná témata patří formování nové izraelské vlády a aktuální vývoj v kriminálním případu pobodání Riccarda Arginta v Miláně, kde došlo k zatčení podezřelého mladíka. Přehled titulních stran odráží aktuální politické napětí v Itálii i klíčové události na mezinárodní scéně.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477121374": {
+    "entry_id": 5477121374,
+    "published_at": "2026-12-11T06:20:00Z",
+    "first_seen_at": "2026-12-11T06:43:39.181111Z",
+    "source_name": "Heise Online Top (DE)",
+    "url": "https://www.heise.de/news/Nach-Anhoerung-Abgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "title_orig": "Nach Anhörung: Abgeordnete beider Parteien wollen Nvidia-Chef Huang loswerden",
+    "title_cs": "Nach Anhörung: Abgeordnete beider Parteien wollen Nvidia-Chef Huang loswerden",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
   }
 }
