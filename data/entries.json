@@ -1,17 +1,4 @@
 {
-  "5470857579": {
-    "entry_id": 5470857579,
-    "published_at": "2026-12-04T22:03:12Z",
-    "first_seen_at": "2026-12-04T22:26:11.950478Z",
-    "source_name": "Schneier on Security",
-    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-    "title_orig": "Friday Squid Blogging: Giant Squid in Newfoundland",
-    "title_cs": "Páteční blogování o krakaticích: Obří krakatice v Newfoundlandu",
-    "summary_cs": "Tento stručný příspěvek odkazuje na historii výskytu obřích krakatic v oblasti Newfoundlandu. Autor tradičně využívá prostor blogu o hlavonožcích také jako otevřené fórum pro diskuzi čtenářů o bezpečnostních zprávách, které v posledním období nestihl samostatně pokrýt. Text rovněž připomíná existenci pravidel pro moderování diskusí na blogu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471006194": {
     "entry_id": 5471006194,
     "published_at": "2026-12-05T02:53:58Z",
@@ -15039,5 +15026,44 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5477903152": {
+    "entry_id": 5477903152,
+    "published_at": "2026-12-11T21:22:00Z",
+    "first_seen_at": "2026-12-11T22:29:10.566803Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+    "title_orig": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+    "title_cs": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477926784": {
+    "entry_id": 5477926784,
+    "published_at": "2026-12-10T23:00:00Z",
+    "first_seen_at": "2026-12-11T22:29:10.566803Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/newsletter/30c901a9c36cda1b792cbe9f1a363ae8/",
+    "title_orig": "Le canzoni",
+    "title_cs": "Le canzoni",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477928511": {
+    "entry_id": 5477928511,
+    "published_at": "2026-12-11T22:06:33Z",
+    "first_seen_at": "2026-12-11T22:29:10.566803Z",
+    "source_name": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+    "title_orig": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+    "title_cs": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
   }
 }
