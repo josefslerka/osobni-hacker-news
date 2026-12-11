@@ -1,17 +1,4 @@
 {
-  "5469833684": {
-    "entry_id": 5469833684,
-    "published_at": "2026-12-04T00:53:47Z",
-    "first_seen_at": "2026-12-04T01:15:17Z",
-    "source_name": "Grasping Reality (Brad DeLong)",
-    "url": "https://braddelong.substack.com/p/the-sage-of-omaha-was-not-a-unique",
-    "title_orig": "The Sage of Omaha Was Not a Unique Special Snowflake with an Uncopyable Personal Secret Sauce: THURSDAY THAUMATURGY",
-    "title_cs": "Věštec z Omahy nebyl jedinečnou sněhovou vločkou s nenapodobitelným osobním receptem",
-    "summary_cs": "Kariéra nedávno zesnulého Warrena Buffetta není argumentem pro pasivní indexové investování, ale naopak obhajobou klasické analýzy cenných papírů. Ačkoliv Buffett pro běžné drobné investory doporučoval nízkonákladové indexové fondy typu S&P 500, jeho vlastní úspěch stál na schopnosti nakupovat ziskové firmy levně vzhledem k jejich fundamentům. Podle Buffetta není inteligentní investování složité, vyžaduje však disciplínu a schopnost vyhodnotit podniky v rámci vlastního okruhu kompetencí. Klíčem je nakupovat srozumitelné firmy s dlouhodobým potenciálem růstu zisků v horizontu deseti až dvaceti let a vyhýbat se pokušení odchýlit se od stanovených pravidel. Úspěšný investor by se měl soustředit na dva základní pilíře: jak ocenit podnik a jak přemýšlet o tržních cenách.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5469944709": {
     "entry_id": 5469944709,
     "published_at": "2026-12-04T04:16:07Z",
@@ -10653,11 +10640,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/articles/1117578/",
     "title_orig": "Особенности промышленного разведения синьоров",
-    "title_cs": "Особенности промышленного разведения синьоров",
-    "summary_cs": "",
+    "title_cs": "Specifika průmyslového chovu seniorů",
+    "summary_cs": "Text ironicky glosuje fenomén outsourcingu v herním průmyslu, který autor přirovnává k legalizovanému obchodování s lidmi. V tomto byznysu mohou firmy zaměstnávat tisíce vývojářů a umělců po celá desetiletí, aniž by vydělaly jediný dolar z prodeje vlastních her. Výhodou tohoto modelu je eliminace rizik a nákladů spojených s vývojem vlastních titulů. Místo toho se společnosti zaměřují na prodej lidské práce v osmihodinových blocích, což se eufemisticky označuje jako outsourcing nebo „co-development“. Podle autora je tento model pro majitele firem předvídatelnější a bezpečnější než nejistá produkce her, přičemž pracovní síla si své náklady na živobytí a reprodukci hradí sama.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476222549": {
     "entry_id": 5476222549,
@@ -12473,11 +12460,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/",
     "title_orig": "Newsrooms will use simulation intelligence to predict audience behavior",
-    "title_cs": "Newsrooms will use simulation intelligence to predict audience behavior",
-    "summary_cs": "",
+    "title_cs": "Redakce budou využívat simulační inteligenci k předpovídání chování publika",
+    "summary_cs": "Simulační inteligence (SI) představuje novou éru v předpovídání reakcí publika na podněty prostřednictvím digitálních dvojčat fyzického světa. Tato technologie, která sahá až k modelům z 50. let, umožňuje redakcím testovat chování čtenářů na úrovni jednotlivců i skupin pomocí velkých jazykových modelů (LLM). Výzkumník Swapneel Mehta z laboratoře SimPPL uvádí, že simulace mohou zahrnovat až 8 miliard agentů a slouží k predikci rozhodnutí, jako je odběr publikace či odchod čtenáře. Metoda vychází z postupů používaných v kvantové fyzice v CERNu nebo při trénování robotů pomocí algoritmu Sim2Real. Hlavní výzvou zůstává schopnost simulací reagovat na měnící se podmínky v reálném světě a minimalizovat odchylky od skutečného lidského mínění pomocí kalibrace dotazníky.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5476711012": {
     "entry_id": 5476711012,
@@ -12905,6 +12892,19 @@
     "title_cs": "Pojmenování bodů v dot-plotu: GRAF DNE",
     "summary_cs": "Ekonom Tim Duy se pokusil přiřadit konkrétní jména k anonymním bodům v tzv. dot-plotu Federálního rezervního systému, který znázorňuje očekávání vývoje úrokových sazeb. Většina účastníků FOMC předpokládá zvýšení sazeb o dalších 0,50 procentního bodu v příštím roce, a to kvůli přetrvávající nízké nezaměstnanosti a inflaci nad cílem. Výraznou výjimkou je jeden účastník, pravděpodobně Michelle Bowmanová, který prosazuje okamžité snížení sazeb. Text kritizuje její politickou motivaci a napojení na Donalda Trumpa, což údajně ohrožuje nezávislost centrální banky. Autor také připomíná seznam demokratických senátorů, kteří v roce 2018 hlasovali pro její potvrzení do funkce.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5476930763": {
+    "entry_id": 5476930763,
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T01:32:43.319563Z",
+    "source_name": "Anthropic News",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "title_orig": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "title_cs": "Aktualizace posouzení rizik v oblasti zarovnání a výzkumu a vývoje AI ze srpnové zprávy o rizicích",
+    "summary_cs": "Tato zpráva přináší dvě klíčové aktualizace srpnové zprávy o rizicích z roku 2026, které se zaměřují na hrozby spojené s umělou inteligencí. První aktualizace se věnuje katastrofickým rizikům vyplývajícím z nesprávného zarovnání (misalignment) cílů AI s lidskými hodnotami. Druhá část se zabývá riziky plynoucími z automatizovaného výzkumu a vývoje v oblasti AI. Text slouží jako doplnění dříve publikované analýzy rizik. Vzhledem k extrémní stručnosti vstupního textu neobsahuje shrnutí další podrobnosti o konkrétních zjištěních.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
