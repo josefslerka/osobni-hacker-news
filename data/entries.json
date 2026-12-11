@@ -1,56 +1,4 @@
 {
-  "5470444000": {
-    "entry_id": 5470444000,
-    "published_at": "2026-12-04T14:51:43Z",
-    "first_seen_at": "2026-12-04T21:25:17.364335Z",
-    "source_name": "Tech Policy Press",
-    "url": "https://techpolicy.press/why-openais-climate-impact-is-a-human-rights-issue",
-    "title_orig": "Why OpenAI's Climate Impact is a Human Rights Issue",
-    "title_cs": "Proč je dopad OpenAI na klima otázkou lidských práv",
-    "summary_cs": "Neziskové organizace ClientEarth a Leitmotiv podaly stížnost k Radě OSN pro lidská práva kvůli masivním emisím skleníkových plynů spojených s provozem umělé inteligence společnosti OpenAI. Podle výzkumu by mohla OpenAI mezi lety 2026 a 2030 vyprodukovat přes 115 milionů tun CO2, což převyšuje roční emise Norska a Irska dohromady. Autoři stížnosti argumentují, že nekontrolovaný růst energeticky náročných datových center přímo ohrožuje základní lidská práva na vodu a potravinovou bezpečnost skrze zhoršování klimatické krize. Mezinárodní energetická agentura varuje, že datová centra budou do konce desetiletí spotřebovávat dvakrát více elektřiny než dnes, přičemž za tři čtvrtiny tohoto nárůstu může právě AI. Stížnost má za cíl vytvořit právní precedens pro odpovědnost technologických gigantů za jejich environmentální stopu.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5470455479": {
-    "entry_id": 5470455479,
-    "published_at": "2026-12-04T15:16:26Z",
-    "first_seen_at": "2026-12-04T15:27:26.439489Z",
-    "source_name": "Quanta Magazine",
-    "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-    "title_orig": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-    "title_cs": "„Měli by být mrtví“: Jak hmyz na sněhu přežívá mrazivé teploty",
-    "summary_cs": "Biolog Marco Gallio popisuje fascinující schopnost některých druhů hmyzu, jako jsou sněžnice, přežívat a aktivně se pohybovat na sněhu i při teplotách pod bodem mrazu. Tento fenomén poprvé zaznamenal na začátku tisíciletí během lyžování v severním Švédsku, kde si všiml drobných černých teček rychle se pohybujících po sněhové pokrývce. Pro hmyz je extrémně neobvyklé, aby byl v takovém mrazu aktivní, zatímco lidé k přežití v těchto podmínkách potřebují silné zateplené oblečení. Text naznačuje, že tito živočichové vyvinuli unikátní mechanismy, díky kterým se cítí „šťastní“ i v prostředí, které je pro většinu bezobratlých smrtelné.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5470460339": {
-    "entry_id": 5470460339,
-    "published_at": "2026-12-04T15:00:00Z",
-    "first_seen_at": "2026-12-04T15:27:26.439489Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-    "title_orig": "Texas investigating cyberattack on state environmental agency",
-    "title_cs": "Texas vyšetřuje kybernetický útok na státní agenturu pro životní prostředí",
-    "summary_cs": "Texaští představitelé pro kybernetickou bezpečnost aktuálně vyšetřují digitální útok zaměřený na texaskou komisi pro kvalitu životního prostředí (Texas Commission on Environmental Quality). Incident vedl k rozsáhlým výpadkům systémů v kancelářích této agentury, což komplikuje její běžný provoz. Oficiální zdroje potvrdily, že na případu pracují specialisté, kteří se snaží určit rozsah škod a identifikovat původce útoku. Další podrobnosti o konkrétní formě kybernetického napadení nebo o tom, zda došlo k úniku citlivých dat, zatím nejsou veřejně dostupné.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5470463261": {
-    "entry_id": 5470463261,
-    "published_at": "2026-12-04T15:04:31Z",
-    "first_seen_at": "2026-12-04T15:27:26.439489Z",
-    "source_name": "Context.ro",
-    "url": "https://context.ro/fact-check-cum-a-folosit-rusia-o-conversatie-falsa-intre-emmanuel-macron-si-andy-burnham-pentru-a-alimenta-temerile-privind-izbucnirea-unui-razboi-la-kaliningrad/",
-    "title_orig": "FACT-CHECK Cum a folosit Rusia o conversație falsă între Emmanuel Macron și Andy Burnham pentru a alimenta temerile privind izbucnirea unui război la Kaliningrad",
-    "title_cs": "FACT-CHECK Jak Rusko využilo falešnou konverzaci mezi Emmanuelem Macronem a Andym Burnhamem k podněcování obav z vypuknutí války v Kaliningradu",
-    "summary_cs": "Ruští představitelé a kremelské propagandistické kanály šíří zfalšovaný záznam telefonického hovoru mezi francouzským prezidentem Emmanuelem Macronem a britským politikem Andym Burnhamem. Tato dezinformace lživě tvrdí, že oba lídři diskutovali o záměrném prodlužování války na Ukrajině a o konkrétních hrozbách směřujících vůči ruské exklávě Kaliningrad. Cílem této kampaně je eskalovat napětí a vyvolat strach z dalšího rozšíření konfliktu. Celý incident je příkladem intenzivní snahy ruských institucí manipulovat s veřejným míněním pomocí kompletně vykonstruovaných materiálů.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5470510458": {
     "entry_id": 5470510458,
     "published_at": "2026-12-04T16:02:16Z",
@@ -1204,19 +1152,6 @@
     "title_orig": "The Promise and Peril of Underwater Autonomy",
     "title_cs": "Příslib a nebezpečí podvodní autonomie",
     "summary_cs": "Americké námořnictvo přehodnocuje rovnováhu mezi platformami s posádkou a bezpilotními systémy, což otevírá prostor pro startupy vyvíjející autonomní podvodní vozidla (UUV). Tato zařízení musí operovat v hlubinách bez GPS a s minimální komunikací, přičemž jejich mise sahají od sběru zpravodajských informací až po klamné operace. Reprezentant Jack Bergman a Nelson Mills ze společnosti Vatn Systems diskutují o integraci těchto strojů do operací po boku tradičních ponorek a lodí. Mezi klíčové výzvy patří zajištění dodavatelských řetězců pro baterie, správa datových práv a navigace v procesech akvizic námořnictva. Startupy v tomto sektoru se snaží překonat technické překážky spojené s nehostinným oceánským prostředím, které vyžaduje vysokou míru autonomie bez lidského zásahu.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5472670925": {
-    "entry_id": 5472670925,
-    "published_at": "2026-12-04T15:01:31Z",
-    "first_seen_at": "2026-12-07T09:30:49.207946Z",
-    "source_name": "ECFR (European Council on Foreign Relations)",
-    "url": "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/",
-    "title_orig": "The bear’s new claws: Russia’s military after Ukraine",
-    "title_cs": "Medvědovy nové drápy: Ruská armáda po Ukrajině",
-    "summary_cs": "Ruská armáda prochází v důsledku války na Ukrajině hlubokou transformací z původně štíhlých sil na masovou „dronovou armádu“. Po selhání invazních jednotek v roce 2022 Rusko obnovilo své kapacity prostřednictvím mobilizace a čerpání ze sovětských zásob, přičemž se přizpůsobilo modernímu bojišti ovládanému levnými drony. Ruský obranný průmysl nyní v produkci většiny zbraní překonává Evropskou unii a země si vytváří zásoby pro budoucí konflikty. Podle analýzy se válka na Ukrajině stala prvním střetem digitálně-průmyslových států, kde senzory činí bojiště transparentním a omezují možnosti manévrového válčení. Evropa je na případnou ruskou agresi připravena méně, než se domnívá, neboť se příliš spoléhá na americkou podporu a postrádá kombinaci konvenčních a digitálních schopností potřebných pro moderní válku.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
@@ -13240,11 +13175,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/anagrafe-uffici-chiusura/",
     "title_orig": "Domani nessuna anagrafe in Italia potrà fare certificati e carte d’identità",
-    "title_cs": "Domani nessuna anagrafe in Italia potrà fare certificati e carte d’identità",
-    "summary_cs": "",
+    "title_cs": "Zítra nebude v Itálii žádná matrika moci vystavovat osvědčení a občanské průkazy",
+    "summary_cs": "V celé Itálii dojde k dočasnému zablokování databáze, kterou využívají všechny obecní úřady k vystavování osobních dokladů a osvědčení. Tato odstávka je způsobena nezbytnou aktualizací systému v souvislosti se vznikem čtyř nových sardinských provincií. Kvůli technickému zásahu do národního registru obyvatelstva (ANPR) nebude možné zítra vyřídit žádosti o občanské průkazy ani jiné matriční doklady. Opatření se dotkne všech italských občanů bez výjimky.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477239534": {
     "entry_id": 5477239534,
@@ -13461,11 +13396,11 @@
     "source_name": "Stratechery (Ben Thompson)",
     "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
     "title_orig": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-    "title_cs": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-    "summary_cs": "",
+    "title_cs": "Sharp Tech na videu: Dilema Apple s AI, jak agenti změní telefony, kontrola čipů a obavy z Číny",
+    "summary_cs": "Podcast Sharp Tech je nově dostupný ve videoformátu na platformách YouTube a Spotify. Aktuální epizoda se věnuje strategii společnosti Apple v oblasti umělé inteligence, dopadu AI agentů na používání mobilních telefonů a geopolitickým rizikům spojeným s vývozem čipů do Číny. Pro předplatitele je připraven speciální nedělní díl zaměřený na blokování botů, technologický skepticismus a interní modely. Uživatelé si mohou nastavit zasílání těchto týdenních videonotifikací prostřednictvím svých preferencí v systému Passport.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477316722": {
     "entry_id": 5477316722,
@@ -13643,11 +13578,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/rimborsi-cnr-ricercatori-bollette/",
     "title_orig": "Il CNR userà i rimborsi dei ricercatori per pagare le bollette",
-    "title_cs": "Il CNR userà i rimborsi dei ricercatori per pagare le bollette",
-    "summary_cs": "",
+    "title_cs": "CNR použije náhrady pro výzkumníky na zaplacení účtů za energie",
+    "summary_cs": "Italská Národní rada pro výzkum (CNR) schválila opatření, které jí umožňuje využít finanční prostředky určené na náhrady pro výzkumné pracovníky k úhradě provozních nákladů na energie. Kritici toto rozhodnutí označují za „daň z úspěchu“, protože fakticky znevýhodňuje a trestá ty výzkumné skupiny, které jsou nejúspěšnější v získávání grantů a projektů. Toto rozhodnutí vyvolalo v akademické obci obavy o budoucí stabilitu a motivaci vědců, jejichž získané prostředky jsou nyní přesouvány na pokrytí institucionálních deficitů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477358281": {
     "entry_id": 5477358281,
@@ -13838,11 +13773,11 @@
     "source_name": "NewsGuard's Reality Check",
     "url": "https://www.newsguardrealitycheck.com/p/did-white-house-replace-christmas",
     "title_orig": "Did White House Replace Christmas Tree With a Menorah?",
-    "title_cs": "Did White House Replace Christmas Tree With a Menorah?",
-    "summary_cs": "",
+    "title_cs": "Nahradil Bílý dům vánoční stromek menorou?",
+    "summary_cs": "Sociálními sítěmi se šířila dezinformace podložená AI generovaným obrázkem, která tvrdila, že administrativa Donalda Trumpa nahradila Národní vánoční stromek obří chanukovou menorou. Analýza NewsGuard prokázala, že se jednalo o upravenou fotografii z roku 2019, na níž byl stromek nahrazen menorou s deseti rameny namísto obvyklých devíti. Ve skutečnosti byl vánoční stromek rozsvícen na svém obvyklém místě a Národní menora stojí samostatně na jiném prostranství již 47 let. Tento případ ilustruje rostoucí trend využívání umělé inteligence k vytváření falešného obsahu cílícího na náboženské a politické nálady veřejnosti.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477440416": {
     "entry_id": 5477440416,
@@ -13903,11 +13838,11 @@
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/when-it-comes-to-ai-congress-should-show-its-work",
     "title_orig": "When It Comes to AI, Congress Should Show Its Work",
-    "title_cs": "When It Comes to AI, Congress Should Show Its Work",
-    "summary_cs": "",
+    "title_cs": "Pokud jde o AI, Kongres by měl ukázat svou práci",
+    "summary_cs": "Americký Kongres čelí rostoucímu tlaku veřejnosti na transparentnost při využívání umělé inteligence ve státní správě. Zatímco federální agentury do roku 2025 zdokumentovaly stovky nasazení AI, zákonodárci v Kongresu se potýkají s technologickým zaostáváním a nejasnými pravidly pro používání těchto nástrojů. Autor navrhuje zavedení „Politiky a přehledu používání AI“ (AUPD), který by zveřejňoval, jaké nástroje a k jakým účelům kanceláře používají. AI by mohla pomoci s výzkumem i zrychlením komunikace s voliči, hrozí však riziko „legislativní ztráty dovedností“ v důsledku nadměrného spoléhání se na automatizovaná doporučení.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477447909": {
     "entry_id": 5477447909,
@@ -13942,11 +13877,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/powiedziala-ze-nie-chce-i-ze-ja-boli-prokuratura-umorzyla-sprawe-nowe-prawo-nie-dziala",
     "title_orig": "Powiedziała, że nie chce i że ją boli. Prokuratura umorzyła sprawę. Nowe prawo nie działa",
-    "title_cs": "Powiedziała, że nie chce i że ją boli. Prokuratura umorzyła sprawę. Nowe prawo nie działa",
-    "summary_cs": "",
+    "title_cs": "Řekla, že nechce a že ji to bolí. Prokuratura případ odložila. Nový zákon nefunguje",
+    "summary_cs": "Novela polského trestního zákoníku, která měla zásadně změnit způsob stíhání znásilnění, se v praxi potýká s vážnými problémy. Podle zprávy organizace Feminoteka se u čtvrtiny okresních soudů za téměř rok a půl neuskutečnil ani jeden takový proces. Orgány činné v trestním řízení jsou kritizovány za to, že nadále podléhají stereotypům o sexuálním násilí a nedostatečně chrání oběti. Článek upozorňuje na konkrétní případy, kdy byla řízení zastavena i přes jasné vyjádření nesouhlasu ze strany poškozených, což zpochybňuje účinnost nové legislativy.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477460296": {
     "entry_id": 5477460296,
@@ -13968,11 +13903,11 @@
     "source_name": "Tweakers (NL)",
     "url": "https://tweakers.net/nieuws/255540/ns-reizigers-met-iphone-zien-overstaptijd-en-perron-live-op-lockscreen.html",
     "title_orig": "NS-reizigers met iPhone zien overstaptijd en perron live op lockscreen",
-    "title_cs": "NS-reizigers met iPhone zien overstaptijd en perron live op lockscreen",
-    "summary_cs": "",
+    "title_cs": "Cestující NS s iPhonem vidí čas na přestup a nástupiště živě na uzamčené obrazovce",
+    "summary_cs": "Nizozemské dráhy (NS) zavádějí pro uživatele iPhonů novou funkci ve své aplikaci, která umožňuje sledovat detaily cesty přímo na uzamčené obrazovce telefonu. Cestující tak získají okamžitý přehled o tom, kolik minut jim zbývá do přestupu a na které nástupiště se mají dostavit, aniž by museli zařízení odemykat. Tato aktualizace využívá funkci živých aktivit v systému iOS pro zlepšení uživatelského komfortu při cestování vlakem. Služba reaguje na potřebu rychlého přístupu k informacím v reálném čase během tranzitu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477460450": {
     "entry_id": 5477460450,
@@ -14085,11 +14020,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/bodybuilder-muscoli-di-plastica/",
     "title_orig": "Una delle migliori bodybuilder al mondo ha i muscoli di plastica?",
-    "title_cs": "Una delle migliori bodybuilder al mondo ha i muscoli di plastica?",
-    "summary_cs": "",
+    "title_cs": "Má jedna z nejlepších kulturistek světa plastové svaly?",
+    "summary_cs": "Ve světě špičkové kulturistiky se objevil kontroverzní spor, když jedna ze závodnic obvinila svou úspěšnou soupeřku z využívání umělých implantátů pro zvětšení svalového objemu. Toto obvinění je v komunitě vnímáno jako porušení důležitého nepsaného pravidla, přestože samotný sport se potýká s nedostatkem jasně definovaných regulací. Případ vyvolal debatu o autenticitě výkonů a etických hranicích v disciplíně, kde jsou fyzické limity neustále posouvány. Konflikt mezi aktérkami odhaluje vnitřní napětí a rivalitu v tomto vysoce kompetitivním prostředí.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477485932": {
     "entry_id": 5477485932,
@@ -14098,11 +14033,11 @@
     "source_name": "Heise Online Top (DE)",
     "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
     "title_orig": "Lokale KI macht Tippen überflüssig | c't 3003",
-    "title_cs": "Lokale KI macht Tippen überflüssig | c't 3003",
-    "summary_cs": "",
+    "title_cs": "Lokální AI činí psaní zbytečným | c't 3003",
+    "summary_cs": "Redakce c't 3003 otestovala diktovací aplikace s umělou inteligencí, které fungují lokálně bez nutnosti cloudu nebo předplatného. Podle jejich zjištění může být tento způsob zadávání textu dvakrát až třikrát rychlejší než klasické psaní na klávesnici. Test se zaměřil na nástroje, které skutečně nabízejí přidanou hodnotu a soukromí díky absenci online zpracování dat. Cílem bylo ověřit, zda současná lokální AI technologie dokáže plnohodnotně nahradit manuální psaní v běžné praxi.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477486658": {
     "entry_id": 5477486658,
@@ -14137,11 +14072,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/",
     "title_orig": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
-    "title_cs": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
-    "summary_cs": "",
+    "title_cs": "Veřejná správa: Německá spolková vláda oslabuje právní překážky pro využití AI",
+    "summary_cs": "Německá vláda schválila návrh novely zákona o správním řízení (VwVfG), která má umožnit širší nasazení automatizace a AI ve veřejné správě, aby se ulevilo přetíženým úředníkům. Dosud zákon zakazoval plnou automatizaci u rozhodnutí, která vyžadují uvážení (tzv. Ermessen), a omezoval ji pouze na jasná kritéria. Nový návrh však toto omezení rozvolňuje pro případy „příznivých správních aktů“, jako je schvalování dávek, což odborníci kritizují jako příliš narychlo připravené a potenciálně nebezpečné. Experti varují, že jazykové modely by mohly být chybně interpretovány jako schopné aplikovat složité správní předpisy jen proto, že umí shrnovat texty. Komunální svazy si navíc stěžují na extrémně krátkou lhůtu tří dnů pro vyjádření k návrhu, což označují za faktické vyloučení z legislativního procesu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477489984": {
     "entry_id": 5477489984,
@@ -14163,10 +14098,257 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
     "title_orig": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-    "title_cs": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-    "summary_cs": "",
+    "title_cs": "Zůstatky na dárkových kartách spotřebitelů mizí v důsledku vlny kybernetických útoků",
+    "summary_cs": "Britský poskytovatel dárkových karet Runa a několik jeho firemních zákazníků nahlásili úniky dat, které vedou k mizení finančních prostředků z karet koncových uživatelů. Spotřebitelé se nyní potýkají s nejistotou ohledně toho, kdo by jim měl vzniklou škodu kompenzovat. Útoky zasáhly širší spektrum firem a poukazují na zranitelnost systému dárkových poukazů vůči cíleným kybernetickým hrozbám. Situace komplikuje vztahy mezi poskytovateli služeb a jejich klienty, kteří se snaží najít viníka a zajistit náhradu škody pro poškozené majitele karet.",
     "category": "AI & Tech",
     "is_promo": false,
+    "summarized": true
+  },
+  "5477496416": {
+    "entry_id": 5477496416,
+    "published_at": "2026-12-11T14:16:43Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/11/serbian-supporter-of-ex-ruling-party-arrested-in-bosnia-over-eu-funds/bi/",
+    "title_orig": "Serbian Supporter of Ex-Ruling Party Arrested in Bosnia Over EU Funds",
+    "title_cs": "V Bosně byl kvůli fondům EU zatčen srbský přívrženec bývalé vládní strany",
+    "summary_cs": "Policie v Republice srbské (součást Bosny a Hercegoviny) zatkla Vladimira Mandiće na základě zatykače vydaného Srbskem. Mandić je podezřelý ze zneužití svého postavení v rámci projektu financovaného z fondů Evropské unie. Zatčení souvisí s vyšetřováním finančních nesrovnalostí spojených s evropskými dotacemi. Mandić je známý jako podporovatel bývalé srbské vládní strany. Případ zdůrazňuje přeshraniční spolupráci při potírání korupce v regionu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477497605": {
+    "entry_id": 5477497605,
+    "published_at": "2026-12-11T14:29:50Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Interconnects (Nathan Lambert)",
+    "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "title_orig": "Advice for new people in ML",
+    "title_cs": "Rady pro nováčky v oblasti strojového učení (ML)",
+    "summary_cs": "Autor článku sdílí praktické rady pro začínající výzkumníky v oblasti strojového učení, přičemž hlavní strategií je „budování na veřejnosti“. Úspěch v oboru často závisí na kombinaci dovedností, které nejsou nikde sepsány, a na schopnosti najít si vlastní cestu k distribuci své práce, například prostřednictvím blogů nebo open-source příspěvků. Klíčovým faktorem je vytrvalost, jelikož vybudování dostatečných znalostí pro kvalitní příspěvek trvá měsíce a šance na povšimnutí roste jen pomalu. Navzdory rozmachu AI agentů zůstává „cold email“ (nevyžádaný, ale vysoce kvalitní e-mail) silným nástrojem, pokud je psán lidsky a s vysokým úsilím. Autor zdůrazňuje, že cílem není kopírovat jeho postup, ale vytvořit si vlastní systém, který využije individuální silné stránky.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477502234": {
+    "entry_id": 5477502234,
+    "published_at": "2026-12-11T14:32:17Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255538/unreal-engine-59-kan-games-experimenteel-in-webbrowser-laten-draaien.html",
+    "title_orig": "Unreal Engine 5.9 kan games experimenteel in webbrowser laten draaien",
+    "title_cs": "Unreal Engine 5.9 může experimentálně spouštět hry ve webovém prohlížeči",
+    "summary_cs": "Společnost Epic Games vydala Unreal Engine 5.9, který přináší několik nových funkcí, z nichž nejvýznamnější je experimentální podpora pro spouštění her přímo ve webovém prohlížeči. Tato technologie využívá standardy WebAssembly a WebGPU, což umožňuje vysoký výkon grafiky v rámci prohlížeče. Tento krok může výrazně usnadnit přístup k náročným hrám bez nutnosti instalace specializovaného softwaru. Engine tak rozšiřuje své možnosti distribuce obsahu na různé platformy.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477511983": {
+    "entry_id": 5477511983,
+    "published_at": "2026-12-11T14:37:48Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/kolejne-weta-prezydenta-wsparcie-artystow-zmiany-w-sadownictwie",
+    "title_orig": "Kolejne weta prezydenta. Karol Nawrocki zablokował wsparcie dla artystów i zmiany w sądownictwie",
+    "title_cs": "Další veta prezidenta. Karol Nawrocki zablokoval podporu pro umělce a změny v soudnictví",
+    "summary_cs": "Prezidentský kandidát Karol Nawrocki odmítl podepsat zákon zavádějící systém sociálního zabezpečení pro umělce a novelu předpisů o fungování soudů. Tento krok představuje další ze série vet, kterými blokuje legislativní iniciativy. Text stručně informuje o jeho rozhodnutí nepodpořit tyto specifické změny v polském právním řádu. Podrobnosti o důvodech odmítnutí nebo širším politickém kontextu nejsou v tomto krátkém hlášení uvedeny.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477511984": {
+    "entry_id": 5477511984,
+    "published_at": "2026-12-11T14:32:21Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/unc-patrzy-na-kukiriniarzy-mlodziezowe-slowo-roku",
+    "title_orig": "Unc patrzy na kukiriniarzy. Czy Młodzieżowe Słowo Roku zawłaszcza język młodzieży?",
+    "title_cs": "Unc se dívá na „kukiriniarze“. Přivlastňuje si anketa Mladé slovo roku jazyk mládeže?",
+    "summary_cs": "V letošním hlasování o polské Mladé slovo roku zvítězil výraz „kukiriniarz“, zatímco cenu poroty získalo slovo „larpować“. Článek se zamýšlí nad tím, zda tato anketa skutečně odráží autentický jazyk mladých, nebo zda si ho spíše přivlastňuje. Text slibuje vysvětlení významu těchto slov pro ty, kteří je neznají. Jde o reflexi kulturního a lingvistického fenoménu v Polsku.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477516798": {
+    "entry_id": 5477516798,
+    "published_at": "2026-12-11T14:37:32Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/camorra-arresti-clan-nuvoletta-orlando/",
+    "title_orig": "In provincia di Napoli sono state arrestate 22 persone legate al clan camorristico Nuvoletta-Orlando",
+    "title_cs": "V provincii Neapol bylo zatčeno 22 osob napojených na kamoristický klan Nuvoletta-Orlando",
+    "summary_cs": "Italská policie v provincii Neapol zatkla 22 osob napojených na klan Camorry Nuvoletta-Orlando, zatímco další podezřelý byl zadržen ve Španělsku. Skupina působila v obcích Marano di Napoli, Quarto a Calvizzano a podle vyšetřování se věnovala vydírání a obchodu s drogami. Pětileté vyšetřování využívalo odposlechy a výpovědi spolupracovníků justice. Během operace byl zajištěn majetek v hodnotě přibližně 800 000 eur, včetně nemovitostí, hotovosti, jedné pistole a nelegálních látek. Zatčení čelí obviněním z mafiánského spolčení, distribuce drog a vydírání.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477516826": {
+    "entry_id": 5477516826,
+    "published_at": "2026-12-11T14:39:00Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/",
+    "title_orig": "Deux systèmes du Cyber Command américain ont été infiltrés par des pirates étrangers",
+    "title_cs": "Dva systémy amerického Cyber Command byly infiltrovány cizími hackery",
+    "summary_cs": "Audit amerického ministerstva obrany odhalil narušení dvou sítí jednotky Cyber Command cizím nepřítelem, přičemž byla zjištěna změna zdrojového kódu softwaru. Současně americké letectvo omezilo přístup k platformě Platform One, sloužící k rychlému nasazování zabezpečeného softwaru, po detekci neoprávněných úprav kódu. Z útoků je podezřelá Čína, která pravděpodobně využila autonomní penetrační nástroj Artex, dříve spojovaný i s útokem na Evropskou komisi. Ministerstvo obrany sice incidenty výslovně nepotvrdilo, ale přiznalo probíhající modernizaci a čištění nekontrolovaných informačních sítí. Podle odborníků využívají čínské tajné služby nové nástroje s vysokou efektivitou proti vládním cílům.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477527188": {
+    "entry_id": 5477527188,
+    "published_at": "2026-12-11T14:56:42Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "404 Media",
+    "url": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
+    "title_orig": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
+    "title_cs": "Podcast: Nové Apple Watch budou nahrávat každého a neustále",
+    "summary_cs": "Nové funkce Apple Watch, jako jsou Siri Recap a Live Rewind, vyvolávají značné obavy o soukromí, neboť dokážou zachytit a zaznamenat i cizí konverzace a osobní údaje v okolí uživatele. Podcast se zabývá testováním těchto funkcí v reálném prostředí, kde hodinky nahrály hovory v kavárně, jichž se majitel ani neúčastnil. Na situaci již reagují státní zástupci, kteří zkoumají legálnost těchto neustále aktivních AI prvků. Kromě technologií se epizoda věnuje také fenoménu virálních AI agentů, kteří paradoxně vysvětlují svou neschopnost vydělávat peníze. V placené sekci je pak diskutováno zrušení letošního pochodu SlutWalk v Miami z důvodu nepřátelského postoje policie.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477528064": {
+    "entry_id": 5477528064,
+    "published_at": "2026-12-11T15:00:00Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/brief-article/apple-lance-un-programme-de-credit-pour-liphone-un-impaye-peut-bloquer-des-apps/",
+    "title_orig": "☕️ Apple lance un programme de crédit pour l’iPhone : un impayé peut bloquer des apps",
+    "title_cs": "☕️ Apple spouští úvěrový program pro iPhone: neplacení může zablokovat aplikace",
+    "summary_cs": "Apple zavádí v Jihoafrické republice pilotní úvěrový program „Managed Financing“, který dává finančním institucím možnost omezit funkčnost iPhonu v případě neplnění splátek. Pokud uživatel přestane platit, telefon přejde do omezeného režimu, ve kterém budou fungovat pouze základní služby jako hovory, zprávy či mapy, zatímco ostatní aplikace budou zablokovány a označeny jako „neautorizované“. Věřitel může také vyžadovat instalaci aplikací pro vzdálenou správu zařízení při prvním spuštění. Uživatel nemůže omezení obejít obnovením do továrního nastavení, protože zařízení zůstává v programu až do úplného splacení dluhu. K úplnému vymazání a reaktivaci přístroje je po splacení vyžadován šestimístný kód od úvěrové společnosti.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477529472": {
+    "entry_id": 5477529472,
+    "published_at": "2026-12-11T14:59:34Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "title_orig": "Easing power grid congestion",
+    "title_cs": "Zmírnění přetížení elektrické sítě",
+    "summary_cs": "Technologie CANOS-PST a CANOS-Switch byly navrženy s cílem pomoci provozovatelům přenosových a distribučních soustav efektivněji spravovat elektrickou infrastrukturu. Tyto nástroje umožňují v reálném čase, v řádu milisekund, uvolňovat přetížení v síti a zajišťovat tak stabilitu dodávek energie. Systém reaguje na aktuální potřeby operátorů a nabízí řešení pro krizové stavy, kdy hrozí nerovnováha mezi výrobou a spotřebou. Efektivní řízení toku elektřiny je klíčové zejména v kontextu rostoucího podílu obnovitelných zdrojů a proměnlivé zátěže sítě. Jedná se o technologické řešení pro modernizaci energetického managementu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477529918": {
+    "entry_id": 5477529918,
+    "published_at": "2026-12-11T14:57:47Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255542/proton-wil-met-lumo-code-kunnen-concurreren-met-claude-en-codex.html",
+    "title_orig": "Proton wil met Lumo Code kunnen concurreren met Claude en Codex",
+    "title_cs": "Proton chce s Lumo Code konkurovat Claude a Codexu",
+    "summary_cs": "Společnost Proton vydala novou verzi svého AI asistenta s názvem Lumo Code, která je zaměřena specificky na programátorské úkoly. Tento nástroj má představovat konkurenci pro zavedené platformy jako Claude Code nebo OpenAI Codex. Lumo Code využívá stejný základní jazykový model jako standardní asistent Lumo, ale přináší nové možnosti integrace. Uživatelé mohou asistenta využívat přímo ve svých editorech kódu nebo k němu přistupovat prostřednictvím API. Proton se tímto krokem snaží posílit svou pozici na trhu s nástroji pro vývojáře využívajícími umělou inteligenci.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477533088": {
+    "entry_id": 5477533088,
+    "published_at": "2026-12-11T15:06:00Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Robert Lansing Institute",
+    "url": "https://lansinginstitute.org/2026/12/11/a-return-to-strategic-dependence-how-afd-proposes-to-reshape-european-security-in-moscows-interests/",
+    "title_orig": "A Return to Strategic Dependence: How AfD Proposes to Reshape European Security in Moscow’s Interests",
+    "title_cs": "Návrat ke strategické závislosti: Jak AfD navrhuje přetvořit evropskou bezpečnost v zájmu Moskvy",
+    "summary_cs": "Tino Chrupalla, spolupředseda německé strany AfD, navrhuje zásadní obrat v zahraniční politice Německa zahrnující obnovení nákupu ruské ropy a plynu a vytvoření nové bezpečnostní architektury s účastí Moskvy. Chrupalla vyzval k okamžitému zprovoznění plynovodů Nord Stream a ukončení vojenské pomoci Ukrajině, přestože ruská agrese stále trvá. Text argumentuje, že tyto návrhy ignorují historickou lekci z let 1994–2021, kdy Rusko mělo rozsáhlé možnosti integrace (G8, Rada NATO–Rusko), ale přesto zaútočilo na Gruzii a Ukrajinu. Evropská unie přitom plánuje úplné ukončení dodávek ruského plynu nejpozději do 30. listopadu 2027. AfD se snaží ekonomické argumenty využít k vytvoření nové strategické zranitelnosti vůči Rusku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477536312": {
+    "entry_id": 5477536312,
+    "published_at": "2026-12-11T14:53:06Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/11/why-havent-they-settled-the-question-of-saltatory-growth/",
+    "title_orig": "Why haven’t they settled the question of saltatory growth?  Here’s some research that someone should do:",
+    "title_cs": "Proč ještě nebyla vyřešena otázka skokového růstu? Zde je výzkum, který by měl někdo provést:",
+    "summary_cs": "Otázka, zda lidé rostou plynule, nebo v náhlých skocích (tzv. saltace), zůstává v akademické literatuře neuzavřená, přestože rodiče běžně pozorují dramatické změny výšky u svých dětí během krátké doby. Jedna z pisatelek popisuje zkušenost, kdy její dcera vyrostla o přibližně 1,5 palce za pouhý týden, což provázely bolesti nohou a zvýšený apetit. Autor článku připouští, že vědecká komunita je v tomto ohledu rozdělená a chybí systematický sběr dat s vysokou frekvencí měření. Hlavní překážkou výzkumu je náročnost organizace přesného měření, které by nebylo zatíženo šumem. Cílem diskuse je povzbudit biology, aby se těmito individuálními svědectvími zabývali a doložili variabilitu růstových vzorců.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477539306": {
+    "entry_id": 5477539306,
+    "published_at": "2026-12-11T15:06:40Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/attacco-russo-contro-autobus-pubblico-ucraina/",
+    "title_orig": "Almeno 20 persone sono state uccise da un attacco russo contro un autobus a Zaporizhzhia, in Ucraina",
+    "title_cs": "Nejméně 20 lidí bylo zabito při ruském útoku na autobus v ukrajinském Záporoží",
+    "summary_cs": "Ruský útok na veřejný autobus v jihovýchodním ukrajinském městě Záporoží si v pátek vyžádal nejméně 20 obětí a 16 zraněných. Šlo o druhý podobný incident během jednoho dne, neboť o několik hodin dříve zahynulo 5 lidí a 7 bylo zraněno při zásahu minibusu. Ukrajinský prezident Volodymyr Zelenskyj informoval o tragédii prostřednictvím svého kanálu na Telegramu a uvedl, že během záchranných operací u zasaženého autobusu pokračovaly další útoky v bezprostřední blízkosti. Útoky na civilní dopravní prostředky zdůrazňují trvající nebezpečí pro obyvatele měst v blízkosti frontové linie.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477539307": {
+    "entry_id": 5477539307,
+    "published_at": "2026-12-11T14:53:45Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/in-missione-ad-haiti-con-la-gsf/",
+    "title_orig": "In missione ad Haiti con la GSF",
+    "title_cs": "In missione ad Haiti con la GSF",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
     "summarized": false
+  },
+  "5477547823": {
+    "entry_id": 5477547823,
+    "published_at": "2026-12-11T15:09:12Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Valigia Blu (IT)",
+    "url": "https://www.valigiablu.it/israele-governo-eisenkot-fine-era-netanyahu/",
+    "title_orig": "Israele dopo Netanyahu: il sollievo e la paura",
+    "title_cs": "Izrael po Netanjahuovi: úleva a strach",
+    "summary_cs": "V Izraeli skončila dlouhá éra Benjamina Netanjahua poté, co Kneset vyslovil důvěru nové vládě Gadiho Eisenkota. Tato menšinová vláda získala 58 hlasů díky podpoře ultraortodoxních stran a externí podpoře arabské strany Ra’am. Eisenkot ve svém projevu slíbil vyšetřovací komisi k událostem 7. října, zrušení soudní reformy a konec politických nominací. Přestože v zemi převládá úleva, vládní koalice čelí kritice kvůli ústupkům ultraortodoxním stranám, včetně pokračování výjimek z vojenské služby a zachování autonomie jejich školství bez výuky angličtiny a matematiky. Netanjahu reagoval agresivním projevem, v němž novou vládu označil za „vládu Muslimského bratrstva“ a varoval před jejím ovládnutím zastánci terorismu.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477553055": {
+    "entry_id": 5477553055,
+    "published_at": "2026-12-11T15:19:44Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/11/week-in-review-priorities-predicaments-and-stars/bi/",
+    "title_orig": "Week in Review: Priorities, Predicaments and Stars",
+    "title_cs": "Week in Review: Priorities, Predicaments and Stars",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477553959": {
+    "entry_id": 5477553959,
+    "published_at": "2026-12-11T15:21:50Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/mansour-abbas-on-the-regime-of-october",
+    "title_orig": "Mansour Abbas on “The Régime of October 7”: SPEECH OF THE DAY",
+    "title_cs": "Mansour Abbas on “The Régime of October 7”: SPEECH OF THE DAY",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477555433": {
+    "entry_id": 5477555433,
+    "published_at": "2026-12-11T15:20:19Z",
+    "first_seen_at": "2026-12-11T15:31:08.143095Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/zamach-w-kijowie-zgineli-wysoko-postawieni-oficerowie",
+    "title_orig": "Zamach w Kijowie. Zginęli wysoko postawieni oficerowie",
+    "title_cs": "Atentát v Kyjevě. Zemřeli vysoce postavení důstojníci",
+    "summary_cs": "V pátek 11. prosince došlo v Kyjevě k výbuchu osobního automobilu, při kterém zahynuli čtyři lidé a jeden další byl zraněn. Mezi oběťmi jsou podle dostupných informací vysoce postavení armádní důstojníci. Bezpečnostní služba Ukrajiny (SBU) klasifikovala incident jako teroristický čin a zahájila trestní řízení. Podle vyjádření SBU je tento útok součástí systematické politiky Ruské federace, která má za cíl destabilizovat sociálně-politickou situaci v zemi. Článek o incidentu původně publikoval polský server oko.press a poukazuje na pokračující hrozbu atentátů v ukrajinské metropoli.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
   }
 }
