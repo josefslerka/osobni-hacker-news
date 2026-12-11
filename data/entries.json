@@ -9494,7 +9494,7 @@
     "published_at": "2026-12-10T06:00:00Z",
     "first_seen_at": "2026-12-10T06:44:17.540800Z",
     "source_name": "El Orden Mundial (ES)",
-    "url": "https://elordenmundial.com/espana-demografia-ciudades-colpaso/",
+    "url": "https://elordenmundial.com/espana-demografia-ciudades-colapso/",
     "title_orig": "La España arrinconada: por qué las ciudades colapsan mientras el campo sigue vacío",
     "title_cs": "Zahnané Španělsko: proč města kolabují, zatímco venkov zůstává prázdný",
     "summary_cs": "Španělsko se blíží k hranici 50 milionů obyvatel, avšak jeho demografie vykazuje extrémní nerovnováhu, kdy 90 % lidí žije na pouhých 2,6 % území. Růst populace po pandemii není tažen porodností, ale imigrací, přičemž 81 % z 2,5 milionu nových obyvatel za poslední čtyři roky se narodilo v cizině. Tato koncentrace v Madridu, Barceloně a na pobřeží vede k drastickému růstu nákladů na bydlení; v Palmě de Mallorca nájemné spolkne 45 % průměrného příjmu rodiny. Zatímco vnitrozemí se vylidňuje, velká města trpí přetížením služeb a vytlačováním místních obyvatel na periferie. Ekonomika tažená turismem (12,6 % HDP) a levnou pracovní silou sice roste, ale bez výrazného zvýšení produktivity, což zhoršuje životní úroveň v saturovaných oblastech.",
@@ -12933,5 +12933,18 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5476979036": {
+    "entry_id": 5476979036,
+    "published_at": "2026-12-10T07:00:00Z",
+    "first_seen_at": "2026-12-11T03:34:36.669646Z",
+    "source_name": "El Orden Mundial (ES)",
+    "url": "https://elordenmundial.com/afd-alemania-ultraderecha-sajonia-anhalt-politica-europa/",
+    "title_orig": "Cómo la ultraderecha en el poder cambiará la política en Alemania",
+    "title_cs": "Cómo la ultraderecha en el poder cambiará la política en Alemania",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
