@@ -1,43 +1,4 @@
 {
-  "5470562644": {
-    "entry_id": 5470562644,
-    "published_at": "2026-12-04T16:47:00Z",
-    "first_seen_at": "2026-12-04T17:26:17.730445Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-    "title_orig": "DoorDash says AI tools used to steal user data",
-    "title_cs": "DoorDash uvádí, že k krádeži uživatelských dat byly použity nástroje AI",
-    "summary_cs": "Společnost DoorDash oznámila, že se stala terčem kybernetického útoku, při kterém útočníci zcizili osobní údaje zákazníků. Mezi uniklá data patří jména, telefonní čísla a doručovací adresy uživatelů. Firma zdůraznila, že útočníci nezískali přístup k citlivým finančním informacím, jako jsou úplné údaje o bankovních účtech nebo platebních kartách, a nebyla kompromitována ani uživatelská hesla. K incidentu měly být podle vyjádření využity nástroje založené na umělé inteligenci.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5470581474": {
-    "entry_id": 5470581474,
-    "published_at": "2026-12-04T17:02:21Z",
-    "first_seen_at": "2026-12-04T17:26:17.730445Z",
-    "source_name": "Persuasion",
-    "url": "https://www.persuasion.community/p/dont-idealize-homogenous-societies",
-    "title_orig": "Don’t Idealize “Homogenous” Societies",
-    "title_cs": "Neidealizujte „homogenní“ společnosti",
-    "summary_cs": "Autor reflektuje fascinaci americké pravice (hnutí MAGA) Japonskem jako modelem kulturně a etnicky homogenní společnosti, která se brání masové imigraci. Japonsko je v těchto kruzích vnímáno jako prosperující civilizace se silnou sdílenou kulturou, jazykem a sociálními návyky, což usnadňuje vzájemnou důvěru a čitelnost společenského chování. Článek popisuje konkrétní projevy této kultury, od trpělivého čekání na zelenou až po extrémní perfekcionismus v gastronomii či balení dárků. Přestože autor uznává přitažlivost života ve vysokodůvěrové společnosti, upozorňuje na zásadní problémy spojené s tímto toužebným upínáním se k japonskému vzoru. Navzdory obdivu k homogenitě čelí takové systémy vlastním výzvám, které MAGA rétorika často přehlíží.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5470604604": {
-    "entry_id": 5470604604,
-    "published_at": "2026-12-04T17:11:49Z",
-    "first_seen_at": "2026-12-04T21:25:17.364335Z",
-    "source_name": "Le Grand Continent (FR)",
-    "url": "https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/",
-    "title_orig": "À partir d’un faux grossier, Moscou accuse la France et le Royaume-Uni de vouloir prolonger la guerre en Ukraine",
-    "title_cs": "Moskva na základě hrubého falzifikátu obviňuje Francii a Británii z touhy prodloužit válku na Ukrajině",
-    "summary_cs": "Ruská státní média a ministerstva šíří dezinformaci založenou na údajném přepisu hovoru mezi Emmanuelem Macronem a britským premiérem, kde měli hovořit o blokádě Kaliningradu a prodloužení války do roku 2029. Dokument, původně zveřejněný v japonštině na platformě Medium, obsahuje hrubé gramatické chyby a nesprávná data, přesto vedl k předvolání velvyslanců v Moskvě. Francouzská diplomacie označila incident za „hrubou a směšnou agitaci“. Za operací pravděpodobně stojí ruská agentura SDA, která je již dříve sankcionována za kampaň Doppelgänger.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5470612472": {
     "entry_id": 5470612472,
     "published_at": "2026-12-04T17:30:00Z",
@@ -12460,11 +12421,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/11/jensen-huang-controlli-contrabbando-chip/",
     "title_orig": "Jensen Huang si è impegnato a evitare che i chip di Nvidia siano contrabbandati",
-    "title_cs": "Jensen Huang si è impegnato a evitare che i chip di Nvidia siano contrabbandati",
-    "summary_cs": "",
+    "title_cs": "Jensen Huang se zavázal zabránit pašování čipů Nvidia",
+    "summary_cs": "Generální ředitel společnosti Nvidia Jensen Huang přislíbil, že firma podnikne kroky k zamezení nezákonného obchodu se svými čipy. Tento závazek učinil během svého třetího slyšení před americkým Kongresem v posledních několika dnech. Cílem opatření je zajistit, aby se pokročilé technologie nedostaly ke subjektům, na které se vztahují obchodní omezení, prostřednictvím pašování. Huangova vystoupení v Kongresu podtrhují rostoucí tlak na technologické lídry v otázkách národní bezpečnosti a kontroly exportu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477097145": {
     "entry_id": 5477097145,
@@ -12655,11 +12616,11 @@
     "source_name": "Balkan Insight (BIRN)",
     "url": "https://balkaninsight.com/2026/12/11/democracy-digest-tusk-takes-polands-case-on-ukraine-to-china/rd/",
     "title_orig": "Democracy Digest: Tusk Takes Poland’s Case on Ukraine to China",
-    "title_cs": "Democracy Digest: Tusk Takes Poland’s Case on Ukraine to China",
-    "summary_cs": "",
+    "title_cs": "Democracy Digest: Tusk předkládá Číně polský pohled na Ukrajinu",
+    "summary_cs": "Polský premiér Donald Tusk během své návštěvy Číny prezentuje polský postoj k válce na Ukrajině. Mezitím se ve středoevropském regionu odehrávají další významné politické události. Maďarský parlamentní výbor prošetřuje utajované zprávy o tajné misi v Čadu, která probíhá pod záštitou Orbánovy vlády. Slovensko blokuje přijetí 22. balíčku sankcí Evropské unie kvůli statusu ruských hokejistů. V neposlední řadě indický premiér Nárendra Módí navštívil Českou republiku v rámci upevňování bilaterálních vztahů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477147929": {
     "entry_id": 5477147929,
@@ -13838,11 +13799,11 @@
     "source_name": "Tweakers (NL)",
     "url": "https://tweakers.net/nieuws/255524/cd-projekt-red-haalt-geralt-en-iorveth-terug-in-nieuwe-trailer-the-witcher-iv.html",
     "title_orig": "CD Projekt RED haalt Geralt en Iorveth terug in nieuwe trailer The Witcher IV",
-    "title_cs": "CD Projekt RED haalt Geralt en Iorveth terug in nieuwe trailer The Witcher IV",
-    "summary_cs": "",
+    "title_cs": "CD Projekt RED vrací Geralta a Iorvetha v novém traileru na Zaklínače IV",
+    "summary_cs": "Studio CD Projekt RED představilo během udílení cen The Game Awards nový trailer na očekávané pokračování RPG ságy Zaklínač IV. Video ukazuje především filmové záběry vytvořené přímo v herním enginu, ve kterých se objevují známé postavy, včetně původního protagonisty Geralta z Rivie a elfa Iorvetha. Vývojáři zároveň potvrdili, že hra vyjde v roce 2028. Titul bude dostupný pro platformy PlayStation 5, Xbox Series X/S a PC.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477464894": {
     "entry_id": 5477464894,
@@ -14006,7 +13967,7 @@
     "first_seen_at": "2026-12-11T14:31:56.881684Z",
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/can-ai-make-the-internet-safer-vendors-think-so-human-rights-questions-remain",
-    "title_orig": "Can AI Make The Internet Safer? Vendors Think So. Human Rights Questions Remain.",
+    "title_orig": "Can AI Make The Internet Safer? Vendors Think So. Human Rights Questions Remain",
     "title_cs": "Může AI učinit internet bezpečnějším? Prodejci si to myslí, otázky lidských práv zůstávají.",
     "summary_cs": "Využití umělé inteligence v oblasti bezpečnosti a moderování obsahu na internetu (Trust and Safety) se stává dominantním trendem, jak ukázala konference TrustCon. Online platformy stále častěji outsourcují tyto kritické procesy externím prodejcům, jako jsou firmy Cinder, Alice či Tremau, kteří nabízejí nástroje založené na velkých jazykových modelech. Odborníci však varují před riziky spojenými s přílišným spoléháním na pravděpodobnostní systémy AI, které mohou vykazovat systémové předsudky a chyby v úsudku. Existují obavy z koncentrace moci u několika málo poskytovatelů modelů a z negativního dopadu na lidská práva, zejména v oblasti svobody projevu. Automatizované systémy mají často problém s korektním moderováním neanglického jazyka a kulturních specifik, což může vést k neoprávněnému potlačování hlasů marginalizovaných skupin.",
     "category": "Média & Dezinformace",
@@ -14306,11 +14267,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
     "title_orig": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-    "title_cs": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-    "summary_cs": "",
+    "title_cs": "Klíčoví kandidáti na kybernetické posty prošli senátním výborem, čelí však překážkám při potvrzování",
+    "summary_cs": "Senátní výbor schválil nominace na klíčové posty v oblasti kybernetické bezpečnosti USA, přičemž hlasování proběhlo striktně podle stranické příslušnosti. Do celého Senátu k finálnímu potvrzení míří Michael LoSapio, který má vést Agenturu pro kybernetickou a infrastruktuře bezpečnost (CISA), a Kirsten Davies, nominovaná na pozici příštího národního ředitele pro kybernetiku. Přestože kandidáti získali podporu výboru, očekává se, že proces jejich konečného potvrzení v plénu Senátu bude čelit dalším politickým překážkám.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477564517": {
     "entry_id": 5477564517,
@@ -14384,11 +14345,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117542/",
     "title_orig": "YDB DR Series. Протокол SQS для топиков YDB: как масштабировать чтение и не потерять совместимость с Kafka",
-    "title_cs": "YDB DR Series. Протокол SQS для топиков YDB: как масштабировать чтение и не потерять совместимость с Kafka",
-    "summary_cs": "",
+    "title_cs": "YDB DR Series. Protokol SQS pro témata YDB: jak škálovat čtení a neztratit kompatibilitu s Kafkou",
+    "summary_cs": "Tým vyvíjející podsystém Topics pro databázový systém YDB od společnosti Yandex představil implementaci protokolu SQS pro streamování dat. Tato novinka umožňuje mikroslužbám téměř nekonečně škálovat čtení dat za cenu obětování pořadí zpráv, přičemž je zachováno potvrzování zpracování každé jednotlivé zprávy. Vývojáři se vyhnuli ukládání front v řádkových tabulkách, které by v distribuované databázi s optimistickým zamykáním vedlo ke kolizím tisíců klientů a zpomalení dotazů. Místo toho využili lokální úložiště tzv. „tablet“ k rychlému vydávání zpráv v náhodném pořadí, čímž dosáhli vysokého výkonu při zachování kompatibility s ekosystémem Kafka. Celý proces je součástí širšího úsilí o zvýšení odolnosti proti chybám a disaster recovery v rámci YDB.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477594886": {
     "entry_id": 5477594886,
@@ -14396,7 +14357,7 @@
     "first_seen_at": "2026-12-11T16:32:14.011966Z",
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/pelnomocnik-min-zurka-modlil-sie-o-uniewinnienie-ksiedza-o-i-urzedniczek-od-ziobry",
-    "title_orig": "Pełnomocnik min. Żurka modlił się o uniewinnienie księdza O. i urzędniczek od Ziobry",
+    "title_orig": "Pełnomocnik min. Żurka modlił się w sądzie o uniewinnienie księdza O. i urzędniczek od Ziobry",
     "title_cs": "Zmocněnec min. Żurka se modlil za osvobození kněze O. a úřednic od Ziobra",
     "summary_cs": "V soudní síni došlo k neobvyklému incidentu během procesu týkajícího se aféry Fondu spravedlnosti v Polsku. Právní zástupce ministra Żurka, který v případu podporuje obžalobu a měl by usilovat o odsouzení viníků, se místo toho připojil k modlitbám za osvobození obžalovaných. Mezi osobami, za které se modlil, figurují kněz O. a bývalé úřednice spojené s érou Zbigniewa Ziobra. Tento akt vyvolal kontroverze, neboť zmocněnec jednal v přímém rozporu se svou procesní rolí a zájmy strany, kterou u soudu zastupuje. Článek upozorňuje na střet náboženského projevu s profesionálními povinnostmi právního zástupce v takto citlivé kauze.",
     "category": "Média & Dezinformace",
@@ -14410,11 +14371,11 @@
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
     "title_orig": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
-    "title_cs": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
-    "summary_cs": "",
+    "title_cs": "OpenAI se usazuje v Šanghaji, aby připravila svá AI zařízení",
+    "summary_cs": "Společnost OpenAI otevřela v Šanghaji svou první čínskou pobočku Aolian Supply Chain Management, která má koordinovat dodavatelský řetězec pro její budoucí hardwarová zařízení. Přestože chatbot ChatGPT zůstává v Číně oficiálně nedostupný, firma zde buduje zázemí pro vývoj softwaru a průmyslový design. OpenAI v této oblasti úzce spolupracuje s dodavateli společnosti Apple, jako jsou Luxshare a Goertek, a angažovala bývalého šéfdesignéra Applu Jonyho Ivea. Prvním chystaným produktem by měl být chytrý reproduktor bez obrazovky. Expanze probíhá v době právních sporů s Applem ohledně průmyslové špionáže a zpřísňujících se amerických regulací pro přístup čínských subjektů k pokročilým AI modelům.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477599092": {
     "entry_id": 5477599092,
@@ -14475,11 +14436,11 @@
     "source_name": "CORRECTIV (DE)",
     "url": "https://correctiv.org/aktuelles/afd/2026/12/11/sachsen-anhalt-monitor-wo-die-demokratie-jetzt-unter-druck-geraet/",
     "title_orig": "Sachsen-Anhalt-Monitor: Wo die Demokratie jetzt unter Druck gerät",
-    "title_cs": "Sachsen-Anhalt-Monitor: Wo die Demokratie jetzt unter Druck gerät",
-    "summary_cs": "",
+    "title_cs": "Monitor Saska-Anhaltska: Kde se demokracie ocitá pod tlakem",
+    "summary_cs": "V Sasku-Anhaltsku poprvé v historii obsadila strana AfD post ministerského předsedy, což vyvolává otázky ohledně budoucnosti demokratických institucí v regionu. Publikace „Sachsen-Anhalt-Monitor“ se zaměřuje na průběžné dokumentování a analýzu nejdůležitějších politických změn a jejich dopadů na stabilitu demokracie. Autoři se snaží identifikovat konkrétní oblasti, kde se státní aparát a demokratické principy dostávají pod největší tlak po nástupu krajně pravicového lídra. Sledování těchto trendů je klíčové pro pochopení současné politické transformace v této spolkové zemi. Dokumentace slouží jako včasné varování před možnou erozí demokratických standardů.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477614564": {
     "entry_id": 5477614564,
@@ -14527,10 +14488,153 @@
     "source_name": "ECFR (European Council on Foreign Relations)",
     "url": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/",
     "title_orig": "Shock treatment: What Europeans should tell Xi in Miami",
-    "title_cs": "Shock treatment: What Europeans should tell Xi in Miami",
-    "summary_cs": "",
+    "title_cs": "Šoková terapie: Co by měli Evropané říct Si Ťin-pchingovi v Miami",
+    "summary_cs": "Evropská unie čelí masivnímu „čínskému šoku“ v podobě narůstajícího obchodního deficitu, který v roce 2025 dosáhl rekordních 360 miliard eur, tedy zhruba miliardy eur denně. Na nadcházejícím summitu v Miami by evropští lídři měli prosadit balíček DiversifyEU, který umožní rychlejší nasazení nástrojů na obranu obchodu proti čínskému nátlaku a subvencím. Pokud Peking nepřistoupí na nový ekonomický rámec, hrozí od roku 2027 série obchodních konfrontací a jednostranných cel. Kritická situace se týká zejména klíčových sektorů, jako jsou automobilový průmysl, chemie a strojírenství. Čínský exportní nápor totiž ohrožuje široké spektrum evropského průmyslu nad rámec aktuálně řešených hybridních vozidel.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
+    "summarized": true
+  },
+  "5477621558": {
+    "entry_id": 5477621558,
+    "published_at": "2026-12-11T16:13:50Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/rosjanie-dwukrotnie-zaatakowali-dzis-autobusy-w-zaporozu-zginelo-25-osob",
+    "title_orig": "Rosjanie dwukrotnie zaatakowali dziś autobusy w Zaporożu. Zginęło 25 osób",
+    "title_cs": "Rusové dnes dvakrát zaútočili na autobusy v Záporoží. Zahynulo 25 lidí",
+    "summary_cs": "Ruské síly podnikly 11. prosince dva tragické útoky na civilní dopravu v ukrajinském Záporoží, které si vyžádaly celkem 25 obětí. Při odpoledním ostřelování městského autobusu zahynulo 20 osob a dalších 16 utrpělo zranění. Několik hodin před tímto incidentem zasáhl útok menší autobus, v němž zemřelo pět lidí. Tyto koordinované údery na prostředky hromadné dopravy představují další závažný útok na civilní obyvatelstvo v oblasti. Situace v Záporoží zůstává kritická, přičemž počet obětí podtrhuje intenzitu a ničivé dopady ruské agrese na každodenní život Ukrajinců.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477621559": {
+    "entry_id": 5477621559,
+    "published_at": "2026-12-11T16:07:03Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/andrew-tate-oskarzony-popelnienie-o-czterech-przestepstw-seksualnych-wobec-maloletnich",
+    "title_orig": "Andrew Tate oskarżony o popełnienie czterech przestępstw seksualnych wobec małoletnich",
+    "title_cs": "Andrew Tate oskarżony o popełnienie czterech przestępstw seksualnych wobec małoletnich",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
     "summarized": false
+  },
+  "5477622920": {
+    "entry_id": 5477622920,
+    "published_at": "2026-12-11T16:15:03Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "title_orig": "The AI Avalanche Continues to Sweep Over Math",
+    "title_cs": "Lavina umělé inteligence se dál valí přes matematiku",
+    "summary_cs": "Oblast matematiky zažívá bezprecedentní transformaci díky rychlému pokroku v objevování nových poznatků pomocí umělé inteligence. Technologičtí giganti jako OpenAI a Anthropic nyní zveřejňují významné výsledky a nové důkazy bez velkých tiskových prohlášení, často pouze tichou aktualizací online repozitářů kódu. Tempo objevů generovaných AI je tak vysoké, že se zdá, jako by se v matematickém světě mohlo kdykoli stát cokoli. Tento trend vede k zahlcení oboru množstvím zásadních výsledků, které se objevují v rychlém sledu. AI se tak stává dominantní silou, která mění tradiční postupy vědecké práce v teoretických disciplínách.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477633356": {
+    "entry_id": 5477633356,
+    "published_at": "2026-12-11T16:28:00Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "title_orig": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+    "title_cs": "Zranitelnosti v imigračních systémech šesti zemí umožňují široký přístup k pasům",
+    "summary_cs": "Bezpečnostní analytik Eaton Zveare odhalil kritické slabiny v imigračních systémech šesti různých států, které mu umožnily neoprávněný přístup k databázi cestovních dokladů. Výzkumník tyto zranitelnosti úspěšně zneužil a následně zveřejnil podrobnosti o postupu, jakým se do systémů naboural. Jako důkaz svého průniku publikoval také upravené snímky z pasů, které patří známým celebritám a významným politikům. Tento incident poukazuje na nedostatečné zabezpečení citlivých státních dat a potenciální riziko zneužití osobních údajů na vládní úrovni. Zveřejnění informací má sloužit jako varování pro dotčené země, aby své digitální systémy lépe chránily.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477639449": {
+    "entry_id": 5477639449,
+    "published_at": "2026-12-11T16:40:30Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/fury-joshua-match-netflix-storia-rivalita/",
+    "title_orig": "Tyson Fury e Anthony Joshua vogliono prendersi a pugni da molti anni",
+    "title_cs": "Tyson Fury a Anthony Joshua se chtějí poprat už mnoho let",
+    "summary_cs": "Dlouho očekávaný souboj mezi dvěma z nejlepších boxerů tohoto století, Tysonem Furym a Anthonym Joshuou, se konečně uskuteční dnes v noci. Oba sportovci usilovali o vzájemné měření sil v ringu po mnoho let, ale až nyní došlo k finální dohodě a realizaci zápasu. Střetnutí těchto těžkých vah je považováno za jeden z nejvýznamnějších boxerských momentů posledních desetiletí. Fanoušci i odborníci očekávají duel, který potvrdí dominanci jednoho z těchto britských aktérů v globálním měřítku. Zápas představuje vyvrcholení dlouholetého rivalství a intenzivních vyjednávání v zákulisí profesionálního boxu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477658900": {
+    "entry_id": 5477658900,
+    "published_at": "2026-12-11T12:00:00Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "OSW – Ośrodek Studiów Wschodnich (PL)",
+    "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-11/eizenkot-na-czele-rzadu-zmiana-wladzy-w-izraelu",
+    "title_orig": "Eizenkot na czele rządu. Zmiana władzy w Izraelu",
+    "title_cs": "Eizenkot v čele vlády. Změna moci v Izraeli",
+    "summary_cs": "Izrael má po volbách z konce října novou vládu, v jejímž čele stanul bývalý náčelník generálního štábu Gadi Eizenkot. Ten nahradil Benjamina Netanjahua, který byl nejdéle sloužícím premiérem v historii země s celkovou dobou 19 let v úřadu. Eizenkotův kabinet získal v Knesetu důvěru poměrem 58 hlasů pro ku 50 hlasům proti, přičemž 12 poslanců se zdrželo nebo chybělo. I když nedosáhl absolutní většiny 61 hlasů, podle izraelských zákonů je takový výsledek pro vznik vlády postačující. Změna moci byla potvrzena 10. prosince.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477661145": {
+    "entry_id": 5477661145,
+    "published_at": "2026-12-11T17:05:31Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "Journal du Hacker (FR)",
+    "url": "https://news.humancoders.com/newsletter/790",
+    "title_orig": "Human Coders News #790 : PHP en ZTS, Claude Code en TDD sur Symfony, PostgreSQL vs MySQL…",
+    "title_cs": "Human Coders News #790 : PHP en ZTS, Claude Code en TDD sur Symfony, PostgreSQL vs MySQL…",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477665754": {
+    "entry_id": 5477665754,
+    "published_at": "2026-12-11T17:04:05Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/11/estrema-destra-europa-francia-spagna-germania-italia/",
+    "title_orig": "Quanto sono estreme le estreme destre europee",
+    "title_cs": "Jak extrémní jsou evropské krajně pravicové strany",
+    "summary_cs": "Evropské krajně pravicové strany se v současnosti, kdy usilují o skutečné vládnutí, rozdělují na dva hlavní proudy. Část těchto subjektů přejímá umírněnější model italské premiérky Giorgii Meloni, zatímco jiné formace se orientují na mnohem radikálnější pozice ještě více vpravo. Tento vývoj odráží strategické rozhodování stran o tom, jak se profilovat v situaci, kdy mají reálnou šanci podílet se na moci. Rozdílné přístupy mohou mít zásadní vliv na budoucí politickou stabilitu a směřování celého evropského kontinentu. Text poukazuje na to, že touha po vládnutí nutí některé aktéry k pragmatismu, zatímco jiní zůstávají u radikální ideologie.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477666398": {
+    "entry_id": 5477666398,
+    "published_at": "2026-12-11T17:00:02Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "Google Research Blog",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "title_orig": "10 years: From a landmark paper to one million AI eye screenings",
+    "title_cs": "10 years: From a landmark paper to one million AI eye screenings",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5477668539": {
+    "entry_id": 5477668539,
+    "published_at": "2026-12-11T17:00:00Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/entretien/2026/12/11/june-crespo-je-suis-interessee-par-la-maniere-dont-les-formes-me-regardent/",
+    "title_orig": "June Crespo : « Je suis intéressée par la manière dont les formes me regardent »",
+    "title_cs": "June Crespo: „Zajímá mě způsob, jakým se na mě tvary dívají“",
+    "summary_cs": "V muzeu MO.CO. v Montpellier probíhá výstava Pulsation, která představuje sochy baskické umělkyně June Crespo jako kompozici pro tělo v pohybu. Autorka se ve své tvorbě nezaměřuje na pouhou reprezentaci, ale usiluje o vytvoření příležitosti pro bezprostřední kontakt a setkání „tělo na tělo“. Využívá k tomu různorodé prvky jako formy, negativy, napnuté textilie připomínající druhou kůži a hluboké zvuky, které návštěvníka táhnou k zemi. Důležitou roli v jejím konceptu hraje práce s prázdným prostorem mezi díly i uvnitř nich, čímž se návštěvník stává aktivním činitelem v prostoru výstavy.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5477673398": {
+    "entry_id": 5477673398,
+    "published_at": "2026-12-11T16:54:27Z",
+    "first_seen_at": "2026-12-11T17:29:09.218060Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/dzieki-ukrainskim-atakom-wydobycie-ropy-w-rosji-spadlo-w-ciagu-miesiaca-o-blisko-10-proc",
+    "title_orig": "Dzięki ukraińskim atakom wydobycie ropy w Rosji spadło w ciągu miesiąca o blisko 10 proc.",
+    "title_cs": "Díky ukrajinským útokům klesla těžba ropy v Rusku během měsíce o téměř 10 procent",
+    "summary_cs": "Série ukrajinských útoků na ruskou ropnou infrastrukturu přináší měřitelné výsledky v energetickém sektoru agresora. V průběhu listopadu došlo v Rusku k poklesu těžby ropy o více než 9 procent ve srovnání s předchozím obdobím. Tento citelný propad je přímým důsledkem systematického cílení na zpracovatelské a transportní kapacity ruského ropného průmyslu. Úspěšné údery tak oslabují klíčový pilíř ruské ekonomiky a její schopnost financovat válečné úsilí. Aktuální data potvrzují rostoucí efektivitu ukrajinské strategie zaměřené na strategické hospodářské cíle hluboko v ruském vnitrozemí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
   }
 }
