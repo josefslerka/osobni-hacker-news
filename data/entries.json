@@ -15832,5 +15832,18 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5478755766": {
+    "entry_id": 5478755766,
+    "published_at": "2026-12-12T22:53:25Z",
+    "first_seen_at": "2026-12-12T23:27:18.128557Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/ciencia/lego-construccion-autorreferente-universo-84-segundos.html",
+    "title_orig": "Una construcción autorreferente de Lego que alcanza el tamaño del universo en 84 segundos",
+    "title_cs": "Autoreferenční konstrukce z Lega, která dosáhne velikosti vesmíru za 84 sekund",
+    "summary_cs": "Hypnotický animovaný GIF zobrazující autoreferenční kostku Lego ilustruje fascinující sílu exponenciálního růstu. Jelikož se kostka v každém cyklu zvětší desetinásobně v každém ze tří rozměrů, její objem se znásobí tisíckrát. Standardní kostka 2x2 o objemu přibližně 2,56 cm³ by při délce cyklu 2,94 sekundy dosáhla objemu pozorovatelného vesmíru, který činí 3,5 × 10^80 metrů krychlových, za pouhých 84,4 sekundy. Tento teoretický model však naráží na fyzikální limity, kdy by se již při 12. opakování okraje kostky musely pohybovat osmkrát rychleji než světlo a při 14. opakování by se objekt zhroutil do černé díry. Autor podotýká, že k dokončení 19. cyklu by bylo zapotřebí více běžné hmoty, než kolik jí v celém pozorovatelném vesmíru vůbec existuje.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
