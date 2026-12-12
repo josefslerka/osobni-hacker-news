@@ -1,17 +1,4 @@
 {
-  "5471006194": {
-    "entry_id": 5471006194,
-    "published_at": "2026-12-05T02:53:58Z",
-    "first_seen_at": "2026-12-05T03:28:53.509641Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-    "title_orig": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-    "title_cs": "[AINews] Anthropic se připojuje k OpenAI a MAI a ukazuje svou křivku předtrénování",
-    "summary_cs": "Společnost Anthropic zveřejnila graf chybovosti předtrénování (pretraining-loss curve) pro modely Claude 1 až po tři nevydané interní modely, čímž následovala příklad OpenAI. Přestože modely Sonnet 3.5, 3.6 a 3.7 vykazovaly téměř identickou ztrátu při předtrénování, jejich schopnosti měřené indexem Epoch Capabilities vzrostly ze 130 na 140 díky vylepšením v post-tréninkové fázi. Anthropic také upozornil, že regulace založená na výpočetním výkonu (FLOP) by byla neúčinná, protože většina modelů plánovaných pro rok 2026 by se vešla pod dříve navrhované limity. V rámci novinek z ekosystému AI vydala čínská Alibaba model Qwen4-35B-A3B s 35 miliardami parametrů pod licencí Apache 2.0, který dosahuje vysokého skóre 25 v Intelligence Indexu při šestkrát nižších nákladech na úlohu oproti starší verzi. Dalšími významnými milníky jsou spuštění modelu MiniMax M4 s 2,74 biliony parametrů a globální nasazení Gemini 4 Neon společností Google.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471076810": {
     "entry_id": 5471076810,
     "published_at": "2026-12-05T05:30:00Z",
