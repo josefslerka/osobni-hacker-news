@@ -14488,11 +14488,11 @@
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
     "title_orig": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
-    "title_cs": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
-    "summary_cs": "",
+    "title_cs": "„Svobodná Palestina“: studio hry Big Walk vyzývá k bojkotu Xboxu na Game Awards",
+    "summary_cs": "Během předávání cen The Game Awards 2026 vyzval Jake Strasser, spoluzakladatel studia House House, k bojkotu konzolí Xbox a zrušení předplatného Game Pass. Učinil tak při přebírání ceny za dopad pro hru Big Walk, přičemž jako důvod uvedl vazby společnosti Microsoft na Izrael a poskytování cloudových služeb a AI izraelské armádě. Microsoft na výzvu reagoval prohlášením, že po vyšetřování používání svých technologií izraelským ministerstvem obrany pro dohled nad civilisty v Gaze již některé služby ukončil. Studio House House, které se hlásí k hnutí BDS, již dříve stáhlo své tituly z obchodu Xbox Store. Hlavním vítězem ročníku se jinak stala hra GTA VI, která získala titul Hra roku.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477681347": {
     "entry_id": 5477681347,
@@ -14735,11 +14735,11 @@
     "source_name": "LessWrong",
     "url": "https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
     "title_orig": "Ambitious mechanistic estimation",
-    "title_cs": "Ambitious mechanistic estimation",
-    "summary_cs": "",
+    "title_cs": "Ambiciózní mechanistické odhadování",
+    "summary_cs": "Organizace ARC představuje ambiciózní mechanistické odhadování jako novou metodu pro dosažení škálovatelného souladu (alignment) umělé inteligence s lidskými záměry. Tento přístup analyzuje vnitřní mechanismy neuronových sítí algoritmicky, aniž by vyžadoval výstupy srozumitelné člověku, což má překonat limity běžné mechanistické interpretovatelnosti. Navrhované schéma se skládá ze dvou fází: mechanistického trénování pro modely bez závislosti na generalizaci a následného odhadování pro vyvolávání latentních znalostí. ARC ovšem varuje, že projekt stojí na filozofických domněnkách a v technické realizaci existují značné mezery. Současný AI průmysl navíc podle autorů selhává v implementaci i základních metod kontroly, což by mělo být prioritou před vývojem superinteligence.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477822711": {
     "entry_id": 5477822711,
