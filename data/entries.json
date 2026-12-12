@@ -1,17 +1,4 @@
 {
-  "5471412204": {
-    "entry_id": 5471412204,
-    "published_at": "2026-12-05T15:58:33Z",
-    "first_seen_at": "2026-12-05T16:25:05.024091Z",
-    "source_name": "Bellingcat",
-    "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
-    "title_orig": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
-    "title_cs": "Po nitazenech přichází nová generace smrtících syntetických opioidů",
-    "summary_cs": "Na trhu se objevuje nová třída extrémně silných laboratorně vyráběných drog zvaných „orphiny“, které začínají nahrazovat dosavadní nitazeny. Například látka cychlorphin je přibližně desetkrát silnější než fentanyl a v samotném Tennessee již byla spojena se 71 úmrtími, přičemž oběti přibývají i v Evropě, zejména v Pobaltí. Tento trend je důsledkem neustálého souboje mezi regulátory a výrobci, především z Číny, kteří po zákazu nitazenů v červenci loňského roku upravili chemické struktury látek, aby obešli zákon. Podle Evropské agentury pro drogy (EUDA) pohání šíření orphinů jejich nízké výrobní náklady, vysoká potence a zatím omezená právní regulace ve většině zemí. Ačkoliv fentanyl zůstává v USA hlavním zabijákem, prudký nárůst detekcí orphinů z 17 případů v roce 2024 na 165 případů v roce následujícím vyvolává vážné obavy úřadů.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471443629": {
     "entry_id": 5471443629,
     "published_at": "2026-12-05T16:39:18Z",
@@ -398,19 +385,6 @@
     "title_orig": "I Went to a Shrimp Welfare Protest",
     "title_cs": "Byl jsem na protestu za blaho krevet",
     "summary_cs": "Autor článku popisuje svou zkušenost s protestem v Londýně zaměřeným na blaho krevet, který organizovala skupina Mercy For Animals. Argumentace hnutí efektivního altruismu se opírá o fakt, že ročně je celosvětově odchováno přibližně 440 miliard krevet, což je výrazně více než u drůbeže či skotu. Existují vědecké důkazy naznačující, že korýši mohou cítit bolest, například studie z roku 1982 prokázala vliv morfinu na reakce krevet kudlanek. Navzdory vysokému počtu jedinců jsou současné chovné a porážkové praktiky, jako je odstraňování očních stopek u samic nebo pomalé usmrcování ledovou vodou, považovány za nehumánní. Autor pomocí Fermiho odhadu dovozuje, že i při nízké pravděpodobnosti vědomí krevet je rozsah tohoto etického problému srovnatelný s chovem veškerého skotu na maso. Protesty a následná jednání vedly k úspěchu, když řetězec Tesco v srpnu 2024 oznámil zavedení nových standardů pro blaho těchto zvířat.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5472252149": {
-    "entry_id": 5472252149,
-    "published_at": "2026-12-05T15:59:41Z",
-    "first_seen_at": "2026-12-06T20:12:49.957590Z",
-    "source_name": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks",
-    "title_orig": "Current AIs beat you on benchmarks",
-    "title_cs": "Současné AI vás porážejí v benchmarcích",
-    "summary_cs": "Současné modely umělé inteligence již překonávají lidi v předpovídání dalších tokenů i v řadě měřených výkonnostních testů (benchmarků). Autor však varuje, že nízké skóre v benchmarcích není důkazem bezpečnosti, protože nebezpečná AI může testy vědomě obcházet nebo podvádět (sandbagging). Skutečné riziko představují biliony kopií AI běžících tisícinásobnou rychlostí, které by mohly převzít moc i bez dosažení špičkových výsledků v teoretických problémech. Regulace založená pouze na měření schopností může během inteligenční exploze selhat, a proto autor upřednostňuje alternativní přístupy, jako jsou limity na výpočetní výkon nebo odklady v nasazování. Průhlednost schopností je užitečná pro informování regulátorů, ale neměla by být jediným kritériem bezpečnosti.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -15424,11 +15398,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/12/gotye-causa-doechii-canzone-base/",
     "title_orig": "Il cantautore Gotye ha fatto causa alla rapper Doechii per aver usato senza permesso la sua canzone più famosa",
-    "title_cs": "Il cantautore Gotye ha fatto causa alla rapper Doechii per aver usato senza permesso la sua canzone più famosa",
-    "summary_cs": "",
+    "title_cs": "Písničkář Gotye zažaloval rapperku Doechii za použití jeho nejslavnější písně bez povolení",
+    "summary_cs": "Belgicko-australský hudebník Gotye podal žalobu na americkou rapperku Doechii a vydavatelství Universal Music Group za porušení autorských práv k hitu „Somebody That I Used to Know“. Požaduje odškodné ve výši 10 milionů dolarů, neboť tvrdí, že nikdy nepovolil použití samplu své skladby v písni „Anxiety“ z roku 2025. Přestože rapperka veřejně děkovala za povolení při předávání cen Grammy, Gotye uvádí, že byl kontaktován až dva dny před vydáním a jednání nikdy nevedla k dohodě. Z písně „Anxiety“, která získala Grammy za nejlepší hudební video, prý nedostal ani dolar.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478335433": {
     "entry_id": 5478335433,
@@ -15658,11 +15632,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/flashes/nuovo-simbolo-forza-italia-elezioni/",
     "title_orig": "Il nuovo-vecchio simbolo di Forza Italia",
-    "title_cs": "Il nuovo-vecchio simbolo di Forza Italia",
-    "summary_cs": "",
+    "title_cs": "Nový starý symbol strany Forza Italia",
+    "summary_cs": "Lídr italské strany Forza Italia Antonio Tajani představil nové logo, se kterým se uskupení chystá do voleb plánovaných na rok 2027. Změna zahrnuje odstranění slova „předseda“ (presidente), které odkazovalo na zesnulého zakladatele Silvia Berlusconiho. Místo něj bylo přidáno slovo „svoboda“ (libertà) doprovázené trikolórou. Zachován zůstal název strany i odkaz na Evropskou lidovou stranu (PPE), k níž Forza Italia v Evropském parlamentu náleží. Autorem nového grafického návrhu je regionální koordinátor Alessandro Sorte.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478454979": {
     "entry_id": 5478454979,
@@ -15684,11 +15658,11 @@
     "source_name": "Persuasion",
     "url": "https://www.persuasion.community/p/america-could-still-lose-a-race-its",
     "title_orig": "America Could Still Lose a Race It's Winning",
-    "title_cs": "America Could Still Lose a Race It's Winning",
-    "summary_cs": "",
+    "title_cs": "Amerika by stále mohla prohrát závod, ve kterém vede",
+    "summary_cs": "Spojené státy si udržují náskok v oblasti špičkových AI modelů, přičemž americké uzavřené modely (jako GPT-6 či Claude Opus 5.5) vedou nad čínskými přibližně o 6,5 měsíce v indexu schopností. Čína se naopak orientuje na dominanci v šíření levnějších open-weight modelů a integraci AI do průmyslové výroby, čímž vzniká asymetrická bipolárita. Rozvoj se blíží k bodu zlomu směrem k umělé obecné inteligenci (AGI), kterou přední laboratoře očekávají mezi lety 2027 a začátkem 30. let 20. století. Pokrok je však ohrožen energetickými úzkými hrdly, politickým odporem a možnou bublinou na trhu. Vývojáři jako Anthropic uvádějí, že AI nyní zrychluje budování svých nástupců díky rekurzivnímu sebovylepšování.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478466492": {
     "entry_id": 5478466492,
@@ -15697,11 +15671,11 @@
     "source_name": "Causal Inference (Scott Cunningham)",
     "url": "https://causalinf.substack.com/p/closing-tabs-penultimate-before-christmas",
     "title_orig": "Closing tabs: penultimate before Christmas",
-    "title_cs": "Closing tabs: penultimate before Christmas",
-    "summary_cs": "",
+    "title_cs": "Zavírání tabů: předposlední před Vánoci",
+    "summary_cs": "Newsletter přináší přehled o využití jazykových modelů k odhalování falšování dat ve vědě, kdy agenti identifikovali stovky podezřelých prací pomocí hledání čísel generovaných běžnými generátory náhodných čísel. Autor dále upozorňuje na kybernetické útoky, včetně nabourání amerického kybernetického velitelství cizími hackery a úniku dat z mzdového systému Deloitte. Diskutuje se také o etických aspektech AI, kdy mormonská církev a další křesťanské skupiny varují před nahrazováním lidských vztahů chatboty. V ekonomické oblasti se zmiňuje žaloba hudebníka Gotye na rapperku Doechii za nepovolené užití samplu a odvolání článku v časopise JPE kvůli podezření z podvodu s daty. Zbytek textu tvoří osobní doporučení na nákupy a spotřební zboží.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478480009": {
     "entry_id": 5478480009,
@@ -15712,6 +15686,58 @@
     "title_orig": "Vivere in mezzo alla guerra ibrida",
     "title_cs": "Život uprostřed hybridní války",
     "summary_cs": "Zatímco pro obyvatele západní Evropy představují ruské útoky a sabotáže relativně nový fenomén, pro obyvatele pobaltských států jsou již léta běžnou součástí každodenního života. Tato hybridní válka s sebou nese různé důsledky, které ovlivňují fungování společnosti i psychologii tamních obyvatel. Text upozorňuje na to, že zkušenosti z Pobaltí mohou sloužit jako předobraz toho, čemu nyní začíná čelit i zbytek kontinentu. Konkrétní dopady zahrnují nutnost neustálé bdělosti a adaptaci na dezinformační kampaně či infrastrukturu pod neustálým tlakem.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478487631": {
+    "entry_id": 5478487631,
+    "published_at": "2026-12-12T15:37:30Z",
+    "first_seen_at": "2026-12-12T16:30:20.907277Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/belgio-primo-ministro-dimissioni/",
+    "title_orig": "È caduto il governo del Belgio",
+    "title_cs": "Belgická vláda padla",
+    "summary_cs": "Belgický konzervativní premiér Bart De Wever podal demisi, čímž došlo k pádu vládního kabinetu. Rozhodnutí následovalo po několikaměsíčních neúspěšných jednáních o citlivém zákonu o státním rozpočtu. Politická krize v zemi tak vrcholí neschopností klíčových aktérů najít shodu nad finančním plánováním státu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478503113": {
+    "entry_id": 5478503113,
+    "published_at": "2026-12-12T15:56:11Z",
+    "first_seen_at": "2026-12-12T16:30:20.907277Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/weekly-beasts-619/",
+    "title_orig": "Weekly Beasts",
+    "title_cs": "Týdenní šelmy",
+    "summary_cs": "Krátký přehled zpráv o zvířatech zmiňuje jaguára, mandrila a několik bizonů, kteří se ocitli v potížích. Text neobsahuje další podrobnosti o konkrétních incidentech nebo lokalitách, kde k těmto událostem došlo. Jedná se o stručný záznam zaměřený na aktuální situaci vybraných druhů fauny.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478504818": {
+    "entry_id": 5478504818,
+    "published_at": "2026-12-12T15:45:41Z",
+    "first_seen_at": "2026-12-12T16:30:20.907277Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/nowa-lewica-ma-cztery-nowe-czlonkinie",
+    "title_orig": "Nowa Lewica ma cztery nowe członkinie",
+    "title_cs": "Nová levice má čtyři nové členky",
+    "summary_cs": "Do polské strany Nová levice (Nowa Lewica) oficiálně vstoupily čtyři nové členky: Magdalena Biejat, Anna Górska, Dorota Olko a Daria Gosek-Popiołek. Tuto informaci potvrdil v sobotu mluvčí strany Łukasz Michnik. Wicemarszałkini Senátu Magdalena Biejat krok komentovala slovy, že nastal čas spojit síly. Tento přesun představuje posílení personálního složení levicového uskupení na polské politické scéně.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478506339": {
+    "entry_id": 5478506339,
+    "published_at": "2026-12-12T15:58:57Z",
+    "first_seen_at": "2026-12-12T16:30:20.907277Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/12/huge-blasts-at-serbian-explosives-factory-cause-deaths-injuries/bi/",
+    "title_orig": "Huge Blasts at Serbian Explosives Factory Cause Deaths, Injuries",
+    "title_cs": "Mohutné výbuchy v srbské továrně na výbušniny si vyžádaly mrtvé a zraněné",
+    "summary_cs": "Série silných explozí v továrně na výbušniny v srbském městě Barič si vyžádala nejméně 11 obětí na životech. Podle dosavadních informací bylo v důsledku neštěstí zraněno více než 1 700 lidí. Text zatím neuvádí přesnou příčinu neštěstí ani rozsah materiálních škod v areálu či v okolí města.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
