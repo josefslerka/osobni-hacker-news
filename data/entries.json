@@ -1,17 +1,4 @@
 {
-  "5471086572": {
-    "entry_id": 5471086572,
-    "published_at": "2026-12-05T05:58:10Z",
-    "first_seen_at": "2026-12-06T20:12:49.957590Z",
-    "source_name": "Voxpot",
-    "url": "https://www.voxpot.cz/clanky/redneck-benes-sef-demokratu-v-senatu-je-mene-oblibeny-nez-trump-stranu-ale-povede-dal/",
-    "title_orig": "Redneck & Beneš | Šéf demokratů v Senátu je méně oblíbený než Trump. Stranu ale povede dál",
-    "title_cs": "Redneck & Beneš | Šéf demokratů v Senátu je méně oblíbený než Trump. Stranu ale povede dál",
-    "summary_cs": "Chuck Schumer úspěšně obhájil svou pozici šéfa demokratů v americkém Senátu, přestože jeho popularita je nižší než u Donalda Trumpa a voličská základna strany volala po změně. Šlo o první otevřený souboj o vedení demokratů za posledních čtyřicet let. Podcast Redneck & Beneš analyzuje tuto událost jako střet tradičního modelu politiky založeného na stranických penězích s narůstajícím hněvem voličů. Navzdory vnitřnímu odporu ve straně tak zůstává zachován dosavadní mocenský model, který Schumer reprezentuje.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471150343": {
     "entry_id": 5471150343,
     "published_at": "2026-12-05T07:44:51Z",
@@ -15112,11 +15099,11 @@
     "source_name": "Latent Space / AINews",
     "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
     "title_orig": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-    "title_cs": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-    "summary_cs": "",
+    "title_cs": "[AINews] GPT-6.3 Astra: Dárek k 11. narozeninám OpenAI je chytřejší, má 3x nižší náklady na úkol, nativní audio/video a skvělý 3D rendering",
+    "summary_cs": "OpenAI u příležitosti svého 11. výročí uvedla model GPT-6.3 Astra, který napravuje reputaci po vlažně přijaté verzi 6.2. Novinka přináší až desetinásobnou efektivitu nákladů v určitých úlohách a nativní porozumění audiu a videu bez nutnosti převodu. Klíčovou funkcí je „Persistent Mode“, který umožňuje modelu pracovat na jediném úkolu až 24 hodin, čímž zvyšuje úspěšnost při řešení složitých výzkumných matematických problémů ze 67,3 % na 78,5 %. V benchmarku Terminal-Bench Astra dosáhla skóre 67,3 %, čímž překonala Claude Fable 5.2 i Gemini 4 Neon, přičemž náklady na úkol u Astry činí 4,40 USD oproti téměř 50 USD u konkurence. Předplatitelé plánů Plus a Pro získají třikrát vyšší limity využití než u předchozí verze.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478131698": {
     "entry_id": 5478131698,
@@ -15128,6 +15115,84 @@
     "title_cs": "Vlády chtějí pro svá datová centra přednost v rozvodné síti – a bojují o ni u soudu",
     "summary_cs": "Nizozemský úřad pro spotřebitele a trhy (ACM) odmítl udělit vládním datovým centrům prioritní přístup k přetížené elektrické síti, což vyvolalo právní spor. Několik ministerstev se následně obrátilo na soud, aby si zajistilo digitální autonomii a možnost rozšiřovat svou infrastrukturu. Aktuální situace nutí státní orgány zvažovat přesun svých kapacit do zahraničí nebo využívání komerčních poskytovatelů. Žalující strany argumentují nutností zachovat suverenitu nad kritickými digitálními službami, které jsou na stabilním připojení k síti závislé.",
     "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478151097": {
+    "entry_id": 5478151097,
+    "published_at": "2026-12-12T05:20:13Z",
+    "first_seen_at": "2026-12-12T06:40:17.278018Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/obiecuja-europie-renesans-prym-marine-le-pen",
+    "title_orig": "Pozują teraz na euroentuzjastów. Prym wiedzie Marine Le Pen, która przywołuje Machiavellego",
+    "title_cs": "Nyní se tváří jako euroentusiasté. Prim hraje Marine Le Pen, která se odvolává na Machiavelliho",
+    "summary_cs": "Evropští národní konzervativci a krajní pravice, reprezentovaní osobnostmi jako Marine Le Pen, Giorgia Meloni či Matteo Salvini, mění svou rétoriku a místo úpadku nyní věští renesanci Evropy. Pokud se těmto silám podaří v Evropské unii získat blokační menšinu, hrozí podle textu postupné rozmontovávání unijních struktur. Kampaň před klíčovým volebním cyklem v roce 2027 již naplno začala a tito aktéři v ní zaujímají nové strategické pozice.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478152812": {
+    "entry_id": 5478152812,
+    "published_at": "2026-12-12T05:30:00Z",
+    "first_seen_at": "2026-12-12T06:40:17.278018Z",
+    "source_name": "Heise Online Top (DE)",
+    "url": "https://www.heise.de/news/Was-schenkt-man-IT-Nerds-c-t-uplink-11557476.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "title_orig": "Was schenkt man IT-Nerds? | c’t uplink",
+    "title_cs": "Co darovat IT nadšencům? | c’t uplink",
+    "summary_cs": "Redaktoři technologického magazínu c’t v rámci svého podcastu „uplink“ sdílejí tipy na vánoční dárky určené pro fanoušky technologií. Diskuse se zaměřuje na vybrané produkty a vychytávky, které by mohly potěšit lidi se zájmem o IT a moderní hardware. Cílem je poskytnout inspiraci čtenářům a divákům při výběru dárků pro „technické nadšence“.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478156195": {
+    "entry_id": 5478156195,
+    "published_at": "2026-12-11T09:01:53Z",
+    "first_seen_at": "2026-12-12T06:40:17.278018Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/ruvds/articles/1114574/",
+    "title_orig": "Лабораторный откачной пост своими руками. Часть 2. Средний вакуум",
+    "title_cs": "Vlastnoručně vyrobená laboratorní čerpací stanice. Část 2. Střední vakuum",
+    "summary_cs": "Autor představuje průběžnou zprávu o sestavování domácí vakuové instalace určené pro amatérské experimenty a zpracování plynových výbojek či elektronek. Sestavený systém s možností rychlé modernizace dosáhl zbytkového tlaku přibližně 7•10-3 mm rtuťového sloupce (Torr). Tento výsledek je dostatečný pro stabilní provoz vysokovakuového stupně, konkrétně difuzního paroplynového čerpadla, nebo pro spuštění magnetického výbojového čerpadla. Dosažení této hodnoty považuje autor za významný milník v amatérské praxi, který umožňuje další pokročilé aplikace.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478160472": {
+    "entry_id": 5478160472,
+    "published_at": "2026-12-11T14:30:06Z",
+    "first_seen_at": "2026-12-12T06:40:17.278018Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1117066/",
+    "title_orig": "[Перевод] Принцип диска Нипкова на запястье: часы, в которых цифры рисуют вращающиеся барабаны",
+    "title_cs": "[Překlad] Princip Nipkowova kotouče na zápěstí: hodinky, ve kterých číslice vykreslují rotující bubínky",
+    "summary_cs": "Sebastián Kraus sestrojil unikátní náramkové hodinky využívající princip Nipkowova kotouče z roku 1884, který stál u zrodu mechanických televizorů. Namísto obrazovky využívají hodinky dva rotující bubínky v prosklených trubičkách, kde se číslice skládají z krátkých světelných záblesků LED diod synchronizovaných s přesností na mikrosekundy. Prototyp je založen na čipu ESP32-S3 a regulátoru motoru z mikrodronu, přičemž kalibrace vnitřního oscilátoru snížila odchylku na několik sekund za den. Hlavní slabinou současné verze je výdrž baterie, která činí necelou hodinu, což chce autor napravit v druhé verzi použitím vlastního tištěného motoru o průměru 12 mm.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478170986": {
+    "entry_id": 5478170986,
+    "published_at": "2026-12-12T06:20:15Z",
+    "first_seen_at": "2026-12-12T06:40:17.278018Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/sabato-12-dicembre-3/",
+    "title_orig": "Sabato 12 dicembre",
+    "title_cs": "Sobota 12. prosince",
+    "summary_cs": "Tento stručný příspěvek slouží jako galerie nejlepších fotografií z celého světa, které jsou postupně doplňovány v reálném čase. Obsah se zaměřuje na vizuální zachycení aktuálního globálního dění během jednoho dne. Text neobsahuje další podrobné zprávy ani specifické analytické informace k jednotlivým snímkům.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478170989": {
+    "entry_id": 5478170989,
+    "published_at": "2026-12-12T06:13:18Z",
+    "first_seen_at": "2026-12-12T06:40:17.278018Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/anagrafi-italia-certificati-carte-identita/",
+    "title_orig": "Oggi le anagrafi italiane non possono fare certificati e carte d’identità",
+    "title_cs": "Italské matriky dnes nemohou vydávat certifikáty a občanské průkazy",
+    "summary_cs": "Italské registry obyvatel se potýkají s rozsáhlým výpadkem služeb, kvůli kterému nemohou všechny tamní obce vydávat certifikáty ani občanské průkazy. Důvodem je technická aktualizace databáze vyvolaná vznikem čtyř nových sardinských provincií, což vedlo k dočasnému pozastavení celého systému. Problém postihl centrální banku dat, kterou využívají všechny italské radnice pro správu osobních dokladů.",
+    "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
   }
