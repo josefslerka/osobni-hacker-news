@@ -1,17 +1,4 @@
 {
-  "5471076810": {
-    "entry_id": 5471076810,
-    "published_at": "2026-12-05T05:30:00Z",
-    "first_seen_at": "2026-12-05T06:33:57.838042Z",
-    "source_name": "Le Grand Continent (FR)",
-    "url": "https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/",
-    "title_orig": "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs",
-    "title_cs": "Voličské základny Marine Le Penové a Giorgie Meloniové mají více rozdílů než společných bodů",
-    "summary_cs": "Průzkum agentury Cluster17 odhalil hluboké ideologické rozdíly mezi voliči francouzského Národního sdružení (RN) pod vedením Marine Le Penové a italské strany Fratelli d’Italia (FdI) Giorgie Meloniové. Zásadním tématem je vztah k Evropské unii, kde 59 % voličů RN podporuje odchod Francie z bloku, zatímco u FdI si odchod Itálie přeje pouze 29 % dotázaných. Výrazné neshody panují také v pohledu na transatlantické spojenectví; zatímco 69 % voličů Meloniové věří, že by USA bránily Evropu, u příznivců Le Penové je to pouze 46 %. Voliči RN mají naopak mnohem lepší mínění o Donaldu Trumpovi (45 %) než voliči FdI (25 %). Navzdory těmto neshodám v otázkách atlantismu a euroskepticismu se obě skupiny voličů vnímají pozitivně a vzájemně se nepovažují za hrozbu.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471086572": {
     "entry_id": 5471086572,
     "published_at": "2026-12-05T05:58:10Z",
@@ -15072,7 +15059,7 @@
     "first_seen_at": "2026-12-11T23:28:59.727330Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/12/sparatoria-milwaukee-stati-uniti-centro-islamico/",
-    "title_orig": "Una persona è stata uccisa in una sparatoria fuori da un centro islamico nel Milwaukee, negli Stati Uniti",
+    "title_orig": "Una persona è stata uccisa in una sparatoria fuori da un centro islamico a Milwaukee, negli Stati Uniti",
     "title_cs": "U islámského centra v Milwaukee ve Spojených státech byl při střelbě zabit jeden člověk",
     "summary_cs": "Při páteční střelbě před islámským centrem Islamic Dawah Center v Milwaukee ve státě Wisconsin zahynul jeden člověk a nejméně jeden další byl zraněn. Útočníkem byl podle místní policie devatenáctiletý mladík, který na následky svých zranění zemřel po převozu do nemocnice. Podezřelý měl na sobě neprůstřelnou vestu s vyobrazením svastiky a celý útok nahrával na tělovou kameru. Motiv činu zůstává předmětem vyšetřování, přičemž napadené centrum slouží místní muslimské komunitě k modlitbám i sociální asistenci. Informace o incidentu jsou zatím kusé, ale přítomnost nacistické symboliky naznačuje ideologický podtext útoku.",
     "category": "Ekonomie & Geopolitika",
@@ -15115,6 +15102,32 @@
     "title_cs": "[AINews] Zákon TRACE Act sleduje stahování open-weight modelů",
     "summary_cs": "V americkém Kongresu se objevily legislativní návrhy TRACE Act a SAFE AI Act, které cílí na regulaci a kontrolu výkonných AI modelů s otevřenými vahami. Zákon TRACE Act by vyžadoval po platformách jako Hugging Face či GitHub ověřování totožnosti nahrávajících osob a sběr osobních údajů od stahujících, přičemž hlavním terčem jsou čínské modely a modely nad stanovenou hranicí parametrů. Porušení by mohlo vést k pokutám až 50 000 USD pro platformy a 10 000 USD pro uživatele. Souběžně navrhovaný SAFE AI Act počítá s přísnou odpovědností tvůrců a zákazy vydávání modelů, pokud úřady shledají bezpečnostní rizika. Text dále zmiňuje zjištění společnosti Anthropic, že jejich model bez větších podnětů objevil klasický útok na eliptickou kryptografii, což vyvolalo obavy o národní bezpečnost a vedlo k zásahu NSA.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478128826": {
+    "entry_id": 5478128826,
+    "published_at": "2026-12-12T04:30:34Z",
+    "first_seen_at": "2026-12-12T05:31:00.625655Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "title_orig": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "title_cs": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5478131698": {
+    "entry_id": 5478131698,
+    "published_at": "2026-12-12T05:00:00Z",
+    "first_seen_at": "2026-12-12T05:31:00.625655Z",
+    "source_name": "Follow the Money (NL)",
+    "url": "https://www.ftm.nl/artikelen/overheden-willen-voorrang-op-het-stroomnet-voor-hun-datacenters-en-strijden-daarvoor-bij-de-rechter",
+    "title_orig": "Overheden willen voorrang op het stroomnet voor hun datacenters – en strijden daarvoor bij de rechter",
+    "title_cs": "Vlády chtějí pro svá datová centra přednost v rozvodné síti – a bojují o ni u soudu",
+    "summary_cs": "Nizozemský úřad pro spotřebitele a trhy (ACM) odmítl udělit vládním datovým centrům prioritní přístup k přetížené elektrické síti, což vyvolalo právní spor. Několik ministerstev se následně obrátilo na soud, aby si zajistilo digitální autonomii a možnost rozšiřovat svou infrastrukturu. Aktuální situace nutí státní orgány zvažovat přesun svých kapacit do zahraničí nebo využívání komerčních poskytovatelů. Žalující strany argumentují nutností zachovat suverenitu nad kritickými digitálními službami, které jsou na stabilním připojení k síti závislé.",
+    "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
   }
