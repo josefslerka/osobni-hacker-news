@@ -1,17 +1,4 @@
 {
-  "5471544861": {
-    "entry_id": 5471544861,
-    "published_at": "2026-12-05T19:24:14Z",
-    "first_seen_at": "2026-12-05T20:25:38.588327Z",
-    "source_name": "Le Grand Continent (FR)",
-    "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/",
-    "title_orig": "L’explosion de la coalition Macron est en cours",
-    "title_cs": "Exploze Macronovy koalice právě probíhá",
-    "summary_cs": "Francouzská politická scéna prochází zásadní proměnou a pět měsíců před prezidentskými volbami se situace oproti roku 2021 zcela obrátila. Zatímco dříve dominoval Emmanuel Macron, v aktuálním průzkumu Cluster 17 vedou Marine Le Pen se 29 % a Jean-Luc Mélenchon s 21 %, což by vedlo k jejich vzájemnému duelu v druhém kole. Macronova původní koalice, která v roce 2017 čerpala 47 % od voličů Hollanda a 17 % od Sarkozyho, se nyní rozpadá na několik frakcí. Levé křídlo macronismu se přiklání k Raphaëlu Glucksmannovi (10 %), zatímco pravicoví voliči přecházejí k Davidu Lisnardovi (11 %). Édouard Philippe, dříve považovaný za přirozeného nástupce středu, výrazně oslabil a se ziskem 9 % nyní zaostává za Mélenchonem o téměř třináct procentních bodů.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471572834": {
     "entry_id": 5471572834,
     "published_at": "2026-12-05T20:26:18Z",
@@ -1906,19 +1893,6 @@
     "title_orig": "Что ждёт инди‑разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, «взаимные» апвоуты и охотники за баунти",
     "title_cs": "Co čeká indie vývojáře po publikaci: Roskomnadzor z inbox.eu, podvody, „vzájemné“ upvoty a lovci odměn",
     "summary_cs": "Zveřejnění aplikace v Google Play Store přináší nezávislým vývojářům kromě technických výzev i setkání s pochybnými subjekty a podvodnými praktikami. Autor popisuje zkušenost s údajným požadavkem od úřadu „Roskomnadzor“, který prostřednictvím e-mailu z domény inbox.eu požadoval stažení aplikace kvůli podpoře pouze zahraničních cloudových služeb (OneDrive, Google Drive). Vývojář, který vytvořil galerii s funkcí synchronizace, byl varován před pokutami a soudním řízením, pokud nevyhoví. Článek slibuje pět konkrétních příběhů z prvního půlroku po publikaci, které mají ostatním ušetřit čas a peníze v boji proti manipulacím s hodnocením a vyděračům.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473336823": {
-    "entry_id": 5473336823,
-    "published_at": "2026-12-05T18:32:37Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1116388/",
-    "title_orig": "Фантомная визуализация как щель в объективной реальности",
-    "title_cs": "Fantomová vizualizace jako trhlina v objektivní realitě",
-    "summary_cs": "Příspěvek se věnuje fascinující technologii zvané fantomová vizualizace (ghost imaging), která vychází z principů kvantové mechaniky a zapletených fotonů. Metoda umožňuje rekonstrukci obrazu předmětu pomocí fotonů, které s daným objektem nikdy nepřišly do přímého kontaktu. Tato technologie využívá skutečnosti, že vlastnosti kvantových systémů jsou sice pro makrosvět nepředstavitelné, ale v mikrosvětě jsou přirozené a experimentálně ověřitelné. Autor navazuje na známé koncepty, jako je Youngův dvouštěrbinový pokus a EPR paradox, aby vysvětlil praktickou aplikaci kvantového provázání v optice.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -15072,7 +15046,7 @@
     "first_seen_at": "2026-12-12T09:30:25.614327Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/",
-    "title_orig": "Undici morti in una grossa esplosione vicino a Belgrado",
+    "title_orig": "C’è stata un’enorme esplosione vicino a Belgrado",
     "title_cs": "V blízkosti Bělehradu došlo k mohutnému výbuchu",
     "summary_cs": "V továrně na munici nedaleko srbské metropole Bělehrad došlo k silné explozi. Podle dostupných informací si neštěstí vyžádalo nejméně jednu oběť a přibližně 700 zraněných osob. Událost způsobila značné škody a vyvolala rozsáhlé záchranné operace v oblasti. Příčina výbuchu v tomto strategickém průmyslovém objektu se vyšetřuje.",
     "category": "Ekonomie & Geopolitika",
@@ -15830,6 +15804,32 @@
     "title_cs": "FlopBlock: logická hra o otáčení dílků a využití gravitace",
     "summary_cs": "FlopBlock je minimalistická 2D logická hra hratelná v prohlížeči i na mobilu, kde je hlavním cílem dopravit bloky na určené místo. Hráč k tomu využívá gravitaci, kterou ovlivňuje otáčením celé herní plochy pomocí klávesnice nebo myši. Jednotlivé pohyblivé dílky lze navíc rotovat kliknutím, což zvyšuje komplexnost rébusu. Výzva spočívá v tom, že gravitace působí na všechny bloky současně, včetně těch, které již byly správně umístěny. Hra používá tradiční systém ukládání postupu založený na zapamatování názvu konkrétní úrovně.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478611367": {
+    "entry_id": 5478611367,
+    "published_at": "2026-12-08T07:01:35Z",
+    "first_seen_at": "2026-12-12T19:27:03.536542Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/wirenboard/articles/1117092/",
+    "title_orig": "Владельцам кафе и холодильников посвящается: как автоматизация спасает мои деньги",
+    "title_cs": "Věnováno majitelům kaváren a chladniček: jak mi automatizace zachraňuje peníze",
+    "summary_cs": "Majitel kavárny se rozhodl zavést systém automatizace poté, co mu nepozornost zaměstnance a technické závady způsobily finanční ztráty. Konkrétně zmiňuje případ, kdy obsluha zapomněla zapnout mrazicí box, což vedlo k nutnosti odepsat veškeré uložené potraviny. Dalším impulsem byl incident s vyhořelým kompresorem u lednice. Autor textu naznačuje, že automatizace je řešením, které má podobným situacím předcházet a chránit investice podnikatele. Text slouží jako úvod k podrobnějšímu popisu implementovaného řešení.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478641437": {
+    "entry_id": 5478641437,
+    "published_at": "2026-12-12T19:01:54Z",
+    "first_seen_at": "2026-12-12T19:27:03.536542Z",
+    "source_name": "Pluralistic (Cory Doctorow)",
+    "url": "https://pluralistic.net/2026/12/12/vaderism/",
+    "title_orig": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+    "title_cs": "Pluralistic: Darth Vader MBA znehodnotil Windows Solitér (12. prosince 2026)",
+    "summary_cs": "Koncept „enshittifikace“ a korporátní strategie označovaná jako „Darth Vader MBA“ vedly k postupné degradaci kdysi oblíbeného programu Windows Solitér. Cory Doctorow argumentuje, že Microsoft využil technologii „trusted computing“ k tomu, aby získal kontrolu nad softwarem v počítačích uživatelů, což mu umožnilo změnit dříve bezplatnou hru na předplatitelskou službu. Od roku 2013 Microsoft do hry vložil reklamy a následně zavedl „Premium“ verzi za měsíční poplatek, který se postupně vyšplhal na 2,99 USD měsíčně nebo 19,99 USD ročně za jedno zařízení. I platící uživatelé si přitom stěžují na přetrvávající reklamy, což ilustruje širší trend, kdy firmy pomocí práva duševního vlastnictví znemožňují uživatelům modifikovat vlastní majetek a zpětně odstraňují oblíbené funkce. Autor varuje, že tento model, kdy technologičtí giganti jako Apple či Google omezují svobodu volby softwaru pod záminkou bezpečnosti, vede k vítězství nejméně etických manažerů v odvětví.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
