@@ -1,30 +1,4 @@
 {
-  "5471304191": {
-    "entry_id": 5471304191,
-    "published_at": "2026-12-05T13:02:24Z",
-    "first_seen_at": "2026-12-06T20:12:49.957590Z",
-    "source_name": "Construction Physics (Brian Potter)",
-    "url": "https://www.construction-physics.com/p/reading-list-12052026",
-    "title_orig": "Reading List 12/05/2026",
-    "title_cs": "Seznam četby 5. 12. 2026",
-    "summary_cs": "Týdenní přehled zpráv z oblasti infrastruktury a technologií uvádí, že USA pravděpodobně v roce 2026 poprvé od roku 1918 zaznamenaly pokles populace, přičemž čistá migrace se odhaduje na záporných 340 až 890 tisíc osob. V oblasti průmyslu se objevují návrhy na stavbu mrakodrapových datových center v hustě zastavěných městech jako San Jose či Los Angeles. Ford plánuje do poloviny roku 2028 ukončit výrobu automobilů v Německu kvůli čínské konkurenci a vysokým nákladům, což si vyžádá výdaje až 2,2 miliardy dolarů. Čína zavádí od 29. prosince 2026 vývozní kontroly na robotické technologie, což zasáhne globální trh, neboť vyrábí 93 % světové produkce čtyřnohých robotů. Newsletter dále zmiňuje nákupy EUV strojů od ASML firmou Tesla/SpaceX a návrat Taiwanu k jaderné energii.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5471308626": {
-    "entry_id": 5471308626,
-    "published_at": "2026-12-05T13:01:03Z",
-    "first_seen_at": "2026-12-05T13:25:54.533051Z",
-    "source_name": "Causal Inference (Scott Cunningham)",
-    "url": "https://causalinf.substack.com/p/closing-tabs-leaving-knoxville-edition",
-    "title_orig": "Closing tabs: leaving Knoxville edition",
-    "title_cs": "Zavírání karet: edice odlet z Knoxville",
-    "summary_cs": "Autor se v rámci pravidelného úklidu prohlížeče věnuje aktuálním kauzám v ekonomii, zejména podezřením z fabrikace dat na prestižních univerzitách, což považuje za poslední případy z éry před masivním rozšířením AI. Umělá inteligence podle něj v budoucnu umožní vytvářet falešné datové sady bez zjevných stop, což ztíží jejich odhalování. V textu dále reflektuje výzkum Zachariáše Warda, který v novém dokumentu NBER podrobil kritice model sociální mobility Grega Clarka a ve 13 testech pro něj nenašel oporu v amerických sčítacích záznamech. Newsletter zmiňuje také vliv AI na akademické poradenství a nové nástroje pro kódovací agenty, kteří umožňují transparentnější analýzu dat než lidští výzkumníci. Vedle odborných témat autor přidává tipy na dárky, jako jsou rukavice pro dotykové displeje nebo klimatizované matrace pro lepší spánek.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471341443": {
     "entry_id": 5471341443,
     "published_at": "2026-12-05T14:04:09Z",
@@ -4961,19 +4935,6 @@
     "title_orig": "Your Claude workspace might be organized for the wrong kind of work.",
     "title_cs": "Claude právě změnil způsob organizace vaší práce. S upgradem bych počkal.",
     "summary_cs": "Společnost Anthropic představila novou verzi Claude Projects, která však přináší zásadní omezení v oblasti týmové spolupráce. Podle oficiální dokumentace v současné době redesignované prostředí Projects nepodporuje nativní sdílení mezi členy organizace. To představuje značné riziko pro uživatele, kteří budují firemní pracovní prostory s rozsáhlou interní dokumentací, protože tato data nebudou v novém systému snadno sdílená v rámci týmu. Před případným upgradem na tuto verzi je tedy nutné zvážit, zda absence sdílení nenaruší zavedené pracovní procesy a dlouhodobě budované znalostní báze. Autor textu varuje, že tato změna může mít negativní dopad na efektivitu práce v organizacích spoléhajících na Claude pro správu dokumentů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474537241": {
-    "entry_id": 5474537241,
-    "published_at": "2026-12-05T13:01:57Z",
-    "first_seen_at": "2026-12-08T23:25:59.561762Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1100868/",
-    "title_orig": "Китайские аккумуляторы Camel и российские АКОМ. Часть 6: резервная ёмкость",
-    "title_cs": "Čínské akumulátory Camel a ruské AKOM. Část 6: rezervní kapacita",
-    "summary_cs": "Rezervní kapacita akumulátoru je klíčovým parametrem, který určuje, jak dlouho může moderní osobní automobil pokračovat v jízdě při výpadku generátoru. Na rozdíl od nominální kapacity se měří při proudu 30 ampérů a udává se v minutách. Tento údaj je zásadní pro bezpečnost, protože umožňuje řidiči dojet do servisu namísto volání odtahové služby. Nedostatečná kapacita a následná ztráta napájení může u mnoha vozů vést k resetování palubního počítače, což vyžaduje odborný servisní zásah. Znalost reálné rezervní kapacity baterie tak pomáhá předcházet finančním ztrátám i stresovým situacím na cestách.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -15164,11 +15125,11 @@
     "source_name": "Follow the Money (NL)",
     "url": "https://www.ftm.nl/artikelen/podcast-ftm25-aflevering-4",
     "title_orig": "FTM25: Quote 500-miljonair voor rechter, Hollandse aardappelen in Moskou en juridische druk op FTM",
-    "title_cs": "FTM25: Quote 500-miljonair voor rechter, Hollandse aardappelen in Moskou en juridische druk op FTM",
-    "summary_cs": "",
+    "title_cs": "FTM25: Milionář z Quote před soudem, holandské brambory v Moskvě a právní tlak na FTM",
+    "summary_cs": "Nová epizoda týdenního podcastu FTM25 přináší v pětadvaceti minutách shrnutí nejdůležitějších kauz serveru Follow the Money. Hosty aktuálního dílu jsou Mira Sys a Rosanne Kropman, které diskutují o soudním řízení s milionářem ze žebříčku Quote, vývozu nizozemských brambor do Moskvy a právních tlacích, kterým redakce čelí.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478212434": {
     "entry_id": 5478212434,
@@ -15267,7 +15228,7 @@
     "first_seen_at": "2026-12-12T09:30:25.614327Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/",
-    "title_orig": "C’è stata una grossa esplosione vicino a Belgrado",
+    "title_orig": "Sette morti nella grossa esplosione vicino a Belgrado",
     "title_cs": "V blízkosti Bělehradu došlo k mohutnému výbuchu",
     "summary_cs": "V továrně na munici nedaleko srbské metropole Bělehrad došlo k silné explozi. Podle dostupných informací si neštěstí vyžádalo nejméně jednu oběť a přibližně 700 zraněných osob. Událost způsobila značné škody a vyvolala rozsáhlé záchranné operace v oblasti. Příčina výbuchu v tomto strategickém průmyslovém objektu se vyšetřuje.",
     "category": "Ekonomie & Geopolitika",
@@ -15661,6 +15622,45 @@
     "title_cs": "Jak se americké a čínské LLM modely vzájemně doplňují",
     "summary_cs": "Analýza vzájemného ovlivňování amerických a čínských laboratoří při vývoji velkých jazykových modelů (LLM) ukazuje, že otevřené modely na obou stranách těží z architektonických inovací té druhé. Příkladem jsou rotační poziční embeddingy (RoPE), které do mechanismu pozornosti přidávají explicitní informace o pozici tokenů. Tento koncept poprvé navrhl Jianlin Su s kolegy z čínské společnosti Zhuiyi Technology v roce 2021. Původní práce o modelu LLaMA od americké společnosti Meta tento čínský přínos výslovně cituje jako základ svého designu. Dnes využívá RoPE téměř každý moderní model založený na architektuře transformer, což dokládá hlubokou propojenost globálního výzkumu v oblasti umělé inteligence.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478376822": {
+    "entry_id": 5478376822,
+    "published_at": "2026-12-12T12:29:52Z",
+    "first_seen_at": "2026-12-12T13:28:46.232744Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/nieodpowiedzialna-cyberpanika-wokol-ai-to-jak-zglaszanie-falszywych-alarmow-bombowych",
+    "title_orig": "Nieodpowiedzialna cyberpanika wokół AI. To jak zgłaszanie fałszywych alarmów bombowych",
+    "title_cs": "Nezodpovědná kyberpanika kolem AI. Je to jako hlášení falešných bombových poplachů",
+    "summary_cs": "Skutečnou hrozbu pro data nepředstavuje umělá inteligence jako taková, ale spíše lehkovážnost uživatelů při používání digitálních nástrojů, nekompetentnost a technologický dluh na straně provozovatelů služeb. Šíření poplašných zpráv o kybernetických rizicích spojených s AI autor přirovnává k nahlašování falešných bombových poplachů. Matematické důkazy rozprostřené na desetitisících stranách nemají podle textu přímý dopad na naši digitální bezpečnost v každodenní praxi.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478384990": {
+    "entry_id": 5478384990,
+    "published_at": "2026-12-12T12:51:03Z",
+    "first_seen_at": "2026-12-12T13:28:46.232744Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/calcio-derby-parigi/",
+    "title_orig": "È il giorno del derby di Parigi",
+    "title_cs": "Je den pařížského derby",
+    "summary_cs": "Rivalita mezi fotbalovými kluby Paris Saint-Germain a Paris FC je sice poměrně čerstvou záležitostí, ale dnešní vzájemný zápas má mimořádný náboj, neboť se v něm utkají celky z prvního a druhého místa ligové tabulky. Text se omezuje na konstatování této sportovní události v kontextu aktuálního pořadí v soutěži.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478396941": {
+    "entry_id": 5478396941,
+    "published_at": "2026-12-12T13:02:22Z",
+    "first_seen_at": "2026-12-12T13:28:46.232744Z",
+    "source_name": "Construction Physics (Brian Potter)",
+    "url": "https://www.construction-physics.com/p/reading-list-121226",
+    "title_orig": "Reading List 12/12/26",
+    "title_cs": "Seznam četby 12. 12. 26",
+    "summary_cs": "Týdenní přehled novinek v oblasti infrastruktury a technologií se zaměřuje na regulaci bydlení a rozvoj datových center. Američtí zákonodárci se na popud hasičů snaží zablokovat financování reforem schodišť v bytových domech, které by umožnily stavbu budov s jediným únikovým schodištěm. V roce 2026 klesla mobilita domácností v USA na historické minimum 7,5 %. Společnosti OpenAI a Anthropic přislíbily 100 milionů dolarů do fondu na výstavbu bydlení v San Franciscu. V průmyslové sféře TSMC zahajuje stavbu páté továrny v Arizoně, zatímco AWS zkrátila dobu zprovoznění datového centra z 30 měsíců na 12 díky prefabrikaci elektrických a mechanických systémů.",
+    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   }
