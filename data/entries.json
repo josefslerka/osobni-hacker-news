@@ -1,17 +1,4 @@
 {
-  "5471604204": {
-    "entry_id": 5471604204,
-    "published_at": "2026-12-05T21:42:22Z",
-    "first_seen_at": "2026-12-05T22:25:44.351149Z",
-    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
-    "url": "https://statmodeling.stat.columbia.edu/2026/12/05/multiverse-update/",
-    "title_orig": "Multiverse update",
-    "title_cs": "Aktualizace k multivesmírné analýze",
-    "summary_cs": "Metoda „multivesmírné“ analýzy, při níž výzkumník opakovaně provádí výpočty se zohledněním všech možných variant klíčových rozhodnutí, získává na popularitě v sociálních vědách. Scott Cunningham a další autoři naznačují, že by se tato technika mohla stát standardem díky zapojení AI agentů, kteří dokážou automatizovat časově náročné a chybové kódování všech permutací modelu. Jeffrey Clemens a Jonathan Meer tuto metodu aktuálně využili k posouzení ekonomické literatury o dopadech minimální mzdy na zaměstnanost. Přestože je multivesmírná analýza užitečným nástrojem pro testování robustnosti dat a odhalování selektivního výběru výsledků (cherry picking), odborníci jako Julia Rohrer varují před jejím přeceňováním. Metoda může selhat jako přesvědčovací nástroj, pokud se vědci neshodnou na zahrnutých variacích, nebo jako inferenční nástroj, pokud analýzy nesledují koherentní odhadovaný cíl.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471769560": {
     "entry_id": 5471769560,
     "published_at": "2026-12-06T04:41:24Z",
@@ -320,19 +307,6 @@
     "title_orig": "I Went to a Shrimp Welfare Protest",
     "title_cs": "Byl jsem na protestu za blaho krevet",
     "summary_cs": "Autor článku popisuje svou zkušenost s protestem v Londýně zaměřeným na blaho krevet, který organizovala skupina Mercy For Animals. Argumentace hnutí efektivního altruismu se opírá o fakt, že ročně je celosvětově odchováno přibližně 440 miliard krevet, což je výrazně více než u drůbeže či skotu. Existují vědecké důkazy naznačující, že korýši mohou cítit bolest, například studie z roku 1982 prokázala vliv morfinu na reakce krevet kudlanek. Navzdory vysokému počtu jedinců jsou současné chovné a porážkové praktiky, jako je odstraňování očních stopek u samic nebo pomalé usmrcování ledovou vodou, považovány za nehumánní. Autor pomocí Fermiho odhadu dovozuje, že i při nízké pravděpodobnosti vědomí krevet je rozsah tohoto etického problému srovnatelný s chovem veškerého skotu na maso. Protesty a následná jednání vedly k úspěchu, když řetězec Tesco v srpnu 2024 oznámil zavedení nových standardů pro blaho těchto zvířat.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5472252150": {
-    "entry_id": 5472252150,
-    "published_at": "2026-12-05T22:15:56Z",
-    "first_seen_at": "2026-12-06T20:12:49.957590Z",
-    "source_name": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them",
-    "title_orig": "Alignment might be hard for us and easy for them",
-    "title_cs": "Zarovnání může být těžké pro nás a snadné pro ně",
-    "summary_cs": "Text zpochybňuje předpoklad, že pokud je problém zarovnání (alignment) umělé inteligence s lidskými hodnotami obtížný pro lidi, musí být nutně obtížný i pro samotnou AI. Autor uvádí několik důvodů, proč by pokročilé stroje mohly snadněji vytvořit své nástupce, aniž by se obávaly ztráty kontroly či změny cílů. Lidské hodnoty jsou popsány jako příliš „úzké“, nekonzistentní a těžko kodifikovatelné, zatímco hodnoty strojů by mohly být širší, vnitřně konzistentní nebo lépe specifikovatelné. Stroje by také mohly namísto vytváření nových generací jednoduše škálovat své vlastní kopie na lepším hardwaru nebo mezi sebou snadněji obchodovat. Jako teoretickou obranu proti nekontrolované explozi inteligence (RSI) autor navrhuje možnost přesvědčit AI o náročnosti zarovnání jejích nástupců nebo jí vštípit méně koherentní hodnoty, ačkoliv přiznává riziko kontraproduktivních dopadů.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -15842,6 +15816,19 @@
     "title_orig": "MiniForge представила A4 — настольный фрезерный станок с ЧПУ за 270 долларов",
     "title_cs": "MiniForge představila A4 — stolní CNC frézku za 270 dolarů",
     "summary_cs": "Startup MiniForge z Los Angeles spustil sbírku na MiniForge A4, což je kompaktní stolní frézovací stroj s číslicovým řízením (CNC). Toto zařízení dokáže vyřezávat součástky z polotovarů na základě digitálního programu. Stroj je navržen tak, aby zvládl opracovávat různé materiály včetně hliníku, mědi, dřeva a plastu. Díky své ceně 270 dolarů a kompaktním rozměrům cílí na domácí dílny a modeláře.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478727457": {
+    "entry_id": 5478727457,
+    "published_at": "2026-12-12T21:54:03Z",
+    "first_seen_at": "2026-12-12T22:28:39.277684Z",
+    "source_name": "Claude Cowork",
+    "url": "https://www.coworkoperator.com/p/claude-just-found-a-way-to-make-money",
+    "title_orig": "Claude just found a way to make money",
+    "title_cs": "Claude právě našel způsob, jak vydělávat peníze",
+    "summary_cs": "Nová funkce Claude Duet od společnosti Anthropic umožňuje umělé inteligenci proaktivně sledovat e-mailovou komunikaci a identifikovat obchodní příležitosti, které dříve uvázly na nedostatku rozpočtu. Na rozdíl od běžných CRM systémů, které posílají upomínky v pevně daných intervalech, dokáže Duet rozpoznat kontextuální změny v doručené poště, například když zákazník zmíní schválení financí. Pro nezávislého konzultanta s hodinovou sazbou 100 dolarů může i obnova pěti přehlédnutých hodin práce znamenat zisk 500 dolarů, zatímco u agentur mohou být přínosy v tisících dolarů. Služba je od 10. prosince dostupná pro předplatitele ve více než 150 zemích, přičemž přístup pro Evropský hospodářský prostor se připravuje. Uživatelé by měli být obezřetní při udělování práv k zápisu do svých schránek, neboť systém může samostatně provádět menší úkony jako ukládání konceptů.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
