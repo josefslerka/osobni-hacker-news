@@ -1,30 +1,4 @@
 {
-  "5471374004": {
-    "entry_id": 5471374004,
-    "published_at": "2026-12-05T15:00:54Z",
-    "first_seen_at": "2026-12-05T15:25:17.555264Z",
-    "source_name": "Persuasion",
-    "url": "https://www.persuasion.community/p/when-you-gaze-into-pride-and-prejudice",
-    "title_orig": "A Truth Gen Z Refuses to Acknowledge",
-    "title_cs": "Když se díváte na Pýchu a předsudek, Pýcha a předsudek se dívá na vás",
-    "summary_cs": "Nová adaptace románu Pýcha a předsudek na Netflixu představuje Elizabeth Bennetovou, která se v rozporu s dobovými mravy vloupá do domu budoucího souseda, aby si ho prohlédla. Scenáristka Dolly Alderton se sice snaží rozšířit svět sester Bennetových, ale výsledné postavy působí odtažitě a neodpovídají duchu předlohy. Podle autorky článku film reflektuje spíše hodnoty generace Z, jako jsou sebestřednost, represe a nespokojenost se životem, namísto optimismu a vtipu, kterými byla Lizzy Austenové typická. Současná Lizzy v podání Emmy Corrin odráží narůstající introverzi a sociální úzkost mladých lidí po pandemii covidu. Místo touhy oslnit okolí svou bystrostí se filmové postavy raději uchylují k izolaci a „ochraně vlastního klidu“ na pohovce.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5471386876": {
-    "entry_id": 5471386876,
-    "published_at": "2026-12-05T15:20:23Z",
-    "first_seen_at": "2026-12-05T16:25:05.024091Z",
-    "source_name": "Grasping Reality (Brad DeLong)",
-    "url": "https://braddelong.substack.com/p/crosspost-andrew-gelman-that-freakonomics",
-    "title_orig": "CROSSPOST: ANDREW GELMAN: That Freakonomics Prediction of “30 Years of Global Cooling” . . . How’s That Going??",
-    "title_cs": "Andrew Gelman: Freakonomics a jejich předpověď „30 let globálního ochlazování“. . . Jak to jde?",
-    "summary_cs": "Statistik Andrew Gelman kritizuje autory populárně-naučného fenoménu Freakonomics za jejich chybnou předpověď z roku 2009, podle které mělo nastat 30 let globálního ochlazování. Hlavním problémem není samotný omyl, ale neschopnost autorů přiznat chybu a omluvit se veřejnosti za šíření dezinformací o klimatu. Gelman přirovnává přiznání chyby k otevření černé skříňky po havárii letadla, což umožňuje identifikovat selhání původních předpokladů. Podle něj Freakonomics k vědě přistupují povrchně a zaměňují vědecký nesouhlas s debatou s nulovým součtem, přičemž kritiky často označují za „křiklouny“. Absence omluvy u takto vlivného zdroje podle Gelmana brání ve vzdělávání skeptiků, kteří by při otevřeném přiznání omylu mohli změnit názor.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471412204": {
     "entry_id": 5471412204,
     "published_at": "2026-12-05T15:58:33Z",
@@ -15163,7 +15137,7 @@
     "first_seen_at": "2026-12-12T09:30:25.614327Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/",
-    "title_orig": "Undici morti nella grossa esplosione vicino a Belgrado",
+    "title_orig": "Undici morti in una grossa esplosione vicino a Belgrado",
     "title_cs": "V blízkosti Bělehradu došlo k mohutnému výbuchu",
     "summary_cs": "V továrně na munici nedaleko srbské metropole Bělehrad došlo k silné explozi. Podle dostupných informací si neštěstí vyžádalo nejméně jednu oběť a přibližně 700 zraněných osob. Událost způsobila značné škody a vyvolala rozsáhlé záchranné operace v oblasti. Příčina výbuchu v tomto strategickém průmyslovém objektu se vyšetřuje.",
     "category": "Ekonomie & Geopolitika",
@@ -15489,11 +15463,11 @@
     "source_name": "Data For Science (Bruno Gonçalves)",
     "url": "https://data4sci.substack.com/p/the-decreasing-cost-of-intelligence",
     "title_orig": "The decreasing cost of intelligence",
-    "title_cs": "The decreasing cost of intelligence",
-    "summary_cs": "",
+    "title_cs": "Klesající náklady na inteligenci",
+    "summary_cs": "Náklady na provoz velkých jazykových modelů (LLM) se v posledních dvou letech dramaticky snížily, přičemž u některých úkolů došlo až k 800násobnému poklesu ceny. Zatímco v září 2024 stála odpověď na náročné otázky z benchmarku GPQA u modelu o1 zhruba 0,25 dolaru, v dubnu 2026 zvládl model Gemma 4 31B stejný úkol za 0,00031 dolaru. Vývojáři mohou výrazně ušetřit správnou volbou modelu nebo nastavením úrovně „úsilí“ (thinking effort), které ovlivňuje počet vnitřních tokenů při uvažování. Například model Claude Fable 5.2 při nízkém úsilí dosahuje podobných výsledků jako Claude Sonnet 5.5 při maximálním nastavení, ale za třetinovou cenu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478345586": {
     "entry_id": 5478345586,
@@ -15515,11 +15489,11 @@
     "source_name": "Pew Research Center",
     "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-12-26/",
     "title_orig": "🏠 Who are America’s stay-at-home parents?",
-    "title_cs": "🏠 Who are America’s stay-at-home parents?",
-    "summary_cs": "",
+    "title_cs": "🏠 Kdo jsou američtí rodiče v domácnosti?",
+    "summary_cs": "Tento týdenní přehled Pew Research Center přináší nejnovější zjištění z výzkumů veřejného mínění a sociologických šetření v USA. Jedním z témat je analýza demografického složení a postavení rodičů, kteří zůstávají v domácnosti. Vedle toho newsletter zmiňuje výsledky průzkumu o popularitě mezinárodních kuchyní, ve kterém italské jídlo získalo nejvíce pozitivních hodnocení ze všech dotazovaných národních kuchyní.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478349849": {
     "entry_id": 5478349849,
@@ -15661,6 +15635,84 @@
     "title_cs": "Když se na mě výzkumník veřejné politiky naštval: Kdy kritizovat, kdy mlčet a kdy reagovat na humbuk?",
     "summary_cs": "Statistik Andrew Gelman v textu reflektuje kritiku, které čelil za své zpochybňování studie Caseové a Deatona o rostoucí úmrtnosti střední generace bílých Američanů bez vysokoškolského vzdělání. Kritik mu vyčítal, že se příliš soustředil na statistické detaily, jako jsou složení skupin a věkové trendy, čímž údajně podkopal vážnost zjištění a odvedl pozornost od nutnosti politické reakce. Gelman argumentuje, že i když jeho upozornění na chyby v interpretaci dat mohla oslabit hlavní narativ, jeho rolí je usilovat o vědeckou pravdu a transparentnost, nikoliv o účelové ovlivňování politiky. Připouští sice, že důraz na statistickou přesnost může v očích veřejnosti vypadat jako bagatelizace problému, ale trvá na tom, že realita je často příliš komplexní na to, aby se dala shrnout do jednoduchého politického hesla. Ve svém dřívějším doporučení novinářům proto radil konzultovat širší spektrum odborníků namísto nekritického přejímání jedné studie.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478448357": {
+    "entry_id": 5478448357,
+    "published_at": "2026-12-12T14:20:19Z",
+    "first_seen_at": "2026-12-12T15:28:10.892616Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/nieoczywiste-sposoby-na-chorobe-alzheimera-czy-dzialaja",
+    "title_orig": "Nieoczywiste sposoby na chorobę Alzheimera. Czy działają?",
+    "title_cs": "Nečekané způsoby léčby Alzheimerovy choroby. Fungují?",
+    "summary_cs": "Článek se zabývá netradičními metodami, které se snaží zmírnit projevy Alzheimerovy choroby, jako je využití specifických zvuků, světelných podnětů nebo vibračních matrací. Některé z těchto postupů mohou na první pohled působit jako šarlatánství, text se však pokouší analyzovat jejich skutečnou účinnost a mechanismy, na nichž jsou založeny. Cílem je zjistit, zda tyto senzorické stimulace mají reálný vědecký základ a jaký vliv mohou mít na mozek postižený touto degenerativní nemocí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478454978": {
+    "entry_id": 5478454978,
+    "published_at": "2026-12-12T14:44:50Z",
+    "first_seen_at": "2026-12-12T15:28:10.892616Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/flashes/nuovo-simbolo-forza-italia-elezioni/",
+    "title_orig": "Il nuovo-vecchio simbolo di Forza Italia",
+    "title_cs": "Il nuovo-vecchio simbolo di Forza Italia",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5478454979": {
+    "entry_id": 5478454979,
+    "published_at": "2026-12-12T14:40:59Z",
+    "first_seen_at": "2026-12-12T15:28:10.892616Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/munthe-la-mia-infanzia-sufi-e-altre-opinioni/",
+    "title_orig": "La mia infanzia sufi (e altre opinioni)",
+    "title_cs": "Mé súfijské dětství (a další názory)",
+    "summary_cs": "Autor vzpomíná na své dětství strávené v komunitě následovníků súfijského mistra jménem Agha. Popisuje rodinné dovolené v kempu ve Španělsku, kde se setkávalo téměř dva tisíce lidí z celého světa. Tato zkušenost mu přinesla nejen mezinárodní přátelství, ale především specifický jazykový a myšlenkový rámec pro zkoumání základních filozofických otázek o původu a účelu lidského života. Text se zamýšlí nad tím, jak toto specifické prostředí formovalo jeho vnímání světa a schopnost kriticky uvažovat o vlastních myšlenkách.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478461577": {
+    "entry_id": 5478461577,
+    "published_at": "2026-12-12T15:02:04Z",
+    "first_seen_at": "2026-12-12T15:28:10.892616Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/america-could-still-lose-a-race-its",
+    "title_orig": "America Could Still Lose a Race It's Winning",
+    "title_cs": "America Could Still Lose a Race It's Winning",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5478466492": {
+    "entry_id": 5478466492,
+    "published_at": "2026-12-12T14:50:49Z",
+    "first_seen_at": "2026-12-12T15:28:10.892616Z",
+    "source_name": "Causal Inference (Scott Cunningham)",
+    "url": "https://causalinf.substack.com/p/closing-tabs-penultimate-before-christmas",
+    "title_orig": "Closing tabs: penultimate before Christmas",
+    "title_cs": "Closing tabs: penultimate before Christmas",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5478480009": {
+    "entry_id": 5478480009,
+    "published_at": "2026-12-12T15:19:21Z",
+    "first_seen_at": "2026-12-12T15:28:10.892616Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/guerra-ibrida-russia-estonia-lettonia-lituania/",
+    "title_orig": "Vivere in mezzo alla guerra ibrida",
+    "title_cs": "Život uprostřed hybridní války",
+    "summary_cs": "Zatímco pro obyvatele západní Evropy představují ruské útoky a sabotáže relativně nový fenomén, pro obyvatele pobaltských států jsou již léta běžnou součástí každodenního života. Tato hybridní válka s sebou nese různé důsledky, které ovlivňují fungování společnosti i psychologii tamních obyvatel. Text upozorňuje na to, že zkušenosti z Pobaltí mohou sloužit jako předobraz toho, čemu nyní začíná čelit i zbytek kontinentu. Konkrétní dopady zahrnují nutnost neustálé bdělosti a adaptaci na dezinformační kampaně či infrastrukturu pod neustálým tlakem.",
+    "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
   }
