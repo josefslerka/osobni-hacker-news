@@ -15736,11 +15736,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/12/la-russie-cible-le-debat-democratique-europeen-avec-des-operations-dingerence/",
     "title_orig": "La Russie cible le débat démocratique européen avec des opérations d’ingérence",
-    "title_cs": "La Russie cible le débat démocratique européen avec des opérations d’ingérence",
-    "summary_cs": "",
+    "title_cs": "Rusko cílí na evropskou demokratickou debatu pomocí ovlivňovacích operací",
+    "summary_cs": "Rusko zintenzivňuje nepřátelské aktivity v Evropě, kdy v období od 5. do 11. prosince bylo zaznamenáno 12 incidentů, z nichž 10 je připisováno Moskvě. Tyto akce zahrnují špionáž, sabotáže a kyberútoky v zemích jako Francie, Německo či Česko. Významná je operace „Matrjoška“, která pomocí 230 falešných zpráv a zneužití identity médií cílí na francouzské politiky s cílem podpořit radikální křídla. V Německu jsou ruští aktéři podezřelí z dezinformačních kampaní proti vládním stranám před regionálními volbami. Kromě voleb se Kreml snaží infiltrovat i studentská a mírová hnutí bojující proti evropskému přezbrojení, což dokládají vazby organizátorů protestů na ruské státní činitele.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478552818": {
     "entry_id": 5478552818,
@@ -15749,11 +15749,11 @@
     "source_name": "AOC – Analyse Opinion Critique (FR)",
     "url": "https://aoc.media/fiction/2026/12/12/telle-est-la-realite/",
     "title_orig": "Telle est la réalité",
-    "title_cs": "Telle est la réalité",
-    "summary_cs": "",
+    "title_cs": "Taková je realita",
+    "summary_cs": "Nakladatelství Éditions la Baconnière vydává v lednu první svazek díla Jany Černé, české undergroundové autorky a dcery Mileny Jesenské. Jana Černá prožila bouřlivý život v Praze 60. let, poznamenaný milostnými vztahy a uměleckým disentem. Je známá především biografií své matky, adresátky Kafkových dopisů, ale také provokativními texty jako „Pas dans le cul aujourd’hui“. Nové vydání jejích novel a povídek přeložila do francouzštiny Hélène Belletto-Sussel. Text slibuje syrové a nemilosrdné literární svědectví o jejím osudu.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478553140": {
     "entry_id": 5478553140,
@@ -15775,10 +15775,62 @@
     "source_name": "Works in Progress",
     "url": "https://www.worksinprogress.news/p/give-the-gift-of-progress",
     "title_orig": "Give the gift of progress",
-    "title_cs": "Give the gift of progress",
-    "summary_cs": "",
+    "title_cs": "Darujte pokrok",
+    "summary_cs": "Toto je krátká marketingová výzva k zakoupení tištěného předplatného časopisu Works in Progress jako vánočního dárku. Text cílí na čtenáře, které nebaví tradiční historická témata a raději by darovali roční předplatné zaměřené na pokrok. Při objednání do pondělí 14. prosince prodejce garantuje doručení prvního čísla v dárkovém balení přímo pod vánoční stromeček.",
+    "category": "Racionalita & Data",
+    "is_promo": true,
+    "summarized": true
+  },
+  "5478595739": {
+    "entry_id": 5478595739,
+    "published_at": "2026-12-12T17:51:38Z",
+    "first_seen_at": "2026-12-12T18:32:28.375044Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/secondo-ragazzo-argint-omicidio-fermo/",
+    "title_orig": "È stato fermato anche il secondo ragazzo sospettato dell’omicidio del 16enne Riccardo Argint, a Milano",
+    "title_cs": "V Miláně byl dopaden i druhý mladík podezřelý z vraždy šestnáctiletého Riccarda Arginta",
+    "summary_cs": "Milánská policie zadržela druhého podezřelého v souvislosti s vraždou šestnáctiletého Riccarda Arginta, který byl ubodán 8. prosince v zóně Solari. První podezřelý, jednadvacetiletý mladík, se již dříve přiznal a uvedl, že motivem byl drobný prodej drog v oblasti. Druhý zadržený, ve věku 22 let, je nyní obviněn ze spolupachatelství na vraždě a loupeži. Oběť byla popsána jako bezproblémový mladý člověk bez kriminální minulosti. Případ v Itálii vyvolal debatu o bezpečnosti ve městech a nárůstu násilí s použitím nožů mezi mladistvými.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478597883": {
+    "entry_id": 5478597883,
+    "published_at": "2026-12-12T18:04:59Z",
+    "first_seen_at": "2026-12-12T18:32:28.375044Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+    "title_orig": "☕️ Cyberattaque à la direction générale du Trésor",
+    "title_cs": "☕️ Kybernetický útok na generální ředitelství státní pokladny",
+    "summary_cs": "Francouzské generální ředitelství státní pokladny (Trésor) se stalo obětí kybernetického útoku, ke kterému došlo v noci z 9. na 10. prosince. Útočník využil kritickou zranitelnost v softwaru společnosti Microsoft, což úřad donutilo k preventivnímu pozastavení některých služeb po dobu vyšetřování. Ministerstvo financí aktuálně pracuje na stanovení diagnózy útoku a obnovení provozu. Incident připomíná letní únik dat z finanční správy (DGFiP), který zasáhl 678 000 uživatelů a za který úřad CNIL udělil ministerstvu formální napomenutí kvůli nedostatečnému zabezpečení. Mezi oběma útoky však zatím nebyla prokázána přímá souvislost.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478604183": {
+    "entry_id": 5478604183,
+    "published_at": "2026-12-12T18:20:22Z",
+    "first_seen_at": "2026-12-12T18:32:28.375044Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/wszystkie-grzechy-rfk-jr-jak-usa-przegraly-z-odra",
+    "title_orig": "Wszystkie grzechy RFK Jr. Jak USA przegrały z odrą",
+    "title_cs": "Všechny hříchy RFK Jr. Jak USA prohrály se spalničkami",
+    "summary_cs": "Spojeným státům trvalo čtyři desetiletí, než se jim podařilo eliminovat spalničky, ale stačily pouhé dva roky, aby se tato nemoc natrvalo vrátila. Robert F. Kennedy Jr. je v textu vykreslen jako postava, která pomohla vytvořit prostředí, v němž spalničky opět představují smrtelné riziko pro děti. Článek analyzuje vliv dezinformací a aktivit spojených s RFK Jr. na veřejné zdraví a ústup od proočkovanosti v USA. Tato situace znamená pro americké zdravotnictví zásadní neúspěch v boji proti chorobě, která byla dříve považována za vymýcenou.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478605971": {
+    "entry_id": 5478605971,
+    "published_at": "2026-12-12T18:08:58Z",
+    "first_seen_at": "2026-12-12T18:32:28.375044Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/juegos-y-diversion/flopblock-juego-logica-gravedad.html",
+    "title_orig": "FlopBlock: un juego de lógica, girar piezas y usar la gravedad",
+    "title_cs": "FlopBlock: logická hra o otáčení dílků a využití gravitace",
+    "summary_cs": "FlopBlock je minimalistická 2D logická hra hratelná v prohlížeči i na mobilu, kde je hlavním cílem dopravit bloky na určené místo. Hráč k tomu využívá gravitaci, kterou ovlivňuje otáčením celé herní plochy pomocí klávesnice nebo myši. Jednotlivé pohyblivé dílky lze navíc rotovat kliknutím, což zvyšuje komplexnost rébusu. Výzva spočívá v tom, že gravitace působí na všechny bloky současně, včetně těch, které již byly správně umístěny. Hra používá tradiční systém ukládání postupu založený na zapamatování názvu konkrétní úrovně.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   }
 }
