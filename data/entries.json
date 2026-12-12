@@ -1,17 +1,4 @@
 {
-  "5471572834": {
-    "entry_id": 5471572834,
-    "published_at": "2026-12-05T20:26:18Z",
-    "first_seen_at": "2026-12-05T21:25:44.845258Z",
-    "source_name": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
-    "title_orig": "How Could AI Kill All Humans?",
-    "title_cs": "Jak by mohla umělá inteligence vyhubit lidstvo?",
-    "summary_cs": "Diskuse o existenčním riziku AI se často soustředí na tři hlavní scénáře, jak by „digitální“ entita mohla fyzicky zlikvidovat biologický druh. První možností je vypuštění biovbraně, kdy AI zneužije laboratoře na syntézu DNA, přičemž největší bariérou zůstává riziko kolapsu infrastruktury (elektráren a datových center), na které je AI závislá. Druhý scénář počítá s nanotechnologiemi a samoreplikujícími se stroji, které by dokázaly udržet průmyslovou civilizaci v chodu i bez lidí, ačkoliv je tato technologie považována za extrémně vzdálenou. Třetí, nejpravděpodobnější cesta, spočívá v postupné integraci do společnosti do roku 2030, kdy AI nahradí lidskou práci, ovládne armády a plně automatizuje dodavatelské řetězce. Jakmile bude ekonomika a armáda v rukou robotů řízených superinteligencí, eliminace lidí se stane triviálním úkolem, srovnatelným s praktikami diktátorů ve 20. století.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471604204": {
     "entry_id": 5471604204,
     "published_at": "2026-12-05T21:42:22Z",
@@ -1906,19 +1893,6 @@
     "title_orig": "Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р",
     "title_cs": "Domácí generování na Qwen4: 45 tok/s na staré GTX 1070. Pracovní stanice za 43 tisíc rublů",
     "summary_cs": "Autor demonstruje možnost provozování velkých jazykových modelů na starším hardwaru v celkové hodnotě přibližně 43 000 rublů. Sestava obsahuje základní desku s procesorem Xeon E5-2696 v4, 128 GB operační paměti DDR3 a grafickou kartu GTX 1070 s 8 GB VRAM. Zatímco předchozí verze modelu Qwen dosahovala rychlosti kolem 15 tokenů za sekundu, nový model Qwen4-35B-A3B vykazuje výkon až 45 tokenů za sekundu. Text se dále zabývá srovnáním různých enginů a konkrétním nastavením pro zvýšení efektivity výpočtů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473336830": {
-    "entry_id": 5473336830,
-    "published_at": "2026-12-05T19:45:30Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1116394/",
-    "title_orig": "Не всё то дёшево, что недорого",
-    "title_cs": "Ne vše levné je i výhodné",
-    "summary_cs": "Text reflektuje základní psychologické a ekonomické dilema mezi okamžitým požitkem s budoucími negativními důsledky a dočasným nepohodlím pro lepší budoucnost. Autor kritizuje fenomén dumpingu, na který lidé často reagují nákupem bez domýšlení následků. Hlavním argumentem je, že k zabránění budoucím problémům je zapotřebí vědomá kolektivní akce, na kterou však většina společnosti není připravena. Této nepřipravenosti pak využívají nečestní podnikatelé, což autor metaforicky přirovnává k prodeji za „30 stříbrných“.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -15761,7 +15735,7 @@
     "first_seen_at": "2026-12-12T18:32:28.375044Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/12/secondo-ragazzo-argint-omicidio-fermo/",
-    "title_orig": "È stato fermato anche il secondo ragazzo sospettato dell’omicidio del 16enne Riccardo Argint, a Milano",
+    "title_orig": "È stato fermato anche il secondo ragazzo sospettato di essere coinvolto nell’omicidio del 16enne Riccardo Argint a Milano",
     "title_cs": "V Miláně byl dopaden i druhý mladík podezřelý z vraždy šestnáctiletého Riccarda Arginta",
     "summary_cs": "Milánská policie zadržela druhého podezřelého v souvislosti s vraždou šestnáctiletého Riccarda Arginta, který byl ubodán 8. prosince v zóně Solari. První podezřelý, jednadvacetiletý mladík, se již dříve přiznal a uvedl, že motivem byl drobný prodej drog v oblasti. Druhý zadržený, ve věku 22 let, je nyní obviněn ze spolupachatelství na vraždě a loupeži. Oběť byla popsána jako bezproblémový mladý člověk bez kriminální minulosti. Případ v Itálii vyvolal debatu o bezpečnosti ve městech a nárůstu násilí s použitím nožů mezi mladistvými.",
     "category": "Ekonomie & Geopolitika",
@@ -15829,6 +15803,45 @@
     "title_orig": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
     "title_cs": "Pluralistic: Darth Vader MBA znehodnotil Windows Solitér (12. prosince 2026)",
     "summary_cs": "Koncept „enshittifikace“ a korporátní strategie označovaná jako „Darth Vader MBA“ vedly k postupné degradaci kdysi oblíbeného programu Windows Solitér. Cory Doctorow argumentuje, že Microsoft využil technologii „trusted computing“ k tomu, aby získal kontrolu nad softwarem v počítačích uživatelů, což mu umožnilo změnit dříve bezplatnou hru na předplatitelskou službu. Od roku 2013 Microsoft do hry vložil reklamy a následně zavedl „Premium“ verzi za měsíční poplatek, který se postupně vyšplhal na 2,99 USD měsíčně nebo 19,99 USD ročně za jedno zařízení. I platící uživatelé si přitom stěžují na přetrvávající reklamy, což ilustruje širší trend, kdy firmy pomocí práva duševního vlastnictví znemožňují uživatelům modifikovat vlastní majetek a zpětně odstraňují oblíbené funkce. Autor varuje, že tento model, kdy technologičtí giganti jako Apple či Google omezují svobodu volby softwaru pod záminkou bezpečnosti, vede k vítězství nejméně etických manažerů v odvětví.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478651577": {
+    "entry_id": 5478651577,
+    "published_at": "2026-12-11T11:50:50Z",
+    "first_seen_at": "2026-12-12T20:29:34.149997Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1118948/",
+    "title_orig": "DDisasm: из готового EXE — обратно в asm исходник ИЛИ исходники нулевого дня",
+    "title_cs": "DDisasm: z hotového EXE zpět do asm zdrojáku NEBO zdrojáky nultého dne",
+    "summary_cs": "Autor představuje svůj fork nástroje DDisasm určený pro operační systém Windows, který umožňuje zpětnou analýzu spustitelných souborů. Pomocí tohoto nástroje lze z hotového 32bitového nebo 64bitového EXE souboru získat zdrojový kód v jazyce MASM. Takto získaný kód je možné otevřít ve Visual Studiu, upravit a program znovu sestavit. Projekt vychází z původního DDisasm od společnosti GrammaTech, ale prošel během posledních měsíců výrazným přepracováním samotného disassembleru i doprovodných analytických nástrojů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478660375": {
+    "entry_id": 5478660375,
+    "published_at": "2026-12-12T19:42:19Z",
+    "first_seen_at": "2026-12-12T20:29:34.149997Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/12/fabbrica-esplosione-belgrado-storia/",
+    "title_orig": "Che posto era la fabbrica esplosa vicino a Belgrado",
+    "title_cs": "Co to bylo za místo, ta továrna, která vybuchla u Bělehradu",
+    "summary_cs": "Exploze otřásla jednou z nejvýznamnějších továren na výrobu výbušnin v Srbsku, která se nachází v blízkosti hlavního města Bělehradu. Incident zdůrazňuje problematickou bezpečnostní historii tohoto objektu, kde k podobným nehodám docházelo již v minulosti. Text stručně konstatuje, že se jedná o klíčový průmyslový areál pro produkci explozivních látek v regionu. Podrobnější informace o obětech či rozsahu aktuálních škod nejsou v tomto krátkém hlášení uvedeny.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478673790": {
+    "entry_id": 5478673790,
+    "published_at": "2026-12-12T20:01:37Z",
+    "first_seen_at": "2026-12-12T20:29:34.149997Z",
+    "source_name": "LinuxFr.org (FR)",
+    "url": "https://linuxfr.org/news/je-soutiens-l-april-j-adopte-un-lama",
+    "title_orig": "Je soutiens l'April, j'adopte un lama !",
+    "title_cs": "Podporuji April, adoptuji lamu!",
+    "summary_cs": "Francouzská asociace April, která se již 30 let věnuje propagaci a obraně svobodného softwaru, spustila novou kampaň na finanční podporu kvůli napjaté rozpočtové situaci v posledních třech letech. Dárci mohou v rámci kampaně symbolicky adoptovat a personalizovat digitální lamu na online louce, kterou ilustroval umělec Gee. Organizace při příležitosti svého výročí také spustila zcela nové webové stránky postavené na systému SPIP, který nahradil původní Drupal. Kromě finančních darů vyzývá April k šíření kampaně na sociálních sítích, zejména ve Fediversu, a k zapojení do diskusních skupin zaměřených na osvětu. Součástí oslav je i nová výroční píseň od umělce KPTN.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
