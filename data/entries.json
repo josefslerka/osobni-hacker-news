@@ -14657,11 +14657,11 @@
     "source_name": "EUvsDisinfo",
     "url": "https://euvsdisinfo.eu/putins-direct-line-scripted-questions-familiar-false-claims/",
     "title_orig": "Putin’s Direct Line: scripted questions, familiar false claims",
-    "title_cs": "Putin’s Direct Line: scripted questions, familiar false claims",
-    "summary_cs": "",
+    "title_cs": "Putinova přímá linka: připravené otázky, známá lživá tvrzení",
+    "summary_cs": "Tradiční výroční debata Vladimira Putina sloužila jako platforma pro šíření dezinformací a manipulaci s veřejným míněním, přičemž se soustředila na narativy o ruské vojenské převaze a ekonomické stabilitě. Navzdory průzkumu nezávislého centra Levada, podle kterého by 27 % Rusů zajímalo ukončení války, se Putin konkrétní odpovědi vyhnul a pokračování bojů podmínil ovládnutím celé Doněcké oblasti. V ekonomické rovině sice přiznal vyšší inflaci a stagnující mzdy, přesto ruskou ekonomiku označil za absolutně stabilní. Ruský prezident také věnoval značný prostor falešnému přepisu hovoru mezi francouzským prezidentem Macronem a britským premiérem Burnhamem, který údajně odhaloval spiknutí proti Rusku. Putin ignoroval oficiální popření pravosti dokumentu ze strany Francie a Británie a místo toho se snažil přenést důkazní břemeno na západní lídry.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5477753088": {
     "entry_id": 5477753088,
@@ -15115,6 +15115,19 @@
     "title_cs": "Zpochybnitelné metafory",
     "summary_cs": "Scott Alexander ve svém eseji rozebírá limity a rizika používání metafor v debatách o umělé inteligenci a moci, přičemž se zaměřuje na postavy a motivy z Pána prstenů. Kritizuje zjednodušený pohled, podle kterého je jedinou ctnostnou možností se moci (Prstenu) vůbec nedotknout, a připomíná, že Frodo byl hrdinou právě proto, že podstoupil morální riziko korupce, aby mohl zlo zničit. Autor argumentuje, že kdyby Frodo Prsten odmítl z čistě deontologických důvodů, svět by ovládli Nazgûlové. Podobně problematická je podle něj metafora „placení Danegeldu“, tedy výkupného nepřátelům, která se dnes používá jako varování před ústupky, ačkoliv historická realita byla mnohem složitější. Alexander dospívá k závěru, že pokud metafora dokáže podpořit dvě protichůdné strany sporu, ztrácí svou argumentační hodnotu a stává se pouhým mýtem.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478058503": {
+    "entry_id": 5478058503,
+    "published_at": "2026-12-12T01:57:00Z",
+    "first_seen_at": "2026-12-12T02:33:51.422241Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+    "title_orig": "[AINews] TRACE Act tracks Open Weights Downloads",
+    "title_cs": "[AINews] Zákon TRACE Act sleduje stahování open-weight modelů",
+    "summary_cs": "V americkém Kongresu se objevily legislativní návrhy TRACE Act a SAFE AI Act, které cílí na regulaci a kontrolu výkonných AI modelů s otevřenými vahami. Zákon TRACE Act by vyžadoval po platformách jako Hugging Face či GitHub ověřování totožnosti nahrávajících osob a sběr osobních údajů od stahujících, přičemž hlavním terčem jsou čínské modely a modely nad stanovenou hranicí parametrů. Porušení by mohlo vést k pokutám až 50 000 USD pro platformy a 10 000 USD pro uživatele. Souběžně navrhovaný SAFE AI Act počítá s přísnou odpovědností tvůrců a zákazy vydávání modelů, pokud úřady shledají bezpečnostní rizika. Text dále zmiňuje zjištění společnosti Anthropic, že jejich model bez větších podnětů objevil klasický útok na eliptickou kryptografii, což vyvolalo obavy o národní bezpečnost a vedlo k zásahu NSA.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
