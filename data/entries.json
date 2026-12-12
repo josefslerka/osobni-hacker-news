@@ -1871,19 +1871,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336809": {
-    "entry_id": 5473336809,
-    "published_at": "2026-12-05T21:12:49Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1116412/",
-    "title_orig": "Что ждёт инди‑разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, «взаимные» апвоуты и охотники за баунти",
-    "title_cs": "Co čeká indie vývojáře po publikaci: Roskomnadzor z inbox.eu, podvody, „vzájemné“ upvoty a lovci odměn",
-    "summary_cs": "Zveřejnění aplikace v Google Play Store přináší nezávislým vývojářům kromě technických výzev i setkání s pochybnými subjekty a podvodnými praktikami. Autor popisuje zkušenost s údajným požadavkem od úřadu „Roskomnadzor“, který prostřednictvím e-mailu z domény inbox.eu požadoval stažení aplikace kvůli podpoře pouze zahraničních cloudových služeb (OneDrive, Google Drive). Vývojář, který vytvořil galerii s funkcí synchronizace, byl varován před pokutami a soudním řízením, pokud nevyhoví. Článek slibuje pět konkrétních příběhů z prvního půlroku po publikaci, které mají ostatním ušetřit čas a peníze v boji proti manipulacím s hodnocením a vyděračům.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336826": {
     "entry_id": 5473336826,
     "published_at": "2026-12-06T01:10:05Z",
@@ -15826,7 +15813,7 @@
     "first_seen_at": "2026-12-12T20:29:34.149997Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/12/fabbrica-esplosione-belgrado-storia/",
-    "title_orig": "Che posto era la fabbrica esplosa vicino a Belgrado",
+    "title_orig": "Che posto era la fabbrica di esplosivi scoppiata vicino a Belgrado",
     "title_cs": "Co to bylo za místo, ta továrna, která vybuchla u Bělehradu",
     "summary_cs": "Exploze otřásla jednou z nejvýznamnějších továren na výrobu výbušnin v Srbsku, která se nachází v blízkosti hlavního města Bělehradu. Incident zdůrazňuje problematickou bezpečnostní historii tohoto objektu, kde k podobným nehodám docházelo již v minulosti. Text stručně konstatuje, že se jedná o klíčový průmyslový areál pro produkci explozivních látek v regionu. Podrobnější informace o obětech či rozsahu aktuálních škod nejsou v tomto krátkém hlášení uvedeny.",
     "category": "Ekonomie & Geopolitika",
@@ -15842,6 +15829,19 @@
     "title_orig": "Je soutiens l'April, j'adopte un lama !",
     "title_cs": "Podporuji April, adoptuji lamu!",
     "summary_cs": "Francouzská asociace April, která se již 30 let věnuje propagaci a obraně svobodného softwaru, spustila novou kampaň na finanční podporu kvůli napjaté rozpočtové situaci v posledních třech letech. Dárci mohou v rámci kampaně symbolicky adoptovat a personalizovat digitální lamu na online louce, kterou ilustroval umělec Gee. Organizace při příležitosti svého výročí také spustila zcela nové webové stránky postavené na systému SPIP, který nahradil původní Drupal. Kromě finančních darů vyzývá April k šíření kampaně na sociálních sítích, zejména ve Fediversu, a k zapojení do diskusních skupin zaměřených na osvětu. Součástí oslav je i nová výroční píseň od umělce KPTN.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478701494": {
+    "entry_id": 5478701494,
+    "published_at": "2026-12-09T18:27:33Z",
+    "first_seen_at": "2026-12-12T21:28:23.414851Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1118118/",
+    "title_orig": "MiniForge представила A4 — настольный фрезерный станок с ЧПУ за 270 долларов",
+    "title_cs": "MiniForge představila A4 — stolní CNC frézku za 270 dolarů",
+    "summary_cs": "Startup MiniForge z Los Angeles spustil sbírku na MiniForge A4, což je kompaktní stolní frézovací stroj s číslicovým řízením (CNC). Toto zařízení dokáže vyřezávat součástky z polotovarů na základě digitálního programu. Stroj je navržen tak, aby zvládl opracovávat různé materiály včetně hliníku, mědi, dřeva a plastu. Díky své ceně 270 dolarů a kompaktním rozměrům cílí na domácí dílny a modeláře.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
