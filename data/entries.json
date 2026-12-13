@@ -1832,19 +1832,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336826": {
-    "entry_id": 5473336826,
-    "published_at": "2026-12-06T01:10:05Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1116430/",
-    "title_orig": "Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р",
-    "title_cs": "Domácí generování na Qwen4: 45 tok/s na staré GTX 1070. Pracovní stanice za 43 tisíc rublů",
-    "summary_cs": "Autor demonstruje možnost provozování velkých jazykových modelů na starším hardwaru v celkové hodnotě přibližně 43 000 rublů. Sestava obsahuje základní desku s procesorem Xeon E5-2696 v4, 128 GB operační paměti DDR3 a grafickou kartu GTX 1070 s 8 GB VRAM. Zatímco předchozí verze modelu Qwen dosahovala rychlosti kolem 15 tokenů za sekundu, nový model Qwen4-35B-A3B vykazuje výkon až 45 tokenů za sekundu. Text se dále zabývá srovnáním různých enginů a konkrétním nastavením pro zvýšení efektivity výpočtů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336904": {
     "entry_id": 5473336904,
     "published_at": "2026-12-06T13:50:47Z",
