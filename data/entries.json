@@ -1,17 +1,4 @@
 {
-  "5472108205": {
-    "entry_id": 5472108205,
-    "published_at": "2026-12-06T15:47:24Z",
-    "first_seen_at": "2026-12-06T16:25:28.226338Z",
-    "source_name": "Le Grand Continent (FR)",
-    "url": "https://legrandcontinent.eu/fr/2026/12/06/la-partie-est-encore-ouverte-mario-draghi/",
-    "title_orig": "« La partie est encore ouverte » Mario Draghi",
-    "title_cs": "« Partie je stále otevřená » Mario Draghi",
-    "summary_cs": "Mario Draghi ve své úvaze varuje, že se nacházíme v období hlubokého rozvratu, kdy se starý svět vytrácí a nový se teprve formuje. Upozorňuje, že demokratické hodnoty nejsou zaručeny navždy a vyžadují neustálé posilování skrze hospodářský růst, sociální spravedlnost a ochranu informací. Současnou Evropu podle něj brzdí dezinformace, slabý růst a neschopnost plně ovládnout potenciál umělé inteligence, což vede k dominanci strachu a nejistoty v politickém diskurzu. Draghi kritizuje politickou slabost mnoha vlád, která pramení z nečinnosti a mlčení k potřebám občanů, čímž se otevírá prostor pro populistické síly. Zdůrazňuje, že Evropa musí jednat na nadnárodní úrovni, aby si udržela strategickou autonomii a posílila pocit sounáležitosti, který u občanů vychází primárně z demokracie a kultury, nikoliv jen z ekonomiky.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472166105": {
     "entry_id": 5472166105,
     "published_at": "2026-12-06T17:14:29Z",
@@ -16308,11 +16295,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/13/yair-lapid-ministro-esteri-israele-sofferenza-gaza-tragedia-umana/",
     "title_orig": "Per il nuovo ministro degli Esteri israeliano a Gaza è in corso «una tragedia umana»",
-    "title_cs": "Per il nuovo ministro degli Esteri israeliano a Gaza è in corso «una tragedia umana»",
-    "summary_cs": "",
+    "title_cs": "Podle nového izraelského ministra zahraničí probíhá v Gaze „lidská tragédie“",
+    "summary_cs": "Nový izraelský ministr zahraničí Jair Lapid ve svém inauguračním projevu označil situaci v Pásmu Gazy za probíhající lidskou tragédii. Tímto vyjádřením se výrazně distancoval od dosavadní rétoriky vlády premiéra Benjamina Netanjahua. Lapidův postoj naznačuje možnou změnu v komunikaci ohledně humanitární krize v regionu a odklon od tvrdé linie, kterou zastával předchozí kabinet. Tento posun v oficiálním diskurzu může mít dopady na mezinárodní vnímání konfliktu i na vnitřní izraelskou politickou dynamiku.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479215883": {
     "entry_id": 5479215883,
@@ -16326,5 +16313,83 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5479226241": {
+    "entry_id": 5479226241,
+    "published_at": "2026-12-13T15:25:02Z",
+    "first_seen_at": "2026-12-13T16:30:21.018275Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/fototessere-cabine-fotografiche/",
+    "title_orig": "Ah, le fototessere di una volta",
+    "title_cs": "Ach, ty staré dobré fotokabiny",
+    "summary_cs": "Na světě zbývá už jen několik stovek klasických analogových fotokabin, přesto se z nich stává nový trend. Tato mizející technologie přitahuje zejména mladší generace, které analogovou éru nikdy nezažily a vnímají ji jako módní záležitost. Zatímco dříve byly tyto kabiny běžnou součástí veřejného prostoru pro rychlé pořízení průkazových fotografií, dnes představují nostalgickou vzpomínku a vyhledávanou kuriozitu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479229447": {
+    "entry_id": 5479229447,
+    "published_at": "2026-12-13T15:30:05Z",
+    "first_seen_at": "2026-12-13T16:30:21.018275Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/pot-piach-i-skarby-jak-student-z-tarnopola-zbudowal-polska-szkole-archeologii-srodziemnomorskiej",
+    "title_orig": "Pot, piach i skarby. Jak student z Tarnopola zbudował polską szkołę archeologii śródziemnomorskiej",
+    "title_cs": "Pot, piach i skarby. Jak student z Tarnopola zbudował polską szkołę archeologii śródziemnomorskiej",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5479234522": {
+    "entry_id": 5479234522,
+    "published_at": "2026-12-13T15:52:38Z",
+    "first_seen_at": "2026-12-13T16:30:21.018275Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/13/resultats-definitifs-des-elections-de-mi-mandat-les-democrates-obtiennent-leur-meilleur-score-depuis-1974/",
+    "title_orig": "Résultats définitifs des élections de mi-mandat : les Démocrates obtiennent leur meilleur score depuis 1974",
+    "title_cs": "Résultats définitifs des élections de mi-mandat : les Démocrates obtiennent leur meilleur score depuis 1974",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5479234601": {
+    "entry_id": 5479234601,
+    "published_at": "2026-12-13T15:41:37Z",
+    "first_seen_at": "2026-12-13T16:30:21.018275Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite",
+    "title_orig": "Parenting tip: You have to try a bite",
+    "title_cs": "Rodičovský tip: Musíš zkusit aspoň jedno sousto",
+    "summary_cs": "Francouzská výchova dětí ke stravování se opírá o jednoduché pravidlo: dítě musí ochutnat alespoň jedno sousto z každého pokrmu na talíři. Autor článku vysvětluje, že toto pravidlo má oporu v neurovědě, konkrétně v mechanismu, kdy mozek v amygdale a insule ukládá paměťové stopy chutí po dobu až osmi hodin. Díky zpětné vazbě z trávicího systému pak mozek vyhodnotí výživnost potraviny a zpětně ji označí za dobrou. Pokud však dítě jídlo vůbec nepozře, tento učící proces se nespustí. Důsledné dodržování jednoho sousta může vést k tomu, že si dítě na novou chuť během měsíců či let zvykne a začne ji přijímat spontánně, čímž se předejde vzniku vybíravosti běžné u amerických dětí.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479246716": {
+    "entry_id": 5479246716,
+    "published_at": "2026-12-13T16:02:56Z",
+    "first_seen_at": "2026-12-13T16:30:21.018275Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/flashes/una-serata-in-un-locale-piccolissimo-con-bruce-springsteen-mick-jagger-patti-smith-e-michael-stipe/",
+    "title_orig": "Una serata in un locale piccolissimo con Bruce Springsteen, Mick Jagger, Patti Smith e Michael Stipe",
+    "title_cs": "Una serata in un locale piccolissimo con Bruce Springsteen, Mick Jagger, Patti Smith e Michael Stipe",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5479256793": {
+    "entry_id": 5479256793,
+    "published_at": "2026-12-13T16:22:56Z",
+    "first_seen_at": "2026-12-13T16:30:21.018275Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/kaczynski-wzywa-do-obrony-sn-i-grozi-rzadzacym-dozywociem",
+    "title_orig": "Kaczyński wzywa do obrony SN. I grozi rządzącym dożywociem",
+    "title_cs": "Kaczyński wzywa do obrony SN. I grozi rządzącym dożywociem",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
   }
 }
