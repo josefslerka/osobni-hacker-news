@@ -15840,11 +15840,11 @@
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/seguridad/certbot-robot-cerraduras-webs.html",
     "title_orig": "Certbot, el robot que está «cambiando las cerraduras» a 50 millones de webs",
-    "title_cs": "Certbot, el robot que está «cambiando las cerraduras» a 50 millones de webs",
-    "summary_cs": "",
+    "title_cs": "Certbot, robot, který „mění zámky“ 50 milionům webů",
+    "summary_cs": "Organizace Electronic Frontier Foundation (EFF) aktualizuje svůj bezplatný nástroj Certbot, aby posílila zabezpečení přibližně 50 milionů internetových domén. Tato iniciativa reaguje na obavy z potenciálního oslabení stávajících kryptografických algoritmů vlivem umělé inteligence a nových matematických poznatků. Hlavní změnou ve verzi 5.11.0 je nahrazení matematické metody eliptické křivky P-256 odolnější variantou P-384, což fakticky zvyšuje náročnost útoku hrubou silou. Certbot, který vznikl před deseti lety, výrazně přispěl k tomu, že podíl šifrovaného provozu na webu vzrostl z necelých 40 % na dnešních 90 %. Nástroj automatizuje získávání a obnovu certifikátů od autority Let’s Encrypt, čímž zajišťuje bezpečnou komunikaci přes protokol HTTPS.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5478798447": {
     "entry_id": 5478798447,
