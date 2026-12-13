@@ -16438,11 +16438,11 @@
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/matematicas/openai-conjetura-schanuel-pi-e.html",
     "title_orig": "La IA de OpenAI resuelve la conjetura de Schanuel sobre la naturaleza y relación entre π, e, ln(π) y otros valores matemáticos",
-    "title_cs": "La IA de OpenAI resuelve la conjetura de Schanuel sobre la naturaleza y relación entre π, e, ln(π) y otros valores matemáticos",
-    "summary_cs": "",
+    "title_cs": "Umělá inteligence od OpenAI vyřešila Schanuelovu domněnku o povaze a vztahu mezi π, e, ln(π) a dalšími matematickými hodnotami",
+    "summary_cs": "Model umělé inteligence od společnosti OpenAI pravděpodobně dosáhl přelomového matematického objevu tím, že předložil důkaz Schanuelovy domněnky. Tato domněnka, kterou v 60. letech formuloval americký matematik Stephen Schanuel, se týká algebraické nezávislosti čísel pí (π) a e. Práce vytvořená agenty OpenAI je v současné době ověřována pomocí formálního systému Lean. Pokud bude důkaz definitivně potvrzen, bude to mít hluboké důsledky pro pochopení vztahů mezi transcendentními čísly a logaritmy. Nejde o jediný aktuální úspěch AI v matematice; v krátké době se objevily i pokusy o řešení Mumford-Tateovy domněnky nebo otázek spojených s funkcí zeta.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479320727": {
     "entry_id": 5479320727,
@@ -16495,5 +16495,31 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5479370862": {
+    "entry_id": 5479370862,
+    "published_at": "2026-12-13T19:43:30Z",
+    "first_seen_at": "2026-12-13T20:29:52.447677Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/mundoreal/donde-vivimos-planeta-habitado.html",
+    "title_orig": "Dónde vivimos, y dónde no: una mirada curiosa a nuestro planeta y los sitios que habitamos",
+    "title_cs": "Kde žijeme a kde ne: kuriózní pohled na naši planetu a místa, která obýváme",
+    "summary_cs": "Interaktivní globus „Where We Live, and Where We Don’t“, který vytvořil Alexander Bogachev, ukazuje, že lidstvo obývá pouze přibližně 16 % souše naší planety. Hlavními důvody, proč zůstávají rozsáhlé oblasti neobydlené, jsou extrémní mrazy, sucho, vysokohorský terén či mokřady. Projekt odhaluje fascinující data, jako například fakt, že 20 % populace žije na pouhých 0,3 % obydleného území, nebo že v Mongolsku je trvale obydleno jen 0,8 % rozlohy. V extrémně hustě osídlených oblastech, jako je Bombaj nebo Dháka, připadá na jednoho obyvatele pouhých 50 m², zatímco 92 % Jemenu je zcela bez osídlení kvůli aridnímu klimatu. Nástroj také umožňuje porovnat populaci hlavních měst s jinými regiony, což zvýrazňuje fenomén vylidňování venkova.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479377948": {
+    "entry_id": 5479377948,
+    "published_at": "2026-12-13T19:42:23Z",
+    "first_seen_at": "2026-12-13T20:29:52.447677Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/goggia-bassino-doppietta-colorado/",
+    "title_orig": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del mondo di sci, in Colorado",
+    "title_cs": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del mondo di sci, in Colorado",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
