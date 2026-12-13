@@ -1,17 +1,4 @@
 {
-  "5472166105": {
-    "entry_id": 5472166105,
-    "published_at": "2026-12-06T17:14:29Z",
-    "first_seen_at": "2026-12-06T17:25:23.842443Z",
-    "source_name": "Grasping Reality (Brad DeLong)",
-    "url": "https://braddelong.substack.com/p/daire-mcfadden-on-the-ebb-of-the",
-    "title_orig": "Daire McFadden on the Ebb of the Outperformance of BRK: CHART OF THE DAY",
-    "title_cs": "Daire McFadden o ústupu nadvýkonnosti Berkshire Hathaway: GRAF DNE",
-    "summary_cs": "Analýza Dairea McFaddena se zaměřuje na postupný ústup mimořádné tržní nadvýkonnosti investičního holdingu Berkshire Hathaway (BRK) pod vedením Warrena Buffetta. Zatímco v dřívějších dekádách byly výnosy ohromující, Buffett již v roce 1999 varoval, že dramatické překonávání indexu S&P 500 je minulostí kvůli rostoucí kapitálové základně a úbytku levných investičních příležitostí. V posledním desetiletí jeho působení ve funkci CEO se desetiletý klouzavý náskok Berkshire před S&P 500 skutečně snížil téměř k nule. Mezi faktory poklesu autor řadí přílišnou velikost fondu i historickou nechuť k technologickému sektoru s výjimkou společnosti Apple. Text rovněž upozorňuje na proměnu žebříčku miliardářů Forbes od roku 1982.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472186608": {
     "entry_id": 5472186608,
     "published_at": "2026-12-06T17:52:15Z",
@@ -16334,11 +16321,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/pot-piach-i-skarby-jak-student-z-tarnopola-zbudowal-polska-szkole-archeologii-srodziemnomorskiej",
     "title_orig": "Pot, piach i skarby. Jak student z Tarnopola zbudował polską szkołę archeologii śródziemnomorskiej",
-    "title_cs": "Pot, piach i skarby. Jak student z Tarnopola zbudował polską szkołę archeologii śródziemnomorskiej",
-    "summary_cs": "",
+    "title_cs": "Pot, písek a poklady. Jak student z Tarnopolu vybudoval polskou školu středomořské archeologie",
+    "summary_cs": "Profesor Kazimierz Michałowski je v Polsku považován za zakladatele národní školy středomořské archeologie a často je přirovnáván k filmovému Indianu Jonesovi. S fiktivním hrdinou ho však spojovala především vášeň pro archeologii a odpor k hadům a nacistům. Na rozdíl od filmové postavy však Michałowski pracoval přísně metodicky a jeho cílem nebyla destrukce, ale záchrana památek. Původem student z Tarnopolu vybudoval uznávanou instituci, která se stala pilířem polského výzkumu v oblasti Středomoří. Článek připomíná jeho životní cestu a přínos pro vědu. Michałowského metodický přístup položil základy moderního polského bádání v Egyptě a okolí.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479234522": {
     "entry_id": 5479234522,
@@ -16347,11 +16334,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/13/resultats-definitifs-des-elections-de-mi-mandat-les-democrates-obtiennent-leur-meilleur-score-depuis-1974/",
     "title_orig": "Résultats définitifs des élections de mi-mandat : les Démocrates obtiennent leur meilleur score depuis 1974",
-    "title_cs": "Résultats définitifs des élections de mi-mandat : les Démocrates obtiennent leur meilleur score depuis 1974",
-    "summary_cs": "",
+    "title_cs": "Konečné výsledky voleb v polovině funkčního období: Demokraté získali nejlepší výsledek od roku 1974",
+    "summary_cs": "Demokraté v amerických volbách do Kongresu získali 260 křesel ve Sněmovně reprezentantů, což je největší většina pro jakoukoli stranu od roku 1990. V Senátu budou mít 56 zástupců, což představuje nejsilnější postavení od roku 2008. Republikáni naopak získali pouze 175 křesel ve Sněmovně, což bude jejich nejmenší skupina od roku 1991. Volební účast dosáhla 49 %, což odpovídá rekordnímu počtu 123,5 milionu odevzdaných hlasů. Lídr demokratů v Senátu Chuck Schumer již představil strategii pro příští Kongres, která zahrnuje zvýšení minimální mzdy, zrušení Trumpových cel a regulaci umělé inteligence. Cílem je vytvořit ambiciózní program pro budoucího demokratického prezidenta v roce 2029.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479234601": {
     "entry_id": 5479234601,
@@ -16386,10 +16373,88 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/na-zywo/na-zywo-relacja/kaczynski-wzywa-do-obrony-sn-i-grozi-rzadzacym-dozywociem",
     "title_orig": "Kaczyński wzywa do obrony SN. I grozi rządzącym dożywociem",
-    "title_cs": "Kaczyński wzywa do obrony SN. I grozi rządzącym dożywociem",
-    "summary_cs": "",
+    "title_cs": "Kaczyński vyzývá k obraně Nejvyššího soudu a hrozí vládnoucím doživotím",
+    "summary_cs": "Předseda polské strany PiS Jaroslav Kaczyński vystoupil s ostrou rétorikou proti současné vládě Donalda Tuska. Kaczyński vyzval své stoupence k obraně Nejvyššího soudu pro případ, že by se vláda pokusila zfalšovat volby. Zároveň vládním představitelům pohrozil trestem doživotního vězení. Tento výrok následuje po jeho dřívějších úvahách o vytvoření „demokratických milic“, které by měly v Polsku bránit právní stát. Situace v Polsku tak nadále vyostřuje politický konflikt mezi opozicí a vládní koalicí ohledně kontroly klíčových justičních institucí.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
+  },
+  "5479266616": {
+    "entry_id": 5479266616,
+    "published_at": "2026-12-13T16:39:44Z",
+    "first_seen_at": "2026-12-13T17:27:18.792545Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/morto-lee-majors-attore-serie-tv/",
+    "title_orig": "È morto l’attore statunitense Lee Majors, protagonista della serie tv “L’uomo da sei milioni di dollari”",
+    "title_cs": "Zemřel americký herec Lee Majors, protagonista seriálu „Six Million Dollar Man“",
+    "summary_cs": "Ve věku 87 let zemřel americký herec Lee Majors, vlastním jménem Harvey Lee Yeary, který se proslavil zejména v 70. a 80. letech. Jeho nejikoničtější rolí byl bývalý astronaut se speciálními bionickými schopnostmi v seriálu Six Million Dollar Man (1974–1978). Majors byl také známý svým manželstvím s herečkou Farrah Fawcett, hvězdou Charlieho andílků, se kterou tvořil jeden z nejsledovanějších párů Hollywoodu té doby. V pozdějších letech se objevil například v seriálu Ash vs Evil Dead a v několika filmových cameích. Herec skonal v roce 2026, přičemž jeho seriálová kariéra z něj učinila mezinárodní televizní hvězdu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479276149": {
+    "entry_id": 5479276149,
+    "published_at": "2026-12-13T17:00:00Z",
+    "first_seen_at": "2026-12-13T17:27:18.792545Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/opinion/2026/12/13/pasolini-comme-verite-alternative-1-2/",
+    "title_orig": "Pasolini comme vérité alternative (1/2)",
+    "title_cs": "Pasolini jako alternativní pravda (1/2)",
+    "summary_cs": "Italská a francouzská krajní pravice se pokouší o politické přivlastnění odkazu režiséra Piera Paola Pasoliniho. Tato snaha se projevila na kolokviu v italském Senátu, kterému předsedá Ignazio La Russa, známý svou sbírkou bust Mussoliniho. Podobně jako v případě Antonia Gramsciho, i u Pasoliniho se pravicové subjekty snaží reinterpretovat jeho dílo jako součást své vlastní ideologie. Článek je první částí analýzy tohoto fenoménu, který autorka označuje za vytváření alternativní pravdy. Účastníci kolokvia se pokoušejí tvrdit, že Pasolini by mohl být vnímán jako pravicově orientovaný autor.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479276150": {
+    "entry_id": 5479276150,
+    "published_at": "2026-12-13T17:00:00Z",
+    "first_seen_at": "2026-12-13T17:27:18.792545Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/analyse/2026/12/13/decoloniser-les-nuits-du-territoire-exploite-au-bien-commun-a-preserver/",
+    "title_orig": "Décoloniser les nuits : du territoire exploité au bien commun à préserver",
+    "title_cs": "Dekolonizovat noci: od zneužívaného území k zachování společného blaha",
+    "summary_cs": "V dobách krizí bývá svoboda nočního pohybu první obětí, což dokládá i nedávný návrat zákazů vycházení v reakci na studentské hnutí. Současná noční politika je sice na vzestupu skrze různé noční rady a starosty, ale stále je koncipována z pohledu dne, institucí a ekonomických subjektů. Autorka navrhuje radikální změnu přístupu skrze vytvoření „parlamentu noci“, po vzoru parlamentu Loiry, který by vracel noc jejím obyvatelům včetně zvířat. Cílem je přestat vnímat noc jako prostor pro vykořisťování a začít ji chránit jako společný statek. Text kritizuje fakt, že o nočním prostoru rozhoduje především policie a komerční operátoři.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479276151": {
+    "entry_id": 5479276151,
+    "published_at": "2026-12-13T17:00:00Z",
+    "first_seen_at": "2026-12-13T17:27:18.792545Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/critique/2026/12/13/passeuse-de-voix-sur-ce-que-la-guerre-fait-aux-hommes-de-claude-guibal/",
+    "title_orig": "Passeuse de voix – sur Ce que la guerre fait aux hommes de Claude Guibal",
+    "title_cs": "Zprostředkovatelka hlasu – o knize Clauda Guibala Co válka dělá s lidmi",
+    "summary_cs": "Kniha Clauda Guibala s názvem „Ce que la guerre fait aux hommes“ kriticky nahlíží na současný mediální systém, který válečné konflikty redukuje na krátké rozhlasové reportáže trvající minutu a patnáct sekund. Autorka, sama novinářka, porušuje profesní odstup, když ukrajinskému vojákovi slibuje společný přípitek na mír v Paříži, což se stává ústředním motivem jejího díla. Text zdůrazňuje snahu dát prostor těm, které běžný střih reportáží umlčuje. Guibal vnímá novináře spíše jako zprostředkovatele než zachránce, přesto se skrze svůj text snaží o hlubší lidské napojení. Dílo vzniklo z hněvu nad povrchností zpravodajství o válce.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479277778": {
+    "entry_id": 5479277778,
+    "published_at": "2026-12-13T16:46:41Z",
+    "first_seen_at": "2026-12-13T17:27:18.792545Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/turf-wars-await-senate-democrats-proposed-joint-committee-on-ai",
+    "title_orig": "Turf Wars Await Senate Democrats' Proposed Joint Committee on AI",
+    "title_cs": "Senátní demokraté navrhují společný výbor pro AI, čekají je spory o kompetence",
+    "summary_cs": "Demokratická senátorka Elissa Slotkin navrhla vytvoření Společného výběrového výboru pro umělou inteligenci s plnou legislativní pravomocí. Návrh počítá s 18 členy, z toho 10 demokraty a 8 republikány, kteří by nebyli předsedy stávajících výborů a mohli by urychleně předkládat legislativu. Iniciativa se však setkává se skepticismem a hrozbou kompetenčních sporů v Kongresu, zejména ve Sněmovně reprezentantů. Mezitím EU řeší provádění Aktu o AI, kde Beatrice Napolitano upozorňuje na velkou moc firem při definování férovosti. V USA se také debatuje o roli společnosti Nvidia v geopolitice a o bezpečnosti AI modelů v medicíně, které v testech poskytovaly škodlivé rady v 10 % až 25 % případů.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479287626": {
+    "entry_id": 5479287626,
+    "published_at": "2026-12-13T17:14:45Z",
+    "first_seen_at": "2026-12-13T17:27:18.792545Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/13/serbia-mourns-explosives-factory-blast-victims-as-death-toll-rises-to-13/bi/",
+    "title_orig": "Serbia Mourns Explosives Factory Blast Victims as Death Toll Rises to 13",
+    "title_cs": "Srbsko truchlí za oběti výbuchu v továrně na výbušniny, počet mrtvých vzrostl na 13",
+    "summary_cs": "Srbsko zahájilo třídenní státní smutek poté, co počet obětí tragických explozí v továrně na výbušniny ve městě Barič vzrostl na třináct. Místní úřady varovaly veřejnost i záchranné složky, že oblast stále není bezpečná kvůli hrozbě dalších sporadických detonací. V reakci na neštěstí se zintenzivnilo humanitární úsilí na pomoc postiženým. Vyšetřování příčin výbuchů pokračuje, zatímco země uctívá památku obětí. Celkový rozsah škod a okolnosti tragédie jsou nadále předmětem monitoringu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
