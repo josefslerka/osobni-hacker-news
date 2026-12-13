@@ -1,17 +1,4 @@
 {
-  "5472217949": {
-    "entry_id": 5472217949,
-    "published_at": "2026-12-06T18:52:35Z",
-    "first_seen_at": "2026-12-06T20:12:49.957590Z",
-    "source_name": "Noahpinion (Noah Smith)",
-    "url": "https://www.noahpinion.blog/p/a-requiem-for-bitcoin",
-    "title_orig": "A requiem for Bitcoin",
-    "title_cs": "Requiem za Bitcoin",
-    "summary_cs": "Autor popisuje své rozhodnutí prodat bitcoin poté, co jeho výnos za devět let držení v průměru odpovídal indexu S&P 500, čímž nepřekonal trh. Hlavním důvodem k prodeji byla ztráta víry v unikátnost aktiva a pocit, že se technologické i ekonomické narativy vyčerpaly. Text kritizuje základní ekonomické teze bitcoinu, zejména myšlenku, že deflační povaha z něj činí dobré platidlo; autor naopak zdůrazňuje, že kvalitní měna musí být nízkoriziková a stabilní, nikoliv volatilní spekulativní aktivum. Varuje také před budoucí zranitelností kryptografie bitcoinu vůči pokrokům v AI, kde decentralizace komunity brání rychlé adaptaci na nové bezpečnostní standardy. V konečném důsledku vidí éru kryptoměn jako mechanismus, kde pozdní investoři z řad běžných lidí pouze převedli své úspory k bohatším hráčům.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472288017": {
     "entry_id": 5472288017,
     "published_at": "2026-12-06T21:01:33Z",
@@ -16073,7 +16060,7 @@
     "first_seen_at": "2026-12-13T12:35:42.509947Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/13/morti-esplosione-serbia/",
-    "title_orig": "I morti nell’esplosione della fabbrica di esplosivi in Serbia sono saliti a 13",
+    "title_orig": "I morti nell’esplosione della fabbrica di esplosivi in Serbia sono saliti a 14",
     "title_cs": "Počet mrtvých při výbuchu v továrně na výbušniny v Srbsku vzrostl na 13",
     "summary_cs": "Bilance obětí sobotního výbuchu v srbské továrně na výbušniny Prva Iskra ve městě Barič se zvýšila na 13 mrtvých, přičemž počet zraněných dosahuje 1 770 osob. Dvě další oběti byly nalezeny v troskách domů v bezprostřední blízkosti areálu, který exploze téměř srovnala se zemí. Podnik má zásadní význam pro srbský vojenský průmysl, jelikož se již 90 let specializuje na výrobu látek pro bomby a náboje. Tlaková vlna byla tak silná, že v okruhu několika kilometrů zdemolovala budovy a vytloukla okna škol, kostelů i obchodů. Incident vyvolává otázky o bezpečnosti provozu, který se nachází uprostřed obytné zástavby sedmitisícového města.",
     "category": "Ekonomie & Geopolitika",
@@ -16480,6 +16467,32 @@
     "title_cs": "Jak se v roce 1988 obyčejné Tu-155 proměnilo v létající termosku na vodík",
     "summary_cs": "V roce 1988 se sovětský letoun Tu-155 stal prvním dopravním letadlem na světě, které vzlétlo s pohonem na kapalný vodík. Namísto sedadel v zadní části kabiny byl instalován obří izolovaný rezervoár udržující palivo při extrémní teplotě -253 °C. Vývoj motoru probíhal v Kujbyševě pod vedením expertů, kteří dříve pracovali na pohonných jednotkách pro měsíční rakety. Přestože Airbus plánuje nasazení vodíkových letadel až po roce 2040, tento experimentální stroj již před téměř čtyřiceti lety úspěšně řešil problémy s vypařováním paliva a rizikem požáru. Po testech s vodíkem byl letoun upraven na pohon zemním plynem, se kterým doletěl až do Nice, sériové výroby se však nikdy nedočkal.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479333457": {
+    "entry_id": 5479333457,
+    "published_at": "2026-12-13T18:28:41Z",
+    "first_seen_at": "2026-12-13T19:27:03.234688Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/situazione-evacuati-esplosione-serbia/",
+    "title_orig": "Dove sono andate le 6mila persone evacuate in Serbia dopo l’esplosione",
+    "title_cs": "Kam odešlo 6 tisíc lidí evakuovaných v Srbsku po výbuchu",
+    "summary_cs": "Většina z 6 000 osob, které byly nuceny opustit své domovy v důsledku výbuchu v Srbsku, nalezla dočasné útočiště u svých příbuzných a přátel. Pro ty, kteří tuto možnost neměli, byly připraveny náhradní ubytovací kapacity, přičemž stovky evakuovaných budou převezeny do prostor Bělehradského veletrhu. Tato rozsáhlá evakuace vyžadovala rychlou koordinaci humanitární pomoci a logistické zajištění nouzového ubytování pro velký počet postižených obyvatel. Text se zaměřuje na okamžitou reakci a rozmístění evakuovaných osob bezprostředně po incidentu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479335771": {
+    "entry_id": 5479335771,
+    "published_at": "2026-12-13T18:39:21Z",
+    "first_seen_at": "2026-12-13T19:27:03.234688Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/ciencia/tabla-periodica-elementos-extincion.html",
+    "title_orig": "La tabla periódica de los elementos en extinción",
+    "title_cs": "Periodická tabulka ohrožených prvků",
+    "summary_cs": "Americká chemická společnost (ACS) sestavila seznam 44 chemických prvků, jejichž zásoby by mohly být v nadcházejících letech ohroženy, což představuje téměř 40 % známého „inventáře“ vesmíru. Ačkoliv atomy těchto prvků nezmizí, problémem je jejich dostupnost a náklady na těžbu. Mezi ohrožené patří například helium, nezbytné pro chlazení magnetické rezonance, nebo indium, které je klíčové pro výrobu dotykových obrazovek a z 90 % se získává jako vedlejší produkt těžby zinku. Dalším kritickým prvkem je fosfor, základní složka hnojiv a DNA, jehož nahrazení je prakticky nemožné. Vědci jako možné řešení navrhují recyklaci, lepší design zařízení pro snazší obnovu materiálů či využívání náhrad, jako jsou uhlíkové nanotrubice, které by mohly snížit spotřebu u 14 kovů.",
+    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   }
