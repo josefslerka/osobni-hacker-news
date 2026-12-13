@@ -1,17 +1,4 @@
 {
-  "5472311989": {
-    "entry_id": 5472311989,
-    "published_at": "2026-12-06T21:52:58Z",
-    "first_seen_at": "2026-12-06T22:25:13.437338Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/aisys/",
-    "title_orig": "The Case for AI Systems Engineering",
-    "title_cs": "Případ pro AI systématické inženýrství",
-    "summary_cs": "Obor AI inženýrství se nachází ve fázi, kdy navzdory obrovskému mediálnímu zájmu a nárůstu počtu inženýrů na jeden milion chybí širší ekonomický dopad, přičemž instituce jako Goldman Sachs odhadují příspěvek AI k HDP v roce 2026 na pouhých 0,1 %. Autor navrhuje přechod k „AI systématickému inženýrství“ založeném na identifikaci a prolamování čtyř základních omezení: inteligence, efektivity (náklady a čas), kontextu a propustnosti (výpočetní infrastruktura). Aplikace Goldrattovy teorie omezení na vývoj softwaru ukazuje, že úzkým hrdlem nemusí být jen výpočetní výkon, ale často i firemní politika. Podle Littleova zákona a Kingmanova vzorce může nadměrná produkce kódu a prototypů pomocí LLM vést k nelineárnímu nárůstu doby cyklu a zahlcení rozpracované výroby. Cesta k vyšší produktivitě tak spočívá v cíleném řešení těchto úzkých hrdel místo prostého spoléhání na vyšší inteligenci modelů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472365148": {
     "entry_id": 5472365148,
     "published_at": "2026-12-06T23:45:29Z",
@@ -1490,19 +1477,6 @@
     "title_orig": "Сложная инженерная задача = почти гарантированное отсутствие прибыли",
     "title_cs": "Složitý inženýrský úkol = téměř zaručená absence zisku",
     "summary_cs": "Autor, majitel jednoho z nejstarších studií na zakázkový vývoj v Rusku, přirovnává tento typ podnikání k obchodu s lidmi a vysvětluje jeho problematickou povahu. Vzpomíná na své dětství v Zelenogradu, sovětském „Křemíkovém údolí“, kde pod vlivem otce inženýra propadl technologiím a programování na počítači ZX Spectrum. Text popisuje rané začátky ruského internetu, komunitu v síti Fido a autorovo úsilí přesvědčit okolí o budoucnosti online světa v době, kdy se mu ostatní smáli. Navzdory inženýrské vášni a schopnosti „tvořit magii z ničeho“ upozorňuje na to, že hluboká technická práce se v modelu zakázkového vývoje často neslučuje s finančním profitem.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473336799": {
-    "entry_id": 5473336799,
-    "published_at": "2026-12-06T21:36:35Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1116666/",
-    "title_orig": "Мне грустно об этом говорить, но фронтенд всё",
-    "title_cs": "Je mi smutno to říkat, ale frontend skončil",
-    "summary_cs": "Zkušený vývojář s desetiletou praxí ve frontendu analyzuje úpadek tohoto oboru jako samostatné profese v důsledku rozvoje umělé inteligence. Autor tvrdí, že specifické výhody a rysy, díky kterým si programátoři frontend oblíbili, paradoxně přispívají k jeho postupnému mizení. S nástupem AI nástrojů se mění způsob tvorby uživatelských rozhraní, což vede k tomu, že se hranice profese stírají. Text je reflexí nad transformací celého odvětví vývoje softwaru a upozorňuje na riziko, že tradiční role frontend vývojáře se stane nadbytečnou.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -16503,11 +16477,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/13/goggia-bassino-doppietta-colorado/",
     "title_orig": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del Mondo di sci, in Colorado",
-    "title_cs": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del Mondo di sci, in Colorado",
-    "summary_cs": "",
+    "title_cs": "Sofia Goggia a Marta Bassino obsadily první a druhé místo v superobřím slalomu Světového poháru v Coloradu",
+    "summary_cs": "Italská lyžařka Sofia Goggia zvítězila v prvním superobřím slalomu sezóny 2026-2027 Světového poháru v Beaver Creeku. Úspěch italských barev potvrdila druhým místem Marta Bassino, která na vítězku ztratila pouhých 15 setin sekundy, zatímco třetí příčku obsadila Rakušanka Ariane Rädler. Čtyřiatřicetiletá Goggia vstupovala do závodu jako obhájkyně titulu v této disciplíně. Pro třicetiletou Bassino jde o významný návrat na stupně vítězů, kde v super-G nestála téměř tři roky od února 2024. Její výkon je o to cennější, že v říjnu 2025 utrpěla vážné zranění, které ji na delší dobu vyřadilo ze závodů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479398734": {
     "entry_id": 5479398734,
@@ -16534,5 +16508,31 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
+  },
+  "5479421305": {
+    "entry_id": 5479421305,
+    "published_at": "2026-12-13T11:40:35Z",
+    "first_seen_at": "2026-12-13T22:27:59.660957Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1119488/",
+    "title_orig": "Глазами противника: как в 1997 году без исходников вписали в DOOM2.EXE «картинку в картинке»",
+    "title_cs": "Očima nepřítele: jak v roce 1997 bez zdrojových kódů přidali do DOOM2.EXE funkci „obraz v obraze“",
+    "summary_cs": "V roce 1997 neznámý programátor z postsovětského prostoru dokázal vylepšit kultovní hru Doom II o unikátní funkci „Picture-in-Picture“ bez přístupu k původním zdrojovým kódům. Tato modifikace umožňovala hráčům v režimu deathmatch vidět v malém okně v reálném čase pohled z očí soupeře, včetně jeho zdraví a počtu fragů. Autorovi k tomu stačilo dopsat pouhých 5,4 KB kódu v assembleru přímo do zkompilovaného souboru DOOM2.EXE. Tento technický kousek předběhl svou dobu, neboť nabízel vizuální informace, které standardní radar či stavový řádek neposkytovaly. Úprava dokonce předem ukazovala místo, kde se protivník po smrti znovu narodí.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479421306": {
+    "entry_id": 5479421306,
+    "published_at": "2026-12-13T08:31:08Z",
+    "first_seen_at": "2026-12-13T22:27:59.660957Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1119302/",
+    "title_orig": "Гид по накопителям энергии: Часть I. Гравитация против здравого смысла",
+    "title_cs": "Průvodce úložišti energie: Část I. Gravitace proti zdravému rozumu",
+    "summary_cs": "Lithium-iontové baterie jsou sice ideální pro spotřební elektroniku, ale představují problematické řešení pro stabilizaci celostátních energetických sítí. Hlavními nevýhodami pro masivní nasazení jsou extrémně vysoké náklady na vybudování kapacity schopné napájet velkoměsta, krátká životnost kolem 10–15 let a nutnost využívat vzácné kovy. Inženýři se proto vrací k základním fyzikálním principům a hledají alternativy v oblasti gravitačních či kinetických úložišť. Tato řešení mají být schopna fungovat desítky let a překlenout období bez slunečního svitu a větru, aniž by vyžadovala složité chemické procesy podléhající degradaci. Cílem je vytvořit odolnější fundament pro energetiku budoucnosti.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
