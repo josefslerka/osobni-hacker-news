@@ -15884,5 +15884,70 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5478945630": {
+    "entry_id": 5478945630,
+    "published_at": "2026-12-13T05:55:04Z",
+    "first_seen_at": "2026-12-13T07:30:30.854949Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/le-prime-pagine-di-oggi-4762/",
+    "title_orig": "Le prime pagine di oggi",
+    "title_cs": "Dnešní titulní strany",
+    "summary_cs": "Italský tisk se dnes zaměřuje na tragické následky exploze v srbské továrně na výbušniny a na pokračující vnitřní spory italského středolevého bloku ohledně vojenské podpory Ukrajině. Mezi dalšími tématy rezonuje posun ve vyšetřování vraždy Riccarda Arginta, v souvislosti s níž došlo k dalšímu zatčení. Zprávy pokrývají jak mezinárodní události, tak domácí politickou krizi, která ochromuje spolupráci mezi Demokratickou stranou a Hnutím pěti hvězd. Články reflektují aktuální napětí v evropské i lokální bezpečnosti a politice.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478954076": {
+    "entry_id": 5478954076,
+    "published_at": "2026-12-13T07:00:05Z",
+    "first_seen_at": "2026-12-13T07:30:30.854949Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/episodes/la-campagna-con-i-droni-esplosivi-contro-le-gang-di-haiti/",
+    "title_orig": "La campagna con i droni esplosivi contro le gang di Haiti",
+    "title_cs": "La campagna con i droni esplosivi contro le gang di Haiti",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5478954835": {
+    "entry_id": 5478954835,
+    "published_at": "2026-12-13T07:05:00Z",
+    "first_seen_at": "2026-12-13T07:30:30.854949Z",
+    "source_name": "Noahpinion (Noah Smith)",
+    "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
+    "title_orig": "What’s the purpose of banning Chinese cars?",
+    "title_cs": "Jaký je účel zákazu čínských automobilů?",
+    "summary_cs": "Americká Sněmovna reprezentantů schválila legislativu, která by na 15 let zakázala dovoz, prodej i výrobu čínských automobilů v USA, včetně vozů jako BYD a Geely. Hlavním argumentem pro tento krok je ochrana domácího automobilového průmyslu před čínskými dotacemi, které podle odhadů dosahují více než 4 % čínského HDP a vedou k nadprodukci. Zastánci zákazu, včetně velkých amerických automobilek a odborů, varují, že bez těchto opatření by čínská konkurence zlikvidovala americkou „Velkou trojku“. Dalším důležitým faktorem je národní bezpečnost, neboť existují obavy z masového sledování občanů USA prostřednictvím dat z elektromobilů nebo rizika dálkového vyřazení vozidel z provozu v případě konfliktu. Ačkoliv jsou bezpečnostní rizika teoreticky řešitelná audity, politický tlak na ochranu pracovních míst činí ze zákazu v podstatě nevyhnutelný krok.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478961666": {
+    "entry_id": 5478961666,
+    "published_at": "2026-12-13T07:26:22Z",
+    "first_seen_at": "2026-12-13T07:30:30.854949Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/le-trattative-per-il-programma-del-centrosinistra-si-sono-incartate-sullucraina/",
+    "title_orig": "Le trattative per il programma del centrosinistra si sono incartate sull’Ucraina",
+    "title_cs": "Jednání o programu středolevého bloku uvázla na otázce Ukrajiny",
+    "summary_cs": "Sobotní schůzka mezi italskou Demokratickou stranou (PD) a Hnutím pěti hvězd (M5S) skončila neúspěchem kvůli hlubokým neshodám ohledně dalšího postupu v otázce Ukrajiny. Všechna vyjednávání o společném programu pro středolevou koalici jsou v tuto chvíli pozastavena. Text zdůrazňuje, že mezi oběma klíčovými subjekty přetrvává příliš velká názorová vzdálenost, což znemožňuje dosažení shody na budoucím směřování bloku. Aktuálně není jasné, kdy a zda budou rozhovory o spolupráci pokračovat.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478961667": {
+    "entry_id": 5478961667,
+    "published_at": "2026-12-13T07:20:15Z",
+    "first_seen_at": "2026-12-13T07:30:30.854949Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/canada-india-accordo-commerciale/",
+    "title_orig": "Canada e India hanno annunciato un grosso accordo commerciale",
+    "title_cs": "Canada e India hanno annunciato un grosso accordo commerciale",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
