@@ -1,17 +1,4 @@
 {
-  "5472288017": {
-    "entry_id": 5472288017,
-    "published_at": "2026-12-06T21:01:33Z",
-    "first_seen_at": "2026-12-06T21:25:54.048049Z",
-    "source_name": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/open-thread-463",
-    "title_orig": "Open Thread 463",
-    "title_cs": "Otevřené vlákno 463",
-    "summary_cs": "Organizace Our World In Data aktuálně hledá nového autora do svého týmu, přičemž ideální kandidát by měl pravidelně publikovat a disponovat hlubokými akademickými znalostmi. Od uchazečů se vyžaduje schopnost psát pro širokou veřejnost a zkušenost s argumentací založenou na důkazech v širokém spektru témat. Nabízená odměna se pohybuje kolem 100 000 dolarů ročně. Ačkoliv má organizace sídlo ve Velké Británii, je u této pozice umožněna práce na dálku. Text rovněž zmiňuje existenci neoficiálních komunit na platformách Reddit či Discord a možnost placeného předplatného obsahu.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472311989": {
     "entry_id": 5472311989,
     "published_at": "2026-12-06T21:52:58Z",
@@ -16450,8 +16437,8 @@
     "first_seen_at": "2026-12-13T18:31:57.781783Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/13/calcio-mondiali-under-17-italia-vittoria/",
-    "title_orig": "L’Italia ha vinto i Mondiali di calcio Under 17",
-    "title_cs": "L’Italia ha vinto i Mondiali di calcio Under 17",
+    "title_orig": "L’Italia ha vinto i Mondiali di calcio Under 17 per la prima volta",
+    "title_cs": "L’Italia ha vinto i Mondiali di calcio Under 17 per la prima volta",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
@@ -16515,10 +16502,36 @@
     "first_seen_at": "2026-12-13T20:29:52.447677Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/13/goggia-bassino-doppietta-colorado/",
-    "title_orig": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del mondo di sci, in Colorado",
-    "title_cs": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del mondo di sci, in Colorado",
+    "title_orig": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del Mondo di sci, in Colorado",
+    "title_cs": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del Mondo di sci, in Colorado",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5479398734": {
+    "entry_id": 5479398734,
+    "published_at": "2026-12-13T20:41:24Z",
+    "first_seen_at": "2026-12-13T21:28:13.526072Z",
+    "source_name": "The Counterfactual (Sean Trott)",
+    "url": "https://seantrott.substack.com/p/on-speaking-for-thinking",
+    "title_orig": "On “speaking for thinking”",
+    "title_cs": "O „mluvení pro myšlení“",
+    "summary_cs": "Článek zkoumá hypotézu, zda se při mluvení občas neřídíme spíše vnitřní logikou jazykových statistik než předem připraveným záměrem. Autor tuto intuici nazvanou „mluvení pro myšlení“ staví do kontrastu se standardním dopředným modelem produkce řeči, kde mluvčí nejprve zakóduje neverbální zprávu do gramatických a fonologických struktur. Zatímco standardní modely uznávají roli okamžité dostupnosti slov a konstrukcí, autor naznačuje, že v určitých situacích může být samotný význam konstruován až aktem mluvení. Text odkazuje na dřívější koncept Dana Slobina „myšlení pro mluvení“, který popisuje, jak nás specifika konkrétního jazyka nutí vnímat určité rysy světa na úkor jiných. Výzkum se snaží tuto subjektivní intuici operacionalizovat a odlišit od stávajících teorií kognice a jazyka.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479400626": {
+    "entry_id": 5479400626,
+    "published_at": "2026-12-12T09:27:38Z",
+    "first_seen_at": "2026-12-13T21:28:13.526072Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1119196/",
+    "title_orig": "Торвальдс призвал ввести ограничение на длину «безумных» и «глупых» имён файлов и каталогов в Linux",
+    "title_cs": "Торвальдс призвал ввести ограничение на длину «безумных» и «глупых» имён файлов и каталогов в Linux",
+    "summary_cs": "",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
   }
