@@ -1,30 +1,4 @@
 {
-  "5472095611": {
-    "entry_id": 5472095611,
-    "published_at": "2026-12-06T15:23:42Z",
-    "first_seen_at": "2026-12-06T16:25:28.226338Z",
-    "source_name": "Grasping Reality (Brad DeLong)",
-    "url": "https://braddelong.substack.com/p/the-polish-post-communist-economic",
-    "title_orig": "The Polish Post-Communist Economic Miracle: CHART OF THE DAY",
-    "title_cs": "Polský postkomunistický hospodářský zázrak: GRAF DNE",
-    "summary_cs": "Polsko zaznamenalo od pádu komunismu mimořádný ekonomický růst, kdy průměrné roční tempo přesahovalo 3,5 % a HDP na obyvatele dosáhlo v roce 2021 výše 48 000 USD (v paritě kupní síly). Pro srovnání, v roce 1990 bylo HDP na obyvatele v Rusku 2,5krát vyšší než v Polsku, zatímco dnes je ruské HDP bez započtení těžby surovin pouze 35 000 USD. Za úspěchem stojí kombinace institucionálních reforem Leszka Balcerowicze, investic do vzdělávání a efektivního zapojení do evropských dodavatelských řetězců. Polsko těžilo z otevřenosti trhu a z egalitářské společnosti, která po válce a komunismu nekladla odpor liberálním změnám. Klíčovým faktorem byla podle ekonoma Rüdiho Dornbusche také geografická blízkost k západním trhům, umožňující snadnou logistiku.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5472097906": {
-    "entry_id": 5472097906,
-    "published_at": "2026-12-06T15:15:57Z",
-    "first_seen_at": "2026-12-06T16:25:28.226338Z",
-    "source_name": "Tech Policy Press",
-    "url": "https://techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional",
-    "title_orig": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws are Optional",
-    "title_cs": "Jensen Huang říká nahlas to, co se jen šušká: V Silicon Valley jsou zákony volitelné",
-    "summary_cs": "Generální ředitel společnosti Nvidia Jensen Huang během slyšení v bankovním výboru Senátu přiznal, že firmě trvalo několik let, než si uvědomila nutnost plně dodržovat zákony o kontrole exportu. Toto vyjádření přichází v souvislosti s podezřením na nelegální vývoz čipů do Číny a Huangovými dřívějšími odmítavými postoji k obavám zákonodárců. Text poukazuje na širší fenomén v Silicon Valley, kde se lídři jako Elon Musk nebo zástupci společnosti Meta chovají, jako by zákony byly druhořadé, pokud pokuty nepřevýší zisky. Huangovi v jeho situaci údajně pomohla intervence Donalda Trumpa, který ujistil správní radu Nvidia, že Huang nebude stíhán. Navzdory politické ochraně však společnost čelí vyšetřování ze strany kalifornského generálního prokurátora a možným žalobám investorů kvůli údajnému klamání ohledně pašování čipů.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472108205": {
     "entry_id": 5472108205,
     "published_at": "2026-12-06T15:47:24Z",
@@ -16324,6 +16298,32 @@
     "title_cs": "Kontroverzní neuznaný gól Říma v derby",
     "summary_cs": "V ostře sledovaném římském derby zvítězila Lazio nad AS Řím v poměru 2:1 a upevnila si tak vedoucí pozici v tabulce. Hlavním tématem diskusí se stal neuznaný gól Matiase Souleho ze 47. minuty, který mohl průběh zápasu zásadně ovlivnit. Rozhodčí Fabio Maresca branku odvolal kvůli předchozí hře rukou Paula Dybaly, ačkoliv se mezitím míče dotkl obránce Lazia Oliver Provstgaard. Maresca vyhodnotil, že dotyk obránce nezahájil novou akci a oba momenty byly součástí stejného řetězce událostí. Trenér AS Řím Gianpiero Gasperini proti verdiktu ostře protestoval, za což byl v průběhu utkání vyloučen.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479213553": {
+    "entry_id": 5479213553,
+    "published_at": "2026-12-13T15:08:35Z",
+    "first_seen_at": "2026-12-13T15:28:21.956822Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/yair-lapid-ministro-esteri-israele-sofferenza-gaza-tragedia-umana/",
+    "title_orig": "Per il nuovo ministro degli Esteri israeliano a Gaza è in corso «una tragedia umana»",
+    "title_cs": "Per il nuovo ministro degli Esteri israeliano a Gaza è in corso «una tragedia umana»",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5479215883": {
+    "entry_id": 5479215883,
+    "published_at": "2026-12-13T14:45:13Z",
+    "first_seen_at": "2026-12-13T15:28:21.956822Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models",
+    "title_orig": "Researchers Map the Human Rights Risks of Large Language Models",
+    "title_cs": "Vědci mapují lidskoprávní rizika velkých jazykových modelů",
+    "summary_cs": "Zpráva Human Rights Center na Kalifornské univerzitě v Berkeley analyzuje dopady velkých jazykových modelů (LLM) na právo, žurnalistiku a vzdělávání na základě rozhovorů s 56 experty ze 24 zemí. Ačkoliv AI může zlepšit přístup ke spravedlnosti a pomoci vytíženým redakcím, autoři varují před riziky v oblasti rovnosti, přístupu k informacím a především svobody myšlení. Betsy Popken zdůrazňuje hrozbu kognitivního úpadku u mladých profesionálů, kteří kvůli nadměrnému používání AI při rešerších či psaní smluv nemusí plně rozvinout své odborné dovednosti a úsudek. Výzkum se záměrně zaměřuje na každodenní dopady běžného užívání technologie namísto spekulativních existenčních hrozeb v daleké budoucnosti. Metodologie studie kombinuje kvalitativní rozhovory s praktiky i experty a aplikuje rámce OSN pro lidská práva na technické hodnocení modelů.",
+    "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
   }
