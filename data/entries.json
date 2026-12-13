@@ -1065,19 +1065,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473128196": {
-    "entry_id": 5473128196,
-    "published_at": "2026-12-06T23:00:00Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/6ba2817d7abc4ea371388f84731ffab6/",
-    "title_orig": "Evening Post, le storie di oggi",
-    "title_cs": "Evening Post, le storie di oggi",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
-  },
   "5473137416": {
     "entry_id": 5473137416,
     "published_at": "2026-12-07T17:33:12Z",
@@ -1662,19 +1649,6 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
-  },
-  "5473368705": {
-    "entry_id": 5473368705,
-    "published_at": "2026-12-06T23:00:00Z",
-    "first_seen_at": "2026-12-07T22:26:03.118458Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/a43da15bd6af59d9a1110ef8cc2a8fcd/",
-    "title_orig": "Le canzoni",
-    "title_cs": "Le canzoni",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
   },
   "5473383168": {
     "entry_id": 5473383168,
@@ -16503,11 +16477,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/articles/1119196/",
     "title_orig": "Торвальдс призвал ввести ограничение на длину «безумных» и «глупых» имён файлов и каталогов в Linux",
-    "title_cs": "Торвальдс призвал ввести ограничение на длину «безумных» и «глупых» имён файлов и каталогов в Linux",
-    "summary_cs": "",
+    "title_cs": "Torvalds vyzval k omezení délky „šílených“ a „hloupých“ názvů souborů a adresářů v Linuxu",
+    "summary_cs": "Linus Torvalds v souvislosti s opravami subsystému FUSE pro jádro Linux 7.4 apeluje na zavedení rozumných limitů pro délku názvů souborů a složek. Tyto úpravy řeší technické potíže, které nastávají při vypisování seznamů souborů v situacích, kdy jsou použity extrémně dlouhé názvy. Torvalds označil současnou existenci těchto neúměrně dlouhých pojmenování za šílenou a hloupou. Snahou je předejít komplikacím v souborových systémech a zajistit stabilnější chování jádra.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479421305": {
     "entry_id": 5479421305,
