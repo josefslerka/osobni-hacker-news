@@ -1,30 +1,4 @@
 {
-  "5472019072": {
-    "entry_id": 5472019072,
-    "published_at": "2026-12-06T12:58:28Z",
-    "first_seen_at": "2026-12-06T20:12:49.957590Z",
-    "source_name": "ChinaTalk (Jordan Schneider)",
-    "url": "https://www.chinatalk.media/p/booktalk-the-social-history-of-the",
-    "title_orig": "BookTalk: The Social History of the Machine Gun",
-    "title_cs": "BookTalk: Sociální dějiny kulometu",
-    "summary_cs": "Nová série BookTalk analyzuje starší knihy v kontextu současného vývoje AI, přičemž první díl se věnuje dílu „The Social History of the Machine Gun“ od Johna Ellise z roku 1975. Diskuse zdůrazňuje tragickou ironii technologického pokroku, kdy byl kulomet původně prezentován jako prostředek k zefektivnění a paradoxně i k záchraně životů, aby se nakonec stal nástrojem masového vraždění v první světové válce. Autoři upozorňují na historickou neschopnost vojenských institucí pochopit transformační sílu nové technologie, což vedlo k úmrtí přibližně deseti milionů vojáků. Text nachází paralely mezi tehdejším selháním představivosti a dnešními snahami o uchopení dopadů umělé inteligence. Kniha také popisuje mechanizaci amerického zbrojního průmyslu v 19. století a to, jak ideologie průmyslové revoluce formovala vnímání kulometu jako „humanitárního pokroku“.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5472039032": {
-    "entry_id": 5472039032,
-    "published_at": "2026-12-06T13:23:05Z",
-    "first_seen_at": "2026-12-06T14:26:12.158356Z",
-    "source_name": "Tech Policy Press",
-    "url": "https://techpolicy.press/researchers-say-propaganda-doesnt-have-to-persuade-to-work",
-    "title_orig": "Researchers Say Propaganda Doesn't Have to Persuade to Work",
-    "title_cs": "Vědci tvrdí, že propaganda nemusí přesvědčovat, aby fungovala",
-    "summary_cs": "Ruské vlivové operace, jako je kampaň Storm-1516, se v současnosti nezaměřují primárně na změnu přesvědčení lidí, ale na ovlivnění témat, o nichž se diskutuje. Výzkumníci z Clemson University v nové studii publikované v PNAS změřili dopad tzv. praní narativů (narrative laundering), kdy jsou vykonstruované příběhy o ukrajinském prezidentu Zelenském šířeny přes influencery do organické diskuse. Analýza 11 narativů, včetně lživých tvrzení o nákupu luxusního vozu Bugatti Tourbillon či vily v Egyptě, ukázala, že tyto dezinformace tvořily v průměru 8 % veškeré konverzace o Zelenském na síti X v týdnu po jejich vypuštění. Cílem této strategie je podle autorů ovlivnit tvůrce politik tím, že se vytvoří zdání, o co se veřejnost zajímá, spíše než snaha o přímou změnu názorů jednotlivců.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472054325": {
     "entry_id": 5472054325,
     "published_at": "2026-12-06T14:07:31Z",
@@ -7900,19 +7874,6 @@
     "title_cs": "Tři zkušenosti, ze kterých jsem se nic nenaučil",
     "summary_cs": "Autor reflektuje tři životní oblasti – cestování, užívání psychedelik a rodičovství – a dochází k závěru, že mu nepřinesly očekávaný hluboký osobní rozvoj ani změnu postojů. Navzdory návštěvě čtyřiceti zemí a dlouhodobému pobytu v Irsku a Japonsku autor nepociťuje, že by mu cestování odhalilo nezprostředkovatelnou pravdu o lidstvu; jedinou výjimkou byly silné emoce při charitativních misích na Haiti. Podobně u psychedelik popisuje vizuální halucinace v podobě spirál, které mu však neposkytly žádný mystický vhled ani motivaci ke změně životního stylu. V případě otcovství autor odmítá klišé o okamžitém nalezení smyslu života a konstatuje, že jeho city k dětem i politické názory přesně odpovídají racionálním modelům, které si vytvořil už dříve.",
     "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5475847757": {
-    "entry_id": 5475847757,
-    "published_at": "2026-12-06T13:01:30Z",
-    "first_seen_at": "2026-12-10T03:35:31.336301Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1086856/",
-    "title_orig": "Короткомензурная электрогитара Jackson JS Series RR Minion JS1X",
-    "title_cs": "Elektrická kytara s krátkou menzurou Jackson JS Series RR Minion JS1X",
-    "summary_cs": "Elektrická kytara Jackson JS Series RR Minion JS1X je i přes svou menší velikost plnohodnotným hudebním nástrojem vhodným pro metalové žánry. Nabízí výbornou hratelnost, která umožňuje pohodlné hraní doprovodných riffů i rychlých sól. Přestože jde o kvalitní kus, po několika měsících intenzivního používání se u nástroje objevily technické problémy vyžadující opravu. Článek se podrobně zaměřuje na konstrukční detaily této kytary a řešení vzniklých potíží.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -16191,11 +16152,11 @@
     "source_name": "ChinaTalk (Jordan Schneider)",
     "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
     "title_orig": "The Maginot Trap of Nuclear AI",
-    "title_cs": "The Maginot Trap of Nuclear AI",
-    "summary_cs": "",
+    "title_cs": "Maginotova past jaderné AI",
+    "summary_cs": "Vojenské plánování často trpí tzv. Maginotovou pastí, kdy se stratégové fixují na nové technologie, ale přehlížejí, jak tyto nástroje oživují staré taktiky. Historickým příkladem je pád Francie v roce 1940, kdy Němci pomocí tanků a rádia obklíčili pevnosti cestou, kterou Francouzi považovali za neprostupnou. Podobný vzorec se opakuje u kybernetických útoků a dronů, které místo sci-fi scénářů přinesly renesanci špionáže a zákopové války. V současnosti hrozí stejné riziko u umělé inteligence v jaderném sektoru, kde pozornost k autonomii zbraní může zastínit návrat starých strategických hrozeb.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479107744": {
     "entry_id": 5479107744,
@@ -16203,7 +16164,7 @@
     "first_seen_at": "2026-12-13T12:35:42.509947Z",
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/paulina-zagorska-konsumpcja-albo-wspolnota-jak-oddalismy-zycie-promocjom",
-    "title_orig": "Paulina Zagórska: konsumpcja albo wspólnota. Jak oddaliśmy życie promocjom",
+    "title_orig": "Gdybyśmy nawet dzisiaj skończyli produkować ubrania, mielibyśmy co nosić przez kolejne 200 lat",
     "title_cs": "Paulina Zagórska: konzum nebo komunita. Jak jsme odevzdali život slevám",
     "summary_cs": "Paulina Zagórska v rozhovoru pro OKO.press tvrdí, že současná společnost je silná v roli spotřebitelů, ale selhává jako společenství občanů. Podle ní máme tendenci delegovat řešení všech problémů na trh, což mylně považujeme za projev vlastní vynalézavosti. Kultura a filozofie vybudovaná kolem konzumerismu lidi odrazuje od společného jednání a oslabuje komunitní vazby. Autorka kritizuje způsob, jakým jsme podřídili své životy tržním mechanismům a slevovým akcím na úkor občanské angažovanosti.",
     "category": "Média & Dezinformace",
@@ -16246,6 +16207,71 @@
     "title_cs": "Z továrny na výbušniny u Bělehradu nezbylo téměř nic",
     "summary_cs": "Den po ničivém výbuchu v továrně na výbušniny u Bělehradu ukazují fotografie a videa z místa neštěstí naprostou zkázu. Z výrobního areálu zbyly pouze hromady sutin a okolní budovy v okruhu několika kilometrů jsou značně poškozené. Katastrofa zasáhla široké okolí a zanechala po sobě rozsáhlé materiální škody na civilních objektech.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479123912": {
+    "entry_id": 5479123912,
+    "published_at": "2026-12-13T12:21:03Z",
+    "first_seen_at": "2026-12-13T13:28:50.422471Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255576/hackers-dringen-binnen-bij-drie-franse-ministeries.html",
+    "title_orig": "Hackers dringen binnen bij drie Franse ministeries",
+    "title_cs": "Hackeři pronikli do tří francouzských ministerstev",
+    "summary_cs": "Francouzská ministerstva hospodářství a financí, práce a zdravotnictví se stala terčem úspěšného kybernetického útoku. U rezortu financí zneužili útočníci konkrétní zranitelnost v softwaru společnosti Microsoft, aby získali přístup do systémů. V současné době úřady prověřují rozsah škod, přičemž zatím není potvrzeno, zda došlo k odcizení citlivých dat. Útok zdůrazňuje přetrvávající rizika v zabezpečení klíčových státních institucí.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479136138": {
+    "entry_id": 5479136138,
+    "published_at": "2026-12-13T13:00:31Z",
+    "first_seen_at": "2026-12-13T13:28:50.422471Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/castelvolturno-destra-volturno-migranti/",
+    "title_orig": "Una giornata nel quartiere più difficile di Castel Volturno",
+    "title_cs": "Jeden den v nejtěžší čtvrti Castel Volturno",
+    "summary_cs": "Italská čtvrť v Castel Volturno se stala domovem pro tisíce migrantů z Afriky, kteří zde přežívají v extrémních a nelegálních podmínkách. Téměř veškerá zástavba a infrastruktura v této oblasti je nepovolená a vznikla bez oficiálního plánování. Atmosféru místa dokresluje i neformální místopis, kde se hlavní ulice nazývají Buffalo Road a Azonto Road. Text přibližuje každodenní realitu v lokalitě, která je považována za jednu z nejproblematičtějších v regionu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479139458": {
+    "entry_id": 5479139458,
+    "published_at": "2026-12-13T12:49:49Z",
+    "first_seen_at": "2026-12-13T13:28:50.422471Z",
+    "source_name": "Volksverpetzer (DE)",
+    "url": "https://volksverpetzer.de/aktuelles/afd-regierung-nicht-akzeptieren/",
+    "title_orig": "Ich muss und ich werde bei einer AfD-Regierung nicht „gelassen“ bleiben!",
+    "title_cs": "Ich muss und ich werde bei einer AfD-Regierung nicht „gelassen“ bleiben!",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5479146531": {
+    "entry_id": 5479146531,
+    "published_at": "2026-12-13T13:03:43Z",
+    "first_seen_at": "2026-12-13T13:28:50.422471Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/pacjenci-trafiali-do-szpitala-co-26-sekund-rosnie-liczba-ofiar-eksplozji-w-bariczu",
+    "title_orig": "Pacjenci trafiali do szpitala co 26 sekund. Rośnie liczba ofiar eksplozji w Bariczu",
+    "title_cs": "Pacienti přicházeli do nemocnice každých 26 sekund. Počet obětí výbuchu v Bariczu roste",
+    "summary_cs": "V polském městečku Baricz došlo k masivní explozi, která si vyžádala hospitalizaci více než 1727 osob a obec prakticky srovnala se zemí. Podle záchranných složek přicházeli zranění do nemocnic v extrémním tempu jednoho pacienta každých 26 sekund. Hasiči sice zabránili katastrofě ještě nepředstavitelnějších rozměrů, město je však zdevastované. Vyšetřovatelé v současné době intenzivně pátrají po příčinách neštěstí a v rámci šetření nevylučují ani možnost úmyslné sabotáže.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479147471": {
+    "entry_id": 5479147471,
+    "published_at": "2026-12-09T09:01:33Z",
+    "first_seen_at": "2026-12-13T13:28:50.422471Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/ruvds/articles/1116682/",
+    "title_orig": "RAG нашёл упавший сервис, но не смог найти ответственного",
+    "title_cs": "RAG našel nefunkční službu, ale nedokázal najít odpovědnou osobu",
+    "summary_cs": "Implementace systému RAG při analýze incidentu INC-417 selhala v dohledání týmového lídra odpovědného za nefunkční službu price-cache. Problém spočívá v tom, že informace v korporátních wiki systémech jsou často rozprostřeny v několika dokumentech, přičemž standardní vektorové vyhledávání obvykle najde pouze první dokument v řetězci. Autor otestoval pět různých přístupů, včetně hybridního vyhledávání a agentů s dlouhým kontextem, na databázi 69 stránek. Přestože výsledky byly podobné, každý z testovaných modelů vykazoval odlišné typy chyb při pokusu o logické propojení informací mezi stránkami. Experiment ukazuje limity současných RAG systémů při řešení úloh vyžadujících vícestupňové dohledávání informací.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
