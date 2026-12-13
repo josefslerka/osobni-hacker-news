@@ -1806,19 +1806,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473336793": {
-    "entry_id": 5473336793,
-    "published_at": "2026-12-05T23:29:30Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1116426/",
-    "title_orig": "Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D‑сканер для Galaxy S25 Ultra",
-    "title_cs": "Samsungu, proč jsi před námi schoval LiDAR? Jak jsem napsal vlastní 3D skener pro Galaxy S25 Ultra",
-    "summary_cs": "Majitel smartphonu Samsung Galaxy S25 Ultra se rozhodl odemknout skrytý potenciál laserového dálkoměru, který výrobce standardně využívá pouze pro zrychlení ostření fotoaparátu. Autor zjistil, že vestavěný LiDAR dokáže měřit vzdálenosti v 64 směrech současně, což představuje ideální základ pro kapesní 3D skener. Přestože Samsung možnosti tohoto hardwaru před uživateli a vývojáři skrývá, autorovi se podařilo k datům přistoupit i bez oprávnění root. Cílem projektu bylo vytvořit software schopný transformovat laserová měření do plnohodnotných trojrozměrných modelů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473336795": {
     "entry_id": 5473336795,
     "published_at": "2026-12-07T07:02:45Z",
@@ -15843,6 +15830,45 @@
     "title_cs": "Autoreferenční konstrukce z Lega, která dosáhne velikosti vesmíru za 84 sekund",
     "summary_cs": "Hypnotický animovaný GIF zobrazující autoreferenční kostku Lego ilustruje fascinující sílu exponenciálního růstu. Jelikož se kostka v každém cyklu zvětší desetinásobně v každém ze tří rozměrů, její objem se znásobí tisíckrát. Standardní kostka 2x2 o objemu přibližně 2,56 cm³ by při délce cyklu 2,94 sekundy dosáhla objemu pozorovatelného vesmíru, který činí 3,5 × 10^80 metrů krychlových, za pouhých 84,4 sekundy. Tento teoretický model však naráží na fyzikální limity, kdy by se již při 12. opakování okraje kostky musely pohybovat osmkrát rychleji než světlo a při 14. opakování by se objekt zhroutil do černé díry. Autor podotýká, že k dokončení 19. cyklu by bylo zapotřebí více běžné hmoty, než kolik jí v celém pozorovatelném vesmíru vůbec existuje.",
     "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478778956": {
+    "entry_id": 5478778956,
+    "published_at": "2026-12-06T08:00:08Z",
+    "first_seen_at": "2026-12-13T00:55:36.736496Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/selectel/articles/1115594/",
+    "title_orig": "ПК Amstrad PCW 8256 из 1985-го и 3D‑принтер: новый поход на испанскую барахолку",
+    "title_cs": "PC Amstrad PCW 8256 z roku 1985 a 3D tiskárna: nová výprava na španělský bleší trh",
+    "summary_cs": "Reportáž popisuje nálezy historické i moderní techniky na španělském bleším trhu. Autorovi se podařilo objevit počítač Amstrad PCW 8256 z roku 1985, který byl nabízen v kompletním setu s původní klávesnicí a tiskárnou. Tento model využívá specifické třípalcové diskety Amsoft, na které autor narazil již při své předchozí návštěvě. Kromě historického počítače byly na trhu k dostání také dvě filmové zrcadlovky, několik mixážních pultů a moderní 3D tiskárna značky Artillery. 3D tiskárna se nacházela v neobvyklém sousedství mezi kuchyňskými spotřebiči a krabicemi.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478797376": {
+    "entry_id": 5478797376,
+    "published_at": "2026-12-13T00:21:00Z",
+    "first_seen_at": "2026-12-13T00:55:36.736496Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/seguridad/certbot-robot-cerraduras-webs.html",
+    "title_orig": "Certbot, el robot que está «cambiando las cerraduras» a 50 millones de webs",
+    "title_cs": "Certbot, el robot que está «cambiando las cerraduras» a 50 millones de webs",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5478798447": {
+    "entry_id": 5478798447,
+    "published_at": "2026-12-11T17:33:50Z",
+    "first_seen_at": "2026-12-13T00:55:36.736496Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1119098/",
+    "title_orig": "Как журнал Q1 опубликовал плагиат моей работы",
+    "title_cs": "Jak časopis Q1 publikoval plagiát mé práce",
+    "summary_cs": "Autor podal čtyři stížnosti k organizaci IEEE poté, co v prestižním časopise kategorie Q1 objevil plagiát své vlastní vědecké práce týkající se metaheuristiky a algoritmu ELENA. Původní práce vyšla jako preprint v lednu 2025 a následně v časopise Evolutionary Intelligence, avšak v nedávném článku v IEEE Open Journal of the Communications Society jiní autoři popsali autorovu metodologii téměř doslovně a prohlásili ji za svůj vlastní nový vynález. Žalobce na tento případ upozornili kolegové, kteří si všimli nápadné shody mezi oběma publikacemi. Text poukazuje na závažné porušení akademické etiky v periodiku s vysokým hodnocením.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
