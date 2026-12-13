@@ -1,17 +1,4 @@
 {
-  "5471796081": {
-    "entry_id": 5471796081,
-    "published_at": "2026-12-06T05:37:01Z",
-    "first_seen_at": "2026-12-06T06:33:42.890848Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-    "title_orig": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-    "title_cs": "Top 100 vědeckých prací roku 2026 – Náhled na NeurIPS 2026 s alphaXiv",
-    "summary_cs": "Tým alphaXiv představil výběr nejvýznamnějších vědeckých prací v oblasti umělé inteligence pro rok 2026, kterému dominují témata rekurzivních jazykových modelů a inovací v post-trainingu. Práce „Recursive Language Models“ umožňuje modelům rozdělit dlouhé prompty na části a využít více výpočetního výkonu na složité úseky. Studie „Finetuning with Sampling“ zkoumá limity ladění modelů pomocí expertních příkladů upravených tak, aby odpovídaly přirozenému výstupu modelu. V oblasti otevřených modelů vzbudil pozornost DeepSeek-V4.1-Flash díky své architektuře kodéru-dekodéru a výrazně menší KV cache. Pozornost byla věnována také bezpečnosti, například v testu „Dead Salmons“ pro interpretabilitu nebo u studie „Mind Viruses“ o šíření myšlenek mezi agenty se sdílenou pamětí.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5471845723": {
     "entry_id": 5471845723,
     "published_at": "2026-12-06T07:45:18Z",
@@ -15845,5 +15832,57 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": false
+  },
+  "5478929911": {
+    "entry_id": 5478929911,
+    "published_at": "2026-12-13T06:00:00Z",
+    "first_seen_at": "2026-12-13T06:40:05.240239Z",
+    "source_name": "El Orden Mundial (ES)",
+    "url": "https://elordenmundial.com/entrevista-roberto-saviano-mafia-italia-crimen-organizado-narcotrafico-espana/",
+    "title_orig": "“Madrid es la bolsa de la cocaína, donde se fija el precio”: Roberto Saviano",
+    "title_cs": "“Madrid es la bolsa de la cocaína, donde se fija el precio”: Roberto Saviano",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5478933136": {
+    "entry_id": 5478933136,
+    "published_at": "2026-12-13T05:58:10Z",
+    "first_seen_at": "2026-12-13T06:40:05.240239Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/prawo-bestii-trynkiewicz-w-tle-kamera-patrzy-na-nas",
+    "title_orig": "„Prawo bestii”. Trynkiewicz w tle, kamera patrzy na nas",
+    "title_cs": "„Právo bestie“. Trynkiewicz v pozadí, kamera hledí na nás",
+    "summary_cs": "Čtyřdílný seriál se pokouší vyprávět příběh muže označeného za „bestii“, aniž by z něj vytvořil polskou verzi Hannibala Lectera. Dokumentární přístup se zaměřuje na postavu Trynkiewicze v širším společenském a mediálním kontextu. Text reflektuje způsob, jakým média a veřejnost konstruují obraz zločince. Název „Právo bestie“ odkazuje na vnímání těchto jedinců v právním a morálním systému. Článek pochází ze serveru oko.press a zkoumá hranici mezi informováním a senzacechtivostí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478934853": {
+    "entry_id": 5478934853,
+    "published_at": "2026-12-13T06:08:52Z",
+    "first_seen_at": "2026-12-13T06:40:05.240239Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/domenica-13-dicembre-3/",
+    "title_orig": "Domenica 13 dicembre",
+    "title_cs": "Neděle 13. prosince",
+    "summary_cs": "Položka nabízí průběžně aktualizovaný přehled zpravodajských fotografií z celého světa pořízených v neděli 13. prosince. Obsah se zaměřuje na vizuální dokumentaci aktuálního dění v globálním měřítku. Snímky jsou doplňovány postupně tak, jak přicházejí do redakce. Jde o formát fotogalerie, který zachycuje klíčové momenty dne bez hlubšího textového rozboru. Čtenáři tak získávají bezprostřední obrazový přehled o světových událostech.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5478938264": {
+    "entry_id": 5478938264,
+    "published_at": "2026-12-13T06:27:39Z",
+    "first_seen_at": "2026-12-13T06:40:05.240239Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/13/foto-haiti-gabriele-micalizzi/",
+    "title_orig": "Com’è Haiti oggi, con le foto",
+    "title_cs": "Jak vypadá dnešní Haiti na fotografiích",
+    "summary_cs": "Současná situace na Haiti se vyznačuje extrémní komplexností a všudypřítomným násilím, což zachycují snímky fotografa Gabriele Micalizziho pro server Il Post. Fotografie dokumentují neutěšený stav země, která čelí hluboké krizi. Vizuální svědectví přináší vhled do reality všedního dne obyvatel zasažených nestabilitou. Autor se zaměřuje na syrové zobrazení konfliktů a sociálního rozkladu. Snímky slouží jako připomínka kritické humanitární a bezpečnostní situace v regionu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
