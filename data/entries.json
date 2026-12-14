@@ -1,30 +1,4 @@
 {
-  "5472870344": {
-    "entry_id": 5472870344,
-    "published_at": "2026-12-07T13:00:00Z",
-    "first_seen_at": "2026-12-07T13:28:06.789104Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/lg-energy-cyberattack-factories",
-    "title_orig": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-    "title_cs": "Bateriový gigant LG Energy Solution po kybernetickém útoku, který zastavil výrobu, restartuje některé továrny",
-    "summary_cs": "Jihokorejská společnost LG Energy Solution začala postupně obnovovat provoz ve svých výrobních závodech poté, co byla nucena zastavit produkci po celosvětovém kybernetickém útoku. Incident ochromil výrobní operace firmy po celém světě, což vedlo k dočasnému přerušení dodavatelských řetězců. Společnost nyní pracuje na plném zprovoznění všech systémů, aby minimalizovala dopady na své obchodní partnery. Podrobnosti o rozsahu škod nebo konkrétním původu útoku zatím nebyly plně zveřejněny. Obnova probíhá v několika fázích napříč globální sítí továren.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5472870831": {
-    "entry_id": 5472870831,
-    "published_at": "2026-12-07T12:52:24Z",
-    "first_seen_at": "2026-12-07T13:28:06.789104Z",
-    "source_name": "Tech Policy Press",
-    "url": "https://techpolicy.press/data-centers-deepen-mexicos-dependence-on-fossil-fuels",
-    "title_orig": "Data Centers Deepen Mexico’s Dependence on Fossil Fuels",
-    "title_cs": "Data Centers Deepen Mexico’s Dependence on Fossil Fuels",
-    "summary_cs": "",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": false
-  },
   "5472888702": {
     "entry_id": 5472888702,
     "published_at": "2026-12-07T13:42:22Z",
@@ -1611,19 +1585,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5473730221": {
-    "entry_id": 5473730221,
-    "published_at": "2026-12-07T13:02:34Z",
-    "first_seen_at": "2026-12-08T08:29:50.369792Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1116978/",
-    "title_orig": "Краткий толковый словарь новояза",
-    "title_cs": "Stručný výkladový slovník newspeaku",
-    "summary_cs": "Autor kritizuje současný trend médií a tiskových oddělení velkých IT korporací používat nejasný a matoucí jazyk, který přirovnává k newspeaku. Ironicky podotýká, že zatímco dříve bylo zamlžování faktů odbornou doménou IT komunity, nyní v této disciplíně dominují oficiální zdroje. Text je zasazen do fiktivního rámce reality v Dubaji, kde autor popisuje bizarní události typu „seznámení datacentra s rychle se pohybujícími íránskými molekulami“ nebo zpomalování komunikátorů, aby se vyhnul přímé cenzuře. Článek vybízí k ostražitosti při výkladu pojmů jako „incident“ či „AI“, které jsou často zneužívány k zakrývání skutečného stavu věcí. Cílem je poukázat na narůstající nesrozumitelnost veřejné komunikace v technologickém a politickém sektoru.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473733056": {
     "entry_id": 5473733056,
     "published_at": "2026-12-08T08:00:13Z",
@@ -2063,19 +2024,6 @@
     "title_cs": "Albánie přiznává, že plánovaný resort „poškodil“ chráněnou oblast Zvërnec",
     "summary_cs": "Albánské úřady potvrdily Bernské úmluvě Rady Evropy, že přípravné práce na kontroverzním turistickém resortu spojeném s rodinou Donalda Trumpa způsobily škody v chráněné oblasti Zvërnec. Dokumentace zaslaná mezinárodním orgánům přiznává poškození místní vegetace a přirozeného prostředí v důsledku probíhajících aktivit. Projekt dlouhodobě čelí kritice ekologických organizací, které varují před nevratnými dopady na biodiverzitu v této lokalitě. Toto přiznání představuje významný obrat v oficiální komunikaci úřadů k environmentálním rizikům spojeným s výstavbou.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473889554": {
-    "entry_id": 5473889554,
-    "published_at": "2026-12-07T13:01:14Z",
-    "first_seen_at": "2026-12-08T11:26:09.691400Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1115696/",
-    "title_orig": "[Перевод] Мозг без чипов: как работает электромеханический пинбольный автомат",
-    "title_cs": "Mozek bez čipů: jak funguje elektromechanický pinballový automat",
-    "summary_cs": "Elektromechanický pinballový automat Solar City od společnosti D. Gottlieb & Co. z roku 1977 představuje vrchol éry bez mikroprocesorů a softwaru. Veškeré funkce, jako je počítání skóre pro dva hráče, zdvojování bonusů či ovládání flipperů, jsou řízeny čistě mechanicky a elektricky. Pod hrací plochou se nachází spleť drátů propojující relé, solenoidy, ráčnová počítadla a vačkové motory napájené střídavým napětím 25 V. K sepnutí obvodu dochází fyzickým kontaktem stříbrných pružin, které aktivuje náraz ocelové kuličky. Tento systém ukazuje komplexitu logických operací prováděných bez jediné křemíkové součástky.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -16334,11 +16282,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/flashes/massimiliano-allegri-arrabbiato-interviste-dopo-partita-napoli-milan/",
     "title_orig": "Massimiliano Allegri si è arrabbiato perché ha dovuto aspettare il suo turno per l’intervista dopo Napoli-Milan",
-    "title_cs": "Massimiliano Allegri si è arrabbiato perché ha dovuto aspettare il suo turno per l’intervista dopo Napoli-Milan",
-    "summary_cs": "",
+    "title_cs": "Massimiliano Allegri se rozzlobil, protože musel po zápase Neapol–Milan čekat na rozhovor",
+    "summary_cs": "Trenér Neapole Massimiliano Allegri odmítl po nedělním zápase proti Milánu odpovídat na otázky televize DAZN kvůli šestnáctiminutovému čekání na rozhovor. Zpoždění způsobilo prodloužené interview s trenérem Milána Rubenem Amorimem, které vyžadovalo překlad z portugalštiny. Allegriho nespokojenost přichází v době, kdy se Neapoli pod jeho vedením nedaří, přičemž tým vyhrál pouze jeden z posledních pěti zápasů. V ligové tabulce se nachází na devátém místě se ziskem 20 bodů po 15 kolech a v Lize mistrů mu patří až 25. příčka. Herní styl týmu je navíc kritizován jako zastaralý a neúčinný, přičemž na vedoucí Lazio ztrácí Neapol již 19 bodů.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479766450": {
     "entry_id": 5479766450,
@@ -17062,11 +17010,11 @@
     "source_name": "Schneier on Security",
     "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
     "title_orig": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-    "title_cs": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-    "summary_cs": "",
+    "title_cs": "AI vyřešila šifru J. O. Mauborgneho z roku 1915",
+    "summary_cs": "Historická šifra z roku 1915, kterou zaslal nadporučík J. O. Mauborgne z Manily do Fort Leavenworth, byla po více než století rozluštěna pomocí umělé inteligence. Model Claude Fable 5.2 od společnosti Anthropic dokázal 11. listopadu 2026 identifikovat klíčový text i samotnou zprávu pouze na základě šifrovaného textu o 499 písmenech. Systém využíval metodu běžícího klíče s lichými posuny, kde klíčem byly první dva odstavce z technické příručky Engineer Field Manual. Přestože se originální dokumenty v minulosti ztratily v archivech New York Public Library, AI byla schopna zrekonstruovat 489 písmen textu. Tento úspěch demonstruje unikátní schopnost AI kombinovat obrovské množství dat a řešit složité historické kryptografické systémy.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5479964500": {
     "entry_id": 5479964500,
@@ -17090,6 +17038,110 @@
     "title_orig": "Создаем компактный девайс для ESP32 Marauder",
     "title_cs": "Vytváříme kompaktní zařízení pro ESP32 Marauder",
     "summary_cs": "Tento technický návod popisuje proces sestavení kompaktního nástroje v podobě náramkových hodinek využívajícího populární projekt ESP32 Marauder. Autor se inspiroval řemínky pro Apple Watch a cílem bylo vytvořit nenápadné zařízení, které lze nosit na ruce, aniž by budilo podezření okolí. Využívá se funkčnost stávajícího projektu Marauder pro ESP32, přičemž autor se zaměřuje především na konstrukci samotného hardwaru. Pro zájemce o replikaci zařízení jsou k článku přiloženy zdrojové kódy. Článek je určen kutilům a zájemcům o kyberbezpečnostní nástroje na platformě ESP32.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479977104": {
+    "entry_id": 5479977104,
+    "published_at": "2026-12-14T12:37:00Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware/",
+    "title_orig": "☕️ La fondation Wikimedia explique avoir triplé sa facture hardware",
+    "title_cs": "☕️ La fondation Wikimedia explique avoir triplé sa facture hardware",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5479979985": {
+    "entry_id": 5479979985,
+    "published_at": "2026-12-14T12:29:00Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-europie-ojczyzn-skorzystaja-niemcy-kaczynski-i-le-pen-sie-myla",
+    "title_orig": "Na Europie Ojczyzn skorzystają Niemcy. Kaczyński i Le Pen się mylą",
+    "title_cs": "Na Evropě vlastí vydělají Němci. Kaczyński a Le Pen se mýlí",
+    "summary_cs": "V diskusích o budoucím uspořádání Evropské unie vyvolává koncept „Evropy vlastí“, prosazovaný politiky jako Jarosław Kaczyński nebo Marine Le Pen, značné kontroverze. Právník Paweł Marcisz v analýze pro portál oko.press tvrdí, že tento model by v praxi neposílil suverenitu menších států, ale naopak by nahrál dominantním mocnostem, zejména Německu a Francii. Pokud se mezinárodní vztahy zredukují na střet čistě národních zájmů, silnější ekonomiky přirozeně prosadí svou vůli nad státy, které jsou na nich závislé. Marcisz varuje, že opuštění integračních mechanismů by vedlo k vytvoření sféry vlivu velkých hráčů na úkor vyváženého partnerství.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479997842": {
+    "entry_id": 5479997842,
+    "published_at": "2026-12-14T12:49:37Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "CORRECTIV (DE)",
+    "url": "https://correctiv.org/in-eigener-sache/2026/12/14/zwei-jahre-gegen-desinformation-mit-der-jugendfeuerwehr-das-projekt-brandherd-desinformation-zieht-positive-bilanz/",
+    "title_orig": "Zwei Jahre gegen Desinformation mit der Jugendfeuerwehr: Das Projekt Brandherd Desinformation zieht positive Bilanz",
+    "title_cs": "Dva roky proti dezinformacím s mládežnickými hasiči: Projekt Brandherd Desinformation bilancuje pozitivně",
+    "summary_cs": "Společný projekt organizace CORRECTIV a německé mládežnické hasičské organizace (Deutsche Jugendfeuerwehr) úspěšně dokončil svou dvouletou činnost zaměřenou na posilování mediální gramotnosti a demokratické odolnosti. Prostřednictvím workshopů a výukových materiálů se iniciativa snažila vzdělávat mladé lidi v rozpoznávání dezinformací. Přestože projekt „Brandherd Desinformation“ vykazuje pozitivní výsledky a naplnění cílů, jeho pokračování je v ohrožení. Důvodem je neschválení následného financování z vládního programu „Demokratie Leben!“, což prozatím znamená ukončení této spolupráce.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5480005095": {
+    "entry_id": 5480005095,
+    "published_at": "2026-12-14T13:17:00Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/broligarchy-accountability-the-words-that-defined-tech-policy-in-2026",
+    "title_orig": "Broligarchy? Accountability? The Words That Defined Tech Policy in 2026",
+    "title_cs": "Broligarchy? Accountability? The Words That Defined Tech Policy in 2026",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5480007810": {
+    "entry_id": 5480007810,
+    "published_at": "2026-12-14T13:12:14Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "Next / Next.ink (FR)",
+    "url": "https://next.ink/273890/openai-sort-gpt-6-3-astra-pour-essayer-de-relancer-sa-croissance/",
+    "title_orig": "OpenAI sort GPT-6.3 Astra pour essayer de relancer sa croissance",
+    "title_cs": "OpenAI vydává GPT-6.3 Astra ve snaze oživit svůj růst",
+    "summary_cs": "Společnost OpenAI uvedla na trh nový špičkový model GPT-6.3 Astra, který má zlepšit finanční výsledky firmy po neúspěchu verze 6.2 a stagnaci příjmů. Hlavním prodejním argumentem je efektivita, kdy Astra dosahuje v testech kódování o 5 % lepších výsledků než konkurent Gemini Neon, ale při nákladech nižších o 57 %. Model přináší multimodální vylepšení, jako je přímé zpracování zvuku bez nutnosti přepisu na text a schopnost pracovat v autonomním „perzistentním módu“ trvajícím i více než 24 hodin. OpenAI se těmito kroky snaží zvrátit nepříznivý trend, kdy její tržby za poslední čtvrtletí roku zaostaly o 42 % za stanovenými cíli. Předplatitelé získávají trojnásobné limity využití, zatímco ceny za tokeny zůstávají stejné jako u předchozí generace.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5480010585": {
+    "entry_id": 5480010585,
+    "published_at": "2026-12-14T13:02:14Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "NewsGuard's Reality Check",
+    "url": "https://www.newsguardrealitycheck.com/p/quiz-did-that-really-happen-4d3",
+    "title_orig": "Quiz: Did That Really Happen?",
+    "title_cs": "Kvíz: Opravdu se to stalo?",
+    "summary_cs": "Organizace NewsGuard připravila interaktivní kvíz zaměřený na ověřování faktů a rozpoznávání dezinformací v aktuálním zpravodajství. Účastníci mají za úkol během deseti sekund posoudit pravdivost deseti kontroverzních tvrzení, jako jsou zprávy o politických přestupech nebo financování stavebních projektů Donalda Trumpa. Kvíz reaguje na vlnu bizarních zpráv, které se v poslední době objevily v médiích a na sociálních sítích. Nejrychlejší úspěšní řešitelé, kteří správně identifikují všech deset tvrzení, mohou vyhrát značkovou kšiltovku NewsGuard. Cílem aktivity je zvýšit mediální gramotnost a pozornost čtenářů vůči potenciálně falešným zprávám.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5480010586": {
+    "entry_id": 5480010586,
+    "published_at": "2026-12-14T13:02:09Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "NewsGuard's Reality Check",
+    "url": "https://www.newsguardrealitycheck.com/p/quiz-did-that-really-happen-861",
+    "title_orig": "Quiz: Did That Really Happen?",
+    "title_cs": "Quiz: Did That Really Happen?",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5480012791": {
+    "entry_id": 5480012791,
+    "published_at": "2026-12-14T13:15:00Z",
+    "first_seen_at": "2026-12-14T13:32:14.912283Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/poland-airline-cyberattack-europe",
+    "title_orig": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+    "title_cs": "Polská národní letecká společnost potvrzuje krádež dat při kybernetických útocích na evropské letectví",
+    "summary_cs": "Letecká společnost LOT Polish Airlines oficiálně potvrdila, že se stala obětí kybernetického útoku, při kterém došlo ke krádeži zákaznických dat. K incidentu došlo prostřednictvím kompromitace dodavatele třetí strany, což zdůrazňuje zranitelnost dodavatelských řetězců v leteckém průmyslu. Tento útok není ojedinělý, ale představuje nejnovější ze série kybernetických incidentů, které v poslední době zasáhly evropský letecký sektor. Podrobnosti o rozsahu úniku nebo konkrétním typu odcizených informací nebyly v krátkém prohlášení specifikovány. Incident podtrhuje rostoucí bezpečnostní hrozby, kterým čelí kritická dopravní infrastruktura v Evropě.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
