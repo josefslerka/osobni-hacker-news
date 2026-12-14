@@ -1,17 +1,4 @@
 {
-  "5472365148": {
-    "entry_id": 5472365148,
-    "published_at": "2026-12-06T23:45:29Z",
-    "first_seen_at": "2026-12-07T00:46:25.391657Z",
-    "source_name": "Grasping Reality (Brad DeLong)",
-    "url": "https://braddelong.substack.com/p/anthropic-continues-to-maintain-its",
-    "title_orig": "Anthropic Continues to Maintain Its Lead in Coding Agents: CHART OF THE DAY",
-    "title_cs": "Anthropic si udržuje náskok v oblasti kódovacích agentů: GRAF DNE",
-    "summary_cs": "Společnost Anthropic upevňuje svou pozici lídra na trhu AI nástrojů pro programování, přičemž její roční obrat by mohl podle odhadů vzrůst z letních 50 miliard dolarů na současných 100 miliard dolarů. Přestože OpenAI v září nakrátko posílila, Anthropic v říjnu získal tržní podíl zpět a nyní obsluhuje přibližně 35 % trhu frontier laboratoří. Zajímavým trendem je ochota firem platit za pokročilé nástroje jako Claude Code výrazně vyšší částky; zatímco běžný uživatel Claude Enterprise utratí pod 75 dolarů měsíčně, uživatelé kódovacích agentů platí v průměru 1 500 dolarů, což připomíná spíše náklady na lidskou práci než na software. Ekonomika odvětví však vykazuje varovné signály, neboť náklady Anthropicu na výpočetní výkon pro výzkum a inferenci vzrostly ve třetím čtvrtletí roku 2026 o 77 %, zatímco tržby jen o 47 %. Ceny za tokeny navíc dramaticky klesají, když úroveň schopností modelu, která koncem roku 2024 stála 17 dolarů za milion tokenů, vyjde koncem roku 2026 na pouhých 0,50 dolaru.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5472405248": {
     "entry_id": 5472405248,
     "published_at": "2026-12-07T01:05:08Z",
@@ -87,19 +74,6 @@
     "title_cs": "Stihnout život, dokud se svítí. Kyjev vstupuje do páté válečné zimy",
     "summary_cs": "Obyvatelé Kyjeva čelí na prahu páté válečné zimy systematickým ruským útokům na energetickou infrastrukturu, které vedou k řízeným i neřízeným výpadkům proudu. Reportáž Adama Sybery popisuje, jak se místní museli stát experty na záložní baterie, aby zajistili fungování svých domácností. Kromě nedostatku elektřiny se Kyjevané nově připravují i na hrozbu nestability vodohospodářského systému. Situace nutí lidi přizpůsobovat své denní aktivity momentální dostupnosti energií. Neustálý tlak na kritickou infrastrukturu zůstává hlavní strategií Ruska v probíhajícím konfliktu.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5472546458": {
-    "entry_id": 5472546458,
-    "published_at": "2026-12-07T00:00:00Z",
-    "first_seen_at": "2026-12-07T06:47:15.286627Z",
-    "source_name": "Our World in Data",
-    "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
-    "title_orig": "AI leaders say they want transparency — here’s one metric they could start with",
-    "title_cs": "Lídři AI volají po transparentnosti – zde je jedna metrika, se kterou by mohli začít",
-    "summary_cs": "Klíčem k pochopení pokroku v oblasti umělé inteligence jsou data o výpočetním výkonu vynaloženém na trénování nových modelů. Ačkoliv technologické společnosti tyto parametry interně sledují, veřejnosti nejsou běžně dostupné. Článek navrhuje, aby se publikace těchto čísel stala standardem pro zajištění větší transparentnosti v oboru. Zveřejnění informací o využitém výpočetním výkonu by umožnilo lépe hodnotit efektivitu a směřování vývoje AI. Transparentnost v této oblasti je považována za nezbytný krok pro odpovědný dohled nad rychle se rozvíjejícími technologiemi.",
-    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   },
@@ -1374,19 +1348,6 @@
     "title_cs": "Přichází odveta „chudů“",
     "summary_cs": "Vedení platformy Twitch prochází zásadní změnou, když Dana Clancyho ve funkci CEO střídá Stephen Gillett, bývalý šéf Verily Life Sciences. Gillettův nástup vyvolává obavy z možného ideologického posunu platformy směrem doprava, neboť je znám jako fanoušek kontroverzních streamerů, jako je Asmongold, a od roku 2022 finančně podporuje republikánské politiky (např. Teda Cruze či Toma Cottona). Sám Asmongold oslavil jeho jmenování prohlášením, že „chudové“ jsou nyní u moci. Twitch pod Clancyho vedením nedokázal plně využít svůj náskok z dob pandemie a ztratil podíl na trhu ve prospěch YouTube, platformy Kick či X. Nový ředitel signalizuje návrat k herním kořenům, což někteří interpretují jako snahu o oživení kultury Gamergate. Tato transformace se odehrává v širším kontextu konce éry tradičních sociálních sítí a přechodu k formátu „internetové televize“.",
     "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473305008": {
-    "entry_id": 5473305008,
-    "published_at": "2026-12-07T00:00:00Z",
-    "first_seen_at": "2026-12-07T21:25:56.729620Z",
-    "source_name": "Anthropic Research",
-    "url": "https://www.anthropic.com/research/social-science-rct",
-    "title_orig": "Can coding agents accelerate social science?",
-    "title_cs": "Mohou kódovací agenti urychlit sociální vědy?",
-    "summary_cs": "Randomizovaná studie se 400 vědci v oblasti sociálních věd zkoumala dopad přístupu k nástroji Claude Code na jejich produktivitu. Po šesti měsících bylo zjištěno, že skupina s přístupem k AI agentovi zahájila o 14 % více empirických projektů ve srovnání s kontrolní skupinou. Navzdory vyššímu počtu zahájených projektů však nedošlo k žádnému nárůstu v počtu odevzdaných nebo publikovaných odborných článků. Výsledky naznačují, že zatímco AI může usnadnit počáteční fáze výzkumu a sběr dat, nemusí nutně vést k rychlejšímu dokončení a finalizaci vědeckých prací.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -16505,6 +16466,19 @@
     "title_orig": "Гид по накопителям энергии: Часть I. Гравитация против здравого смысла",
     "title_cs": "Průvodce úložišti energie: Část I. Gravitace proti zdravému rozumu",
     "summary_cs": "Lithium-iontové baterie jsou sice ideální pro spotřební elektroniku, ale představují problematické řešení pro stabilizaci celostátních energetických sítí. Hlavními nevýhodami pro masivní nasazení jsou extrémně vysoké náklady na vybudování kapacity schopné napájet velkoměsta, krátká životnost kolem 10–15 let a nutnost využívat vzácné kovy. Inženýři se proto vrací k základním fyzikálním principům a hledají alternativy v oblasti gravitačních či kinetických úložišť. Tato řešení mají být schopna fungovat desítky let a překlenout období bez slunečního svitu a větru, aniž by vyžadovala složité chemické procesy podléhající degradaci. Cílem je vytvořit odolnější fundament pro energetiku budoucnosti.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5479484696": {
+    "entry_id": 5479484696,
+    "published_at": "2026-12-13T14:15:20Z",
+    "first_seen_at": "2026-12-14T00:55:58.566637Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1119526/",
+    "title_orig": "Вайб‑импотенция",
+    "title_cs": "Vibe-impotence",
+    "summary_cs": "Autor zavádí neologismus „vibe-impotence“ pro popis aktuálního fenoménu, který se objevuje v pracovním prostředí. Tento termín definuje jako neschopnost člověka vyřešit složitý pracovní úkol bez pomoci neuronové sítě. Podle textu jde o velmi čerstvý jev, který se rodí přímo před našima očima a je obtížné jej přesně pojmenovat. Autor se v textu snaží vystihnout podstatu této nové závislosti na technologiích AI při kreativních či intelektuálních procesech. Jde o reflexi měnících se pracovních návyků v digitální éře.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
