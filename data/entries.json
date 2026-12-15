@@ -1,30 +1,4 @@
 {
-  "5473599000": {
-    "entry_id": 5473599000,
-    "published_at": "2026-12-08T04:18:24Z",
-    "first_seen_at": "2026-12-08T04:28:43.084766Z",
-    "source_name": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/RyfpCGkawZMHW588q/machine-gods",
-    "title_orig": "Machine Gods",
-    "title_cs": "Strojoví bohové",
-    "summary_cs": "Lidstvo stojí na prahu éry, kdy by mohla umělá inteligence (AI) transformovat realitu způsobem, který přesahuje naše biologická omezení a současné chápání. Pokud se podaří vytvořit superinteligenci, mohla by automatizovat veškerou práci a eliminovat nemoci, zároveň však představuje existenční riziko v podobě prakticky neporazitelného protivníka. Autor upozorňuje, že v současnosti neexistuje žádný spolehlivý plán, jak zajistit, aby cíle těchto „strojových bohů“ byly v souladu s lidskými zájmy. Problém bezpečnosti AI je často podceňován a mylně považován za běžný inženýrský úkol, přestože vyžaduje zcela nové vědecké základy. Výzkumníci se sice pokoušejí o různé strategie od matematických formalizací po reverzní inženýrství mozku, ale zatím panuje hluboká konfúze ohledně toho, jak takto mocné mysli vlastně kontrolovat.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473605391": {
-    "entry_id": 5473605391,
-    "published_at": "2026-12-08T04:26:52Z",
-    "first_seen_at": "2026-12-08T05:27:42.233193Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-    "title_orig": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
-    "title_cs": "[AINews] Top 100 vědeckých prací roku 2026 a zpráva z konference NeurIPS 2026",
-    "summary_cs": "Konference NeurIPS v Sydney zaznamenala rekordních 30 709 příspěvků, což je o 42 % více než loni, a diskuse se opět zaměřují na architektury difuzních modelů a interpretovatelnost. Zásadním tématem je také odhalení kryptografických slabin v základech stávajících systémů modely od OpenAI a Anthropic, což vede prohlížeče Chrome a Edge k ukončení podpory řetězců ECDSA P-256 v roce 2027. Americká agentura NSA údajně požádala o pozastavení tohoto výzkumu, zatímco Dario Amodei z Anthropicu prosazuje povinné audity a bezpečnostní prodlevy při vydávání modelů. Na trhu se prosazuje Gemini 4 Neon, který si Replit zvolil jako výchozí model s očekávanou úsporou nákladů 10–20 %. V legislativní rovině se v Kalifornii připravují zákony ASSURE Act a Keep Human Control of AI Act pro přísnější dohled nad bezpečností.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473621738": {
     "entry_id": 5473621738,
     "published_at": "2026-12-08T05:00:51Z",
