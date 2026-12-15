@@ -1,43 +1,4 @@
 {
-  "5474493263": {
-    "entry_id": 5474493263,
-    "published_at": "2026-12-08T21:30:00Z",
-    "first_seen_at": "2026-12-08T22:25:19.093069Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-    "title_orig": "UK unveils rules to ban children under 16 from social media starting in May",
-    "title_cs": "Velká Británie představila pravidla pro zákaz sociálních sítí dětem do 16 let od května",
-    "summary_cs": "Britská vláda oficiálně představila nová nařízení, která mají od května zakázat dětem mladším 16 let přístup k sociálním sítím. Tyto předložené předpisy jsou výsledkem několikaměsíční práce britské exekutivy, která přípravu návrhu oznámila již v červnu letošního roku. Iniciativa reaguje na rostoucí obavy o bezpečnost dětí online a jejich duševní zdraví. Pravidla by měla definovat odpovědnost platforem za ověřování věku uživatelů. Detaily o vymáhání a sankcích za nedodržování budou součástí finální implementace.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474520269": {
-    "entry_id": 5474520269,
-    "published_at": "2026-12-08T22:14:13Z",
-    "first_seen_at": "2026-12-08T22:25:19.093069Z",
-    "source_name": "NewsGuard's Reality Check",
-    "url": "https://www.newsguardrealitycheck.com/p/maga-twists-usaid-docs",
-    "title_orig": "MAGA Twists USAID Docs",
-    "title_cs": "Konzervativci překrucují dokumenty USAID",
-    "summary_cs": "Konzervativní účty na sociálních sítích v čele s Mikem Benzem dezinterpretují uniklé interní dokumenty americké agentury USAID, aby podpořily tvrzení o cenzuře občanů USA během Bidenovy administrativy. Dokumenty pocházejí z období před plánovaným zrušením agentury Trumpovou administrativou v červenci 2025. Hlavním sporným bodem je termín „místní zdroje“, který Benz prezentuje jako označení pro domácí americké hlasy, ačkoliv kontext dokumentu jasně odkazuje na lokální aktéry v rozvojových zemích, kde USAID působí. Donald Trump na síti Truth Social označil aktivity agentury za „probuzeneckou ideologii“ a zbraň k online cenzuře. Analýza organizace NewsGuard však v souboru 459 dokumentů nenašla žádné důkazy o tom, že by USAID usilovala o cenzuru nebo manipulaci Američanů, neboť její mandát se omezuje výhradně na působení mimo území USA.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474521734": {
-    "entry_id": 5474521734,
-    "published_at": "2026-12-08T22:09:54Z",
-    "first_seen_at": "2026-12-08T22:25:19.093069Z",
-    "source_name": "Claude Cowork",
-    "url": "https://www.coworkoperator.com/p/claude-just-changed-how-your-work",
-    "title_orig": "Your Claude workspace might be organized for the wrong kind of work.",
-    "title_cs": "Claude právě změnil způsob organizace vaší práce. S upgradem bych počkal.",
-    "summary_cs": "Společnost Anthropic představila novou verzi Claude Projects, která však přináší zásadní omezení v oblasti týmové spolupráce. Podle oficiální dokumentace v současné době redesignované prostředí Projects nepodporuje nativní sdílení mezi členy organizace. To představuje značné riziko pro uživatele, kteří budují firemní pracovní prostory s rozsáhlou interní dokumentací, protože tato data nebudou v novém systému snadno sdílená v rámci týmu. Před případným upgradem na tuto verzi je tedy nutné zvážit, zda absence sdílení nenaruší zavedené pracovní procesy a dlouhodobě budované znalostní báze. Autor textu varuje, že tato změna může mít negativní dopad na efektivitu práce v organizacích spoléhajících na Claude pro správu dokumentů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5474538849": {
     "entry_id": 5474538849,
     "published_at": "2026-12-08T22:41:57Z",
@@ -18250,5 +18211,70 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5481703160": {
+    "entry_id": 5481703160,
+    "published_at": "2026-12-15T21:31:16Z",
+    "first_seen_at": "2026-12-15T22:30:06.616367Z",
+    "source_name": "Pluralistic (Cory Doctorow)",
+    "url": "https://pluralistic.net/2026/12/15/hoa/",
+    "title_orig": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+    "title_cs": "Pluralistic: Napravit svět a nebýt u toho za protivu (15. prosince 2026)",
+    "summary_cs": "Text kritizuje populární koncept „hlasování peněženkou“ jako neúčinnou formu aktivismu, která vychází z neoliberální tradice popírající existenci společnosti. Skutečný bojkot by neměl být zaměřen na individuální nákupní zvyklosti nebo moralizování spotřebitelů, ale na strategickou podporu politických hnutí a oslabení ekonomického zázemí autoritářských režimů. Autor uvádí, že například hnutí BDS nebo bojkot proti apartheidu neměly za cíl primárně změnit spotřebu, nýbrž zbavit režimy prostředků na lobbisty. Skutečnou cestou k oslabení korporátních gigantů typu Amazon není nakupování jinde, ale odborová organizovanost, antimonopolní zásahy a spravedlivé zdanění.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5481716746": {
+    "entry_id": 5481716746,
+    "published_at": "2026-12-15T09:55:26Z",
+    "first_seen_at": "2026-12-15T22:30:06.616367Z",
+    "source_name": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "title_orig": "Gemini Decision 2: A frontier decision model",
+    "title_cs": "Gemini Decision 2: A frontier decision model",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5481717630": {
+    "entry_id": 5481717630,
+    "published_at": "2026-12-14T23:00:00Z",
+    "first_seen_at": "2026-12-15T22:30:06.616367Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/newsletter/623791a41f720cfafb6955622f523ec9/",
+    "title_orig": "Le canzoni",
+    "title_cs": "Le canzoni",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5481723119": {
+    "entry_id": 5481723119,
+    "published_at": "2026-12-15T21:51:03Z",
+    "first_seen_at": "2026-12-15T22:30:06.616367Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/harbor/",
+    "title_orig": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "title_cs": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5481730088": {
+    "entry_id": 5481730088,
+    "published_at": "2026-12-15T22:03:03Z",
+    "first_seen_at": "2026-12-15T22:30:06.616367Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/15/attacco-missili-kyiv-morti/",
+    "title_orig": "Un attacco missilistico russo ha ucciso 7 persone a Kyiv",
+    "title_cs": "Un attacco missilistico russo ha ucciso 7 persone a Kyiv",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
