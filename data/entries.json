@@ -1,17 +1,4 @@
 {
-  "5473510648": {
-    "entry_id": 5473510648,
-    "published_at": "2026-12-08T01:34:59Z",
-    "first_seen_at": "2026-12-08T02:29:42.631338Z",
-    "source_name": "Le Grand Continent (FR)",
-    "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/",
-    "title_orig": "Les grandes tendances de l’opinion européenne dans les 27 États membres : sondage exclusif",
-    "title_cs": "Hlavní trendy evropského veřejného mínění ve 27 členských státech: exkluzivní průzkum",
-    "summary_cs": "Průzkum Eurobazooka provedený ve všech 27 členských státech EU odhaluje, že 56 % Evropanů vnímá Donalda Trumpa jako nepřítele, zatímco pouze 6 % ho považuje za přítele. Výrazná část respondentů (42 %) vidí Unii jako vazala USA a 47 % pochybuje, že by Washington přispěchal na pomoc v případě útoku. V otázce bezpečnosti považuje 58 % dotázaných Rusko za stát ve válce s Evropou, přičemž Vladimir Putin je s 81 % negativních ohlasů nejméně oblíbenou osobností. Přestože 74 % lidí chce v EU zůstat, panují obavy o budoucnost; 52 % věří, že mladá generace se bude mít hůře než jejich rodiče. V oblasti technologií 78 % Evropanů podporuje rozvoj vlastní umělé inteligence, aby se snížila závislost na USA a Číně, i když IA u 38 % lidí vzbuzuje obavy a 20 % ji vidí jako hrozbu pro civilizaci.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473599000": {
     "entry_id": 5473599000,
     "published_at": "2026-12-08T04:18:24Z",
@@ -17348,11 +17335,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/companies/ruvds/articles/1118770/",
     "title_orig": "[Перевод] Градиентная шкала вайб‑кодинга: от чисто ручного кода до фулл‑вайба",
-    "title_cs": "[Перевод] Градиентная шкала вайб‑кодинга: от чисто ручного кода до фулл‑вайба",
-    "summary_cs": "",
+    "title_cs": "Gradientní škála vibe-codingu: od čistě ručního kódu po full-vibe",
+    "summary_cs": "Vývojářská komunita se v současnosti rozděluje na dva protichůdné tábory v přístupu k programování s pomocí umělé inteligence. Na jedné straně stojí osobnosti jako Andrej Karpathy, který již v roce 2025 přestal číst rozdíly v kódu, nebo Peter Steinberger, jenž vydává vygenerovaný kód bez předchozí kontroly. Proti nim stojí komunita odmítající AI, například na subredditu opensource, kde platí přísná pravidla proti neuronovým sítím. Zatímco zastánci termínu „vibe-coding“ vidí v AI budoucnost, kritici označují své oponenty za diletanty. Autor článku navrhuje pragmatický přístup, který spočívá v maximalizaci užitku z AI bez zbytečného přehánění.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5480471504": {
     "entry_id": 5480471504,
@@ -17569,11 +17556,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/15/raoni-metuktire-morto-amazzonia/",
     "title_orig": "È morto il leader indigeno Raoni Metuktire, noto per le sue battaglie per la protezione dell’Amazzonia",
-    "title_cs": "È morto il leader indigeno Raoni Metuktire, noto per le sue battaglie per la protezione dell’Amazzonia",
-    "summary_cs": "",
+    "title_cs": "Zemřel domorodý vůdce Raoni Metuktire, známý bojem za ochranu Amazonie",
+    "summary_cs": "V pondělí zemřel Raoni Metuktire, náčelník kmene Kayapo a celosvětově uznávaný aktivista za práva brazilských domorodců a ochranu deštného pralesa. Metuktire, narozený kolem roku 1930, proslul celoživotním bojem proti odlesňování Amazonie a úsilím o uznání vlastnických práv původních obyvatel v povodí řeky Xingu. Mezinárodní známosti dosáhl zejména v roce 1989, kdy po boku zpěváka Stinga navštívil 17 zemí, aby vybral finanční prostředky na záchranu pralesů. Během své diplomatické dráhy se setkal s řadou světových státníků i s papežem Janem Pavlem II. a byl opakovaně navrhován na Nobelovu cenu za mír. V roce 2023 jej prezident Lula da Silva přizval ke své inauguraci jako symbol uznání jeho přínosu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5480579266": {
     "entry_id": 5480579266,
@@ -17741,6 +17728,32 @@
     "title_cs": "Ollive AI hlídá agenty pomocí Decisions API a Codexu",
     "summary_cs": "Společnost Ollive AI vyvíjí pojistnou vrstvu pro odpovědnost za umělou inteligenci, která má za cíl minimalizovat rizika spojená s provozem AI agentů. K detekci potenciálních porušení pravidel a bezpečnostních standardů využívá Decisions API, zatímco nástroj Codex slouží k testování a ověřování následných oprav. Tento systém umožňuje firmám udržet své autonomní systémy pod kontrolou a zajistit soulad s předpisy. Projekt se zaměřuje na vytvoření infrastruktury pro bezpečné nasazení AI v podnikovém prostředí. Celkově se Ollive AI snaží řešit právní a technické výzvy spojené s odpovědností za rozhodování umělé inteligence.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5480674117": {
+    "entry_id": 5480674117,
+    "published_at": "2026-12-15T01:23:56Z",
+    "first_seen_at": "2026-12-15T02:34:59.244390Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/partial-crosspost-johan-fourie-the",
+    "title_orig": "(PARTIAL-)CROSSPOST: JOHAN FOURIE: The Short Walk",
+    "title_cs": "Krátká cesta: Johan Fourie a rekurentní sebezdokonalování AI",
+    "summary_cs": "Ekonomové Johan Fourie a Charles Jones ve své aktuální studii předpovídají, že umělá inteligence může v letech 2025–2035 způsobit zásadní společenskou změnu srovnatelnou s průmyslovou revolucí. Klíčovým mechanismem je tzv. rekurentní sebezdokonalování (RSI), kdy modely AI začnou vyvíjet své nástupce, což může vést k tzv. inteligenční explozi. Podle autorů, kteří dříve zastávali spíše skeptické postoje k tempu růstu, se index schopností AI může od října 2025 zdvojnásobovat každých několik měsíců. Jako příklad rychlého pokroku uvádějí model Claude od společnosti Anthropic, který již v roce 2026 údajně vyřešil Riemannovu hypotézu a psal 90 % vlastního kódu. Tempo růstu nyní závisí na poměru mezi silou zpětné vazby a náročností hledání nových nápadů.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5480696567": {
+    "entry_id": 5480696567,
+    "published_at": "2026-12-15T02:05:14Z",
+    "first_seen_at": "2026-12-15T02:34:59.244390Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/open-thread-464",
+    "title_orig": "Open Thread 464",
+    "title_cs": "Otevřené vlákno 464",
+    "summary_cs": "Pravidelné týdenní otevřené vlákno se tentokrát věnuje především autorovu novému působení ve správní radě neziskové organizace Manifund. Tato organizace se v poslední době stala terčem kritiky kvůli rozhodnutí zaměstnat Caroline Ellison, bývalou manažerku zkrachovalé burzy FTX. Autor vysvětluje, že i když s tímto konkrétním personálním krokem nesouhlasil, rozhodl se přijmout dohledovou roli, aby pomohl Manifundu vyřešit zbývající právní spory s věřiteli FTX. Jako podmínku svého členství si stanovil urovnání všech potenciálních střetů zájmů, načež Manifund nabídl vrátit spornou částku ve výši 508 000 dolarů majetkové podstatě FTX. Autor zdůrazňuje, že za svou funkci nepobírá žádnou odměnu a v budoucnu zveřejní kompletní seznam svých relevantních střetů zájmů.",
+    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   }
