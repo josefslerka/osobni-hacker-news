@@ -1,69 +1,4 @@
 {
-  "5474337688": {
-    "entry_id": 5474337688,
-    "published_at": "2026-12-08T18:36:52Z",
-    "first_seen_at": "2026-12-08T19:25:39.720890Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/08/uomo-accusato-contrabbando-cina-megaspeed-nvidia/",
-    "title_orig": "Gli Stati Uniti hanno accusato un uomo di contrabbandare chip di Nvidia in Cina per conto di Megaspeed, l’azienda di Alice Huang",
-    "title_cs": "USA obvinily muže z pašování čipů Nvidia do Číny pro společnost Megaspeed",
-    "summary_cs": "Americké úřady obvinily manažera Shuweiho „Sama“ Shao z pašování pokročilých čipů Nvidia do Číny pro singapurskou společnost Megaspeed. Shao údajně využíval své firmy k maskování skutečného místa určení serverů obsahujících tyto čipy, aby obešel americké exportní omezení platná od roku 2022. Společnost Megaspeed je spojována s Alicí Huang, kterou USA podezřívají z čínské špionáže a která má osobní vazby na šéfa Nvidie Jensena Huanga. Vyšetřování, které trvá přes rok, se zaměřuje i na zaměstnance americké společnosti vyrábějící servery, kteří se na prodeji Shaoovi podíleli. Čipy Nvidia jsou klíčové pro vývoj umělé inteligence, což je oblast intenzivního konkurenčního boje mezi USA a Čínou.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474344578": {
-    "entry_id": 5474344578,
-    "published_at": "2026-12-08T18:51:30Z",
-    "first_seen_at": "2026-12-08T19:25:39.720890Z",
-    "source_name": "Persuasion",
-    "url": "https://www.persuasion.community/p/postwar-germany-ended-today",
-    "title_orig": "Postwar Germany Ended Today",
-    "title_cs": "Poválečné Německo dnes skončilo",
-    "summary_cs": "V německé spolkové zemi Sasko-Anhaltsko se poprvé od roku 1945 dostala k moci krajní pravice, když byl premiérem zvolen Ulrich Siegmund z Alternativy pro Německo (AfD). Přestože AfD v zářijových volbách získala 43,8 % hlasů a těsně nedosáhla na absolutní většinu, Siegmund byl 8. prosince 2026 zvolen díky tajné podpoře pěti poslanců z jiných stran. Autor textu tento moment označuje za konec poválečného uspořádání Spolkové republiky, jejíž instituce byly navrženy právě tak, aby návratu krajní pravice zabránily. Německý model se podle článku potýká s vyčerpanou politickou třídou, rozpadající se infrastrukturou a špatným stavem ekonomiky. Elity jsou navíc kvůli historické zkušenosti neochotné k experimentům, které země k řešení krize nezbytně potřebuje.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474351657": {
-    "entry_id": 5474351657,
-    "published_at": "2026-12-08T19:03:00Z",
-    "first_seen_at": "2026-12-08T19:25:39.720890Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255400/raspberry-pi-5-krijgt-suspend-to-ram-en-gebruikt-daarmee-minder-dan-0-komma-6w.html",
-    "title_orig": "Raspberry Pi 5 krijgt suspend-to-ram en gebruikt daarmee minder dan 0,6W",
-    "title_cs": "Raspberry Pi 5 získává funkci suspend-to-ram a spotřebuje méně než 0,6 W",
-    "summary_cs": "Počítač Raspberry Pi 5 přichází s novou funkcí suspend-to-ram, která je aktuálně dostupná v beta verzi i pro modely Compute Module 5, Pi 500 a 500+. Tento režim funguje jako druh spánku, při kterém zůstává aktivní pouze operační paměť RAM, což výrazně snižuje energetickou náročnost zařízení. Cílem této aktualizace je dosáhnout v klidovém stavu spotřeby pod hranici 0,6 W. Uživatelé tak mohou šetřit energii, aniž by museli zařízení zcela vypínat. Funkce představuje významné vylepšení pro úsporný provoz těchto populárních jednodeskových počítačů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474375012": {
-    "entry_id": 5474375012,
-    "published_at": "2026-12-08T19:18:46Z",
-    "first_seen_at": "2026-12-08T20:27:03.918244Z",
-    "source_name": "Grasping Reality (Brad DeLong)",
-    "url": "https://braddelong.substack.com/p/crosspost-cantoni-and-al-the-societal",
-    "title_orig": "CROSSPOST: Cantoni & al.: The Societal Costs of Michela Giorcelli",
-    "title_cs": "Společenské náklady Michely Giorcelli: Retrakce a dopady vědeckých podvodů",
-    "summary_cs": "Prestižní časopis American Economic Review stáhl studii ekonomky Michely Giorcelli o poválečném managementu v Itálii poté, co forenzní analýza prokázala falšování archivních dokumentů. Nezávislý expert identifikoval, že deset zkoumaných snímků dokumentů obsahovalo text vysázený moderními digitálními fonty, které v 50. letech neexistovaly. Podvod má dalekosáhlé následky pro akademickou obec: znehodnocuje navazující výzkum, nespravedlivě ovlivňuje pracovní trh a odrazuje poctivé badatele, kteří nedokážou dosáhnout stejně „dokonalých“ výsledků s reálnými, neúplnými daty. Případ podkopal důvěryhodnost celého pododvětví a vedl k volání po přísnějších institucionálních kontrolách a povinném sdílení originálních datových sad.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474380513": {
-    "entry_id": 5474380513,
-    "published_at": "2026-12-08T19:23:00Z",
-    "first_seen_at": "2026-12-08T20:27:03.918244Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-    "title_orig": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-    "title_cs": "Zákon o sdílení kybernetických informací získá v návrhu sněmovního rozpočtu krátký odklad",
-    "summary_cs": "Součástí provizorního zákona o výdajích americké Sněmovny reprezentantů je prodloužení platnosti zákona CISA 2015. Tento legislativní rámec poskytuje průmyslovým odvětvím právní ochranu při sdílení dat o kybernetických hrozbách s federální vládou a jinými organizacemi. Opatření má zajistit kontinuitu v oblasti kybernetické bezpečnosti a informační výměny mezi veřejným a soukromým sektorem během období rozpočtového provizoria.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5474393143": {
     "entry_id": 5474393143,
     "published_at": "2026-12-08T19:45:23Z",
@@ -17712,11 +17647,11 @@
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/gadgets/picpak-marco-fotos-digital.html",
     "title_orig": "PicPak, un marco de fotos digital para recuperar esas memorias que viven olvidadas en el álbum de fotos del móvil",
-    "title_cs": "PicPak, un marco de fotos digital para recuperar esas memorias que viven olvidadas en el álbum de fotos del móvil",
-    "summary_cs": "",
+    "title_cs": "PicPak, digitální fotorámeček pro oživení vzpomínek zapomenutých v albu mobilního telefonu",
+    "summary_cs": "Digitální fotorámeček PicPak o rozměrech 99 × 92 × 6 mm a váze 70 gramů nabízí netradiční způsob zobrazení fotografií z mobilních zařízení pomocí 4,2palcového displeje s elektronickým inkoustem. Zařízení využívá technologii digitálního papíru s omezenou barevnou paletou (bílá, černá, červená a žlutá), což snímkům dodává specifický retro vzhled připomínající snímky Polaroid, ovšem za cenu absence modré barvy a nižší kvality obrazu. Fotografie se do rámečku přenášejí z aplikace pro Android nebo iOS přes Bluetooth, případně přes Wi-Fi po vytvoření bezplatného účtu. Vnitřní paměť pojme přibližně 500 až 700 snímků v závislosti na jejich zpracování. Rámeček je vybaven výklopnou nožičkou pro postavení na stůl a magnety pro uchycení na lednici, přičemž použití Wi-Fi připojení zkracuje výdrž baterie.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5481356423": {
     "entry_id": 5481356423,
@@ -17855,11 +17790,11 @@
     "source_name": "Tweakers (NL)",
     "url": "https://tweakers.net/nieuws/255666/nederlandse-glasvezelprovider-gaat-van-start-met-1gbit-s-abonnement-voor-40-euro.html",
     "title_orig": "Nederlandse glasvezelprovider gaat van start met 1Gbit/s-abonnement voor 40 euro",
-    "title_cs": "Nederlandse glasvezelprovider gaat van start met 1Gbit/s-abonnement voor 40 euro",
-    "summary_cs": "",
+    "title_cs": "Nizozemský poskytovatel optického internetu spouští tarif 1 Gbit/s za 40 eur",
+    "summary_cs": "Nový nizozemský poskytovatel optického připojení Byp oficiálně zahájil svou činnost na tamním trhu. Firma se profiluje jednoduchou nabídkou, která obsahuje pouze dva typy předplatného bez jakýchkoli dalších doplňkových služeb. Hlavním lákadlem je tarif s rychlostí 1 Gbit/s za cenu 40 eur měsíčně. Podle prohlášení společnosti má k její síti v současné době přístup přibližně dva miliony domácností. Byp sází na transparentnost a minimalismus v segmentu, který bývá často zatížen komplikovanými balíčky služeb.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5481390371": {
     "entry_id": 5481390371,
@@ -18024,11 +17959,11 @@
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/espacio/agencia-espacial-europea-mayor-autonomia-orbita-baja-terrestre-luna-marte.html",
     "title_orig": "La Agencia Espacial Europea apuesta por una mayor autonomía en el acceso a misiones a órbita baja terrestre, a la Luna y a Marte",
-    "title_cs": "La Agencia Espacial Europea apuesta por una mayor autonomía en el acceso a misiones a órbita baja terrestre, a la Luna y a Marte",
-    "summary_cs": "",
+    "title_cs": "Evropská kosmická agentura sází na větší autonomii v přístupu k misím na nízkou oběžnou dráhu, Měsíc a Mars",
+    "summary_cs": "Ministři členských států Evropské kosmické agentury (ESA) na setkání v Římě schválili zahájení studií, které mají Evropě zajistit větší nezávislost v kosmickém průzkumu. Klíčovým cílem je vývoj vlastního pilotovaného dopravního prostředku pro evropské astronauty a posílení autonomních misí na nízkou oběžnou dráhu Země (LEO) a k povrchu Měsíce. Tato iniciativa zahrnuje také plány na robotický průzkum Marsu po startu roveru Rosalind Franklin. Generální ředitel ESA Josef Aschbacher označil toto rozhodnutí za historické, neboť umožní Evropě svobodnější jednání a silnější pozici v mezinárodních partnerstvích. Aktuálně se agentura připravuje na budoucnost s rozšířenými technologickými kapacitami.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5481431617": {
     "entry_id": 5481431617,
@@ -18166,7 +18101,7 @@
     "first_seen_at": "2026-12-15T18:34:50.664743Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/15/rapina-coppia-imprenditori-milano-san-siro/",
-    "title_orig": "A Milano una coppia di imprenditori è stata sequestrata e rapinata in casa: sono stati rubati 100mila euro e oggetti preziosi",
+    "title_orig": "A Milano una coppia di imprenditori è stata sequestrata e rapinata in casa",
     "title_cs": "V Miláně byl ve vlastním domě unesen a přepaden pár podnikatelů: bylo uloupeno 100 tisíc eur a cennosti",
     "summary_cs": "V milánské čtvrti San Siro došlo k brutálnímu přepadení podnikatele Andrea Ruscicy a influencerky Marii Sole Barbieriové přímo v jejich vile. Skupina nejméně čtyř útočníků dvojici svázala a vyhrožovala jim pistolí, přičemž ze sejfu odcizila 100 000 eur v hotovosti a další cenné předměty. Pachatelé následně ujeli autem, které se policie pokusila pronásledovat, ale lupiči unikli přes chodníky a v kolonách na dálniční obchvat. Po sérii nehod a proražení pneumatiky vozidlo opustili a uprchli do polí. Po pachatelích policie stále intenzivně pátrá.",
     "category": "Ekonomie & Geopolitika",
@@ -18391,6 +18326,84 @@
     "title_cs": "Giuseppe Conte je přesně tam, kde chtěl být",
     "summary_cs": "Text popisuje devět měsíců trvající neplodné diskuse uvnitř italského levého středu a zákulisní dění, které se odehrávalo za oficiálními prohlášeními. Zaměřuje se na roli Giuseppe Conteho v rámci této politické dynamiky a odkrývá realitu skrytou za mediálními výstupy. Autor vykresluje obraz politické strategie, která vedla k současnému stavu, v němž se lídr Hnutí pěti hvězd ocitl přesně ve zvolené pozici.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5481532068": {
+    "entry_id": 5481532068,
+    "published_at": "2026-12-15T18:30:31Z",
+    "first_seen_at": "2026-12-15T19:27:32.731440Z",
+    "source_name": "War on the Rocks",
+    "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
+    "title_orig": "Stretched Thin: Iran, Readiness, and the First Island Chain",
+    "title_cs": "Příliš napjaté síly: Írán, připravenost a první ostrovní řetězec",
+    "summary_cs": "Nová americká národní obranná strategie z ledna letošního roku stanovila obranu vlasti jako prioritu číslo jedna, čímž ji nadřadila oblasti Indo-Pacifiku. Tento posun vyvolává otázky ohledně schopnosti Pentagonu udržet efektivní obrannou linii podél tzv. prvního ostrovního řetězce v případě konfliktu s Čínou. Analytik Noel Williams již dříve upozorňoval na neprověřené předpoklady amerického plánování, zejména co se týče logistiky, přesunu a zásobování velkých sil v této kritické oblasti. Současná strategie sice volá po silném odstrašení, ale změna priorit v rozpočtu a připravenosti může tyto plány ohrozit. Článek se zaměřuje na napětí mezi globálními závazky a reálnými možnostmi udržení vojenské přítomnosti.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5481541455": {
+    "entry_id": 5481541455,
+    "published_at": "2026-12-15T18:26:00Z",
+    "first_seen_at": "2026-12-15T19:27:32.731440Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+    "title_orig": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+    "title_cs": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5481544301": {
+    "entry_id": 5481544301,
+    "published_at": "2026-12-15T18:36:15Z",
+    "first_seen_at": "2026-12-15T19:27:32.731440Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/15/warrenn-buffett-eredita-testamento/",
+    "title_orig": "Nel suo testamento Warren Buffett ha lasciato almeno 100mila dollari a ciascuno dei suoi dipendenti",
+    "title_cs": "Nel suo testamento Warren Buffett ha lasciato almeno 100mila dollari a ciascuno dei suoi dipendenti",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5481552804": {
+    "entry_id": 5481552804,
+    "published_at": "2026-12-15T18:41:49Z",
+    "first_seen_at": "2026-12-15T19:27:32.731440Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/15/lepargne-des-europeens-finance-de-plus-en-plus-lia-americaine/",
+    "title_orig": "L’épargne des Européens finance de plus en plus l’IA américaine",
+    "title_cs": "Úspory Evropanů stále více financují americkou AI",
+    "summary_cs": "Evropský kapitál se masivně přesouvá do USA, kde financuje rozvoj umělé inteligence a infrastruktury tamních technologických gigantů. Podle dat Apollo Global Management se objem půjček, které si v evropských měnách vzaly firmy jako Alphabet, Amazon a Meta, mezi lety 2025 a 2026 téměř zečtyřnásobil na 60 miliard dolarů. Christine Lagarde varuje, že Evropa nese rizika tohoto boomu, aniž by nutně sdílela jeho budoucí růst, podobně jako v minulosti financovala americké železnice. USA aktuálně disponují třemi čtvrtinami světové výpočetní kapacity pro AI, zatímco Evropa pouze 5 %. Případná 30% korekce na amerických trzích by mohla investorům v eurozóně způsobit ztrátu až 1,4 bilionu eur.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5481562279": {
+    "entry_id": 5481562279,
+    "published_at": "2026-12-15T19:05:00Z",
+    "first_seen_at": "2026-12-15T19:27:32.731440Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255682/thread-kondigt-standaard-aan-voor-iot-apparatuur-vermoedelijk-op-868mhz-band.html",
+    "title_orig": "Thread kondigt standaard aan voor iot-apparatuur, vermoedelijk op 868MHz-band",
+    "title_cs": "Thread ohlašuje standard pro IoT zařízení, pravděpodobně v pásmu 868 MHz",
+    "summary_cs": "Organizace Thread Group oznámila nový standard s názvem Tweed, který je určen pro zařízení internetu věcí. Zatímco původní protokol Thread využívá pásmo 2,4 GHz, novinka Tweed bude operovat na frekvencích pod 1 GHz. V evropském kontextu se předpokládá využití pásma 868 MHz, které je již zavedené u technologií jako Z-Wave či LoRaWAN. Tento krok má pravděpodobně zajistit lepší dosah a stabilitu signálu pro chytrá zařízení v domácnostech i průmyslu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5481562280": {
+    "entry_id": 5481562280,
+    "published_at": "2026-12-15T18:54:00Z",
+    "first_seen_at": "2026-12-15T19:27:32.731440Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255672/gebruikers-kunnen-reden-voor-whatsapp-telefoontje-zien-voor-ze-opnemen.html",
+    "title_orig": "Gebruikers kunnen reden voor WhatsApp-telefoontje zien voor ze opnemen",
+    "title_cs": "Uživatelé uvidí důvod hovoru na WhatsAppu ještě před přijetím",
+    "summary_cs": "Služba WhatsApp zavádí novou funkci, která umožní příjemcům vidět důvod volání z neznámých čísel ještě předtím, než hovor zvednou. Volající může tento důvod namluvit jako hlasovou zprávu a telefon příjemce následně vytvoří její textový přepis přímo na obrazovce. Funkce má pomoci uživatelům lépe se rozhodnout, zda je hovor důležitý nebo jde o spam. Aktuálně se však zdá, že tato inovace zatím nepodporuje nizozemštinu a její dostupnost v dalších jazycích bude postupná.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
