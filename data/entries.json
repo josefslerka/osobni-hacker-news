@@ -1,17 +1,4 @@
 {
-  "5473487332": {
-    "entry_id": 5473487332,
-    "published_at": "2026-12-08T01:00:00Z",
-    "first_seen_at": "2026-12-08T01:27:19.704326Z",
-    "source_name": "Le Grand Continent (FR)",
-    "url": "https://legrandcontinent.eu/fr/2026/12/08/eurobazooka/",
-    "title_orig": "L’opinion publique européenne existe : nous l’avons mesurée",
-    "title_cs": "Evropské veřejné mínění existuje: změřili jsme ho",
-    "summary_cs": "První komplexní průzkum „Eurobazooka“ realizovaný agenturou Cluster17 napříč všemi 27 státy EU potvrzuje existenci jednotného evropského veřejného mínění. Data od 6 141 respondentů ukazují, že 74 % občanů si přeje setrvání své země v Unii a většina vnímá Donalda Trumpa jako hrozbu. Analýza potvrzuje, že politické a hodnotové hranice dnes probíhají spíše uvnitř jednotlivých států než mezi nimi; lidé se stejným světonázorem napříč hranicemi sdílejí více postojů než se svými spoluobčany s odlišným přesvědčením. Cluster17 využívá metodu rozdělení populace do 16 skupin (clusterů) podle postojů k zásadním tématům, jako je rovnost, multikulturalismus či ekonomický liberalismus. Cílem projektu je vytvořit z evropského průzkumu pravidelný nástroj demokratické diskuse, podobně jako jsou využívány národní sondy.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473510648": {
     "entry_id": 5473510648,
     "published_at": "2026-12-08T01:34:59Z",
@@ -17727,6 +17714,32 @@
     "title_orig": "How teams across MIXI build software with Codex",
     "title_cs": "Jak týmy napříč společností MIXI vyvíjejí software pomocí nástroje Codex",
     "summary_cs": "Společnost MIXI využívá technologii Codex k testování mobilních her a vývoji interních nástrojů napříč různými odděleními. Díky tomuto nástroji založenému na umělé inteligenci dokáží software vytvářet i zaměstnanci bez předchozích zkušeností s programováním. Příkladem je pracovník, kterému se během zkušebního týdne podařilo úspěšně propojit robota se senzorem, ačkoliv nikdy předtím nekódoval. Tento přístup demonstruje demokratizaci vývoje softwaru v rámci firmy. Implementace Codexu tak zrychluje procesy a umožňuje zapojení širšího spektra talentů do technických projektů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5480649422": {
+    "entry_id": 5480649422,
+    "published_at": "2026-12-15T00:55:47Z",
+    "first_seen_at": "2026-12-15T01:31:41.445902Z",
+    "source_name": "Grasping Reality (Brad DeLong)",
+    "url": "https://braddelong.substack.com/p/the-price-level-shock-vibes-gap-chart",
+    "title_orig": "The Price-Level Shock “Vibes Gap”: CHART OF THE DAY",
+    "title_cs": "The Price-Level Shock “Vibes Gap”: CHART OF THE DAY",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5480653517": {
+    "entry_id": 5480653517,
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-15T01:31:41.445902Z",
+    "source_name": "OpenAI News",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title_orig": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "title_cs": "Ollive AI hlídá agenty pomocí Decisions API a Codexu",
+    "summary_cs": "Společnost Ollive AI vyvíjí pojistnou vrstvu pro odpovědnost za umělou inteligenci, která má za cíl minimalizovat rizika spojená s provozem AI agentů. K detekci potenciálních porušení pravidel a bezpečnostních standardů využívá Decisions API, zatímco nástroj Codex slouží k testování a ověřování následných oprav. Tento systém umožňuje firmám udržet své autonomní systémy pod kontrolou a zajistit soulad s předpisy. Projekt se zaměřuje na vytvoření infrastruktury pro bezpečné nasazení AI v podnikovém prostředí. Celkově se Ollive AI snaží řešit právní a technické výzvy spojené s odpovědností za rozhodování umělé inteligence.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
