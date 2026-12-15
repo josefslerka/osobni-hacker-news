@@ -1,56 +1,4 @@
 {
-  "5473432249": {
-    "entry_id": 5473432249,
-    "published_at": "2026-12-07T23:31:13Z",
-    "first_seen_at": "2026-12-08T00:43:26.358600Z",
-    "source_name": "Kultura Liberalna (PL)",
-    "url": "https://kulturaliberalna.pl/2026/12/08/wiezniowie-cudzych-historii-recenzja-la-gradiva-marine-atlan-diana-dabrowska/",
-    "title_orig": "Więźniowie cudzych historii. Recenzja filmu „La Gradiva” w reżyserii Marine Atlan",
-    "title_cs": "Vězni cizích příběhů. Recenze filmu „La Gradiva“ v režii Marine Atlan",
-    "summary_cs": "Debutový snímek Marine Atlan s názvem La Gradiva představuje moderní variaci na řeckou tragédii, která se odehrává v kulisách současné Neapole a jejího okolí. Příběh sleduje skupinu francouzských středoškoláků, jejichž setkání s antickou historií se stává klíčovým momentem pro hledání jejich vlastní identity. Film zkoumá hranici mezi minulostí a přítomností a klade si otázku, nakolik jsou mladí lidé ovlivněni historickými vyprávěními, kterým jsou vystaveni. Recenze v servisu Kultura Liberalna se zaměřuje na to, zda toto propojení s antikou skutečně pomáhá postavám v jejich osobním rozvoji.",
-    "category": "Historie & Vzdělávání",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473432250": {
-    "entry_id": 5473432250,
-    "published_at": "2026-12-07T23:30:18Z",
-    "first_seen_at": "2026-12-08T00:43:26.358600Z",
-    "source_name": "Kultura Liberalna (PL)",
-    "url": "https://kulturaliberalna.pl/2026/12/08/sylwia-gora-wywiad-polki-w-polu/",
-    "title_orig": "Po lepsze życie. Sylwia Góra rozmawia z Marylą Laurent [WYWIAD]",
-    "title_cs": "Za lepším životem. Sylwia Góra hovoří s Marylou Laurent [ROZHOVOR]",
-    "summary_cs": "Maryla Laurent v rozhovoru se Sylwií Górou přibližuje osudy polských žen, které odcházely za prací do francouzské Turenie, aniž by měly jasnou představu o cílové zemi. Tyto migrantky byly často zaskočeny realitou, kterou po příjezdu na místo nalezly, a jejich listy svědčí o hlubokém neporozumění prostředí, do něhož vstupovaly. Přestože směřovaly do esteticky krásného regionu, jejich každodennost byla poznamenána prací v extrémně izolovaných hospodářstvích. Výsledkem byla absolutní samota a sociální vykořenění žen, které hledaly lepší život v neznámém světě.",
-    "category": "Historie & Vzdělávání",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473444781": {
-    "entry_id": 5473444781,
-    "published_at": "2026-12-07T23:50:02Z",
-    "first_seen_at": "2026-12-08T00:43:26.358600Z",
-    "source_name": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
-    "title_orig": "Testing The Multiple Stage Fallacy",
-    "title_cs": "Testování klamu o více fázích",
-    "summary_cs": "Text rozebírá argumentační faul známý jako „Multiple Stage Fallacy“, který zpochybňuje předpovědi založené na řetězci událostí s nízkou pravděpodobností. Steven Pinker jej využil k tvrzení, že riziko vyhlazení lidstva umělou inteligencí je zanedbatelné, protože vyžaduje úspěšné splnění mnoha po sobě jdoucích kroků. Autor článku však oponuje příkladem Natea Silvera, který podobnou logiku použil k předpovědi porážky Donalda Trumpa v roce 2015, což se ukázalo jako mylné. Hlavní problémy této klamné logiky spočívají v tom, že pravděpodobnosti jednotlivých fází mohou být propojeny centrální proměnnou a že libovolný děj lze rozdělit do tolika kroků, až se jeho výsledná pravděpodobnost bude zdát matematicky mizivá.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473448833": {
-    "entry_id": 5473448833,
-    "published_at": "2026-12-07T23:29:05Z",
-    "first_seen_at": "2026-12-08T00:43:26.358600Z",
-    "source_name": "Kultura Liberalna (PL)",
-    "url": "https://kulturaliberalna.pl/2026/12/08/pawel-majewski-recenzja-zniszczonej-mapy/",
-    "title_orig": "Kryminalny egzystencjalizm po japońsku. O powieści Kōbō Abe „Zniszczona mapa”",
-    "title_cs": "Kriminální existencialismus po japonsku. O románu Kōbō Abeho „Zničená mapa“",
-    "summary_cs": "Román „Zničená mapa“ od Kōbō Abeho je popisován jako atypická detektivka, která se spíše než na klasické vyřešení záhady soustředí na temnou cestu hlavního hrdiny. Namísto logického vyvozování závěrů a podávání indicií čtenáři nabízí autor narativní smyčku, v níž se detektiv a vypravěč v jedné osobě pohybuje nehostinnými čtvrtěmi plnými nepříjemných postav. Dílo v sobě mísí prvky kriminálního žánru s hlubokým existencialismem, kde samotné pátrání vede k postupné ztrátě orientace. Článek vychází v rámci literárního servisu Kultura Liberalna.",
-    "category": "Historie & Vzdělávání",
-    "is_promo": false,
-    "summarized": true
-  },
   "5473487332": {
     "entry_id": 5473487332,
     "published_at": "2026-12-08T01:00:00Z",
@@ -347,19 +295,6 @@
     "title_cs": "Pokud AI čte vaši zdravotní dokumentaci, měla by doložit své zdroje",
     "summary_cs": "Scott Winters žaluje OpenAI poté, co mu ChatGPT Health nesprávně interpretoval symptomy, což vedlo k masivní plicní embolii, kterou jen stěží přežil. Právníci požadují pozastavení zdravotnických produktů ChatGPT, dokud neprojdou nezávislými audity. Hlavním problémem je netransparentnost AI, která nedokáže uživateli sdělit, ze kterých konkrétních lékařských záznamů čerpá své závěry. OpenAI argumentuje, že HIPAA se na spotřebitelské produkty nevztahuje, což vyvolává obavy o soukromí a bezpečnost dat. Navrhuje se zavedení povinného „prohlášení o pokrytí záznamů“, které by u každé rady uvádělo, jaké systémy a časová období byla prohledána.",
     "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473709074": {
-    "entry_id": 5473709074,
-    "published_at": "2026-12-08T00:00:00Z",
-    "first_seen_at": "2026-12-08T08:29:50.369792Z",
-    "source_name": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
-    "title_orig": "Post-quantum SSH on the Hub",
-    "title_cs": "Post-kvantové SSH na Hubu",
-    "summary_cs": "Platforma Hugging Face oznámila, že ve středu 9. prosince 2026 v 09:00 UTC provede rotaci SSH hostitelských klíčů pro své hlavní domény hf.co, ssh.hf.space a ssh.hf.jobs. Tato změna zavádí hybridní post-kvantovou výměnu klíčů mlkem768x25519-sha256 a přestane podporovat podpisy RSA využívající algoritmus SHA-1. Uživatelé využívající Git přes SSH nebo připojující se k prostorům (Spaces) a pracovním úlohám (Jobs) budou muset aktualizovat svůj soubor known_hosts, jinak se jejich spojení po rotaci přeruší s varováním o změně identity hostitele. Starší DSA klíče již nebudou akceptovány vůbec. Přístup přes HTTPS a tokeny zůstává touto změnou nedotčen.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -828,19 +763,6 @@
     "title_cs": "Celý kapitalismus",
     "summary_cs": "Historik Sven Beckert v textu pro magazín Aeon argumentuje, že ekonomický řád, který vytvořil moderní svět, je stejně tak asijského jako evropského původu. Podle autora lze současnost plně pochopit pouze skrze zkoumání kompletní globální historie kapitalismu, nikoliv jen jeho západní větve. Článek se snaží dekonstruovat mýtus o čistě evropském vynálezu tržního systému a ukazuje na hluboké historické kořeny v Asii. Tato širší perspektiva je nezbytná pro vysvětlení aktuální globální ekonomické dynamiky.",
     "category": "Historie & Vzdělávání",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5473879954": {
-    "entry_id": 5473879954,
-    "published_at": "2026-12-08T00:00:00Z",
-    "first_seen_at": "2026-12-08T11:26:09.691400Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
-    "title_orig": "State Department confirms cyberattack on diplomat payment system",
-    "title_cs": "Ministerstvo zahraničí potvrzuje kybernetický útok na platební systém diplomatů",
-    "summary_cs": "Americké ministerstvo zahraničí nedávno odhalilo kybernetický útok na svůj systém SHIFTS. Tento systém využívají velvyslanectví USA k distribuci finančních prostředků určených na bydlení, dopravu a výplaty zaměstnanců. Incident potvrzuje zranitelnost klíčových administrativních procesů v rámci diplomatického sboru. Zatím nebyly zveřejněny podrobnosti o rozsahu škod nebo původci útoku. Úřad nyní prověřuje bezpečnostní protokoly, aby zabránil dalším narušením distribuce prostředků.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -2196,19 +2118,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5474388882": {
-    "entry_id": 5474388882,
-    "published_at": "2026-12-08T00:00:00Z",
-    "first_seen_at": "2026-12-08T20:27:03.918244Z",
-    "source_name": "Anthropic Research",
-    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-    "title_orig": "A new dwarf planet, hidden in public data",
-    "title_cs": "Nový trpasličí planeta, skrytá ve veřejných datech",
-    "summary_cs": "Doktorand astrofyziky na University of Toronto Nolan Koblischke využil model umělé inteligence Claude k objevení kandidáta na novou jasnou trpasličí planetu. Tento objev učinil prostřednictvím analýzy veřejných archivů teleskopických dat, přičemž na stejném cíli pracoval paralelně s vědeckým týmem z MIT. Projekt demonstruje rostoucí význam velkých jazykových modelů při zpracování rozsáhlých astronomických datových sad a identifikaci vesmírných těles, která dříve unikala pozornosti. Úspěšné nasazení AI v tomto případě potvrzuje potenciál automatizace při vědeckém výzkumu a zpracování archivních záznamů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5474393143": {
     "entry_id": 5474393143,
     "published_at": "2026-12-08T19:45:23Z",
@@ -2661,19 +2570,6 @@
     "title_cs": "Amerika potřebuje bezpečné metro",
     "summary_cs": "Vražda dvačtyřicetiletého kuchaře Jackyho Lianga v newyorském metru, kterou spáchala skupina teenagerů, upozorňuje na rostoucí násilí v amerických veřejných prostorách. Zatímco úroveň kriminality v USA obecně klesá, počet vražd v metru New Yorku stoupl z předpandemických 2 až 5 ročně na současných 5 až 10 a počet násilných trestných činů se ztrojnásobil. Autor argumentuje, že pro zvýšení bezpečnosti je klíčové zavést bariéry proti neplatičům jízdného a důsledně uvězňovat recidivisty. Statistiky MTA ukazují, že téměř všichni pachatelé násilí v metru se vyhýbají placení, přičemž v San Franciscu po instalaci odolnějších branek kriminalita okamžitě klesla o dvě třetiny. Text také varuje před nahlížením na veřejnou bezpečnost skrze rasovou prizmu, což podle autora brání efektivnímu liberálnímu vládnutí.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474615949": {
-    "entry_id": 5474615949,
-    "published_at": "2026-12-08T00:00:00Z",
-    "first_seen_at": "2026-12-09T00:44:33.407598Z",
-    "source_name": "Asterisk Magazine",
-    "url": "https://asteriskmag.com/issues/16/dead-poet-society",
-    "title_orig": "Dead Poet Society",
-    "title_cs": "Společnost mrtvých básníků",
-    "summary_cs": "Tento text nastoluje provokativní otázku, zda je masová demokracie schopna produkovat kvalitní poezii. Autor se zamýšlí nad vztahem mezi demokratickým společenským uspořádáním a vysokou kulturou, konkrétně básnickou tvorbou. Vzhledem k extrémní stručnosti vstupu nelze uvést podrobnější argumenty nebo konkrétní zjištění nad rámec této základní filozofické teze o literární produkci v demokratickém systému.",
-    "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
   },
@@ -17647,11 +17543,11 @@
     "source_name": "404 Media",
     "url": "https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/",
     "title_orig": "‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras",
-    "title_cs": "‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras",
-    "summary_cs": "",
+    "title_cs": "„JEN TAK“: Policisté vysvětlují, proč prohledávali tisíce kamer Flock",
+    "summary_cs": "Analýza Electronic Frontier Foundation (EFF) odhalila, že policisté ve více než 30 amerických městech zneužívali systém automatického rozpoznávání poznávacích značek (ALPR) od firmy Flock. Do políčka pro povinné odůvodnění vyhledávání zadávali nesmyslné fráze jako „protože jsem to řekl“, „jen tak“ nebo výsměšné „LMAO“ a „Hehe“. Ukazuje se, že zákonní zástupci často přistupují k masivním databázím bez legitimního důvodu, ačkoliv systém Flock zahrnuje celostátně přibližně 80 000 kamer. V důsledku odporu veřejnosti a ukončování smluv musela společnost Flock nedávno propustit přes čtvrtinu zaměstnanců. Generální ředitel Garrett Langley však kritiku zlehčuje a tvrdí, že odpor nakonec pomine.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5480559533": {
     "entry_id": 5480559533,
@@ -17699,11 +17595,11 @@
     "source_name": "Kultura Liberalna (PL)",
     "url": "https://kulturaliberalna.pl/2026/12/15/geopolityka-w-czasach-upadku-zasad/",
     "title_orig": "Geopolityka w czasach upadku zasad",
-    "title_cs": "Geopolityka w czasach upadku zasad",
-    "summary_cs": "",
+    "title_cs": "Geopolitika v časech úpadku pravidel",
+    "summary_cs": "Britský intelektuál Mark Leonard ve své nové knize varuje, že se nacházíme v bezprecedentním světě, kde se rozpadl poválečný řád. Podle autora evropští lídři na tuto zásadní změnu geopolitického paradigmatu nejsou připraveni. Kniha, kterou v Polsku vydala „Kultura Liberalna“, analyzuje konec éry jasně daných pravidel a nástup nejistoty. Leonard argumentuje, že staré mechanismy mezinárodních vztahů již nefungují. Evropa tak stojí před výzvou definovat svou roli v novém a nepředvídatelném uspořádání.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5480579267": {
     "entry_id": 5480579267,
@@ -17712,11 +17608,11 @@
     "source_name": "Kultura Liberalna (PL)",
     "url": "https://kulturaliberalna.pl/2026/12/15/swiat-w-chaosie-jak-odnajdzie-sie-w-nim-europa/",
     "title_orig": "Świat w chaosie. Jak odnajdzie się w nim Europa?",
-    "title_cs": "Świat w chaosie. Jak odnajdzie się w nim Europa?",
-    "summary_cs": "",
+    "title_cs": "Svět v chaosu. Jak se v něm zorientuje Evropa?",
+    "summary_cs": "Britský politolog Mark Leonard v rozhovoru s Adamem Józefiakem uvádí, že současný svět není o vyjednávání nového pořádku, ale o absenci kontroly. Dochází k posunu mocenských sil a státy se vymykají dříve zavedeným pravidlům. Hlavní výzvou pro Evropany je podle něj schopnost experimentovat a orientovat se na budoucnost, místo aby lpěli na zastaralé politické architektuře. Leonard zdůrazňuje, že svět bez kontroly vyžaduje odlišný přístup k mezinárodní diplomacii. Pokud se Evropa nepřizpůsobí, hrozí jí ztráta vlivu v nově vznikajícím globálním uspořádání.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5480579268": {
     "entry_id": 5480579268,
@@ -17725,11 +17621,11 @@
     "source_name": "Kultura Liberalna (PL)",
     "url": "https://kulturaliberalna.pl/2026/12/15/przetrwac-chaos-fragment-ksiazki/",
     "title_orig": "Przetrwać chaos – fragment książki",
-    "title_cs": "Przetrwać chaos – fragment książki",
-    "summary_cs": "",
+    "title_cs": "Přežít chaos – úryvek z knihy",
+    "summary_cs": "Publikovaný úryvek z knihy Marka Leonarda nastiňuje zásadní otázku pro současné lídry, a to jak se vyrovnat s probíhajícím procesem hlubokých změn. Autor popisuje současnost jako přelomový historický moment, kdy vzniká nová ekonomika, politika, společnost i samotná koncepce lidství. Podle Leonarda může tato transformace být buď obdobím truchlení nad starým světem, nebo časem zrození světa nového. Klíčem k úspěchu je vyvinout maximální úsilí pro přežití souvisejících otřesů. Text vybízí k aktivnímu přístupu k formování budoucnosti namísto pouhé pasivní rezistence.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5480584404": {
     "entry_id": 5480584404,
@@ -17790,11 +17686,11 @@
     "source_name": "Kultura Liberalna (PL)",
     "url": "https://kulturaliberalna.pl/2026/12/15/jacek-adamiec-recenzja-kulturysty/",
     "title_orig": "Ciałonegatywność. Recenzja „Kulturysty” Łukasza Krukowskiego",
-    "title_cs": "Ciałonegatywność. Recenzja „Kulturysty” Łukasza Krukowskiego",
-    "summary_cs": "",
+    "title_cs": "Ciałonegatywność. Recenze „Kulturisty“ Łukasze Krukowského",
+    "summary_cs": "Kniha „Kulturysta“ od Łukasze Krukowského nabízí pohled do světa extrémního bodybuildingu, kde sportovci obětují své životy na oltář dokonale vykresleného svalstva. Autor v recenzi připomíná jména jako Andreas Münzer, Rich Piana či Dallas McCarver, kteří zemřeli v důsledku své snahy o dosažení kulturistických ideálů. Hlavní hrdina knihy se vydává na podobnou cestu, která hraničí s destrukcí vlastního těla. Text kriticky reflektuje fenomén „negativity vůči tělu“ v kontextu profesionální kulturistiky. Dílo bylo publikováno v rámci servisu Kultura Liberalna.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5480593613": {
     "entry_id": 5480593613,
@@ -17803,10 +17699,36 @@
     "source_name": "Kultura Liberalna (PL)",
     "url": "https://kulturaliberalna.pl/2026/12/15/piec-ksiazek-pod-choinke-kl-dzieciom/",
     "title_orig": "Pięć książek pod choinkę [KL dzieciom]",
-    "title_cs": "Pięć książek pod choinkę [KL dzieciom]",
-    "summary_cs": "",
+    "title_cs": "Pět knih pod stromeček [KL dětem]",
+    "summary_cs": "Redakce Kultury Liberalné vybrala pět zajímavých knižních titulů z letošní produkce, které jsou vhodné jako vánoční dárky pro děti různých věkových kategorií. Výběr zahrnuje knihy pro nejmenší čtenáře, starší děti i dospívající mládež. Text zdůrazňuje, že Vánoce jsou bez knih pod stromečkem nepředstavitelné. Jde o doporučení aktuálních novinek, které se objevily na trhu v uplynulém roce. Článek slouží jako inspirace pro rodiče hledající kvalitní literaturu pro své potomky.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
+  },
+  "5480625916": {
+    "entry_id": 5480625916,
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-15T00:51:02.067415Z",
+    "source_name": "Asterisk Magazine",
+    "url": "https://asteriskmag.com/issues/16/the-optimal-amount-of-coercion-is-non-zero",
+    "title_orig": "The Optimal Amount of Coercion Is Non-Zero",
+    "title_cs": "Optimální míra donucení je nenulová",
+    "summary_cs": "V Švédsku se objevil fenomén, kdy děti, kterým hrozila deportace, upadaly do stavu připomínajícího kóma, což vyvolalo značnou mezinárodní pozornost. Tento specifický zdravotní stav byl dáván do souvislosti s nejistým právním statusem rodin žadatelů o azyl. Jakmile se však změnily okolnosti nebo došlo k vyřešení těchto případů, tento stav u postižených dětí postupně vymizel. Text naznačuje, že společenské a právní tlaky mohou mít přímý dopad na psychosomatické zdraví zranitelných skupin. Celá situace poukazuje na komplexní vztah mezi státní politikou a individuálními lidskými osudy.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5480629398": {
+    "entry_id": 5480629398,
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-15T00:51:02.067415Z",
+    "source_name": "OpenAI News",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "title_orig": "How teams across MIXI build software with Codex",
+    "title_cs": "Jak týmy napříč společností MIXI vyvíjejí software pomocí nástroje Codex",
+    "summary_cs": "Společnost MIXI využívá technologii Codex k testování mobilních her a vývoji interních nástrojů napříč různými odděleními. Díky tomuto nástroji založenému na umělé inteligenci dokáží software vytvářet i zaměstnanci bez předchozích zkušeností s programováním. Příkladem je pracovník, kterému se během zkušebního týdne podařilo úspěšně propojit robota se senzorem, ačkoliv nikdy předtím nekódoval. Tento přístup demonstruje demokratizaci vývoje softwaru v rámci firmy. Implementace Codexu tak zrychluje procesy a umožňuje zapojení širšího spektra talentů do technických projektů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
