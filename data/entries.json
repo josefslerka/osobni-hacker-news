@@ -1,17 +1,4 @@
 {
-  "5474676588": {
-    "entry_id": 5474676588,
-    "published_at": "2026-12-09T02:11:30Z",
-    "first_seen_at": "2026-12-09T03:34:37.521146Z",
-    "source_name": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/y9ze2fgxeJtkhmWEC/massive-multiscale-simulation-running-humans-on-your-laptop",
-    "title_orig": "Massive Multiscale Simulation: Running Humans On Your Laptop",
-    "title_cs": "Masivní multiscalární simulace: Spouštění lidí na vašem notebooku",
-    "summary_cs": "Simulace lidské bytosti včetně mozku, těla a bezprostředního okolí v reálném čase na běžném notebooku je pravděpodobně fyzikálně možná díky využití líných datových struktur. Autor tvrdí, že klíčem k efektivitě je fakt, že většina mikroskopických detailů fyzikálních systémů se chová jako náhodný šum, a proto je lze počítat pouze v případě potřeby pro makroskopické výstupy. Navrhovaný inženýrský projekt spočívá v multiscalární simulaci, kde data z nižších úrovní, jako je molekulární dynamika či kvantové simulace reakčních míst, slouží jako parametry pro vyšší úrovně, například chemickou kinetiku buněk. Cílem je nahradit simulaci bilionů atomů vzorkováním z distribucí makroskopických proměnných, což by umožnilo modelovat toky metabolitů a elektrické vlastnosti neuronů bez neúnosných nároků na výpočetní výkon. Autor považuje běh simulovaných lidí za nejhodnotnější možné využití pokročilé AI typu LLM.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5474727369": {
     "entry_id": 5474727369,
     "published_at": "2026-12-09T04:13:45Z",
@@ -15749,11 +15736,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/newsletter/410707d8ad9c85c8212bd4e43cae3174/",
     "title_orig": "Un regalo di Natale al giorno -10",
-    "title_cs": "Un regalo di Natale al giorno -10",
-    "summary_cs": "",
+    "title_cs": "Vánoční dárek každý den -10",
+    "summary_cs": "Tento krátký příspěvek zmiňuje koncept košíku s poklady jako součást vánočního odpočítávání. Text neposkytuje žádné další podrobné informace o konkrétním obsahu nebo širším kontextu této aktivity. Jde o velmi stručnou zmínku bez hlubší analýzy či rozvedení tématu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5481006811": {
     "entry_id": 5481006811,
@@ -18081,5 +18068,31 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5481887561": {
+    "entry_id": 5481887561,
+    "published_at": "2026-12-16T01:45:46Z",
+    "first_seen_at": "2026-12-16T02:26:35.221374Z",
+    "source_name": "Platformer (Casey Newton)",
+    "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+    "title_orig": "OpenAI's Skydive feels like the future",
+    "title_cs": "Skydive od OpenAI působí jako budoucnost",
+    "summary_cs": "Nový nástroj Skydive od OpenAI umožňuje ovládat počítač hlasem s vysokou mírou plynulosti, což v praxi připomíná práci „rychlostí myšlenky“. Během demonstrace dokázal agent v reálném čase reagovat na pokyny k úpravě obrazu, vedení skóre ve hře nebo ovládání oken systému, což může zásadně pomoci lidem s hendikepem. Tato technologie je však v nejrychlejším režimu velmi nákladná a dostupná pouze v rámci plánu Pro za 500 dolarů měsíčně, přičemž týdenní limit lze vyčerpat za necelé tři hodiny. Vedle finanční náročnosti vyvolává Skydive vážné obavy o soukromí, protože vyžaduje rozsáhlá oprávnění k nahrávání obrazovky. Přes tyto výhrady však nástroj představuje významný krok směrem k vizi všudypřítomného počítače ovládaného přirozeným jazykem.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5481902975": {
+    "entry_id": 5481902975,
+    "published_at": "2026-12-16T02:03:33Z",
+    "first_seen_at": "2026-12-16T02:26:35.221374Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
+    "title_orig": "Why Catholic Conversions In Tech?",
+    "title_cs": "Why Catholic Conversions In Tech?",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
   }
 }
