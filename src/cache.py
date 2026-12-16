@@ -1,6 +1,7 @@
 """Metadata ve veřejné cache s retencí sedm dní."""
 
 import json
+import re
 from datetime import datetime, timedelta
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -11,6 +12,17 @@ from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, TypeAdapter, V
 OTHER = "Ostatní"
 RETENTION = timedelta(days=7)
 DISPLAY_WINDOW = timedelta(hours=48)
+
+# JSON can legally encode e.g. U+0003 in place of a letter. Keep regular
+# whitespace (tab, CR, LF), foreign names and combining marks intact.
+_DAMAGED = re.compile(
+    r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\ufffd]"
+    r"|\\u(?:00(?:0[0-8bcef]|1[0-9a-f]|7f|[89][0-9a-f])|fffd)", re.I
+)
+
+
+def damaged_text(*parts: str) -> bool:
+    return any(_DAMAGED.search(part) for part in parts)
 
 
 class Entry(BaseModel):

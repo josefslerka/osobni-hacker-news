@@ -21,6 +21,59 @@ def model_item(entry_id, **overrides):
     }
 
 
+@pytest.mark.parametrize("field,bad", [
+    ("title_cs", "Vydavatel\u0000 se spoj\u0004"),
+    ("summary_cs", "Otev\u0003en\u0004 na jaře."),
+    ("summary_cs", "Radní\u001cschválili."),
+    ("summary_cs", "Radn\ufffd schválili."),
+    ("title_cs", r"Po\u0003así"),
+])
+def test_corrupt_text_gets_one_targeted_retry_before_verification(make_entry, field, bad):
+    articles = [Article(make_entry(i), SOURCE, None) for i in [1, 2]]
+    batches = []
+
+    def generate(body, instructions, schema):
+        rows = json.loads(body)["articles"]
+        ids = [r["entry_id"] for r in rows]
+        if schema is VerificationBatch:
+            assert ids == [1, 2]
+            assert [r["title_cs"] for r in rows] == ["Nový plán výstavby", "Nový plán města Łódź"]
+            return json.dumps({"items":[{"entry_id":i, "verdict":"supported"} for i in ids]})
+        batches.append(ids)
+        if len(batches) == 1:
+            return json.dumps({"items":[model_item(1), model_item(2, **{field:bad})]})
+        assert ids == [2] and rows[0]["text"] == SOURCE and bad not in body
+        return json.dumps({"items":[model_item(2, title_cs="Nový plán města Łódź")]})
+
+    entries = list(summarize_articles(articles, (), generate))
+    assert batches == [[1, 2], [2]]
+    assert all(e.summarized for e in entries)
+    assert entries[1].title_cs == "Nový plán města Łódź"
+
+
+@pytest.mark.parametrize("failed", [False, True])
+def test_failed_text_repair_cannot_publish_garbage_or_lose_neighbors(make_entry, failed):
+    articles = [Article(make_entry(i), SOURCE, None) for i in [1, 2]]
+    errors = {}
+    batches = []
+
+    def generate(body, instructions, schema):
+        ids = [r["entry_id"] for r in json.loads(body)["articles"]]
+        if schema is VerificationBatch:
+            assert ids == [1]
+            return json.dumps({"items":[{"entry_id":1, "verdict":"supported"}]})
+        batches.append(ids)
+        if failed and len(batches)>1:
+            raise TimeoutError
+        return json.dumps({"items":[model_item(i, summary_cs="Medi\x01ln\x04 domy") if i==2
+                                     else model_item(i) for i in ids]})
+
+    first, second = summarize_articles(articles, (), generate, on_failure=errors.__setitem__)
+    assert first.summarized and not second.summarized
+    assert second.title_cs == second.title_orig and not second.summary_cs
+    assert batches == [[1, 2], [2]] and list(errors) == [2] and "Poškozené znaky" in errors[2]
+
+
 def test_batch_matches_ids_and_uses_only_allowed_categories(make_entry):
     articles = [
         Article(make_entry(1), SOURCE + "a" * 6_100, "Města"),

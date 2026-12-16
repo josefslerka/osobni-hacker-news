@@ -11,7 +11,7 @@ import requests
 from dotenv import load_dotenv
 
 from .cache import (
-    DISPLAY_WINDOW, OTHER, RETENTION, Cache, CacheError, load_cache, retain_recent, save_cache,
+    DISPLAY_WINDOW, OTHER, RETENTION, Cache, CacheError, damaged_text, load_cache, retain_recent, save_cache,
 )
 from .fetch_feedbin import (
     DEFAULT_EXCLUDED_CATEGORIES, FeedbinClient, FeedbinError, article_text,
@@ -62,7 +62,8 @@ def _collect_entries(
         previous = cached.get(entry_id)
         first_seen_at = now if previous is None else previous.first_seen_at or previous.published_at
         entry = entry.model_copy(update={"first_seen_at": first_seen_at})
-        if previous is not None and previous.summarized:
+        if (previous is not None and previous.summarized
+                and not damaged_text(previous.title_cs, previous.summary_cs)):
             category = assigned_category or (
                 previous.category if previous.category in folders.allowed else OTHER
             )

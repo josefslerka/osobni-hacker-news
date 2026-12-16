@@ -12,7 +12,12 @@ from src.summarize import VerificationBatch
 from src.usage import GEMINI_MODEL, Usage, load_usage
 
 
-def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_path, now, make_entry, monkeypatch):
+@pytest.mark.parametrize("previous", [
+    {"summarized": False},
+    {"summarized": True, "title_cs":"Vydavatel\x00", "summary_cs":"Správný text."},
+    {"summarized": True, "summary_cs":"V informa\x03n\x04m prostoru."},
+])
+def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_path, now, make_entry, monkeypatch, previous):
     path = tmp_path / "data" / "entries.json"
     output = tmp_path / "dist"
     old_date = now - timedelta(days=3)
@@ -26,7 +31,7 @@ def test_update_rechecks_all_folders_and_only_sends_new_or_failed_articles(tmp_p
     save_cache(path, {
         1: make_entry(1, summarized=True, summary_cs="Uložené shrnutí.", category="Původní složka"),
         2: make_entry(2, published_at=old_date, summarized=True),
-        3: make_entry(3, summarized=False, first_seen_at=retry_seen),
+        3: make_entry(3, first_seen_at=retry_seen, **previous),
         5: make_entry(5, published_at=now - timedelta(days=8), summarized=True),
         6: make_entry(6, published_at=old_date, summarized=True),
         7: make_entry(7, published_at=old_date, summarized=True, category="Starý odhad"),

@@ -13,7 +13,7 @@ from unicodedata import normalize
 import httpx
 from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
-from .cache import OTHER, Entry
+from .cache import OTHER, Entry, damaged_text
 from .fetch_feedbin import ARTICLE_LIMIT
 from .usage import MODELS, Usage
 
@@ -102,6 +102,10 @@ class Summary(BaseModel):
     @field_validator("summary_cs")
     @classmethod
     def one_paragraph(cls, value: str) -> str:
+        # split() would swallow some control characters. Keep the damaged
+        # item identifiable without invalidating the rest of the batch.
+        if damaged_text(value):
+            return value
         paragraph = " ".join(value.split())
         if len(paragraph) > 1_800:
             raise ValueError("Invalid summary length")
@@ -245,6 +249,8 @@ def _items_by_id[T: (Summary, Verification)](items: list[T], expected_ids: set[i
 
 
 def _evidence_problem(article: Article, result: Summary) -> str | None:
+    if damaged_text(result.title_cs, result.summary_cs):
+        return "Poškozené znaky v českém titulku nebo shrnutí i po opakování."
     if not result.summary_cs:
         return "Model vrátil prázdné shrnutí."
     if not 1 <= len(result.evidence) <= 6:
@@ -314,6 +320,18 @@ def _request_summaries(
     }
     result = _call_model(generate, payload, SYSTEM_INSTRUCTION, SummaryBatch)
     by_id = _items_by_id(result.items, {article.entry.entry_id for article in batch}, "tvorbě shrnutí")
+    # Retry only damaged items once, from the original text. The replacements
+    # must pass exactly the same evidence and verification checks as the rest.
+    retry = {key for key, item in by_id.items() if damaged_text(item.title_cs, item.summary_cs)}
+    if retry:
+        subset = [row for row in payload["articles"] if row["entry_id"] in retry]
+        instructions = SYSTEM_INSTRUCTION + "\nČeská písmena piš přímo, bez číselných escape sekvencí."
+        try:
+            repaired = _call_model(generate, {**payload, "articles": subset}, instructions, SummaryBatch)
+            by_id.update(_items_by_id(repaired.items, retry, "opravě znaků"))
+        except (InvalidOutput, ModelRequestError):
+            # Retain the original rejection, never discard valid neighbors.
+            pass
     outcomes: dict[int, Entry | str] = {}
     candidates = []
     for article in batch:
