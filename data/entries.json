@@ -1,17 +1,4 @@
 {
-  "5474727369": {
-    "entry_id": 5474727369,
-    "published_at": "2026-12-09T04:13:45Z",
-    "first_seen_at": "2026-12-09T04:33:24.866803Z",
-    "source_name": "Simon Willison's Newsletter",
-    "url": "https://simonw.substack.com/p/a-web-app-for-running-live-transcription",
-    "title_orig": "A web app for running live transcription through Cohere Transcribe 2",
-    "title_cs": "Webová aplikace pro živý přepis pomocí modelu Cohere Transcribe 2",
-    "summary_cs": "Společnost Cohere vydala novou rodinu modelů pro převod řeči na text Transcribe 2, která zahrnuje plnou verzi o velikosti 4,32 GB a variantu Nano o velikosti 933 MB pod licencí Apache 2.0. Autor Simon Willison s pomocí AI modelu Claude Opus 5.5 vytvořil webovou aplikaci, která tyto modely rozšiřuje o funkci živého přepisu. Aplikace simuluje reálný čas detekcí krátkých pauz v audiu a následným kontinuálním zpracováním segmentů až do délky 20 sekund. Díky komunitnímu úsilí se navíc podařilo zprovoznit kvantizovanou verzi modelu Nano ve WebAssembly, což umožňuje spouštět živý přepis přímo v prohlížeči. Modely dosahují výborných výsledků v žebříčku Hugging Face OpenASR a aplikace simonw/cohere-transcribe-ui je k dispozici na GitHubu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5474748876": {
     "entry_id": 5474748876,
     "published_at": "2026-12-09T04:54:32Z",
@@ -18094,5 +18081,18 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": false
+  },
+  "5481982011": {
+    "entry_id": 5481982011,
+    "published_at": "2026-12-16T03:46:23Z",
+    "first_seen_at": "2026-12-16T04:28:20.769529Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+    "title_orig": "Current Research Threads in Agent Foundations at Resolution",
+    "title_cs": "Aktuální směry výzkumu základů agencie v Resolution",
+    "summary_cs": "Současný vývoj umělé inteligence postrádá robustní teoretický rámec, který by odpovídal jejímu inženýrskému pokroku, což představuje značné riziko. Výzkumný směr „agent foundations“ se snaží překlenout tuto propast tím, že na AI nahlíží skrze mentalistické koncepty, jako jsou přesvědčení, hodnoty či záměrné jednání. Autoři kritizují současné přístupy předních laboratoří, které se spoléhají na přímé instrukce (promptování), trénink na příkladech (RLHF) nebo mechanistickou interpretovatelnost, jako na nedostatečné pro zajištění bezpečnosti u superinteligentních systémů. Pro dosažení skutečně bezpečné AI v otevřených a proměnlivých prostředích je podle nich nutné lépe porozumět principům „vnořené agencie“ (embedded agency). Tento koncept řeší problémy, kdy agenti nejsou odděleni od svého prostředí a musí modelovat svět, který je větší a složitější než oni sami. Výzkum tak usiluje o vytvoření matematicky podložené teorie mysli, která by nahradila intuitivní analogie mezi AI a lidmi exaktními modely.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
