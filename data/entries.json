@@ -1,43 +1,4 @@
 {
-  "5474586039": {
-    "entry_id": 5474586039,
-    "published_at": "2026-12-08T23:45:44Z",
-    "first_seen_at": "2026-12-09T00:44:33.407598Z",
-    "source_name": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
-    "title_orig": "Paradoxes Of Prescriptivism",
-    "title_cs": "Paradoxy preskriptivismu",
-    "summary_cs": "Autor se zamýšlí nad konfliktem mezi jazykovým deskriptivismem a preskriptivismem a zpochybňuje mýtus, že moderní lingvistika se standardů zcela vzdala. Argumentuje, že i ti největší zastánci deskriptivismu by kritizovali studenta, který by psal slovo „thair“ namísto „their“, přestože to nijak výrazně nebrání porozumění. Text naznačuje, že rozdíl mezi oběma přístupy tkví pouze v hranici akceptace změny – zatímco deskriptivisté mohou přijmout novotvar, pokud jej užívá například 5 % populace, preskriptivisté čekají na konsenzus u 95 %. Autor polemizuje s myšlenkou, že kritizovat lze jen chyby bránící komunikaci, a upozorňuje, že každá jazyková inovace musí začít u jednotlivce, než se stane normou. Nakonec ironicky navrhuje kompromisní hranici 50 % pro uznání změny, s výjimkou hanlivých výrazů.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474589818": {
-    "entry_id": 5474589818,
-    "published_at": "2026-12-08T23:52:01Z",
-    "first_seen_at": "2026-12-09T00:44:33.407598Z",
-    "source_name": "Microsiervos (ES)",
-    "url": "http://www.microsiervos.com/archivo/azar/numeros-pseudoaleatorios-solucion-ultima.html",
-    "title_orig": "Los números aleatorios que no son tan aleatorios, aunque científicamente sí que hay una solución última",
-    "title_cs": "Náhodná čísla, která nejsou tak náhodná, ačkoliv věda nabízí konečné řešení",
-    "summary_cs": "Generátory náhodných čísel v herních automatech či šifrovacích systémech jsou často založeny na algoritmech, které lze při dostatečných znalostech předpovědět. Příkladem je Mersenne Twister u výherních automatů, jehož sekvenci dokázali podvodníci v casinech v San Luis odhadnout pomocí nahrávek z mobilního telefonu a získat tak vysoké výhry. Článek rozebírá historický vývoj od simulací neutronů metodou Monte Carlo až po moderní metody využívající k navýšení entropie fyzikální jevy, jako jsou lávové lampy ve společnosti Cloudflare nebo světlo z kvasarů. Skutečně certifikovanou náhodnost však nabízí až kvantový svět. Americký institut NIST v Coloradu například generuje 512 bitů certifikované náhodnosti měřením provázaných fotonů, čímž eliminuje jakoukoli možnost predikce.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474615852": {
-    "entry_id": 5474615852,
-    "published_at": "2026-12-09T00:36:57Z",
-    "first_seen_at": "2026-12-09T00:44:33.407598Z",
-    "source_name": "Noahpinion (Noah Smith)",
-    "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
-    "title_orig": "America needs safe subways",
-    "title_cs": "Amerika potřebuje bezpečné metro",
-    "summary_cs": "Vražda dvačtyřicetiletého kuchaře Jackyho Lianga v newyorském metru, kterou spáchala skupina teenagerů, upozorňuje na rostoucí násilí v amerických veřejných prostorách. Zatímco úroveň kriminality v USA obecně klesá, počet vražd v metru New Yorku stoupl z předpandemických 2 až 5 ročně na současných 5 až 10 a počet násilných trestných činů se ztrojnásobil. Autor argumentuje, že pro zvýšení bezpečnosti je klíčové zavést bariéry proti neplatičům jízdného a důsledně uvězňovat recidivisty. Statistiky MTA ukazují, že téměř všichni pachatelé násilí v metru se vyhýbají placení, přičemž v San Franciscu po instalaci odolnějších branek kriminalita okamžitě klesla o dvě třetiny. Text také varuje před nahlížením na veřejnou bezpečnost skrze rasovou prizmu, což podle autora brání efektivnímu liberálnímu vládnutí.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5474646206": {
     "entry_id": 5474646206,
     "published_at": "2026-12-09T01:15:48Z",
@@ -151,19 +112,6 @@
     "title_orig": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
     "title_cs": "Jak chce Marine Le Penová předsedat Francii. Exkluzivní rozhovor",
     "summary_cs": "Marine Le Penová v rozhovoru obhajuje stabilitu Páté republiky, kterou chce spíše restaurovat než měnit, a kritizuje její současnou „deformaci“ způsobenou zejména nevyužíváním referend. Navrhuje zavedení občanské iniciativy pro referendum, k jehož vyhlášení by bylo zapotřebí přibližně dvou milionů podpisů, tedy 5 % voličstva. Referendum by se podle ní mělo týkat legislativních otázek, zatímco ústavní změny by měly zůstat v kompetenci prezidenta, aby se předešlo rizikům, jako je například lidové hlasování o trestu smrti. Le Penová rovněž kritizuje současný volební systém a praktiku stahování kandidatur ve druhém kole, kterou považuje za nátlak na voliče. Její vize počítá s pravidelným využíváním referend jako nástroje demokratického „nadechnutí“ a nápravy pocitu odcizení lidu od elit po roce 2005.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474771292": {
-    "entry_id": 5474771292,
-    "published_at": "2026-12-08T23:44:44Z",
-    "first_seen_at": "2026-12-09T06:43:24.969465Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/09/vevo-chiusura/",
-    "title_orig": "Vevo, noto servizio di distribuzione di video musicali, ha annunciato che chiuderà",
-    "title_cs": "Vevo, známá služba pro distribuci hudebních videí, oznámila ukončení činnosti",
-    "summary_cs": "Platforma Vevo, která byla založena v prosinci před 17 lety společnostmi Universal a Sony, ukončí k 30. březnu svůj provoz. Služba vznikla v roce 2009 s cílem sjednotit distribuci videoklipů a příjmů z reklamy u velkých vydavatelství. Ačkoliv již v roce 2018 zrušila své vlastní aplikace a přesunula většinu aktivit na YouTube, kde má její kanál 20 milionů odběratelů, nyní dozorčí rada rozhodla o úplném ukončení servisu. Důvody tohoto kroku nebyly specifikovány, nicméně firma ujistila uživatele, že všechna dosud nahraná videa zůstanou na YouTube i nadále dostupná. Warner se k platformě připojil v roce 2016, ale svá videa na YouTube spravoval nezávisle.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
@@ -567,19 +515,6 @@
     "title_orig": "Patch Tuesday : plus de 1 300 failles corrigées par Microsoft le 8 décembre",
     "title_cs": "Patch Tuesday: Microsoft opravil 8. prosince více než 1 300 chyb",
     "summary_cs": "Microsoft vydal 8. prosince mimořádně rozsáhlý balík bezpečnostních oprav řešící 1 327 zranitelností, z nichž 105 je kritických. Mezi nejzávažnější patří čtyři chyby typu 0-day, které jsou již aktivně zneužívány nebo byly veřejně odhaleny. Jedná se o chybu v API Azure (CVE-2026-139934) zneužitou proti norským firmám, chybu v Microsoft Exchange Serveru (CVE-2026-145693) umožňující spuštění skriptů přes Outlook Web Access, chybu v nástroji Předčítání a zranitelnost v Entra Connect. Velmi nebezpečná je také kritická chyba „NemesIIS“ v serverech IIS, která umožňuje vzdálené spuštění kódu pouhým HTTP požadavkem. Microsoft k detekci chyb nově využívá automatizaci pomocí velkých jazykových modelů (LLM) a architektury MDASH.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5474917051": {
-    "entry_id": 5474917051,
-    "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-09T09:32:58.224794Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/uk-national-cyber-action-plan",
-    "title_orig": "UK launches long-delayed National Cyber Action Plan",
-    "title_cs": "Británie spouští dlouho odkládaný Národní akční plán pro kybernetickou bezpečnost",
-    "summary_cs": "Britská vláda ve středu oficiálně spouští svůj dlouho očekávaný Národní akční plán pro kybernetickou bezpečnost. Hlavním argumentem pro tento krok je přesvědčení, že nejúčinnější obranou země proti kriminálním i státem sponzorovaným hackerům je zajištění, aby každá organizace přijala alespoň základní bezpečnostní opatření. Tento strategický dokument má za cíl posílit odolnost britské digitální infrastruktury v době rostoucích hrozeb. Plán byl oproti původním předpokladům zpožděn, nyní se však stává prioritou v rámci národní bezpečnosti Spojeného království. Důraz je kladen na plošné zvýšení standardů kybernetické ochrany napříč veřejným i soukromým sektorem.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -1517,19 +1452,6 @@
     "title_cs": "Cvičení ve svobodě",
     "summary_cs": "Tento text se v první části dvoudílné série zamýšlí nad tím, co může psaní, a konkrétně poezie, nabídnout v dobách hlubokých krizí a bojů o přežití. Poezie je zde představena jako prostředek obrany své vlastní existence, který dokáže protnout devastaci způsobenou válečnými konflikty. Článek čerpá z děl ukrajinských a palestinských básníků, jejichž tvorba slouží jako autentické svědectví o prožívané zkáze. Autor se ptá, jakou roli hraje literatura ve chvílích, kdy nezbývá téměř žádný čas na reflexi, a jakým způsobem pomáhá formovat lidskou vytrvalost. Poezie v tomto kontextu není jen estetickým vyjádřením, ale aktivním aktem odporu a hledáním svobody uprostřed krize.",
     "category": "Historie & Vzdělávání",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5475183807": {
-    "entry_id": 5475183807,
-    "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-09T14:31:48.942526Z",
-    "source_name": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/recall-eval",
-    "title_orig": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-    "title_cs": "Dokáže paměť vašeho agenta najít odpověď? Představujeme recall-eval",
-    "summary_cs": "Vývojáři čelí problému krátkodobé paměti u kódovacích AI agentů, pro jejíž měření vytvořili nový benchmarkový dataset huggingface/recall-eval. Stávající nástroje jako LongMemEval se ukázaly jako nevhodné, protože vycházejí z historie chatů, zatímco kódovací agenti pracují převážně s voláním nástrojů a jejich výsledky. Nový dataset obsahuje 676 otázek v angličtině, čínštině a portugalštině rozdělených do šesti sad založených na reálných transkriptech, jako jsou funes, Claude Code či Cursor. Otázky jsou navrženy tak, aby se vyhnuly doslovné shodě s odpovědí, a měří schopnost agenta dohledat rozhodnutí, vyšetřování nebo výsledky testů z minulosti. Výsledky ukazují, že zatímco u běžných chatů (ShareGPT) funguje vyhledávání klíčových slov dobře, u kódovacích transkriptů selhává základní BM25 vyhledávání v 19 % až 33 % případů.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -2495,19 +2417,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5475474591": {
-    "entry_id": 5475474591,
-    "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-09T19:26:35.250248Z",
-    "source_name": "Anthropic Research",
-    "url": "https://www.anthropic.com/research/multi-agent-governance",
-    "title_orig": "The political economy of multi-agent governance",
-    "title_cs": "Politická ekonomie správy více agentů",
-    "summary_cs": "Text zkoumá, jak se klasické problémy politické ekonomie promítají do prostředí, kde spolupracují rozsáhlé skupiny umělé inteligence. Zaměřuje se na mapování známých teoretických konceptů správy věcí veřejných na nové výzvy vznikající při interakci autonomních AI agentů. Cílem je identifikovat paralely mezi lidským politickým rozhodováním a technickou koordinací v rámci komplexních systémů. Analýza by měla přispět k lepšímu pochopení rizik a mechanismů řízení kolektivního chování strojů.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5475495062": {
     "entry_id": 5475495062,
     "published_at": "2026-12-09T19:00:35Z",
@@ -3349,19 +3258,6 @@
     "title_orig": "EU wil 'alleen pinnen' verbieden en sluit akkoord over digitale euro",
     "title_cs": "EU chce zakázat nápisy „pouze kartou“ a dosáhla dohody o digitálním euru",
     "summary_cs": "Evropská unie plánuje vynutit, aby obchody, koncertní síně a festivaly i nadále povinně přijímaly hotovost. Reaguje tím na rostoucí trend některých míst, kde je v současnosti možné platit výhradně digitálně. Souběžně s tímto krokem dosáhla EU dohody o zavedení digitálního eura jako oficiálního platebního prostředku. Opatření má zajistit dostupnost platebních metod pro všechny občany a zachovat roli fyzických peněz v ekonomice. Cílem je vyvážit digitální inovace se zachováním tradičních platebních cest.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476013212": {
-    "entry_id": 5476013212,
-    "published_at": "2026-12-09T00:32:23Z",
-    "first_seen_at": "2026-12-10T08:36:02.713083Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1117710/",
-    "title_orig": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
-    "title_cs": "Jak mě staromódní letecký mechanik dostal pomocí Clauda a GPU",
-    "summary_cs": "Autor popisuje svou zkušenost z výcviku na historickém letadle Cessna 140, které postrádá jakoukoli elektroniku a diagnostiku. Kvůli podezření na samovolný pokles otáček motoru o výkonu 85 koní se rozhodl pro netradiční diagnostickou metodu. Namísto nákladné výměny všech čtyř válců se pokusil ušetřit peníze zaznamenáním bzučení palubní sítě na starý telefon s Androidem. Cílem bylo analyzovat tento zvuk a identifikovat konkrétní vadný komponent, což v textu staví do kontrastu s moderními technologiemi jako AI model Claude nebo výpočetní výkon GPU.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
