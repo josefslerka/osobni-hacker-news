@@ -753,19 +753,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5476111005": {
-    "entry_id": 5476111005,
-    "published_at": "2026-12-09T23:00:00Z",
-    "first_seen_at": "2026-12-10T10:31:37.199459Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/3ee39a5545e42bf81d2da44a43244b73/",
-    "title_orig": "Un regalo al giorno -15",
-    "title_cs": "Dárek na každý den -15",
-    "summary_cs": "Krátký záznam zmiňuje jako tip na dárek jeden konkrétní předmět, kterým je vintage stolní zapalovač. Text neobsahuje žádné další podrobnosti, analýzu ani kontext týkající se historie, funkčnosti nebo původu tohoto předmětu. Jedná se o velmi stručnou položku ze seznamu dárků.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476114369": {
     "entry_id": 5476114369,
     "published_at": "2026-12-10T09:57:38Z",
@@ -856,19 +843,6 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
-  },
-  "5476140164": {
-    "entry_id": 5476140164,
-    "published_at": "2026-12-09T23:00:00Z",
-    "first_seen_at": "2026-12-10T11:30:39.814408Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/8c66fc313078e1845b7c772a10e50942/",
-    "title_orig": "Ora AfD governa in Sassonia-Anhalt",
-    "title_cs": "Ora AfD governa in Sassonia-Anhalt",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
   },
   "5476147004": {
     "entry_id": 5476147004,
@@ -1506,19 +1480,6 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
-  },
-  "5476301531": {
-    "entry_id": 5476301531,
-    "published_at": "2026-12-09T23:00:00Z",
-    "first_seen_at": "2026-12-10T14:32:10.255165Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/542a3e752bc6d8a15c9e9d9a84fd8780/",
-    "title_orig": "Cose di cui si parla male: il digitale e i Castellitto",
-    "title_cs": "Cose di cui si parla male: il digitale e i Castellitto",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
   },
   "5476302608": {
     "entry_id": 5476302608,
@@ -2612,19 +2573,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5476578714": {
-    "entry_id": 5476578714,
-    "published_at": "2026-12-09T23:00:00Z",
-    "first_seen_at": "2026-12-10T18:34:28.788854Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/f778a18a983dbfd0bf9584ce18cd14e9/",
-    "title_orig": "Evening Post, le storie di oggi",
-    "title_cs": "Evening Post, le storie di oggi",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
-  },
   "5476597435": {
     "entry_id": 5476597435,
     "published_at": "2026-12-10T18:11:30Z",
@@ -3339,19 +3287,6 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
-  },
-  "5476800080": {
-    "entry_id": 5476800080,
-    "published_at": "2026-12-09T23:00:00Z",
-    "first_seen_at": "2026-12-10T22:29:32.236309Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/e81851762d0ed7991fb3045377cc5f61/",
-    "title_orig": "Le canzoni",
-    "title_cs": "Le canzoni",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
   },
   "5476812825": {
     "entry_id": 5476812825,
@@ -17348,11 +17283,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/16/armani-vendita-15-per-cento-dellazienda-loreal-e-essilorluxottica/",
     "title_orig": "Il gruppo Giorgio Armani ha venduto delle quote della società a L’Oréal e a EssilorLuxottica, come aveva chiesto il suo fondatore",
-    "title_cs": "Il gruppo Giorgio Armani ha venduto delle quote della società a L’Oréal e a EssilorLuxottica, come aveva chiesto il suo fondatore",
-    "summary_cs": "",
+    "title_cs": "Skupina Giorgio Armani prodala podíly v souladu s přáním svého zakladatele společnostem L’Oréal a EssilorLuxottica",
+    "summary_cs": "Vedení módního domu Giorgio Armani prodalo 15 % podílu společnosti v souladu s poslední vůlí svého zakladatele, který zemřel 4. září loňského roku. Francouzský kosmetický gigant L’Oréal získal 10 %, italsko-francouzský výrobce brýlí EssilorLuxottica 2 % a zbývající část odkoupili dědicové. Oficiální cena transakce nebyla zveřejněna, spekuluje se však o částce kolem 800 milionů eur, což by celkovou hodnotu firmy stanovilo na 5,3 miliardy eur. Armani si prodej vyžádal ve svém testamentu s cílem posílit stávající obchodní partnerství. Tato operace je pouze první fází; v budoucnu se počítá s možným vstupem na burzu nebo prodejem dalšího podílu v rozmezí 30 % až 54,9 % těmto strategickým partnerům.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5482808473": {
     "entry_id": 5482808473,
@@ -17959,11 +17894,11 @@
     "source_name": "Garbage Day (Ryan Broderick)",
     "url": "https://www.garbageday.email/p/open-ai-wants-to-move-your-mouse-for-you",
     "title_orig": "OpenAI wants to move your mouse for you",
-    "title_cs": "OpenAI wants to move your mouse for you",
-    "summary_cs": "",
+    "title_cs": "OpenAI chce za vás hýbat myší",
+    "summary_cs": "Společnost OpenAI představila novou funkci Skydive pro model GPT-6.3 Astra, která umožňuje umělé inteligenci přímo ovládat počítač uživatele prostřednictvím hlasu nebo kamery. Ačkoliv je tato technologie prezentována jako revoluční nástroj pro přístupnost, například pro lidi se zdravotním postižením, kritici upozorňují na extrémní náročnost na systémové prostředky, vysokou cenu a značná rizika pro soukromí. Casey Newton z Platformer funkci označil za „Neuralink bez hardwaru“, ale varoval před její pomalostí i na drahých předplatitelských plánech. Autor článku spekuluje, že prosazování hlasového ovládání nad klávesnicí a myší je strategickým tahem OpenAI k ovládnutí operačního systému a vytvoření nového typu rozhraní, které obchází zavedené standardy softwarových gigantů jako Adobe či Apple. OpenAI tím dává najevo, že hodlá určovat pravidla interakce mezi člověkem a strojem.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5483028485": {
     "entry_id": 5483028485,
@@ -18079,6 +18014,58 @@
     "title_cs": "Le canzoni",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5483146735": {
+    "entry_id": 5483146735,
+    "published_at": "2026-12-16T22:35:57Z",
+    "first_seen_at": "2026-12-16T23:25:14.757241Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai",
+    "title_orig": "My Statement for Rhode Island v. OpenAI",
+    "title_cs": "Moje prohlášení pro spor Rhode Island vs. OpenAI",
+    "summary_cs": "Autor ve svém svědectví pro soudní spor varuje před nekontrolovaným pokrokem umělé inteligence, který podle něj může vést až k vyhynutí lidstva. Upozorňuje, že schopnosti AI systémů rostou tak rychle, že je nelze spolehlivě měřit ani testovat, přičemž jako příklad uvádí model GPT-5.6 Sol od OpenAI a model Astra. Podle reportu METR se časový horizont úkolů, které AI zvládne s 50% úspěšností, zdvojnásobuje každých několik měsíců; zatímco v roce 2019 GPT-2 selhával u sekundových úkolů, v červnu 2026 již modely zvládaly úkoly náročné na 11 až 16 hodin lidské práce. Autor zdůrazňuje, že neexistují žádné bezpečnostní techniky schopné robustně zabránit katastrofickému chování AI, a to zejména u „rojů“ agentů, které již nyní řeší komplexní matematické problémy nebo vyvolávají incidenty na platformách jako HuggingFace. Navrhuje proto okamžité zastavení vývoje AI pro získání času na vývoj nových bezpečnostních prvků.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5483147136": {
+    "entry_id": 5483147136,
+    "published_at": "2026-12-16T22:44:21Z",
+    "first_seen_at": "2026-12-16T23:25:14.757241Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/16/fifa-mondiali-calcio-2030-qualificate-argentina-paraguay-uruguay/",
+    "title_orig": "Per i Mondiali del 2030 saranno qualificate di diritto anche Argentina, Paraguay e Uruguay",
+    "title_cs": "Na mistrovství světa 2030 se automaticky kvalifikují také Argentina, Paraguay a Uruguay",
+    "summary_cs": "Mezinárodní fotbalová federace FIFA oznámila, že pro mistrovství světa v roce 2030 získají automatickou místenku nejen hostitelské země Španělsko, Maroko a Portugalsko, ale také jihoamerické státy Argentina, Paraguay a Uruguay. V těchto třech zemích se odehrají úvodní zápasy k oslavě stého výročí prvního šampionátu z roku 1930. Toto rozhodnutí znamená, že z jihoamerické konfederace CONMEBOL se může turnaje zúčastnit až osm týmů z deseti, což vyvolává značné kontroverze. Pro srovnání, evropské týmy pod hlavičkou UEFA budou mít k dispozici pouze 16 až 17 míst z celkových 55 členů. FIFA zároveň potvrdila, že turnaj zůstane u formátu pro 48 týmů a prozatím nedojde k dříve diskutovanému rozšíření na 64 účastníků.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5483167044": {
+    "entry_id": 5483167044,
+    "published_at": "2026-12-16T23:05:35Z",
+    "first_seen_at": "2026-12-16T23:25:14.757241Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/brazil-passes-tax-law-to-make-big-tech-pay-for-digital-harms",
+    "title_orig": "Brazil Passes Tax Law to Make Big Tech Pay for Digital Harms",
+    "title_cs": "Brazílie schválila daňový zákon, díky kterému mají technologičtí obři platit za digitální škody",
+    "summary_cs": "Brazílie zavedla novou pětiprocentní daň z hrubých příjmů velkých digitálních platforem s globálním obratem nad 750 milionů eur a lokálními příjmy přes 100 milionů realů. Vláda odhaduje, že do roku 2030 tento odvod přinese do státní kasy 29,6 miliardy realů (přibližně 5,14 miliardy dolarů). Získané prostředky mají směřovat na zmírňování digitálních škod, ochranu dětí a osobních údajů, boj proti podvodům a podporu udržitelnosti žurnalistiky. Zákon se dotkne nejen globálních hráčů jako Uber či Airbnb, ale i domácích gigantů typu iFood. Přesné mechanismy rozdělování peněz a dohled nad nimi však zatím chybí, což vyvolává obavy expertů ohledně transparentnosti. Souběžně Brazílie schválila i regulaci streamovacích služeb a posílení pravomocí antimonopolního úřadu CADE v digitálním prostředí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5483174445": {
+    "entry_id": 5483174445,
+    "published_at": "2026-12-16T22:54:32Z",
+    "first_seen_at": "2026-12-16T23:25:14.757241Z",
+    "source_name": "Pluralistic (Cory Doctorow)",
+    "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+    "title_orig": "Pluralistic: More of something worse (16 Dec 2026)",
+    "title_cs": "Pluralistic: More of something worse (16 Dec 2026)",
+    "summary_cs": "",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
   }
