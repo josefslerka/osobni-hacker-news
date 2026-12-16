@@ -1,17 +1,4 @@
 {
-  "5474646206": {
-    "entry_id": 5474646206,
-    "published_at": "2026-12-09T01:15:48Z",
-    "first_seen_at": "2026-12-09T02:30:18.358225Z",
-    "source_name": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/vJ3ohbbGSvGsAGT2J/there-is-no-consensus-intro-to-ai-safety-reading-list",
-    "title_orig": "There Is No Consensus Intro to AI Safety Reading List",
-    "title_cs": "Neexistuje shoda na úvodním seznamu četby pro bezpečnost AI",
-    "summary_cs": "Obor bezpečnosti umělé inteligence (AI safety) se nachází v tzv. preparadigmatické fázi, což dokládá analýza patnácti různých seznamů doporučené literatury. Mezi 895 identifikovanými unikátními tituly vykazuje překryv pouhých 18 %, přičemž i ty nejpopulárnější texty se objevují jen v polovině zkoumaných seznamů. Nejdoporučovanějšími materiály jsou strategické texty jako „What Failure Looks Like“ od Paula Christiana nebo „AI 2027“ od Daniela Kokotajla. Autor doporučuje začínajícím zájemcům soustředit se na tituly s nejvyšším hodnocením (6–8 doporučení) a následně sledovat konkrétní autory či seznamy, které odpovídají jejich profesnímu zaměření, například technickému landscape přehledu „Shallow Review of Technical AI Safety“. Tato roztříštěnost ukazuje na chybějící konsenzus o tom, co by měli nováčci v oboru prioritně studovat.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5474676588": {
     "entry_id": 5474676588,
     "published_at": "2026-12-09T02:11:30Z",
@@ -16633,11 +16620,11 @@
     "source_name": "Habr Best Daily (RU)",
     "url": "https://habr.com/ru/articles/1120266/",
     "title_orig": "C 1 января многие Telegram-каналы потихоньку закроются. YouTube тоже подожмется",
-    "title_cs": "C 1 января многие Telegram-каналы потихоньку закроются. YouTube тоже подожмется",
-    "summary_cs": "",
+    "title_cs": "Od 1. ledna se mnohé kanály na Telegramu potichu uzavřou. YouTube se také omezí",
+    "summary_cs": "Od 1. ledna 2024 se očekává útlum ruských kanálů na platformě Telegram a postupné omezování obsahu na YouTube. Text naznačuje, že značná část blogerského obsahu pravděpodobně zanikne kvůli novým regulacím či technickým překážkám. Autor v této souvislosti poukazuje na neúspěch snah o vytvoření plnohodnotné ruské alternativy k YouTube, která se v Rusku neobjevila ani po čtyřech letech pokusů. Situace odráží širší změny v digitálním prostředí a dostupnosti nezávislého obsahu. Podrobnější analýza příčin a důsledků těchto změn je předmětem navazujícího textu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5481203487": {
     "entry_id": 5481203487,
@@ -18081,5 +18068,18 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": false
+  },
+  "5481859655": {
+    "entry_id": 5481859655,
+    "published_at": "2026-12-16T01:06:11Z",
+    "first_seen_at": "2026-12-16T01:25:26.298923Z",
+    "source_name": "Simon Willison's Newsletter",
+    "url": "https://simonw.substack.com/p/gpt-63-astra-is-a-beast-at-video",
+    "title_orig": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "title_cs": "GPT-6.3 Astra vyniká v tvorbě videí a 3D modelování",
+    "summary_cs": "Model GPT-6.3 Astra od společnosti OpenAI prokazuje mimořádné schopnosti v oblasti 2D a 3D animace, kterých dosahuje kombinací generování statických obrazů a psaní vlastního programového kódu. Při testování vytvořil model video o ko kotěti v zaplavené Dubaji, přičemž vygeneroval šest referenčních snímků a následně napsal 1 635 řádků v C++, 660 v Pythonu a 158 v JavaScriptu pro animaci prvků, jako jsou slzy nebo otáčení mincí. Astra využívá nástroje jako C++ engine pro simulaci kapalin a Python pro syntézu řeči a hudební doprovod. Autor experimentu, který využívá plán za 200 dolarů měsíčně, vyzdvihuje také suchý smysl pro humor modelu a jeho schopnost využívat kontext z předchozích konverzací. OpenAI dříve v tomto roce zrušila svůj specializovaný video model Sora, což naznačuje posun k tomuto univerzálnějšímu přístupu využívajícímu kód.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
