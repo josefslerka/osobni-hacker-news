@@ -17140,11 +17140,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/16/rincaro-prezzo-biglietti-musei-2027/",
     "title_orig": "Dal 2027 alcuni musei e siti turistici costeranno di più",
-    "title_cs": "Dal 2027 alcuni musei e siti turistici costeranno di più",
-    "summary_cs": "",
+    "title_cs": "Od roku 2027 budou některá muzea a turistické památky dražší",
+    "summary_cs": "Italské úřady plánují od roku 2027 zvýšit vstupné do vybraných významných muzeí a historických památek. Ačkoliv se v diskusích nejčastěji objevuje Da Vinciho Poslední večeře, zdražení se dotkne i dalších významných lokalit, jako jsou archeologický park v Pompejích nebo královský palác Reggia di Caserta. Toto opatření míří na regulaci turismu a zvýšení příjmů z nejnavštěvovanějších italských kulturních institucí. Změny v cenové politice jsou součástí širšího plánu správy kulturního dědictví.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5482766867": {
     "entry_id": 5482766867,
@@ -17686,11 +17686,11 @@
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/the-social-media-warning-label-wars-have-begun-in-earnest",
     "title_orig": "The Social Media Warning Label Wars Have Begun in Earnest",
-    "title_cs": "The Social Media Warning Label Wars Have Begun in Earnest",
-    "summary_cs": "",
+    "title_cs": "Války o varovné štítky na sociálních sítích začaly naplno",
+    "summary_cs": "Právní bitva o povinné varovné štítky na sociálních sítích se vyostřuje poté, co technologická skupina NetChoice napadla u soudu zákony ve čtyřech amerických státech. Newyorský zákon vyžaduje, aby platformy s funkcemi jako nekonečné skrolování varovaly uživatele před rizikem poškození duševního zdraví, a to formou nepřeskočitelného varování po dobu až 30 sekund. Žalobce NetChoice argumentuje, že tyto štítky nutí platformy prezentovat názor státu na veřejné zdraví, čímž porušují svobodu projevu. Zatímco v Coloradu soudce zákon dočasně zablokoval, v Kalifornii federální soudce předběžné opatření proti zákonu pravděpodobně zamítne. Spor se točí kolem otázky, zda lze tato varování klasifikovat jako komerční sdělení, která podléhají mírnějšímu právnímu přezkumu, nebo jako nucený nekomerční projev, což by téměř jistě vedlo k jejich zrušení.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5482945580": {
     "entry_id": 5482945580,
@@ -18016,5 +18016,18 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5483318161": {
+    "entry_id": 5483318161,
+    "published_at": "2026-12-17T01:58:39Z",
+    "first_seen_at": "2026-12-17T02:27:48.050203Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/supplements-ive-stuck-with",
+    "title_orig": "Supplements I’ve Stuck With",
+    "title_cs": "Supplements I’ve Stuck With",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
   }
 }
