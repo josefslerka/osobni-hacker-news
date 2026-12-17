@@ -18029,5 +18029,31 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": false
+  },
+  "5483328860": {
+    "entry_id": 5483328860,
+    "published_at": "2026-12-17T02:22:56Z",
+    "first_seen_at": "2026-12-17T03:25:54.840263Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/dyno/",
+    "title_orig": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+    "title_cs": "🔬 GPU pro biologii – Adrian Veres & Sam Sinai, Dyno Therapeutics",
+    "summary_cs": "Zakladatelé společnosti Dyno Therapeutics, Adrian Veres a Sam Sinai, v podcastu popisují využití umělé inteligence pro zefektivnění výzkumu v oblasti genové medicíny. Jejich cílem je vyvinout modely, které ušetří biologům nutnost provádět zbytečné experimenty tím, že přesně předpoví jejich výsledky. Adrian Veres přirovnává jejich laboratoř k biologickému procesoru GPU, kde paralelní provádění mnoha pokusů přináší cenná data i z neúspěšných pokusů. Sam Sinai upozorňuje na problém srovnání výsledků z laboratoře se skutečnou reakcí pacienta, což označuje za specifický typ „problému zarovnání“. Společnost se zaměřuje především na doručování genetických léků do konkrétních buněk a spolupracuje mimo jiné s laboratoří Anthropic na biologických benchmarcích.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5483334055": {
+    "entry_id": 5483334055,
+    "published_at": "2026-12-17T02:23:45Z",
+    "first_seen_at": "2026-12-17T03:25:54.840263Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/16/more-on-those-mississippi-school-reforms/",
+    "title_orig": "More on those Mississippi school reforms",
+    "title_cs": "Více k reformám školství v Mississippi",
+    "summary_cs": "Nová studie Paula von Hippela a Erin Hoganové zpochybňuje předchozí tvrzení, že zlepšení výsledků čtení u žáků čtvrtých tříd v Mississippi bylo způsobeno pouze zadržováním slabších žáků ve třetím ročníku. Autoři uvádějí, že toto opakování ročníku může vysvětlit maximálně čtvrtinu nárůstu bodového hodnocení. Podobné zlepšení výsledků bylo navíc patrné již v mateřských školách, tedy roky před testováním ve třetí třídě. Studie s názvem „Yes, Virginia, There Was a Mississippi Miracle“ se snaží doložit, že školské reformy v tomto státě měly reálný pozitivní dopad přesahující statistické zkreslení výběrem.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
