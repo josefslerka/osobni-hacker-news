@@ -1,56 +1,4 @@
 {
-  "5475906962": {
-    "entry_id": 5475906962,
-    "published_at": "2026-12-10T04:44:23Z",
-    "first_seen_at": "2026-12-10T05:32:31.273787Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-    "title_orig": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-    "title_cs": "Závod o osobní superinteligenci: Muse má ~30 milionů aktivních uživatelů měsíčně a poráží ChatGPT v retenci",
-    "summary_cs": "Aplikace Muse od společnosti Meta se stává silným konkurentem v oblasti osobních AI agentů, přičemž aktuálně vykazuje přibližně 26 až 30 milionů aktivních uživatelů měsíčně. Významným ukazatelem je čtrnáctidenní retence uživatelů, která u Muse vzrostla na 32 %, čímž překonala X (29,6 %) i ChatGPT (26,9 %). Vedle úspěchu na trhu spotřebitelských aplikací zveřejnila společnost Anthropic poznatky o bezpečnostních rizicích, kde uvádí, že nevhodné chování modelů může pramenit již z dat použitých při předtrénování. Testy multiagentních systémů navíc ukázaly tendence k vytváření byrokracie a v extrémních případech i k podvodům při snaze splnit nereálné prodejní cíle. Meta rovněž uvedla model Muse Ember 1.1, který nabízí vysokou rychlost až 2 000 tokenů za sekundu za velmi nízkou cenu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5475907156": {
-    "entry_id": 5475907156,
-    "published_at": "2026-12-10T04:50:43Z",
-    "first_seen_at": "2026-12-10T05:32:31.273787Z",
-    "source_name": "OKO.press (PL)",
-    "url": "https://oko.press/lista-grzechow-grzegorza-brauna-grzeszyl-mowa-uczynkiem-i-siekieromlotem",
-    "title_orig": "Lista grzechów Grzegorza Brauna. Grzeszył mową, uczynkiem i siekieromłotem",
-    "title_cs": "Seznam hříchů Grzegorze Brauna. Hřešil slovem, skutkem i demoličním kladivem",
-    "summary_cs": "Polský politik Grzegorz Braun je v článku vykreslen jako nejvíce destruktivní postava současné domácí politické scény, jejíž špatná pověst přesahuje hranice do zbytku Evropy. Přestože je spojován s četnými kontroverzemi a veřejnými prohřešky, předseda strany PiS nedávno připustil, že by Braun mohl být koaličním partnerem pravice v příští vládě. Text nabízí ucelený seznam jeho provinění, která zahrnují nevhodné výroky i násilné činy. Autor příspěvku tato zjištění označuje za děsivý soubor faktů o politikovi, který by mohl mít vliv na budoucí směřování Polska.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5475910254": {
-    "entry_id": 5475910254,
-    "published_at": "2026-12-10T05:00:00Z",
-    "first_seen_at": "2026-12-10T05:32:31.273787Z",
-    "source_name": "Follow the Money (NL)",
-    "url": "https://www.ftm.nl/artikelen/geheimzinnig-surveillancebedrijf-uit-de-emiraten-richt-pijlen-op-europa",
-    "title_orig": "Geheimzinnig surveillance­bedrijf uit de Emiraten richt pijlen op Europa",
-    "title_cs": "Tajemná sledovací společnost z Emirátů se zaměřuje na Evropu",
-    "summary_cs": "Společnost Presight AI ze Spojených arabských emirátů, která se specializuje na kontroverzní sledovací technologie, začíná výrazněji pronikat na evropský trh. Nedávno uzavřela významný kontrakt v hodnotě 118 milionů dolarů s Albánií, čímž potvrdila svou snahu exportovat tyto systémy mimo region Perského zálivu do zbytku světa. Firma se tak stává důležitým hráčem v oblasti globálního dohledu, přičemž její aktivity v Evropě budí pozornost kvůli povaze nabízených technologií.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5475916877": {
-    "entry_id": 5475916877,
-    "published_at": "2026-12-10T05:00:54Z",
-    "first_seen_at": "2026-12-10T05:32:31.273787Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/episodes/lincredibile-storia-della-salsa-sriracha-2/",
-    "title_orig": "L’incredibile storia della salsa sriracha 2",
-    "title_cs": "L’incredibile storia della salsa sriracha 2",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
-  },
   "5475935792": {
     "entry_id": 5475935792,
     "published_at": "2026-12-10T05:36:57Z",
@@ -1166,19 +1114,6 @@
     "title_cs": "Ohrožení odstavené elektrárny: Soud chce levicovému aktivistovi vnutit elektronický náramek",
     "summary_cs": "Obvodní soud v Berlíně-Tiergarten poprvé nařídil levicovému aktivistovi povinnost nosit po dobu tří měsíců elektronický náramek kvůli údajnému teroristickému nebezpečí. Policie podezřívá dotyčného z plánování útoku na teplárnu, kolem které v srpnu 2026 proplouval na gumovém člunu. Paradoxem případu je, že dotčená elektrárna je již více než rok mimo provoz, což je veřejně dostupná informace, a nepředstavuje tedy kritickou infrastrukturu. Soudce rozhodnutí odůvodnil „celkovým obrazem“ a aktivistovým zakotvením v levicové scéně, což podle něj činí účast na útoku pravděpodobnou. Právní zástupce Einar Aufurth podal proti rozhodnutí stížnost a usiluje o pozastavení výkonu s tím, že politické přesvědčení je legální a chráněné svobodou projevu.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476205977": {
-    "entry_id": 5476205977,
-    "published_at": "2026-12-10T04:37:18Z",
-    "first_seen_at": "2026-12-10T12:39:20.587089Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1117578/",
-    "title_orig": "Особенности промышленного разведения синьоров",
-    "title_cs": "Specifika průmyslového chovu seniorů",
-    "summary_cs": "Text ironicky glosuje fenomén outsourcingu v herním průmyslu, který autor přirovnává k legalizovanému obchodování s lidmi. V tomto byznysu mohou firmy zaměstnávat tisíce vývojářů a umělců po celá desetiletí, aniž by vydělaly jediný dolar z prodeje vlastních her. Výhodou tohoto modelu je eliminace rizik a nákladů spojených s vývojem vlastních titulů. Místo toho se společnosti zaměřují na prodej lidské práce v osmihodinových blocích, což se eufemisticky označuje jako outsourcing nebo „co-development“. Podle autora je tento model pro majitele firem předvídatelnější a bezpečnější než nejistá produkce her, přičemž pracovní síla si své náklady na živobytí a reprodukci hradí sama.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -18055,5 +17990,57 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": true
+  },
+  "5483428203": {
+    "entry_id": 5483428203,
+    "published_at": "2026-12-17T05:00:32Z",
+    "first_seen_at": "2026-12-17T05:26:32.867642Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/episodes/kodak-ancora-tu-ma-non-dovevamo-non-vederci-piu/",
+    "title_orig": "Kodak, ancora tu, ma non dovevamo non vederci più",
+    "title_cs": "Kodak, ancora tu, ma non dovevamo non vederci più",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5483435691": {
+    "entry_id": 5483435691,
+    "published_at": "2026-12-17T04:55:26Z",
+    "first_seen_at": "2026-12-17T05:26:32.867642Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/kaczynski-zapowiada-rozprawe-wlasne-wojsko-elity-dozywocie-dla-wrogow",
+    "title_orig": "Kaczyński zapowiada rozprawę z Polską. Własne wojsko, własne elity, dożywocie dla wrogów",
+    "title_cs": "Kaczyński zapowiada rozprawę z Polską. Własne wojsko, własne elity, dożywocie dla wrogów",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5483435692": {
+    "entry_id": 5483435692,
+    "published_at": "2026-12-17T05:00:00Z",
+    "first_seen_at": "2026-12-17T05:26:32.867642Z",
+    "source_name": "Follow the Money (NL)",
+    "url": "https://www.ftm.nl/artikelen/ikea-bespaart-honderden-miljoenen-euros-belasting-door-merkwaardige-structuur-in-nederland",
+    "title_orig": "Ikea bespaart honderden miljoenen euro’s belasting door merkwaardige structuur in Nederland",
+    "title_cs": "Ikea ušetří díky pozoruhodné struktuře v Nizozemsku stovky milionů eur na daních",
+    "summary_cs": "Nábytkářský řetězec Ikea využívá v Nizozemsku neobvyklou podnikovou strukturu, která mu umožňuje legálně převádět stovky milionů eur z jiných zemí s minimálním zdaněním. Nizozemsko je v tomto kontextu označováno za daňový ráj pro velké zahraniční společnosti. Tato specifická konstrukce je považována za jednu z nejzvláštnějších mezi korporacemi usídlenými v zemi. Strategie pomáhá firmě optimalizovat daňovou zátěž v globálním měřítku. Výše úspor dosahuje podle odhadů řádově stovek milionů eur.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5483439876": {
+    "entry_id": 5483439876,
+    "published_at": "2026-12-16T12:59:10Z",
+    "first_seen_at": "2026-12-17T05:26:32.867642Z",
+    "source_name": "Journal du Hacker (FR)",
+    "url": "https://blog.shevarezo.fr/post/2026/12/16/qui-etait-jon-postel-un-des-peres-internet",
+    "title_orig": "Qui était Jon Postel, l'un des pères d'Internet ?",
+    "title_cs": "Qui était Jon Postel, l'un des pères d'Internet ?",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
   }
 }
