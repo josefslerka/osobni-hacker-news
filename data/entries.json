@@ -1,43 +1,4 @@
 {
-  "5476688101": {
-    "entry_id": 5476688101,
-    "published_at": "2026-12-10T19:41:52Z",
-    "first_seen_at": "2026-12-10T20:28:51.800724Z",
-    "source_name": "The Algorithmic Bridge (Alberto Romero)",
-    "url": "https://www.thealgorithmicbridge.com/p/you-have-no-idea-how-little-time",
-    "title_orig": "You Have No Idea How Little Time OpenAI Has Left",
-    "title_cs": "Nemáte tušení, jak málo času zbývá společnosti OpenAI",
-    "summary_cs": "Společnost OpenAI čelí v prosinci 2026 vážné finanční krizi, kdy se očekává, že její roční ztráta dosáhne 45 miliard dolarů. Růst tržeb stagnuje na úrovni kolem 50 miliard dolarů, což je 20 % pod interními cíli, a poptávka investorů v aktuálním kole financování je vlažná. Konkurenční tlak roste zejména ze strany levnějších čínských modelů a open-weight modelů, které na platformě OpenRouter tvoří již 80 % spotřeby tokenů. Prezident firmy Greg Brockman instruoval zaměstnance, aby se soustředili na krátkodobé projekty s horizontem šesti měsíců, a výhled na IPO v roce 2027 vyvíjí další tlak na ozdravení financí.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476689097": {
-    "entry_id": 5476689097,
-    "published_at": "2026-12-10T19:50:44Z",
-    "first_seen_at": "2026-12-10T20:28:51.800724Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255492/phanteks-propt-10-inch-scherm-en-1200w-psu-in-opvallende-behuizing-van-750-euro.html",
-    "title_orig": "Phanteks propt 10\"-scherm en 1200W-psu in opvallende behuizing van 750 euro",
-    "title_cs": "Phanteks propt 10\"-scherm en 1200W-psu in opvallende behuizing van 750 euro",
-    "summary_cs": "Společnost Phanteks představila novou řadu počítačových skříní EX6, která se vyznačuje netradičním designem s oddělenými komorami pro základní desku, grafickou kartu a napájecí zdroj. Nejvyšší a nejdražší model této série, nabízený za 750 eur, disponuje integrovanou 10palcovou obrazovkou a 1200W zdrojem. Celkem byly v rámci této produktové řady uvedeny tři různé varianty skříní, které cílí na uživatele hledající výrazný vzhled a specifické uspořádání komponent.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476701598": {
-    "entry_id": 5476701598,
-    "published_at": "2026-12-10T19:52:48Z",
-    "first_seen_at": "2026-12-10T20:28:51.800724Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/10/21enne-uzbeko-javokhir-sindarov-ha-vinto-mondiali-di-scacchi/",
-    "title_orig": "Il ventunenne uzbeko Javokhir Sindarov ha vinto i Mondiali di scacchi",
-    "title_cs": "Il ventunenne uzbeko Javokhir Sindarov ha vinto i Mondiali di scacchi",
-    "summary_cs": "Jedenadvacetiletý Uzbek Javokhir Sindarov se stal novým mistrem světa v šachu poté, co porazil obhájce titulu Inda Gukeshe Dommarajuho poměrem 7,5 ku 5,5 bodu. Rozhodující půlbod získal Sindarov v poslední partii, která skončila remízou. Sindarov je známý jako šachový zázrak, titulu velmistra dosáhl již ve svých 12 letech, ačkoli jeho kariéra po raném úspěchu zaznamenala útlum. K návratu na vrchol mu v posledních dvou letech pomohl trenér Roman Vidonyak. Do souboje o titul se kvalifikoval poprvé v životě díky vítězství v Turnaji kandidátů, kterého se účastní osm nejlepších hráčů světa.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476729085": {
     "entry_id": 5476729085,
     "published_at": "2026-12-10T20:26:29Z",
@@ -61,32 +22,6 @@
     "title_cs": "Gadi Eisenkot je novým izraelským premiérem",
     "summary_cs": "Gadi Eisenkot se stal novým předsedou vlády Státu Izrael poté, co získal důvěru parlamentu. V čele země nahrazuje Benjamina Netanjahua a povede menšinový kabinet, který je popisován jako velmi různorodý a křehký. Tato politická změna přichází v období hledání stability v rámci izraelské vnitrostátní scény. Eisenkotova role bude klíčová pro udržení soudržnosti heterogenní vládní koalice.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476735848": {
-    "entry_id": 5476735848,
-    "published_at": "2026-12-10T20:20:06Z",
-    "first_seen_at": "2026-12-10T21:29:26.055441Z",
-    "source_name": "Tech Policy Press",
-    "url": "https://techpolicy.press/imagining-tech-policy-for-bougainville-a-nation-in-waiting",
-    "title_orig": "Imagining Tech Policy for Bougainville, a Nation in Waiting",
-    "title_cs": "Představy o technologické politice pro Bougainville, zemi v očekávání",
-    "summary_cs": "Bougainville, autonomní oblast Papuy-Nové Guineje s 350 tisíci obyvateli, usiluje o nezávislost poté, co v referendu v roce 2019 hlasovalo 97,7 % voličů pro odtržení. Cesta k suverenitě je však komplikovaná, neboť parlament Papuy-Nové Guineje v prosinci 2026 ratifikaci výsledku zamítl. Nový stát stojí před výzvou zajistit si fiskální soběstačnost, což jej činí zranitelným vůči těžařským firmám zajímajícím se o ložiska mědi (odhadem 5,3 milionu tun) potřebná pro AI datacentra. Zároveň se digitální infrastruktura budoucího státu paradoxně tvoří za asistence Papuy-Nové Guineje, kterou chce Bougainville opustit, což vyvolává otázky o skutečné budoucí suverenitě a ochraně dat.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476739421": {
-    "entry_id": 5476739421,
-    "published_at": "2026-12-10T20:24:00Z",
-    "first_seen_at": "2026-12-10T21:29:26.055441Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255494/klassieke-tv-serie-twin-peaks-krijgt-isometrische-adventuregame-met-psx-graphics.html",
-    "title_orig": "Klassieke tv-serie Twin Peaks krijgt isometrische adventuregame met PSX-graphics",
-    "title_cs": "Klasický televizní seriál Twin Peaks dostane isometrickou adventuru s grafikou z první PlayStation",
-    "summary_cs": "Populární kultovní seriál Twin Peaks z 90. let se dočká vlastního videoherního zpracování v podobě isometrické adventury. Hra je koncipována jako pocta původnímu dílu i technologické éře, ve které seriál vznikl, čemuž odpovídá vizuální styl připomínající grafiku první konzole PlayStation (PSX). Projekt se snaží věrně zachytit atmosféru devadesátkových adventur a nabídnout fanouškům interaktivní návrat do tajemného městečka.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -16816,10 +16751,10 @@
     "url": "https://vladafoltan.substack.com/p/musk-muze-prijit-o-miliardy-demokrate",
     "title_orig": "🚨 Musk může přijít o miliardy. Demokraté jdou kvůli Ukrajině po SpaceX.",
     "title_cs": "🚨 Musk může přijít o miliardy. Demokraté jdou kvůli Ukrajině po SpaceX.",
-    "summary_cs": "",
+    "summary_cs": "Skupina demokratických poslanců představila návrh zákona Ukraine Satellite Communications Accountability Act (USCA), který má omezit přístup společnosti SpaceX k federálním zakázkám a financím. Důvodem je svévolné omezování satelitních služeb pro ukrajinskou armádu, což narušuje její obranyschopnost. SpaceX přitom na vládních kontraktech silně závisí, například jen ve fiskálním roce 2026 získala zakázky v hodnotě cca 5,27 miliardy dolarů. Navrhovaná legislativa by mohla firmě znemožnit získávání nových licencí od FAA či FCC a zastavit spolupráci s NASA. Součástí návrhu je také zřízení nezávislé vyšetřovací komise, která má rozkrýt, kdo přesně za rozhodnutím omezit služby na Ukrajině stál a zda v tom hrály roli politické zájmy.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5483951862": {
     "entry_id": 5483951862,
@@ -17738,11 +17673,11 @@
     "source_name": "AOC – Analyse Opinion Critique (FR)",
     "url": "https://aoc.media/opinion/2026/12/17/le-voyage-a-hublandia/",
     "title_orig": "Le voyage à Hublandia",
-    "title_cs": "Le voyage à Hublandia",
-    "summary_cs": "",
+    "title_cs": "Cesta do Hublandie",
+    "summary_cs": "Tento text je moderní variací na Gulliverovy cesty, která čtenáře zavádí do fiktivní zóny „Hublandia“. V tomto světě se nemluví o kontrole či bezpečnosti, ale vše je postaveno na měření emoční integrity, autenticity a empatie. Společnost zde funguje na principu skórování lidských projevů, které se obchodují podobně jako akcie na burze, přičemž jakákoliv pochybnost je vnímána jako systémová chyba. Autor prostřednictvím tohoto „vánočního příběhu“ varuje před světem, kde se pravda nevytratila, ale byla transformována do finančních a metrických hodnot. Článek nabízí kritickou analýzu současných trendů v digitálním sledování a komodifikaci lidských emocí.",
     "category": "Historie & Vzdělávání",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484125820": {
     "entry_id": 5484125820,
@@ -17855,11 +17790,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/przemoc-wobec-kobiet-na-wsi-ma-sie-swietnie",
     "title_orig": "„Nie mów nikomu, co u ciebie w domu”. Przemoc wobec kobiet na wsi trwa",
-    "title_cs": "„Nie mów nikomu, co u ciebie w domu”. Przemoc wobec kobiet na wsi trwa",
-    "summary_cs": "",
+    "title_cs": "„Nikomu neříkej, co máš doma“. Násilí na ženách na venkově trvá",
+    "summary_cs": "Socioložka Magdalena Grabowska v článku rozebírá přetrvávající fenomén domácího násilí na polském venkově a kulturní bariéry, které ženám brání v odchodu od agresivních partnerů. Často se setkávají s tlakem okolí na zachování rodiny, který je v těchto komunitách silnější než potřeba osobního bezpečí. Přesvědčení, že soukromé problémy mají zůstat za dveřmi domu, vede k izolaci obětí a tiché toleranci násilí ze strany sousedů i rodinných příslušníků. Autorka zdůrazňuje, že tento postoj není motivován zlou vůlí, ale hluboce zakořeněnými společenskými normami o prioritě rodinné celistvosti. Článek poukazuje na to, že tento problém není omezen pouze na venkov, ačkoliv tam má specifická specifika.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484163281": {
     "entry_id": 5484163281,
@@ -17944,8 +17879,8 @@
     "published_at": "2026-12-17T17:42:34Z",
     "first_seen_at": "2026-12-17T18:26:41.642397Z",
     "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255776/openai-onhult-donutvormige-ai-speaker-op-zijn-vroegst-in-maart.html",
-    "title_orig": "'OpenAI onhult donutvormige AI-speaker op zijn vroegst in maart'",
+    "url": "https://tweakers.net/nieuws/255776/openai-onthult-donutvormige-ai-speaker-op-zijn-vroegst-in-maart.html",
+    "title_orig": "'OpenAI onthult donutvormige AI-speaker op zijn vroegst in maart'",
     "title_cs": "„OpenAI odhalí AI reproduktor ve tvaru donutu nejdříve v březnu“",
     "summary_cs": "Společnost OpenAI plánuje představit svůj nový AI reproduktor nejdříve v březnu roku 2027. Na vývoji zařízení ve tvaru donutu spolupracuje s bývalým šéfdesignérem Apple Jonym Iveem. Podle informací serveru The Information se očekává, že prodejní cena produktu přesáhne 300 dolarů. Projekt představuje významný krok OpenAI do oblasti hardwaru. Termín uvedení na trh je zatím stanoven na základě anonymních zdrojů z oboru.",
     "category": "AI & Tech",
@@ -18144,6 +18079,84 @@
     "title_cs": "Naše oblíbené vizualizace dat roku 2026",
     "summary_cs": "Designérský tým Pew Research Center v roce 2026 vytvořil stovky grafů, map a dalších grafických prvků. Tato položka představuje výběr nejoblíbenějších vizualizací, které toto centrum během roku vyprodukovalo. Jedná se o rekapitulaci vizuální práce týmu, která shrnuje významné grafické počiny uplynulého období. Text je stručným úvodem k přehledu nejzajímavějších datových prezentací.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484296618": {
+    "entry_id": 5484296618,
+    "published_at": "2026-12-17T19:24:18Z",
+    "first_seen_at": "2026-12-17T20:25:47.578239Z",
+    "source_name": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title_orig": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "title_cs": "Přidání segmentace a text-free ukazování do vLLM pro model Molmo 3",
+    "summary_cs": "Vývojáři popisují integraci nového vizuálně-jazykového modelu Molmo 3 do optimalizovaného inferenčního frameworku vLLM. Molmo 3 přináší inovativní architekturu pro grounding, která místo textového výpisu souřadnic využívá pozornostní hlavy pro ukazování a segmentaci obrazu. Proces portování vyžadoval řadu úprav v potrubí vLLM, protože standardní systém nebyl připraven na tak komplexní závislosti mezi kroky, jako je ukládání metadat o patchích obrazu nebo speciální kódování polohy (location IDs). Model využívá metodu coarse-to-fine, kdy postupně vybírá jemnější oblasti obrazu od patchů (28x28 pixelů) až po mikrolokace. Tato implementace ukazuje, jak stávající softwarová infrastruktura ovlivňuje design nových modelů umělé inteligence.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484308021": {
+    "entry_id": 5484308021,
+    "published_at": "2026-12-17T19:33:00Z",
+    "first_seen_at": "2026-12-17T20:25:47.578239Z",
+    "source_name": "The Record (Recorded Future News)",
+    "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+    "title_orig": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+    "title_cs": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5484308754": {
+    "entry_id": 5484308754,
+    "published_at": "2026-12-17T05:06:53Z",
+    "first_seen_at": "2026-12-17T20:25:47.578239Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1120816/",
+    "title_orig": "Конец математики какой мы ее знаем",
+    "title_cs": "Konec matematiky, jak ji známe",
+    "summary_cs": "Autor se v textu zamýšlí nad rostoucím vlivem neuronových sítí v oblasti matematiky, kde v poslední době došlo k vyřešení několika významných problémů, včetně údajného pokroku u problémů tisíciletí. Článek se snaží analyzovat, do jaké míry jsou tyto zprávy pouze mediálním „hypem“ a jaký je jejich skutečný vědecký význam. Text naznačuje, že propojení matematiky s umělou inteligencí může zásadně změnit způsob, jakým jsou vědecké důkazy prováděny. Autor se rozhodl prozkoumat podstatu těchto objevů a podělit se o zjištění, zda jde o skutečný zlom v oboru.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484310571": {
+    "entry_id": 5484310571,
+    "published_at": "2026-12-17T19:19:36Z",
+    "first_seen_at": "2026-12-17T20:25:47.578239Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255778/vier-nvidia-bestuursleden-moeten-in-januari-openbaar-getuigen-over-chipsmokkel.html",
+    "title_orig": "Vier Nvidia-bestuursleden moeten in januari openbaar getuigen over chipsmokkel",
+    "title_cs": "Čtyři členové představenstva společnosti Nvidia musí v lednu veřejně svědčit o pašování čipů",
+    "summary_cs": "Předseda představenstva společnosti Nvidia Harvey Jones a další tři členové vedení byli vyzváni dvěma americkými senátory k účasti na lednovém slyšení před Kongresem. Tématem výpovědí má být problematika pašování čipů. Senátoři dali jasně najevo, že pokud se představitelé firmy nedostaví dobrovolně, bude jejich přítomnost vymáhána právní cestou. Tento krok je součástí snahy amerických zákonodárců prošetřit toky citlivých technologií a dodržování regulací v polovodičovém průmyslu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484341240": {
+    "entry_id": 5484341240,
+    "published_at": "2026-12-17T20:00:03Z",
+    "first_seen_at": "2026-12-17T20:25:47.578239Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/17/a-thoughtful-llm-policy-for-software-from-the-go-team/",
+    "title_orig": "A thoughtful LLM policy for software from the Go team",
+    "title_cs": "Promyšlená politika LLM pro software od týmu Go",
+    "summary_cs": "Tým vyvíjející programovací jazyk Go zveřejnil dokument o vlivu velkých jazykových modelů (LLM) na vývoj softwaru, který kritizuje narušení sociálního kontraktu v open-source komunitě. Hlavním problémem je zahlcování správců projektů nerevidovaným strojovým kódem, což vytváří neúnosnou zátěž pro lidi provádějící triage a kontrolu chyb. Dokument zdůrazňuje, že zatímco dříve byla implementace náročnější než revize, dnes LLM umožňují nekontrolovaný příval příspěvků, za kterými si jejich autoři často ani nestojí. Tento přístup je označen za neprofesionální a nerespektující vzácný čas správců. Text zároveň odkazuje na přednášku matematika Terence Taoa o roli AI v matematice a na politiky jiných projektů.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484363252": {
+    "entry_id": 5484363252,
+    "published_at": "2026-12-17T19:56:37Z",
+    "first_seen_at": "2026-12-17T20:25:47.578239Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255780/sony-heeft-geen-haast-met-playstation-6-omdat-ps5-het-nog-erg-goed-doet.html",
+    "title_orig": "Sony heeft geen haast met PlayStation 6 omdat PS5 het nog 'erg goed' doet",
+    "title_cs": "Sony nespěchá s PlayStation 6, protože PS5 si vede stále „velmi dobře“",
+    "summary_cs": "Generální ředitel společnosti Sony Hiroki Totoki v rozhovoru uvedl, že firma nespěchá s uvedením nové generace konzole PlayStation na trh. Hlavním důvodem je skutečnost, že současný model PlayStation 5 si stále vede velmi dobře a jeho prodeje jsou uspokojivé. Totoki již dříve potvrdil, že pro nadcházející PlayStation 6 zatím nebylo stanoveno žádné interní datum vydání. Sony se tak soustředí na maximální využití potenciálu stávající generace hardwaru.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
