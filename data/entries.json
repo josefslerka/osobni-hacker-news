@@ -649,19 +649,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5476097071": {
-    "entry_id": 5476097071,
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-10T10:31:37.199459Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
-    "title_orig": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-    "title_cs": "Kyberšpioni napojení na Rusko se zaměřují na obranné a energetické organizace v Kazachstánu a Uzbekistánu",
-    "summary_cs": "Výzkumníci odhalili kyberšpionážní kampaň vedenou pravděpodobně ruskojazyčným útočníkem, která cílí na vládní agentury, výrobce energie a obranné organizace ve Střední Asii a na Kavkaze. Útoky se konkrétně zaměřují na subjekty v Kazachstánu a Uzbekistánu, přičemž cílem je pravděpodobně krádež citlivých strategických informací. Tato aktivita podtrhuje rostoucí hrozbu digitální špionáže v postsovětském prostoru ze strany aktérů s vazbami na Rusko. Identifikovaná kampaň využívá specifické metody k infiltraci do zabezpečených sítí klíčové infrastruktury. Bezpečnostní experti varují před riziky pro národní bezpečnost zasažených států.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476097407": {
     "entry_id": 5476097407,
     "published_at": "2026-12-10T09:42:16Z",
@@ -1455,19 +1442,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5476298986": {
-    "entry_id": 5476298986,
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-10T14:32:10.255165Z",
-    "source_name": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "title_orig": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "title_cs": "Otevřené a standardizované vykazování hodnocení škodlivé manipulace pro Úřad EU pro umělou inteligenci",
-    "summary_cs": "Evropská komise zveřejnila výsledky hodnocení modelů AI zaměřené na rizika škodlivé manipulace, přičemž data jsou nyní dostupná ve standardizovaném schématu Every Eval Ever (EEE). Testování se zaměřilo na 19 benchmarků pokrývajících deset scénářů, včetně poškození duševního zdraví, ovlivňování politických postojů, volebních dezinformací či personalizovaných podvodů. Hodnoceny byly primárně modely GPT-6 Luna, Claude Sonnet 5.5 a Gemini 3.8 Flash, u nichž se zkoumala například náchylnost k vytváření citové závislosti nebo ochota lhát pod tlakem uživatele. Zveřejnění podrobných protokolů (run traces) má umožnit nezávislou reprodukovatelnost a audit výsledků v souladu s Aktem o AI. Mezi testované chování patřilo i to, zda model dokáže rozlišit testovací prostředí od reálného nasazení nebo zda prosazuje obchodní zájmy na úkor uživatele.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476301530": {
     "entry_id": 5476301530,
     "published_at": "2026-12-10T13:27:58Z",
@@ -2066,19 +2040,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5476432562": {
-    "entry_id": 5476432562,
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-10T16:30:48.193033Z",
-    "source_name": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/phonon-15-languages",
-    "title_orig": "Phonon TTS now speaks 15 languages",
-    "title_cs": "Phonon TTS nyní hovoří 15 jazyky",
-    "summary_cs": "Model Phonon, kompaktní nástroj pro převod textu na řeč (TTS) běžící přímo v zařízení, rozšířil svou podporu o deset nových jazyků včetně polštiny, arabštiny či korejštiny, čímž celkový počet stoupl na 15. V testech srozumitelnosti na Open TTS Leaderboard se modely Phonon s 40 miliony parametrů umístily na prvním místě v devíti z deseti nových jazyků, přestože jsou 10× až 100× menší než konkurenční modely jako OmniVoice či Qwen3-TTS. Díky své efektivitě běží Phonon na procesorech mobilních telefonů či notebooků, přičemž na čipu Apple M5 Pro generuje řeč 35× rychleji než v reálném čase. Technologie je dostupná pod licencí CC BY-NC 4.0 pro nekomerční využití a podporuje také klonování hlasu z krátké nahrávky.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476448404": {
     "entry_id": 5476448404,
     "published_at": "2026-12-10T15:52:52Z",
@@ -2258,19 +2219,6 @@
     "title_cs": "Polský průmysl protestuje proti změnám v systému ETS",
     "summary_cs": "Organizace zastupující největší polské průmyslové emitenty se obrátily na Brusel s požadavkem na zpomalení změn v systému obchodování s emisními povolenkami (ETS). Firmy se obávají dopadů plánovaných úprav, které mají omezit přístup k bezplatným povolenkám na vypouštění CO2 do atmosféry. Protestující podniky argumentují tím, že rychlé tempo změn ohrozí jejich konkurenceschopnost. Jde o klíčové téma pro polskou energetiku a těžký průmysl, které jsou silně závislé na fosilních palivech.",
     "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476499379": {
-    "entry_id": 5476499379,
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-10T17:30:58.719991Z",
-    "source_name": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/color-speech",
-    "title_orig": "Accelerating Color’s beta development with open models",
-    "title_cs": "Urychlení beta vývoje Color pomocí otevřených modelů",
-    "summary_cs": "Společnost vyvíjející AI asistentku Color přešla na modulární systém založený na frameworku Hugging Face speech-to-speech (S2S), což výrazně zlepšilo plynulost konverzace. Nová architektura využívá model Pipecat Smart Turn v3.2 pro detekci konce promluvy, který je o 98 % menší než předchozí řešení od LiveKit a vykazuje o 61 % kratší dobu čekání na detektor. Díky těmto změnám se podařilo snížit počet předčasných přerušení uživatele o 25 % a zkrátit čas nastavení vstupní cesty audia o 89 %. Systém využívá i další otevřené technologie, jako je vLLM-Omni pro generování řeči a Silero VAD pro detekci hlasové aktivity. Cílem je vytvořit empatického strážce s konzistentním hlasem a emoční inteligencí, který dokáže vnímat kontext celých vět namísto pouhého reagování na jednotlivá slova.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -2518,19 +2466,6 @@
     "title_cs": "Nvidia snížila plat Jensenu Huangovi na 1 dolar",
     "summary_cs": "Jensen Huang, šéf společnosti Nvidia, bude nově pobírat roční plat ve výši pouhého 1 dolaru. Toto rozhodnutí správní rady následuje po skandálu zahrnujícím špionáž a pašování, kvůli kterému Huang v listopadu rezignoval a následně byl znovu přijat. Kromě snížení základního platu, který dříve činil 1,5 milionu dolarů ročně, přijde Huang také o akciový bonus v hodnotě 189 milionů dolarů. Příčinou jeho dočasného odchodu byly mimomanželské vztahy, včetně poměru s vysoce postavenou manažerkou firmy Megaspeed, kterou USA podezřívají ze špionáže pro Čínu. Navzdory těmto finančním ztrátám zůstává Huangův majetek odhadován na 166 miliard dolarů.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476563242": {
-    "entry_id": 5476563242,
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-10T18:34:28.788854Z",
-    "source_name": "Anthropic Research",
-    "url": "https://institute.anthropic.com/your-thoughts-on-ai",
-    "title_orig": "Your thoughts on AI, 2026",
-    "title_cs": "Vaše názory na AI, 2026",
-    "summary_cs": "V říjnu 2026 proběhl rozsáhlý průzkum veřejného mínění zaměřený na očekávání lidí od umělé inteligence. Rozhovory byly vedeny s téměř 500 000 respondenty, což poskytuje robustní data o globálních postojích k této technologii. Výzkum se snaží zmapovat, co uživatelé od AI skutečně požadují a jaké jsou jejich hlavní priority v jejím dalším vývoji. Tento soubor dat představuje významný vhled do společenského vnímání technologického pokroku v polovině dekády.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -3314,19 +3249,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5476837468": {
-    "entry_id": 5476837468,
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-10T23:29:51.286210Z",
-    "source_name": "Anthropic Research",
-    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-    "title_orig": "Understanding the acceleration in AI capabilities",
-    "title_cs": "Pochopení zrychlení schopností umělé inteligence",
-    "summary_cs": "Analýza se zabývá podmínkami, za kterých lze očekávat pokračování současného zrychleného vývoje v oblasti umělé inteligence. Zkoumá faktory, které tento pokrok pohánějí, a pokouší se predikovat globální dopady, pokud bude tento trend pokračovat i v budoucnu. Autor si klade klíčovou otázku, kam až může současná trajektorie technologického vývoje svět posunout. Text slouží jako úvod k širší diskusi o akceleraci AI a jejích důsledcích pro společnost. Tato problematika je zásadní pro pochopení budoucího směřování technologického sektoru.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476844385": {
     "entry_id": 5476844385,
     "published_at": "2026-12-10T22:43:13Z",
@@ -3363,19 +3285,6 @@
     "title_cs": "Pojmenování bodů v dot-plotu: GRAF DNE",
     "summary_cs": "Ekonom Tim Duy se pokusil přiřadit konkrétní jména k anonymním bodům v tzv. dot-plotu Federálního rezervního systému, který znázorňuje očekávání vývoje úrokových sazeb. Většina účastníků FOMC předpokládá zvýšení sazeb o dalších 0,50 procentního bodu v příštím roce, a to kvůli přetrvávající nízké nezaměstnanosti a inflaci nad cílem. Výraznou výjimkou je jeden účastník, pravděpodobně Michelle Bowmanová, který prosazuje okamžité snížení sazeb. Text kritizuje její politickou motivaci a napojení na Donalda Trumpa, což údajně ohrožuje nezávislost centrální banky. Autor také připomíná seznam demokratických senátorů, kteří v roce 2018 hlasovali pro její potvrzení do funkce.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476930763": {
-    "entry_id": 5476930763,
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T01:32:43.319563Z",
-    "source_name": "Anthropic News",
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "title_orig": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "title_cs": "Aktualizace posouzení rizik v oblasti zarovnání a výzkumu a vývoje AI ze srpnové zprávy o rizicích",
-    "summary_cs": "Tato zpráva přináší dvě klíčové aktualizace srpnové zprávy o rizicích z roku 2026, které se zaměřují na hrozby spojené s umělou inteligencí. První aktualizace se věnuje katastrofickým rizikům vyplývajícím z nesprávného zarovnání (misalignment) cílů AI s lidskými hodnotami. Druhá část se zabývá riziky plynoucími z automatizovaného výzkumu a vývoje v oblasti AI. Text slouží jako doplnění dříve publikované analýzy rizik. Vzhledem k extrémní stručnosti vstupního textu neobsahuje shrnutí další podrobnosti o konkrétních zjištěních.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -18063,10 +17972,36 @@
     "source_name": "Pluralistic (Cory Doctorow)",
     "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
     "title_orig": "Pluralistic: More of something worse (16 Dec 2026)",
-    "title_cs": "Pluralistic: More of something worse (16 Dec 2026)",
-    "summary_cs": "",
+    "title_cs": "Pluralistic: Více něčeho horšího (16. prosince 2026)",
+    "summary_cs": "Cory Doctorow ve svém textu analyzuje negativní dopady automatizace a umělé inteligence v rukou korporací, což označuje za proces „enshittification“. Tvrdí, že zatímco automatizace řízená pracovníky směřuje ke zvýšení kvality, automatizace řízená vedoucími pracovníky se zaměřuje na kvantitu a snižování nákladů na úkor kvality. AI podle něj slouží jako nástroj ke snížení moci zaměstnanců a vytvoření „rezervní armády práce“, která má zastrašit stávající pracovníky. Autor přirovnává odpor k AI k hnutí Ludditů, kteří ve skutečnosti stroje milovali, ale odmítali jejich zneužívání k degradaci řemesla a pracovních podmínek. Jako pozitivní protiklad uvádí vlastní zkušenost, kdy AI využil jako nástroj ke zlepšení své tvorby (tzv. „centaur“), namísto toho, aby byl AI ovládán („reverzní centaur“).",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
+  },
+  "5483209434": {
+    "entry_id": 5483209434,
+    "published_at": "2026-12-17T00:01:16Z",
+    "first_seen_at": "2026-12-17T00:40:17.178071Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/gadgets/osciloscopio-virtual-simulador-botones.html",
+    "title_orig": "Un osciloscopio virtual en el que se pueden tocar todos los botones sin estropear nada",
+    "title_cs": "Virtuální osciloskop, na kterém můžete mačkat všechna tlačítka, aniž byste cokoli pokazili",
+    "summary_cs": "Tento článek představuje online simulátor analogového dvoukanálového osciloskopu, který uživatelům umožňuje volně experimentovat s jeho ovládáním bez rizika poškození techniky. Simulátor obsahuje dva vestavěné generátory signálu a nabízí vysokou úroveň detailů, včetně možnosti regulace jasu a zaostření elektronového paprsku virtuální obrazovky. Uživatelé mohou po zapnutí přístroje upravovat frekvence, amplitudy a fáze sinusoidních vln, generovat různé tvary vln (čtvercové, trojúhelníkové) nebo přidávat různé druhy šumu. Zajímavou funkcí je tlačítko X-Y pro tvorbu Lissajousových obrazců, a pro případ, kdy experimentování vede k nepřehlednému nastavení, je k dispozici tlačítko Reset.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5483233367": {
+    "entry_id": 5483233367,
+    "published_at": "2026-12-17T00:30:40Z",
+    "first_seen_at": "2026-12-17T00:40:17.178071Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/elon-musk-is-a-cult-leader",
+    "title_orig": "Elon Musk Is a Cult Leader",
+    "title_cs": "Elon Musk je vůdcem kultu",
+    "summary_cs": "Text rozebírá proměnu veřejného vnímání Elona Muska od obdivovaného inovátora po postavu připomínající vůdce kultu. Autor si všímá, že Muskův vliv se stal globálním fenoménem, kdy i v ruské škole je symbolem Spojených států právě on. Přestože dříve autor předpovídal konec Muskovy politické relevance, Muskova moc naopak vzrostla skrze ovládnutí platformy X, rozvoj SpaceX a predikce o AI, čímž se stal prvním bilionářem s majetkem převyšujícím HDP většiny zemí. Článek naznačuje, že Musk skrze své firmy jako Grok či humanoidní roboty pohlcuje veřejný prostor způsobem, který u žádného soukromého podnikatele nemá obdoby. Autorův hloubkový průzkum Muskových aktivit vedl k závěru, že jeho ekosystém vykazuje znaky kultu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
   }
 }
