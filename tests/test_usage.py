@@ -53,7 +53,7 @@ def test_usage_reports_partial_estimate_and_unmeasured_calls(tmp_path, capsys):
 
     summary = tmp_path / "summary.md"
     usage.report(str(summary))
-    assert "Volání bez tokenových údajů **1**" in summary.read_text(encoding="utf-8")
+    assert "Volání bez údajů o spotřebě **1**" in summary.read_text(encoding="utf-8")
     assert "LLM gpt-4o-mini | volání 2 | s údaji 1" in capsys.readouterr().out
     assert Usage(GEMINI_MODEL).estimated_usd() == 0
 

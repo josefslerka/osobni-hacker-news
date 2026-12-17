@@ -5,6 +5,7 @@ import re
 from collections.abc import Callable, Iterator, Sequence
 from contextlib import contextmanager
 from dataclasses import dataclass
+from decimal import Decimal
 from itertools import batched
 from time import sleep
 from typing import Literal
@@ -138,10 +139,54 @@ class Article:
     assigned_category: str | None
 
 
+def _record_openrouter(usage: Usage, data: dict) -> None:
+    # completion_tokens already includes reasoning. The cost is for the full request.
+    reported = data.get("cost")
+    cost = Decimal(str(reported)) if type(reported) in (float, int, Decimal) else None
+    if cost is not None and (not cost.is_finite() or cost < 0):
+        cost = None
+    details = data.get("prompt_tokens_details") or {}
+    usage.record(
+        data.get("prompt_tokens"), details.get("cached_tokens"), data.get("completion_tokens") or 0,
+        cost_usd=cost,
+    )
+
+
 @contextmanager
 def llm_generator(provider: str, api_key: str, usage: Usage) -> Iterator[Generate]:
     output_limits = {SummaryBatch: MAX_OUTPUT_TOKENS, VerificationBatch: MAX_VERIFICATION_TOKENS}
-    if provider == "gemini":
+    if provider == "openrouter":
+        with httpx.Client(
+            base_url="https://openrouter.ai/api/v1/", headers={"Authorization": f"Bearer {api_key}"},
+            timeout=90, trust_env=False, follow_redirects=False,
+        ) as client:
+            def openrouter(payload: str, instructions: str, schema: type[BaseModel]) -> str:
+                usage.requests += 1
+                response = client.post("chat/completions", json={
+                    "model": MODELS[provider],
+                    "messages": [
+                        {"role": "system", "content": instructions},
+                        {"role": "user", "content": payload},
+                    ],
+                    "max_tokens": output_limits[schema],
+                    "reasoning": {"effort": "none", "exclude": True},
+                    "provider": {"require_parameters": True, "data_collection": "deny"},
+                    "response_format": {"type": "json_schema", "json_schema": {
+                        "name": schema.__name__, "strict": True, "schema": schema.model_json_schema(),
+                    }},
+                })
+                response.raise_for_status()
+                result = response.json(parse_float=Decimal)
+                if result.get("usage"):
+                    _record_openrouter(usage, result["usage"])
+                # The API can also return an error within an HTTP 200 response.
+                choice = (result.get("choices") or [{}])[0]
+                if result.get("error") or choice.get("error") or choice.get("finish_reason") == "error":
+                    raise ModelRequestError("OpenRouter nevrátil výsledek.")
+                return choice["message"].get("content") or ""
+
+            yield openrouter
+    elif provider == "gemini":
         from google import genai
         from google.genai import types
 
@@ -192,7 +237,7 @@ def llm_generator(provider: str, api_key: str, usage: Usage) -> Iterator[Generat
 
             yield openai
     else:
-        raise ValueError("LLM_PROVIDER musí být gemini nebo openai.")
+        raise ValueError("LLM_PROVIDER musí být openrouter, gemini nebo openai.")
 
 
 def _copies_article(generated: str, original: str) -> bool:
@@ -228,7 +273,8 @@ def _call_model[Batch: (SummaryBatch, VerificationBatch)](
 
 
 def _request_error(error: Exception, stage: str) -> ModelRequestError:
-    for status in (getattr(error, "status_code", None), getattr(error, "code", None)):
+    for status in (getattr(error, "status_code", None), getattr(error, "code", None),
+                   getattr(getattr(error, "response", None), "status_code", None)):
         if type(status) is int and 400 <= status <= 599:
             return ModelRequestError(
                 f"Volání modelu selhalo při {stage}. HTTP {status}.", temporary=status in _RECOVERABLE_STATUS,

@@ -123,15 +123,17 @@ def main() -> int:
     usage = None
     try:
         load_dotenv(ROOT / ".env", interpolate=False, verbose=False)
-        required = ("FEEDBIN_EMAIL", "FEEDBIN_PASSWORD", "LLM_API_KEY")
+        # Never pass another provider's credential to OpenRouter, or vice versa.
+        default = "openrouter" if os.getenv("OPENROUTER_API_KEY", "").strip() else "gemini"
+        provider = (os.getenv("LLM_PROVIDER") or default).strip().casefold()
+        if provider not in MODELS:
+            print("LLM_PROVIDER musí být openrouter, gemini nebo openai.", file=sys.stderr)
+            return 1
+        key_name = "OPENROUTER_API_KEY" if provider == "openrouter" else "LLM_API_KEY"
+        required = ("FEEDBIN_EMAIL", "FEEDBIN_PASSWORD", key_name)
         missing = [key for key in required if not os.getenv(key, "").strip()]
         if missing:
             print(f"Chybí nastavení {', '.join(missing)}.", file=sys.stderr)
-            return 1
-
-        provider = (os.getenv("LLM_PROVIDER") or "gemini").strip().casefold()
-        if provider not in MODELS:
-            print("LLM_PROVIDER musí být gemini nebo openai.", file=sys.stderr)
             return 1
 
         usage = Usage(MODELS[provider])
@@ -141,7 +143,7 @@ def main() -> int:
         with requests.Session() as session:
             shown, pending = update_feed(
                 FeedbinClient(session, os.environ["FEEDBIN_EMAIL"], os.environ["FEEDBIN_PASSWORD"]),
-                llm_generator(provider, os.environ["LLM_API_KEY"], usage),
+                llm_generator(provider, os.environ[key_name].strip(), usage),
                 excluded_categories=os.getenv("EXCLUDED_CATEGORIES", DEFAULT_EXCLUDED_CATEGORIES),
                 cache_path=ROOT / "data" / "entries.json",
                 output_dir=ROOT / "dist",

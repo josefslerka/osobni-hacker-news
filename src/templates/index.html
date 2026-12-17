@@ -58,10 +58,10 @@
       <div><dt>Denní součet <small>{{ usage.day }}</small></dt><dd>{{ usage.day_total }}</dd></div>
       <div><dt>Poslední běh <small>{{ usage.last_at }}</small></dt><dd>{{ usage.last }}</dd></div>
       {% if usage.unmeasured %}
-      <div><dt>Volání bez tokenových údajů</dt><dd>{{ usage.unmeasured }}</dd></div>
+      <div><dt>Volání bez údajů o spotřebě</dt><dd>{{ usage.unmeasured }}</dd></div>
       {% endif %}
     </dl>
-    <p class="usage-note">Odhad za vykázané tokeny podle standardního ceníku.</p>
+    <p class="usage-note">Součet cen z API a odhadů podle tokenů tam, kde cena chybí.</p>
   </dialog>
   {% endif %}
 

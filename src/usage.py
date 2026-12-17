@@ -16,12 +16,14 @@ from .cache import write_json
 
 GEMINI_MODEL = "gemini-3-flash-preview"
 OPENAI_MODEL = "gpt-4o-mini"
-MODELS = {"gemini": GEMINI_MODEL, "openai": OPENAI_MODEL}
+OPENROUTER_MODEL = "openai/gpt-6-luna"
+MODELS = {"gemini": GEMINI_MODEL, "openai": OPENAI_MODEL, "openrouter": OPENROUTER_MODEL}
 
 # Standardní sazby textového API v USD za milion tokenů (vstup, cache, výstup).
 _RATES = {
     GEMINI_MODEL: (Decimal("0.50"), Decimal("0.05"), Decimal("3.00")),
     OPENAI_MODEL: (Decimal("0.15"), Decimal("0.075"), Decimal("0.60")),
+    OPENROUTER_MODEL: (Decimal("0.10"), Decimal("0.01"), Decimal("0.50")),
 }
 _MICROUSD = 1_000_000
 _PRAGUE = ZoneInfo("Europe/Prague")
@@ -127,24 +129,37 @@ class Usage:
     input_tokens: int = 0
     cached_input_tokens: int = 0
     output_tokens: int = 0
+    _cost: Decimal = Decimal(0)
+    priced_requests: int = 0
 
-    def record(self, input_tokens: int | None, cached_tokens: int | None, output_tokens: int) -> None:
-        if input_tokens is None:
+    def record(
+        self, input_tokens: int | None, cached_tokens: int | None, output_tokens: int,
+        *, cost_usd: Decimal | None = None,
+    ) -> None:
+        if input_tokens is None and cost_usd is None:
             return
+        input_tokens = input_tokens or 0
+        cached_tokens = min(cached_tokens or 0, input_tokens)
         self.measured_requests += 1
         self.input_tokens += input_tokens
-        self.cached_input_tokens += min(cached_tokens or 0, input_tokens)
+        self.cached_input_tokens += cached_tokens
         self.output_tokens += output_tokens
+        # A reported zero (e.g. a free request) is also authoritative.
+        if cost_usd is not None:
+            self.priced_requests += 1
+            self._cost += cost_usd
+        else:
+            input_rate, cached_rate, output_rate = _RATES[self.model]
+            self._cost += (
+                (input_tokens - cached_tokens) * input_rate
+                + cached_tokens * cached_rate
+                + output_tokens * output_rate
+            ) / _MICROUSD
 
     def estimated_usd(self) -> Decimal | None:
         if self.requests and not self.measured_requests:
             return None
-        input_rate, cached_rate, output_rate = _RATES[self.model]
-        return (
-            (self.input_tokens - self.cached_input_tokens) * input_rate
-            + self.cached_input_tokens * cached_rate
-            + self.output_tokens * output_rate
-        ) / _MICROUSD
+        return self._cost
 
     def for_run(self, run_id: int, attempt: int, at: datetime) -> UsageRecord:
         estimate = self.estimated_usd()
@@ -160,7 +175,7 @@ class Usage:
         print(
             f"LLM {self.model} | volání {self.requests} | s údaji {self.measured_requests} "
             f"| vstup {self.input_tokens} | cache {self.cached_input_tokens} "
-            f"| výstup {self.output_tokens} | odhad USD {amount}"
+            f"| výstup {self.output_tokens} | odhad USD {amount} | s cenou z API {self.priced_requests}"
         )
         if summary_path:
             try:
@@ -171,8 +186,9 @@ class Usage:
                         "| --- | ---: | ---: | ---: | ---: | ---: |\n"
                         f"| `{self.model}` | {self.requests} | {self.input_tokens} "
                         f"| {self.cached_input_tokens} | {self.output_tokens} | {amount} |\n\n"
-                        f"Volání bez tokenových údajů **{self.requests - self.measured_requests}**. "
-                        "Odhad za vykázané tokeny vychází ze standardního placeného ceníku. "
+                        f"Volání s cenou z API **{self.priced_requests}**. "
+                        f"Volání bez údajů o spotřebě **{self.requests - self.measured_requests}**. "
+                        "Když cena chybí, používá se odhad podle počtu tokenů a ceníku. "
                         "Účtovaná částka závisí na tarifu a kvótách poskytovatele.\n"
                     )
             except OSError:

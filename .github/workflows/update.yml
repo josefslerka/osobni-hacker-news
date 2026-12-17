@@ -44,8 +44,9 @@ jobs:
         env:
           FEEDBIN_EMAIL: ${{ secrets.FEEDBIN_EMAIL }}
           FEEDBIN_PASSWORD: ${{ secrets.FEEDBIN_PASSWORD }}
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          OPENROUTER_API_KEY: ${{ (!vars.LLM_PROVIDER || vars.LLM_PROVIDER == 'openrouter') && secrets.OPENROUTER_API_KEY || '' }}
+          LLM_API_KEY: ${{ vars.LLM_PROVIDER != 'openrouter' && secrets.LLM_API_KEY || '' }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
           EXCLUDED_CATEGORIES: ${{ vars.EXCLUDED_CATEGORIES || 'Lifestyle & Beletrie' }}
         run: python -m src.main
 
