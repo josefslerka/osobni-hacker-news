@@ -1,43 +1,4 @@
 {
-  "5476800052": {
-    "entry_id": 5476800052,
-    "published_at": "2026-12-10T21:51:50Z",
-    "first_seen_at": "2026-12-10T22:29:32.236309Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/lovable/",
-    "title_orig": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-    "title_cs": "Uvnitř Lovable: Vývoj 13miliardového stroje na „Vibe Coding“",
-    "summary_cs": "Spoluzakladatel a technický ředitel společnosti Lovable Fabian Hedin v rozhovoru přiblížil, jak jejich systém vybírá nejlepší kód z mnoha variant vygenerovaných AI agenty. Jedním z klíčových kritérií pro výběr vítězného řešení může být okamžitý test využití paměti v náhledech, nebo dlouhodobější potvrzení zájmu platícího zákazníka. Hedin také popsal zkušenost s vývojářem, který během týdne úspěšně přepsal nástroj Vite do jazyka Rust. Lovable experimentuje s multi-agentními systémy, forkováním počítačového prostředí společně s agentem a nástroji pro paralelní zkoumání různých směrů vývoje. Diskutovány byly i ekonomické aspekty, například situace, kdy fixní cena za zprávu vedla k finanční ztrátě firmy.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476812825": {
-    "entry_id": 5476812825,
-    "published_at": "2026-12-10T22:01:00Z",
-    "first_seen_at": "2026-12-10T22:29:32.236309Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-    "title_orig": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-    "title_cs": "Vědci objevili nový spyware Paragon, který umožňuje unikátní „trvalé“ sledování",
-    "summary_cs": "Výzkumníci identifikovali nebezpečný nový kmen špionážního softwaru, který napadl telefon thajského opozičního politika Natthaphonga Ruengpanyawuta. Tento spyware pochází od společnosti Paragon a vyznačuje se schopností udržovat trvalý dohled nad infikovaným zařízením. Incident podtrhuje rostoucí riziko využití pokročilých sledovacích technologií proti politickým aktérům v regionu. Podrobnější technické parametry nebo konkrétní mechanismus šíření softwaru nejsou v krátké zprávě specifikovány.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476815324": {
-    "entry_id": 5476815324,
-    "published_at": "2026-12-10T22:12:00Z",
-    "first_seen_at": "2026-12-10T22:29:32.236309Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
-    "title_orig": "È morto Don McLean, cantante e autore di “American Pie”",
-    "title_cs": "Zemřel Don McLean, zpěvák a autor písně „American Pie“",
-    "summary_cs": "Ve věku 81 let zemřel v nemocnici v Palm Springs americký písničkář Don McLean, jehož proslavil především hit „American Pie“ z roku 1971. Příčinou úmrtí byla zástava srdce, jak potvrdil jeho manažer Kirt Webster. McLeanova nejslavnější devítiminutová skladba, obsahující ikonickou frázi „The day the music died“, odkazovala na tragickou smrt rock'n'rollových hvězd Buddyho Hollyho a Richieho Valense při letecké havárii v roce 1959. Během své více než padesátileté kariéry vydal přes dvacet alb a napsal další úspěšné písně jako „Vincent“ či „And I Love You So“. Rodák z New Rochelle vystupoval naživo až do pozdního věku.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476844385": {
     "entry_id": 5476844385,
     "published_at": "2026-12-10T22:43:13Z",
@@ -18024,11 +17985,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
     "title_orig": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-    "title_cs": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-    "summary_cs": "",
+    "title_cs": "Výrobce spywaru Candiru vyvinul zero-click exploit cílící na uživatele aplikace WeChat, uvádějí vědci",
+    "summary_cs": "Vývojář špionážního softwaru Candiru vytvořil nástroj pro útoky bez nutnosti interakce uživatele, který se zaměřuje na populární komunikační platformu WeChat. Podle zjištění výzkumníků byl tento nástroj nasazen proti omezenému počtu telefonních čísel v Izraeli, Finsku, Číně a Jemenu. Analýza serverových protokolů naznačuje, že server sloužil primárně pro účely vývoje a testování softwaru, nikoliv k přímému vládnímu sledování. Tento objev podtrhuje pokračující snahy výrobců spywaru o prolamování zabezpečení šifrovaných aplikací. Incident ukazuje na globální dosah kybernetických hrozeb zaměřených na konkrétní uživatelské skupiny v různých geografických lokalitách.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484308754": {
     "entry_id": 5484308754,
@@ -18089,11 +18050,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/pierwszy-wniosek-sn-do-nowego-tk-chodzi-o-nielegalne-dowody-ktore-pis-dopuscil-przed-sadami",
     "title_orig": "Pierwszy wniosek SN do nowego TK. Chodzi o nielegalne dowody, które PiS dopuścił przed sądami",
-    "title_cs": "Pierwszy wniosek SN do nowego TK. Chodzi o nielegalne dowody, które PiS dopuścił przed sądami",
-    "summary_cs": "",
+    "title_cs": "První žádost Nejvyššího soudu novému Ústavnímu soudu. Jde o nezákonné důkazy, které PiS povolila před soudy",
+    "summary_cs": "Soudci polského Nejvyššího soudu podali právní dotaz týkající se využívání tzv. plodů z otráveného stromu ze strany prokuratury. Jedná se především o materiály získané z nezákonných odposlechů a prostřednictvím špionážního softwaru Pegasus. Využívání těchto důkazů k obviňování občanů umožnila předchozí vláda strany PiS, která za tímto účelem změnila trestní právo. Nynější podání k novému složení Ústavního soudu napadá zákonnost těchto postupů. Cílem je vyjasnit, zda mohou být takto získané informace i nadále procesně využívány v soudních řízeních.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484382790": {
     "entry_id": 5484382790,
@@ -18102,11 +18063,11 @@
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee",
     "title_orig": "Transcript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee",
-    "title_cs": "Transcript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee",
-    "summary_cs": "",
+    "title_cs": "Přepis svědectví ministra obchodu Howarda Lutnicka před bankovním výborem Senátu",
+    "summary_cs": "Americký ministr obchodu Howard Lutnick vypovídal před senátním výborem pro bankovnictví ohledně kontroly exportu čipů a technologií do Číny. Předseda výboru Tim Scott během slyšení zdůraznil, že národní bezpečnost musí mít přednost před politikou i zisky firem, a kritizoval údajné selhání při zamezení pašování čipů Nvidia. Ministerstvo spravedlnosti již v této souvislosti obžalovalo tři osoby za umožnění čínského přístupu k omezeným technologiím, přičemž vyšetřování se zaměřuje i na to, kdy byl Lutnick o obcházení pravidel informován. Senátory zajímá zejména role jihovýchodní Asie v obcházení restrikcí a komunikace mezi ministerstvem obchodu a dalšími úřady jako CIA či ministerstvo spravedlnosti. Výbor se rovněž dotazoval na vztahy s generálním ředitelem společnosti Nvidia Jensenem Huangem a na to, zda nebyly komerční zájmy upřednostněny před bezpečnostními riziky.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484382791": {
     "entry_id": 5484382791,
@@ -18115,11 +18076,11 @@
     "source_name": "Tech Policy Press",
     "url": "https://techpolicy.press/state-lawmakers-are-regulating-chatbots-family-law-can-help-them-do-more",
     "title_orig": "State Lawmakers Are Regulating Chatbots. Family Law Can Help Them Do More.",
-    "title_cs": "State Lawmakers Are Regulating Chatbots. Family Law Can Help Them Do More.",
-    "summary_cs": "",
+    "title_cs": "Zákonodárci regulují chatboty. Rodinné právo jim může pomoci dosáhnout více.",
+    "summary_cs": "Rostoucí obavy z dopadu vztahové umělé inteligence na děti vedou k intenzivnější snaze o regulaci chatbotů, kteří simulují přátelství či emocionální podporu. Autorka argumentuje, že rodinné právo nabízí osvědčený rámec pro řešení mocenské nerovnováhy mezi uživateli a technologickými firmami. Státy jako Kalifornie a New York již přijaly legislativu vyžadující nezávislé bezpečnostní audity, věkové ověřování a protokoly pro prevenci sebepoškozování. Právní přístup by měl upřednostňovat bezpečnost dětí prostřednictvím preventivních opatření, podobně jako licence pro odborníky v oblasti duševního zdraví. Důraz je kladen také na spravedlnost, aby se AI nestala nekvalitní náhradou za lidskou terapii pro znevýhodněné komunity.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484386127": {
     "entry_id": 5484386127,
@@ -18141,11 +18102,11 @@
     "source_name": "Heise Online Top (DE)",
     "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
     "title_orig": "Google zeigt anonymen Nutzern nur noch 30 Treffer",
-    "title_cs": "Google zeigt anonymen Nutzern nur noch 30 Treffer",
-    "summary_cs": "",
+    "title_cs": "Google zobrazuje anonymním uživatelům pouze 30 výsledků",
+    "summary_cs": "Společnost Google přistoupila k omezení výstupů ve svém vyhledávači pro uživatele na počítačích. Pokud se uživatel ke službě nepřihlásí prostřednictvím svého účtu, systém mu po provedení dotazu zobrazí maximálně 30 výsledků vyhledávání. Toto opatření se týká výhradně anonymního prohlížení bez přihlášení. Po dosažení tohoto limitu je další prohlížení výsledků pro neregistrované či nepřihlášené uživatele ukončeno.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484409701": {
     "entry_id": 5484409701,
@@ -18154,7 +18115,59 @@
     "source_name": "War on the Rocks",
     "url": "https://warontherocks.com/outcomes-from-the-g20-summit/",
     "title_orig": "Outcomes from the G20 Summit",
-    "title_cs": "Outcomes from the G20 Summit",
+    "title_cs": "Výsledky summitu G20",
+    "summary_cs": "Skupina G20 se sešla ve dnech 14. a 15. prosince v Miami na svém výročním summitu, kterého se zúčastnila většina hlav států. Prezident Donald Trump využil této příležitosti k propagaci amerických priorit, mezi něž patří zejména omezování regulační zátěže a zajištění energetických dodavatelských řetězců. Dalším klíčovým tématem byly inovace v oblasti umělé inteligence a dalších technologií. Summit rovněž posloužil k prezentaci dvou prezidentových nemovitostí, kde se akce konala. Předsednictví G20 pro rok 2027 nyní přebírá Spojené království. Pět oslovených expertů hodnotilo výsledky setkání z pohledu klíčových partnerů i protivníků Spojených států.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484423365": {
+    "entry_id": 5484423365,
+    "published_at": "2026-12-17T21:14:19Z",
+    "first_seen_at": "2026-12-17T22:25:17.197646Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/czas-stanowskiego-polska-zero-szkoda-ze-owsiak-sie-podlamal",
+    "title_orig": "Czas Stanowskiego, Polska Zero. Szkoda, że Owsiak się podłamał",
+    "title_cs": "Čas Stanowského, Polsko nula. Škoda, že se Owsiak zlomil",
+    "summary_cs": "Rezignace Jerzyho Owsiaka na vedení charitativní nadace WOŚP je vnímána jako negativní výsledek cílené nenávistné kampaně, kterou vedl novinář Krzysztof Stanowski. Autor textu se obává, zda tato specifická „světská mše dobroty“ dokáže přežít bez svého zakladatele a duchovního vůdce. Owsiakův odchod je důsledkem tlaku, který Stanowski cynicky označil jako „Velký orchestr svátečního násilí“. Situace ilustruje širší fenomén, kdy jsou veřejné postavy drceny za pomoci státního aparátu a sociálního tlaku. Tato událost je hodnocena jako vítězství nenávisti nad nezištnou pomocí.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484423370": {
+    "entry_id": 5484423370,
+    "published_at": "2026-12-17T21:15:28Z",
+    "first_seen_at": "2026-12-17T22:25:17.197646Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+    "title_orig": "Why I like input controls for pacing AI development",
+    "title_cs": "Proč se mi líbí vstupní kontroly pro regulaci tempa vývoje AI",
+    "summary_cs": "Vstupní kontroly, jako jsou limity na výpočetní výkon (compute caps) nebo odklady nasazení modelů pro výzkum (deployment lags), představují podle autora nadějný způsob, jak zpomalit překotný vývoj umělé inteligence. Současná bezpečnostní práce v laboratořích jako Anthropic či OpenAI je často vyčerpávající „maraton v tempu sprintu“, kdy výzkumníci nestíhají reagovat na rychlost inovací. Zatímco výstupy založené na auditech rizik jsou užitečné, samy o sobě nestačí a mohou vést k nebezpečnému hromadění výzkumných zásob. Autor argumentuje, že plošné zpomalení poskytne světu nezbytný čas na tvorbu regulací, rozvoj expertních auditů a posílení kybernetické bezpečnosti proti hrozbám plynoucím z AI. V Kalifornii se již o podobných opatřeních v rámci zákona SB 27 diskutuje, což autor vnímá jako krok správným směrem k řešení koordinačního problému mezi vývojáři.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484440004": {
+    "entry_id": 5484440004,
+    "published_at": "2026-12-17T21:30:39Z",
+    "first_seen_at": "2026-12-17T22:25:17.197646Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/newsletter/campaign/the-briefing-12-17-2026/",
+    "title_orig": "Our last newsletter of 2026",
+    "title_cs": "Náš poslední newsletter roku 2026",
+    "summary_cs": "Informační newsletter The Briefing oznamuje dvoutýdenní přestávku v publikování u příležitosti konce roku. Aktuální vydání se zaměřuje na projekt TMZ DC, který usiluje o vnesení větší autenticity do zpravodajství z Washingtonu. Součástí obsahu je také poznámka ředitele s predikcemi pro oblast žurnalistiky v nadcházejícím období. Autoři newsletteru přejí čtenářům šťastný nový rok a vyzývají nové zájemce k odběru jejich průvodce světem zpráv.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484459251": {
+    "entry_id": 5484459251,
+    "published_at": "2026-12-16T23:00:00Z",
+    "first_seen_at": "2026-12-17T22:25:17.197646Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/newsletter/5bb15f8b4e1951a6ed6897a84adf5357/",
+    "title_orig": "Le canzoni",
+    "title_cs": "Le canzoni",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
