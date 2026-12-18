@@ -1,17 +1,4 @@
 {
-  "5477928511": {
-    "entry_id": 5477928511,
-    "published_at": "2026-12-11T22:06:33Z",
-    "first_seen_at": "2026-12-11T22:29:10.566803Z",
-    "source_name": "Schneier on Security",
-    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-    "title_orig": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-    "title_cs": "Páteční krakatice: Fotografie obří krakatice z Antarktického oceánu",
-    "summary_cs": "Krátký příspěvek upozorňuje na fotografii obří krakatice pořízenou v Antarktickém oceánu. Autor tradičně využívá tento formát k otevření diskuse o bezpečnostních tématech, která v uplynulém období nestihl pokrýt. Čtenáři jsou vyzváni k zapojení do debaty pod příspěvkem v souladu s pravidly moderování blogu. Text slouží primárně jako prostor pro komunitní interakci nad aktuálními zprávami.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5477959785": {
     "entry_id": 5477959785,
     "published_at": "2026-12-11T22:44:37Z",
@@ -16763,11 +16750,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe/",
     "title_orig": "Les sabotages d’infrastructures clefs se multiplient en Europe",
-    "title_cs": "Les sabotages d’infrastructures clefs se multiplient en Europe",
-    "summary_cs": "",
+    "title_cs": "Sabotáže klíčové infrastruktury v Evropě přibývají",
+    "summary_cs": "Evropský Observatoř politické války zaznamenal od 12. do 18. prosince 24 nepřátelských akcí, z nichž deset připisuje Rusku nebo má podezření na jeho zapojení. V Evropě přibývají sabotáže strategické infrastruktury, včetně energetiky: Rumunsko oznámilo, že zmařilo několik pokusů o sabotáž vojenských, energetických a civilních cílů, které podle tamních úřadů koordinovalo Rusko. Kyberútok na polskou energetickou skupinu Orlen narušil její činnost nejméně v Polsku, Litvě a Česku; polský ministr energetiky uvedl, že společnost za pravděpodobného pachatele označuje Rusko. Británie připsala červnový útok na svůj energetický sektor jednotce FSB a lotyšská bezpečnostní služba varuje před růstem rozsahu podobných operací. Podle jejích údajů se počet kybernetických incidentů v Lotyšsku od roku 2022 zvýšil šestkrát.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485156182": {
     "entry_id": 5485156182,
@@ -18011,11 +17998,11 @@
     "source_name": "ECFR (European Council on Foreign Relations)",
     "url": "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/",
     "title_orig": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
-    "title_cs": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
-    "summary_cs": "",
+    "title_cs": "Bez předčasného potlesku: Jak by Evropané měli přistupovat k Eisenkotově vládě v Izraeli",
+    "summary_cs": "Evropské státy by podle článku neměly novou izraelskou vládu Gadiho Eisenkota předčasně oslavovat, ale její důvěryhodnost posuzovat podle konkrétních kroků. Koalice sahá od liberální levice po nacionalistickou pravici a ultraortodoxní strany, opírá se také o vnější podporu arabské strany Ra’am a při ustavení získala 58 hlasů, méně než potřebných 61. Její postoje k osadám a palestinské státnosti podle textu zůstávají nezměněné a ministr obrany Avigdor Liberman prosadil plány na 3 104 osadnických domů. Vláda slibuje mimo jiné řešit násilí osadníků, upravit osadnickou byrokracii a zachovat ekonomickou stabilitu Palestinské samosprávy. EU má podle autora udržet tlak a podmínit obnovu vztahů skutečnými změnami v politice vůči Západnímu břehu, Gaze i širšímu regionu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485378898": {
     "entry_id": 5485378898,
@@ -18206,11 +18193,11 @@
     "source_name": "Latent Space / AINews",
     "url": "https://latent.space/p/databricks-unity-ontology/",
     "title_orig": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-    "title_cs": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-    "summary_cs": "",
+    "title_cs": "Souboj o kontextovou vrstvu: proč Databricks zpřístupnil Unity Ontology jako open source",
+    "summary_cs": "Databricks zpřístupnil Unity Ontology jako open-source kontextovou vrstvu, kterou mají firemní agenti využívat k porozumění podnikovým datům a vztahům. Firma současně oznámila strategické financování ve výši 4 miliard dolarů při ocenění 236 miliard dolarů a uvedla, že její roční tempo tržeb přesáhlo 8 miliard dolarů, meziročně o více než 70 % výše. Produkt Genie propojuje například data o používání služeb se Slackem a dokáže připravovat souhrny či návrhy zpráv; širší kontext mu poskytuje Unity Ontology. Databricks popisuje OntoRank jako systém, který řadí informace podle jejich využívání a organizačního kontextu, přičemž některé znalosti mohou zaměstnanci upravovat ručně. Ontology lze přes MCP připojit i k agentům jiných dodavatelů, což odráží širší konkurenci o podnikovou kontextovou vrstvu.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485453397": {
     "entry_id": 5485453397,
@@ -18232,11 +18219,11 @@
     "source_name": "Le Grand Continent (FR)",
     "url": "https://legrandcontinent.eu/fr/2026/12/18/la-chine-a-industrialise-lecologie-est-ce-la-bonne-strategie/",
     "title_orig": "La Chine a industrialisé l’écologie. Est-ce la bonne stratégie ?",
-    "title_cs": "La Chine a industrialisé l’écologie. Est-ce la bonne stratégie ?",
-    "summary_cs": "",
+    "title_cs": "Čína industrializovala ekologii. Je to správná strategie?",
+    "summary_cs": "Čína staví svou klimatickou strategii především na rozvoji výroby a nasazování čistých technologií, zatímco Evropská unie klade větší důraz na emisní limity a cenu uhlíku. Čína nejprve vybudovala dodavatelské řetězce solárních panelů a baterií, původně hlavně pro vývoz, a po propadu evropské poptávky na začátku 2010. let rozšířila solární energetiku doma. Cíl uhlíkové neutrality do roku 2060, který Si Ťin-pching oznámil v roce 2020, přinesl vlnu investic do výroby i zavádění čistých technologií, zatímco regulace emisí ustoupila do pozadí. Ekonomické problémy, pandemie a politika nulového covidu přesunuly tlak na růst na průmysl, takže se emisní cíle proměnily v podporu čisté výroby. Text tuto strategii staví proti evropskému důrazu na omezení spotřeby a zdůrazňuje čínskou představu energetické hojnosti, například propojení klimatizace a solární energie se skladováním.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485470841": {
     "entry_id": 5485470841,
@@ -18400,8 +18387,8 @@
     "first_seen_at": "2026-12-18T20:25:41.328099Z",
     "source_name": "Causal Inference (Scott Cunningham)",
     "url": "https://causalinf.substack.com/p/skydive-driving-fable-53-blew-my",
-    "title_orig": "Skydive driving Fable 5.3 Blew My Mind",
-    "title_cs": "Skydive driving Fable 5.3 Blew My Mind",
+    "title_orig": "Skydive driving Fable 5.2 Blew My Mind",
+    "title_cs": "Skydive driving Fable 5.2 Blew My Mind",
     "summary_cs": "",
     "category": "Racionalita & Data",
     "is_promo": false,
@@ -18497,5 +18484,83 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5485641107": {
+    "entry_id": 5485641107,
+    "published_at": "2026-12-18T21:31:24Z",
+    "first_seen_at": "2026-12-18T22:25:44.231272Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/",
+    "title_orig": "Luigi Mangione è stato condannato a più di 35 anni di carcere",
+    "title_cs": "Luigi Mangione è stato condannato a più di 35 anni di carcere",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485647255": {
+    "entry_id": 5485647255,
+    "published_at": "2026-12-18T21:00:03Z",
+    "first_seen_at": "2026-12-18T22:25:44.231272Z",
+    "source_name": "Tech Policy Press",
+    "url": "https://techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out",
+    "title_orig": "Frontier AI Needs Independent Scrutiny from Both Inside and Out",
+    "title_cs": "Průkopnická AI potřebuje nezávislý dohled zevnitř i zvenčí",
+    "summary_cs": "Autoři tvrdí, že samotný přístup externích hodnotitelů k interním materiálům firem vyvíjejících pokročilou AI nezaručuje bezpečnější technologie. Navrhují proto, aby každá taková společnost vytvořila dobře financovaný interní tým pro řízení rizik, který by nezávisle prověřoval zásadní tréninkové běhy a uvedení modelů na trh. Vedoucí týmu by měl podléhat zároveň generálnímu řediteli i představenstvu a bezpečnostní posudky by měly být podmínkou pro pokračování projektu. Současná opatření firem i zákony států Kalifornie, New York a Illinois podle autorů nestačí, protože interní prověrky nemusí být pravidelné, dostatečně zdrojované ani podřízené vedení. Jako vzor doporučují finanční sektor, kde nezávislé řízení rizik zajišťuje důkladné zpochybňování rozhodnutí přiměřené jejich závažnosti.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485657672": {
+    "entry_id": 5485657672,
+    "published_at": "2026-12-17T23:00:00Z",
+    "first_seen_at": "2026-12-18T22:25:44.231272Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/newsletter/86fb6fa8cbd6e27ce5b29b1f338aa596/",
+    "title_orig": "Le canzoni",
+    "title_cs": "Le canzoni",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485668646": {
+    "entry_id": 5485668646,
+    "published_at": "2026-12-18T22:05:00Z",
+    "first_seen_at": "2026-12-18T22:25:44.231272Z",
+    "source_name": "Google Research Blog",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "title_orig": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "title_cs": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485672736": {
+    "entry_id": 5485672736,
+    "published_at": "2026-12-18T22:03:46Z",
+    "first_seen_at": "2026-12-18T22:25:44.231272Z",
+    "source_name": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+    "title_orig": "Friday Squid Blogging: Two Hours of Squid",
+    "title_cs": "Páteční chobotní blogování: dvě hodiny s olihněmi",
+    "summary_cs": "Monterey Bay Aquarium zveřejnilo dvouhodinové video z nádrže s olihněmi, které může sloužit jako nenáročné video na pozadí.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485677134": {
+    "entry_id": 5485677134,
+    "published_at": "2026-12-18T22:13:43Z",
+    "first_seen_at": "2026-12-18T22:25:44.231272Z",
+    "source_name": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/acx-survey-results-2026",
+    "title_orig": "ACX Survey Results 2026",
+    "title_cs": "ACX Survey Results 2026",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
   }
 }
