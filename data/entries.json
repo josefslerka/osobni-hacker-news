@@ -1,108 +1,4 @@
 {
-  "5477633356": {
-    "entry_id": 5477633356,
-    "published_at": "2026-12-11T16:28:00Z",
-    "first_seen_at": "2026-12-11T17:29:09.218060Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-    "title_orig": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-    "title_cs": "Zranitelnosti v imigračních systémech šesti zemí umožňují široký přístup k pasům",
-    "summary_cs": "Bezpečnostní analytik Eaton Zveare odhalil kritické slabiny v imigračních systémech šesti různých států, které mu umožnily neoprávněný přístup k databázi cestovních dokladů. Výzkumník tyto zranitelnosti úspěšně zneužil a následně zveřejnil podrobnosti o postupu, jakým se do systémů naboural. Jako důkaz svého průniku publikoval také upravené snímky z pasů, které patří známým celebritám a významným politikům. Tento incident poukazuje na nedostatečné zabezpečení citlivých státních dat a potenciální riziko zneužití osobních údajů na vládní úrovni. Zveřejnění informací má sloužit jako varování pro dotčené země, aby své digitální systémy lépe chránily.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477639449": {
-    "entry_id": 5477639449,
-    "published_at": "2026-12-11T16:40:30Z",
-    "first_seen_at": "2026-12-11T17:29:09.218060Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/11/fury-joshua-match-netflix-storia-rivalita/",
-    "title_orig": "Tyson Fury e Anthony Joshua vogliono prendersi a pugni da molti anni",
-    "title_cs": "Tyson Fury a Anthony Joshua se chtějí poprat už mnoho let",
-    "summary_cs": "Dlouho očekávaný souboj mezi dvěma z nejlepších boxerů tohoto století, Tysonem Furym a Anthonym Joshuou, se konečně uskuteční dnes v noci. Oba sportovci usilovali o vzájemné měření sil v ringu po mnoho let, ale až nyní došlo k finální dohodě a realizaci zápasu. Střetnutí těchto těžkých vah je považováno za jeden z nejvýznamnějších boxerských momentů posledních desetiletí. Fanoušci i odborníci očekávají duel, který potvrdí dominanci jednoho z těchto britských aktérů v globálním měřítku. Zápas představuje vyvrcholení dlouholetého rivalství a intenzivních vyjednávání v zákulisí profesionálního boxu.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477661145": {
-    "entry_id": 5477661145,
-    "published_at": "2026-12-11T17:05:31Z",
-    "first_seen_at": "2026-12-11T17:29:09.218060Z",
-    "source_name": "Journal du Hacker (FR)",
-    "url": "https://news.humancoders.com/newsletter/790",
-    "title_orig": "Human Coders News #790 : PHP en ZTS, Claude Code en TDD sur Symfony, PostgreSQL vs MySQL…",
-    "title_cs": "Human Coders News #790 : PHP en ZTS, Claude Code en TDD sur Symfony, PostgreSQL vs MySQL…",
-    "summary_cs": "",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": false
-  },
-  "5477665754": {
-    "entry_id": 5477665754,
-    "published_at": "2026-12-11T17:04:05Z",
-    "first_seen_at": "2026-12-11T17:29:09.218060Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/11/estrema-destra-europa-francia-spagna-germania-italia/",
-    "title_orig": "Quanto sono estreme le estreme destre europee",
-    "title_cs": "Jak extrémní jsou evropské krajně pravicové strany",
-    "summary_cs": "Evropské krajně pravicové strany se v současnosti, kdy usilují o skutečné vládnutí, rozdělují na dva hlavní proudy. Část těchto subjektů přejímá umírněnější model italské premiérky Giorgii Meloni, zatímco jiné formace se orientují na mnohem radikálnější pozice ještě více vpravo. Tento vývoj odráží strategické rozhodování stran o tom, jak se profilovat v situaci, kdy mají reálnou šanci podílet se na moci. Rozdílné přístupy mohou mít zásadní vliv na budoucí politickou stabilitu a směřování celého evropského kontinentu. Text poukazuje na to, že touha po vládnutí nutí některé aktéry k pragmatismu, zatímco jiní zůstávají u radikální ideologie.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477666398": {
-    "entry_id": 5477666398,
-    "published_at": "2026-12-11T17:00:02Z",
-    "first_seen_at": "2026-12-11T17:29:09.218060Z",
-    "source_name": "Google Research Blog",
-    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-    "title_orig": "10 years: From a landmark paper to one million AI eye screenings",
-    "title_cs": "10 let: Od přelomového článku k milionu screeningů oka pomocí AI",
-    "summary_cs": "Tato položka se zaměřuje na oblast zdraví a biologických věd v souvislosti s desátým výročím od publikování klíčového vědeckého článku. Text stručně odkazuje na milník jednoho milionu provedených vyšetření zraku pomocí umělé inteligence. Jedná se o krátký záznam spadající pod širší téma technologického pokroku v medicíně a biovědách. Další podrobnosti o konkrétních metodách nebo výsledcích výzkumu nejsou v tomto výseku uvedeny.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477668539": {
-    "entry_id": 5477668539,
-    "published_at": "2026-12-11T17:00:00Z",
-    "first_seen_at": "2026-12-11T17:29:09.218060Z",
-    "source_name": "AOC – Analyse Opinion Critique (FR)",
-    "url": "https://aoc.media/entretien/2026/12/11/june-crespo-je-suis-interessee-par-la-maniere-dont-les-formes-me-regardent/",
-    "title_orig": "June Crespo : « Je suis intéressée par la manière dont les formes me regardent »",
-    "title_cs": "June Crespo: „Zajímá mě způsob, jakým se na mě tvary dívají“",
-    "summary_cs": "V muzeu MO.CO. v Montpellier probíhá výstava Pulsation, která představuje sochy baskické umělkyně June Crespo jako kompozici pro tělo v pohybu. Autorka se ve své tvorbě nezaměřuje na pouhou reprezentaci, ale usiluje o vytvoření příležitosti pro bezprostřední kontakt a setkání „tělo na tělo“. Využívá k tomu různorodé prvky jako formy, negativy, napnuté textilie připomínající druhou kůži a hluboké zvuky, které návštěvníka táhnou k zemi. Důležitou roli v jejím konceptu hraje práce s prázdným prostorem mezi díly i uvnitř nich, čímž se návštěvník stává aktivním činitelem v prostoru výstavy.",
-    "category": "Historie & Vzdělávání",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477673398": {
-    "entry_id": 5477673398,
-    "published_at": "2026-12-11T16:54:27Z",
-    "first_seen_at": "2026-12-11T17:29:09.218060Z",
-    "source_name": "OKO.press (PL)",
-    "url": "https://oko.press/na-zywo/na-zywo-relacja/dzieki-ukrainskim-atakom-wydobycie-ropy-w-rosji-spadlo-w-ciagu-miesiaca-o-blisko-10-proc",
-    "title_orig": "Dzięki ukraińskim atakom wydobycie ropy w Rosji spadło w ciągu miesiąca o blisko 10 proc.",
-    "title_cs": "Díky ukrajinským útokům klesla těžba ropy v Rusku během měsíce o téměř 10 procent",
-    "summary_cs": "Série ukrajinských útoků na ruskou ropnou infrastrukturu přináší měřitelné výsledky v energetickém sektoru agresora. V průběhu listopadu došlo v Rusku k poklesu těžby ropy o více než 9 procent ve srovnání s předchozím obdobím. Tento citelný propad je přímým důsledkem systematického cílení na zpracovatelské a transportní kapacity ruského ropného průmyslu. Úspěšné údery tak oslabují klíčový pilíř ruské ekonomiky a její schopnost financovat válečné úsilí. Aktuální data potvrzují rostoucí efektivitu ukrajinské strategie zaměřené na strategické hospodářské cíle hluboko v ruském vnitrozemí.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477679817": {
-    "entry_id": 5477679817,
-    "published_at": "2026-12-11T17:19:43Z",
-    "first_seen_at": "2026-12-11T18:33:16.638771Z",
-    "source_name": "Next / Next.ink (FR)",
-    "url": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
-    "title_orig": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
-    "title_cs": "„Svobodná Palestina“: studio hry Big Walk vyzývá k bojkotu Xboxu na Game Awards",
-    "summary_cs": "Během předávání cen The Game Awards 2026 vyzval Jake Strasser, spoluzakladatel studia House House, k bojkotu konzolí Xbox a zrušení předplatného Game Pass. Učinil tak při přebírání ceny za dopad pro hru Big Walk, přičemž jako důvod uvedl vazby společnosti Microsoft na Izrael a poskytování cloudových služeb a AI izraelské armádě. Microsoft na výzvu reagoval prohlášením, že po vyšetřování používání svých technologií izraelským ministerstvem obrany pro dohled nad civilisty v Gaze již některé služby ukončil. Studio House House, které se hlásí k hnutí BDS, již dříve stáhlo své tituly z obchodu Xbox Store. Hlavním vítězem ročníku se jinak stala hra GTA VI, která získala titul Hra roku.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5477698293": {
     "entry_id": 5477698293,
     "published_at": "2026-12-11T17:30:00Z",
@@ -16164,7 +16060,7 @@
     "first_seen_at": "2026-12-18T06:32:53.030285Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/18/peru-ande-centrali-morti-frana/",
-    "title_orig": "In Perù, sulle Ande centrali, almeno 19 persone sono morte a causa di una frana",
+    "title_orig": "In Perù, sulle Ande centrali, almeno 21 persone sono morte a causa di una frana",
     "title_cs": "V Peru ve středních Andách zemřelo při sesuvu půdy nejméně 19 lidí",
     "summary_cs": "Nejméně 19 obětí si vyžádal ničivý sesuv půdy, který ve středu 16. prosince zasáhl horu Aparinacu nedaleko města Ascensión v peruánských Andách. Živel zničil desítky domů, přičemž 12 lidí utrpělo zranění a dalších sedm osob je v kritickém stavu. Starosta města Ascensión uvedl, že přímo zasaženo bylo minimálně 30 domů, postavených převážně z nepálených cihel, a neštěstí ovlivnilo zhruba 40 rodin. Více než 250 evakuovaných osob nyní hledá útočiště v místní škole. Pravděpodobnou příčinou tragédie byly nebývale intenzivní deště, které oblast sužovaly v posledních dnech. Úřady nadále pátrají po pohřešovaných a prověřují stabilitu terénu kvůli riziku dalších sesuvů.",
     "category": "Ekonomie & Geopolitika",
@@ -16724,11 +16620,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/newsletter/1fa7df0bc2538117f27855279611e6ee/",
     "title_orig": "Portici – Arancione, rosso e dorato",
-    "title_cs": "Portici – Arancione, rosso e dorato",
-    "summary_cs": "",
+    "title_cs": "Portici – Oranžová, červená a zlatá",
+    "summary_cs": "Krátký text přirovnává oranžovou, červenou a zlatou barvu k jízdním kolům, tramvaji a některým vánočním dárkům v boloňském stylu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484953788": {
     "entry_id": 5484953788,
@@ -16737,11 +16633,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/newsletter/5d64eb4603bab5ba1b15d4bb3b690fef/",
     "title_orig": "Un regalo di Natale al giorno -7",
-    "title_cs": "Un regalo di Natale al giorno -7",
-    "summary_cs": "",
+    "title_cs": "Vánoční dárek každý den – 7",
+    "summary_cs": "Text pouze zmiňuje snadnou deskovou hru; neuvádí další informace o dárku ani hře.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484958191": {
     "entry_id": 5484958191,
@@ -16945,11 +16841,11 @@
     "source_name": "Valigia Blu (IT)",
     "url": "https://www.valigiablu.it/ritorno-raffinerie-petrolio-europa-italia/",
     "title_orig": "Perché ora l’Europa e l’Italia vogliono riaprire le raffinerie di petrolio",
-    "title_cs": "Perché ora l’Europa e l’Italia vogliono riaprire le raffinerie di petrolio",
-    "summary_cs": "",
+    "title_cs": "Proč nyní Evropa a Itálie chtějí znovu otevřít ropné rafinerie",
+    "summary_cs": "Fosilní zdroje stále pokrývají přibližně 80 % světové spotřeby primární energie, oproti 83 % v roce 2015, protože obnovitelné zdroje je zatím převážně doplňují, nikoli nahrazují. Článek spojuje sílící zájem o rafinerie s energetickou nejistotou a krizí v Hormuzském průlivu, kterou Mezinárodní energetická agentura označila za největší šok v dodávkách energie v historii. V Evropě od roku 2009 zavřelo nebo změnilo využití 30 z přibližně 100 rafinerií; ke konci roku 2025 jich zůstávalo 72 a kapacita klesla o 168 milionů tun ročně. Itálie je po Německu druhou zemí EU podle rafinační kapacity, přesto je významným dovozcem ropy a ropných produktů. Návrat k rafinaci ale přináší riziko nákladných, dlouhodobých dotací, zvlášť když evropská poptávka po tradičních palivech klesá a producenti čelí konkurenci i přísnějším ekologickým požadavkům.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485019315": {
     "entry_id": 5485019315,
@@ -17166,11 +17062,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/newsletter/95966cea76d56c24542e6cb9291a39b4/",
     "title_orig": "Tic tac",
-    "title_cs": "Tic tac",
-    "summary_cs": "",
+    "title_cs": "Tik tak",
+    "summary_cs": "Text se ptá, jak vypadá běžný den kandidátů středolevice v Miláně, kteří čekají, zda se uskuteční primárky. O jejich denním režimu ani o případném rozhodnutí se však další informace nedozvídáme.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485075604": {
     "entry_id": 5485075604,
@@ -17803,11 +17699,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/",
     "title_orig": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale",
-    "title_cs": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale",
-    "summary_cs": "",
+    "title_cs": "V Německu vznikla komise, která posoudí, zda lze AfD zakázat",
+    "summary_cs": "Německá Spolková rada schválila vznik parlamentní komise, která posoudí, zda existují právní důvody pro zákaz krajně pravicové strany Alternativa pro Německo (AfD). Komise má do 1. listopadu 2027 zkoumat, zda strana záměrně ohrožuje demokratické fungování země. Pokud shledá důvody k zákazu, Spolková rada může podat návrh, o němž rozhodne Ústavní soud; k zákazu je třeba dvoutřetinová většina hlasujících soudců. Rozhodnutí následovalo po nástupu vlády vedené AfD v Sasku-Anhaltsku, první takové vládě krajní pravice v Německu od konce druhé světové války. Její premiér Ulrich Siegmund označil komisi za způsob, jak se zbavit nechtěné konkurence.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485237862": {
     "entry_id": 5485237862,
@@ -17855,11 +17751,11 @@
     "source_name": "Tweakers (NL)",
     "url": "https://tweakers.net/nieuws/255810/rijkswaterstaat-stopt-met-livestreams-van-snelwegcameras-na-zorgen-om-spionage.html",
     "title_orig": "Rijkswaterstaat stopt met livestreams van snelwegcamera's na zorgen om spionage",
-    "title_cs": "Rijkswaterstaat stopt met livestreams van snelwegcamera's na zorgen om spionage",
-    "summary_cs": "",
+    "title_cs": "Rijkswaterstaat ukončuje livestreamy z dálničních kamer kvůli obavám ze špionáže",
+    "summary_cs": "Nizozemská správa Rijkswaterstaat ukončuje živé přenosy z dopravních kamer podél dálnic. Rozhodnutí přišlo po varování zpravodajských a bezpečnostních služeb AIVD a MIVD. Ty zjistily, že Rusko podobné záběry využívá ke špionážním účelům.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485249268": {
     "entry_id": 5485249268,
@@ -17894,11 +17790,11 @@
     "source_name": "The Algorithmic Bridge (Alberto Romero)",
     "url": "https://www.thealgorithmicbridge.com/p/why-i-dont-trust-ai-predictions-even",
     "title_orig": "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
-    "title_cs": "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
-    "summary_cs": "",
+    "title_cs": "Proč nedůvěřuji předpovědím AI, ani těm, které se ukázaly jako správné",
+    "summary_cs": "Autor tvrdí, že úspěšnost předchozích předpovědí AI sama o sobě nestačí k tomu, abychom bezvýhradně věřili jejím dalším prognózám. Problém podle něj spočívá v tom, že předpovědce a výsledek nejsou statisticky nezávislé: předpovědi mohou ovlivnit jednání lidí, která pak přispějí k jejich naplnění. Ilustruje to smyšleným příběhem člověka, který se po četbě Kurzweila a Bostroma rozhodne vytvořit nebezpečný systém dříve než jeho protivníci. Autor tento příklad propojuje se skutečným vývojem AI a upozorňuje, že předpovědi mohou podněcovat právě ty kroky, před nimiž varují.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485254379": {
     "entry_id": 5485254379,
@@ -17997,8 +17893,8 @@
     "first_seen_at": "2026-12-18T16:26:01.578507Z",
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/newsletter/0bfe8e8380bf8f1db8a53bfbf19bab19/",
-    "title_orig": "Nella stanza di Conte e di Schlein",
-    "title_cs": "Nella stanza di Conte e di Schlein",
+    "title_orig": "Montecit. – Nella stanza di Conte e di Schlein",
+    "title_cs": "Montecit. – Nella stanza di Conte e di Schlein",
     "summary_cs": "",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
@@ -18050,11 +17946,11 @@
     "source_name": "Persuasion",
     "url": "https://www.persuasion.community/p/colleges-must-start-using-pangram",
     "title_orig": "Use AI Detection Software. Save Higher Ed.",
-    "title_cs": "Use AI Detection Software. Save Higher Ed.",
-    "summary_cs": "",
+    "title_cs": "Používejte software pro detekci AI. Zachraňte vysoké školství.",
+    "summary_cs": "Autoři tvrdí, že vysoké školy by měly zachovat domácí eseje a omezit podvádění pomocí spolehlivých detektorů textu vytvořeného AI, nikoli plošným zákazem umělé inteligence. Jako důvod uvádějí, že psaní a následné přepisování pomáhá studentům rozvíjet kritické myšlení, zatímco AI může sloužit jako užitečný studijní nástroj. Citují průzkumy, podle nichž v roce 2025 uvedlo 25 % studentů používání AI k vypracování úkolů a 19 % k napsání celých esejí; v anketě jednoho z autorů přiznaly používání v rozporu s pravidly více než dvě třetiny studentů. Autoři doporučují úzce zakázat používání AI k psaní či přepisování a školám navrhují licencovat detektory se zárukami ochrany soukromí. Tvrdí, že nezávislé hodnocení nástroje Pangram od výzkumníků Chicagské univerzity zjistilo u dlouhých pasáží téměř nulovou míru falešně pozitivních výsledků; zároveň sami navrhují další nezávislé ověřování.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485304873": {
     "entry_id": 5485304873,
@@ -18115,11 +18011,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/18/regali-incartati-male/",
     "title_orig": "In difesa dei regali incartati male",
-    "title_cs": "In difesa dei regali incartati male",
-    "summary_cs": "",
+    "title_cs": "Na obranu špatně zabalených dárků",
+    "summary_cs": "Text obhajuje lidi, kteří se nikdy nenaučili dárky dobře balit, a naznačuje, že i jejich nešikovnost může mít své výhody.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485323761": {
     "entry_id": 5485323761,
@@ -18284,11 +18180,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/immigrant-newsrooms-become-civic-infrastructure/",
     "title_orig": "Immigrant newsrooms become civic infrastructure",
-    "title_cs": "Immigrant newsrooms become civic infrastructure",
-    "summary_cs": "",
+    "title_cs": "Redakce pro přistěhovalce se stávají občanskou infrastrukturou",
+    "summary_cs": "Mediální redakce zaměřené na přistěhovalce mohou podle autora fungovat jako občanská infrastruktura, protože pomáhají lidem překonávat jazykové, kulturní a institucionální překážky v přístupu k informacím. Zkušenost redakce Nowruz Media v Kalifornii ukázala, že její publikum potřebuje praktickou pomoc s imigračním systémem, zdravotní péčí, školami, zaměstnáním i občanskými právy, nejen tradiční zpravodajství. Na komunitním setkání v oblasti Sacramenta v říjnu 2026 se 55 účastníků zabývalo mimo jiné jazykovými bariérami, zaměstnáním, vzděláváním, duševním zdravím a nedůvěrou k veřejným institucím. Redakce proto připravuje vícejazyčné informační rozcestníky, veřejné diskuse a občanské vzdělávání; umělá inteligence může urychlit překlad, ale sama nezajistí důvěru ani odpovědnost institucí. Partnerství s místními úřady, zdravotnickými či vzdělávacími organizacemi mohou přinést nové příjmy, pokud budou chránit redakční nezávislost.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485327496": {
     "entry_id": 5485327496,
@@ -18297,11 +18193,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/press-freedom-groups-will-have-to-start-writing-code/",
     "title_orig": "Press freedom groups will have to start writing code",
-    "title_cs": "Press freedom groups will have to start writing code",
-    "summary_cs": "",
+    "title_cs": "Organizace na ochranu svobody tisku budou muset začít psát kód",
+    "summary_cs": "Autor tvrdí, že v roce 2027 bude hlavní digitální hrozbou pro novináře spíše rozsah útoků než jen drahý komerční spyware. Umělá inteligence umožňuje levněji a rychleji připravovat přesvědčivé phishingové zprávy, napodobovat hlasy i vyrábět dezinformující deepfaky; analýza Recorded Future zahrnující 103 incidentů zjistila, že útočníci ji nejčastěji využívají ke zefektivnění známých taktik. Data získaná pro reklamu navíc mohou odhalit pohyb novinářů a jejich kontakty. Novinářka Maria Teresa Montaño například v dubnu našla u svého e-mailového účtu neznámé zařízení, ale ověřování podezření na kompromitaci jejích zařízení je náročné. Autor proto vyzývá organizace na ochranu svobody tisku, aby vytvářely levné nástroje pro detekci, sdílely varování a rozšiřovaly regionální forenzní podporu.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485327497": {
     "entry_id": 5485327497,
@@ -18323,11 +18219,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/fellowships-stop-leaving-great-journalists-behind/",
     "title_orig": "Fellowships stop leaving great journalists behind",
-    "title_cs": "Fellowships stop leaving great journalists behind",
-    "summary_cs": "",
+    "title_cs": "Stipendia přestanou opomíjet skvělé novináře",
+    "summary_cs": "Autorka argumentuje, že přísné podmínky stipendií připravují o profesní příležitosti schopné novináře, kteří se nemohou přestěhovat nebo potřebují větší flexibilitu. Překážkou mohou být například pečovatelské povinnosti, zdravotní potíže, život na venkově či požadavky na dlouhodobý pobyt v místě programu. Autorka navrhuje vyhradit část míst pro nestážová, tedy nerezidenční stipendia, umožnit účast s několika předem domluvenými návštěvami a při výběru zohlednit zájem kandidátů o vzdálenou formu. Programy by také neměly po uchazečích požadovat rozsáhlé vysvětlování osobních důvodů, proč nechtějí bydlet na místě. Flexibilnější podpora by podle ní pomohla novinářům rozvíjet projekty, zakládat redakce a zůstat v oboru.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485327502": {
     "entry_id": 5485327502,
@@ -18336,11 +18232,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/the-mushy-middle-wont-survive-the-ai-era/",
     "title_orig": "The mushy middle won’t survive the AI era",
-    "title_cs": "The mushy middle won’t survive the AI era",
-    "summary_cs": "",
+    "title_cs": "Ani rozplizlý střed éru AI nepřežije",
+    "summary_cs": "Autor předpovídá, že AI rozdělí vydavatelský trh na levné, rychlé a dostatečně dobré zpravodajství a drahou, vysoce kvalitní specializovanou práci. Jako příklad uvádí zánik kompaktních fotoaparátů: spodní část trhu převzaly smartphony, zatímco špičkové fotoaparáty si udržely zákazníky ochotné platit za kvalitu. Podobný tlak podle něj dopadne na všeobecné městské noviny, středně velké digitální weby i autory nenáročných newsletterů. Tyto redakce si budou muset zvolit, zda využijí AI k levnější a rychlejší produkci, nebo vytvoří natolik jedinečný obsah, že za něj publikum zaplatí. Vydavatelé, kteří zůstanou v „rozplizlém středu“ a nevyberou si strategii, podle autora zaniknou.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485327503": {
     "entry_id": 5485327503,
@@ -18375,11 +18271,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/no-fate-but-the-one-we-make/",
     "title_orig": "No fate but the one we make",
-    "title_cs": "No fate but the one we make",
-    "summary_cs": "",
+    "title_cs": "Žádný osud kromě toho, který si sami vytvoříme",
+    "summary_cs": "Autor vyzývá redakce, aby při zavádění AI přestaly pouze reagovat na vnější tlaky a vědomě rozhodovaly o obtížných kompromisních volbách. Mezi ně řadí svobodu jednotlivých novinářů používat nové nástroje versus redakční a bezpečnostní pravidla, růst návštěvnosti versus důvěryhodnost i personalizaci zpráv versus společný veřejný prostor. Varuje také před závislostí na technologických firmách a ztrátou kontroly nad duševním vlastnictvím či uživatelskými daty. Podle něj mají být některá rozhodnutí, například o licencování, na úrovni vedení, ale řadu dalších by měli činit lidé blízko každodenní práce. Pomalejší a decentralizovaný postup může redakcím dát čas změny zpracovat, místo aby bez rozmyslu přecházely z jednoho extrému do druhého.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485327507": {
     "entry_id": 5485327507,
@@ -18388,11 +18284,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/permission-is-the-new-bottleneck/",
     "title_orig": "Permission is the new bottleneck",
-    "title_cs": "Permission is the new bottleneck",
-    "summary_cs": "",
+    "title_cs": "Úzkým hrdlem se stává povolení",
+    "summary_cs": "Autor tvrdí, že s klesajícími náklady na vývoj se hlavní brzdou inovací ve velkých mediálních firmách stává získání souhlasu. Jako příklad uvádí tři denní sportovní minihry, které během sedmi měsíců spustil bez produktového plánu, inženýra či rozpočtu přes 1 000 dolarů a které přilákaly přes tři miliony unikátních hráčů. Velká vydavatelství mají přístup ke stejným nástrojům AI, ale jejich hierarchie, schvalování a kontroly značky zpomalují realizaci nápadů. Dřívější postupy dávaly smysl, když spuštění produktu stálo stovky tisíc dolarů a vyžadovalo měsíce práce; dnes podle autora může administrativní brzdění stát více než chyba, které má zabránit. V roce 2027 podle něj uspějí organizace, které zaměstnancům umožní rychle uskutečňovat nápady.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485327508": {
     "entry_id": 5485327508,
@@ -18440,11 +18336,11 @@
     "source_name": "Nieman Lab",
     "url": "https://www.niemanlab.org/2026/12/the-year-of-using-ai-to-tailor-the-news/",
     "title_orig": "The year of using AI to tailor the news",
-    "title_cs": "The year of using AI to tailor the news",
-    "summary_cs": "",
+    "title_cs": "Rok, kdy se AI naučí přizpůsobovat zprávy čtenářům",
+    "summary_cs": "Autorka předpovídá, že v roce 2027 začnou redakce výrazněji využívat AI k přizpůsobování zpravodajství potřebám publika. Představuje si například aplikace shrnující zprávy od poslední návštěvy, podcasty o zahraniční politice v přístupném rozhovorovém stylu či interaktivní ukázky dopadu nové politiky na různé skupiny obyvatel. Výzkum Center for Media Engagement podle ní nabádá k opatrnosti při personalizaci obsahu pro mladé, ale naznačuje slibný potenciál AI při odstraňování formulací, které v publiku vyvolávají dojem stranické zaujatosti. Redakce budou muset otevřeně vysvětlovat, jak a proč AI používají, přestože výzkumy zatím neukazují jednotně, jak zveřejnění ovlivňuje důvěru. Autorka také upozorňuje, že čtenáři někdy považují za vytvořené AI i články, které ve skutečnosti AI napsány nebyly.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485327512": {
     "entry_id": 5485327512,
@@ -18504,7 +18400,7 @@
     "first_seen_at": "2026-12-18T16:26:01.578507Z",
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/espacio/galactic-energy-cihna-exito-salto-pruebas-5-km-primera-etapa-recuperable-pallas-1.html",
-    "title_orig": "Galactic Energy lleva a cabo con éxito un salto de 5 kilómetros de cara a recuperar la primera etapa de su cohete cohete Pallas-1",
+    "title_orig": "Un prototipo de Galactic Energy lleva a cabo un salto de 5 kilómetros de cara a recuperar la primera etapa de su cohete cohete Pallas-1",
     "title_cs": "Galactic Energy úspěšně provedla pětikilometrový skok v rámci příprav na záchranu prvního stupně rakety Pallas-1",
     "summary_cs": "Čínská společnost Galactic Energy úspěšně otestovala pětikilometrový let zkušební platformy Huoniao-6, která prověřuje technologie pro návrat a opětovné použití prvního stupně rakety Pallas-1. Upravený první stupeň letěl 162 sekund a přistál s přesností 1,72 metru. Pallas-1 poprvé letěl v září; jeho dvě fáze fungovaly správně a raketa bez nákladu dosahuje podle textu nosnosti 7 tun na nízkou oběžnou dráhu. Galactic Energy plánuje další zkoušku do výšky 10 kilometrů a opětovné použití prvního stupně už v roce 2027. Firma chce později nabídnout také variantu Pallas-1B s bočními urychlovacími stupni, která by na nízkou oběžnou dráhu vynesla až 17,5 tuny.",
     "category": "Racionalita & Data",
@@ -18518,10 +18414,192 @@
     "source_name": "Next / Next.ink (FR)",
     "url": "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/",
     "title_orig": "☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux",
-    "title_cs": "☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux",
+    "title_cs": "☕️ Mozilla umožňuje nainstalovat na Linuxu verzi Firefoxu podle vlastního výběru",
+    "summary_cs": "Mozilla od 15. prosince nabízí instalační skript, který vybere vhodný balíček Firefoxu podle linuxové distribuce: pro systémy Debianu upřednostní DEB a pro distribuce používající RPM zvolí příslušný balíček. Pokud tyto formáty nejsou k dispozici, sáhne postupně po Snapu, Flatpaku a tarballu. Uživatelé mohou výběr přepsat parametrem „--install-method“ a zvolit například apt, rpm, snap, flatpak nebo tarball. Parametrem „--channel“ lze určit vydání, například beta, nightly, esr či devedition.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485346224": {
+    "entry_id": 5485346224,
+    "published_at": "2026-12-18T16:23:36Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/18/trump-cuba-minacce/",
+    "title_orig": "Nell’amministrazione Trump si muove qualcosa su Cuba",
+    "title_cs": "Nell’amministrazione Trump si muove qualcosa su Cuba",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485360430": {
+    "entry_id": 5485360430,
+    "published_at": "2026-12-18T16:23:23Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "This Week in AI",
+    "url": "https://thisweekinaiclub.substack.com/p/how-to-become-ai-first-this-christmas",
+    "title_orig": "How to Become AI First This Christmas!",
+    "title_cs": "How to Become AI First This Christmas!",
     "summary_cs": "",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
+  },
+  "5485365858": {
+    "entry_id": 5485365858,
+    "published_at": "2026-12-18T12:00:00Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "OSW – Ośrodek Studiów Wschodnich (PL)",
+    "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-18/22-pakiet-sankcji-ue-na-rosje-zwarcie-szykow-w-obliczu-politycznej",
+    "title_orig": "22. pakiet sankcji UE na Rosję: zwarcie szyków w obliczu politycznej niepewności",
+    "title_cs": "22. balíček sankcí EU proti Rusku: semknutí tváří v tvář politické nejistotě",
+    "summary_cs": "Evropská unie 17. prosince přijala 22. balíček sankcí proti Rusku, zaměřený především na ruský finanční a zbrojní sektor a příjmy z vývozu energetických surovin. Opatření se týkají dalších ruských bank, provozovatelů kryptoměnových plateb a tankerů takzvané stínové flotily. EU také zpřísnila omezení přístupu k položkám dvojího užití a rozšířila sankční seznamy o přibližně 160 osob a právnických subjektů.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485365859": {
+    "entry_id": 5485365859,
+    "published_at": "2026-12-18T12:00:00Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "OSW – Ośrodek Studiów Wschodnich (PL)",
+    "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-18/ue-wspiera-wspolprace-zbrojeniowa-z-ukraina-ale-przeklada-nowy-kredyt",
+    "title_orig": "UE wspiera współpracę zbrojeniową z Ukrainą, ale przekłada nowy kredyt",
+    "title_cs": "UE wspiera współpracę zbrojeniową z Ukrainą, ale przekłada nowy kredyt",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485372229": {
+    "entry_id": 5485372229,
+    "published_at": "2026-12-17T00:00:00Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "Anthropic Research",
+    "url": "https://www.anthropic.com/research/progress-on-flashprove",
+    "title_orig": "Progress on FlashProve: New features and improved efficiency",
+    "title_cs": "Pokrok ve FlashProve: nové funkce a vyšší efektivita",
+    "summary_cs": "FlashProve je otevřený výzkumný prototyp, který ověřuje, zda odpovědi poskytovatele AI odpovídají modelu, k němuž se zavázal. Nová verze přináší rychlejší dokazovací systém a podporu delších kontextů. Přidává také skrytí architektury a podniká první kroky k důkazům založeným na výpočtech s plovoucí desetinnou čárkou.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485376489": {
+    "entry_id": 5485376489,
+    "published_at": "2026-12-18T16:32:31Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/kaczynski-dla-politico-albo-zmienimy-unie-albo-wyjdziemy-ale-nie-sami",
+    "title_orig": "Kaczyński dla Politico: albo zmienimy Unię, albo wyjdziemy. Ale nie sami",
+    "title_cs": "Kaczyński pro Politico: Buď Unii změníme, nebo z ní odejdeme. Ale ne sami",
+    "summary_cs": "Jarosław Kaczyński chce podle článku omezit pravomoci Evropské komise a soudů a změnit Evropský parlament na shromáždění delegátů národních parlamentů. Pokud se tyto změny nepodaří prosadit, mělo by podle něj Unii opustit pět největších členských zemí včetně Polska.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485377017": {
+    "entry_id": 5485377017,
+    "published_at": "2026-12-18T16:40:10Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html",
+    "title_orig": "Hackers stelen persoonsgegevens van 600.000 Belgen via FOD Financiën",
+    "title_cs": "Hackeři ukradli osobní údaje 600 000 Belgičanů prostřednictvím belgického ministerstva financí",
+    "summary_cs": "Belgický Federální úřad pro finance zasáhl hackerský útok, při němž byly odcizeny osobní údaje přibližně 600 000 Belgičanů. Mezi odcizenými informacemi byla také čísla bankovních účtů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485378896": {
+    "entry_id": 5485378896,
+    "published_at": "2026-12-18T16:15:10Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "ECFR (European Council on Foreign Relations)",
+    "url": "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/",
+    "title_orig": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
+    "title_cs": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485378898": {
+    "entry_id": 5485378898,
+    "published_at": "2026-12-18T15:54:11Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "ECFR (European Council on Foreign Relations)",
+    "url": "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/",
+    "title_orig": "Old story, new characters: The struggle to strengthen Iraq’s central government",
+    "title_cs": "Old story, new characters: The struggle to strengthen Iraq’s central government",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485390489": {
+    "entry_id": 5485390489,
+    "published_at": "2026-12-18T17:00:00Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "Pew Research Center",
+    "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/",
+    "title_orig": "Americans’ views of AI turned more negative in 2026",
+    "title_cs": "Americans’ views of AI turned more negative in 2026",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485397456": {
+    "entry_id": 5485397456,
+    "published_at": "2026-12-18T17:00:00Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "AOC – Analyse Opinion Critique (FR)",
+    "url": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/",
+    "title_orig": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
+    "title_cs": "Nanni Moretti: „V dnešním světě je důležité nevzdávat se radosti“",
+    "summary_cs": "Režisér Nanni Moretti vysvětluje, že se k milostnému filmu vrátil jako odpověď na všudypřítomnou nenávist. Jeho snímek Lažni srdci volně vychází z povídek Eshkola Neva a sleduje téměř dvacet let života Mattea a Grety, které hrají Louis Garrel a Jasmine Trinca. V pozadí filmu zní hudba Bruce Springsteena. Moretti v rozhovoru mluví také o práci s herci a o svém římském kině Nuovo Sacher.",
+    "category": "Historie & Vzdělávání",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485398751": {
+    "entry_id": 5485398751,
+    "published_at": "2026-12-18T16:53:57Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "Google Research Blog",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "title_orig": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "title_cs": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485406989": {
+    "entry_id": 5485406989,
+    "published_at": "2026-12-18T16:01:48Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "Complexity Thoughts",
+    "url": "https://manlius.substack.com/p/how-intelligent-is-artificial-intelligence",
+    "title_orig": "How intelligent is artificial intelligence?",
+    "title_cs": "How intelligent is artificial intelligence?",
+    "summary_cs": "",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485410411": {
+    "entry_id": 5485410411,
+    "published_at": "2026-12-18T17:15:13Z",
+    "first_seen_at": "2026-12-18T17:26:01.531333Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/min-zurek-kieruje-do-tk-ustawe-pis-ktora-nie-pozwala-usuwac-ludzi-ziobry-z-prokuratury",
+    "title_orig": "Min. Żurek kieruje do TK ustawę PiS, która nie pozwala usuwać ludzi Ziobry z prokuratury",
+    "title_cs": "Ministr Żurek předkládá Ústavnímu soudu zákon PiS, který brání odvolání Ziobrových lidí z prokuratury",
+    "summary_cs": "Polský ministr spravedlnosti Waldemar Żurek napadl u nového Ústavního soudu ustanovení zákona o prokuratuře. Podle něj tato pravidla brání odvolání jeho náměstků, kteří byli jmenováni za vlády PiS a jsou spojováni se Zbigniewem Ziobrem. Žurek zároveň napadá ustanovení, která mu fakticky odnímají pravomoc nad Národní prokuraturou.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
   }
 }
