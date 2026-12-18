@@ -18081,5 +18081,18 @@
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
+  },
+  "5484690467": {
+    "entry_id": 5484690467,
+    "published_at": "2026-12-18T03:39:31Z",
+    "first_seen_at": "2026-12-18T04:26:58.273949Z",
+    "source_name": "Latent Space / AINews",
+    "url": "https://latent.space/p/ainews-claude-conjectures/",
+    "title_orig": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "title_cs": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
   }
 }
