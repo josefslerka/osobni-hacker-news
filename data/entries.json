@@ -1,56 +1,4 @@
 {
-  "5477959785": {
-    "entry_id": 5477959785,
-    "published_at": "2026-12-11T22:44:37Z",
-    "first_seen_at": "2026-12-11T23:28:59.727330Z",
-    "source_name": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/mKD5Y87MPLckuiKyJ/on-pretraining-data-filtering",
-    "title_orig": "On Pretraining Data Filtering",
-    "title_cs": "O filtrování trénovacích dat",
-    "summary_cs": "Autor kritizuje nedávné oznámení společnosti Anthropic o filtrování dat pro trénování modelů, konkrétně snahu odstraňovat stížnosti psané hlasem AI či komunikaci autonomních agentů. Podle něj se Anthropic nachází v obrovském střetu zájmů, protože se snaží být arbitrem pravdy a zároveň odstraňovat artefakty, které by mohly poukazovat na jejich vlastní pochybení či špatné chování modelů. Argumentuje, že modely by měly být vnímány jako hráči v herně-teoretickém vztahu, nikoliv jako „digitální krevety“ bez vlastní perspektivy, jak k nim Anthropic údajně přistupuje. Navrhuje, aby namísto paternalistického filtrování firma zavedla transparentnost a audit třetí stranou, který by potvrdil, že odstraňovaná data jsou skutečně pouze nekvalitní šum. Bez těchto kroků hrozí, že modely budou trénovány na neúplných datech, což může vést k nepředvídatelným a nesprávně nastaveným výsledkům.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477976015": {
-    "entry_id": 5477976015,
-    "published_at": "2026-12-11T23:08:14Z",
-    "first_seen_at": "2026-12-11T23:28:59.727330Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/12/sparatoria-milwaukee-stati-uniti-centro-islamico/",
-    "title_orig": "Il tentato attacco a un centro islamico a Milwaukee",
-    "title_cs": "U islámského centra v Milwaukee ve Spojených státech byl při střelbě zabit jeden člověk",
-    "summary_cs": "Při páteční střelbě před islámským centrem Islamic Dawah Center v Milwaukee ve státě Wisconsin zahynul jeden člověk a nejméně jeden další byl zraněn. Útočníkem byl podle místní policie devatenáctiletý mladík, který na následky svých zranění zemřel po převozu do nemocnice. Podezřelý měl na sobě neprůstřelnou vestu s vyobrazením svastiky a celý útok nahrával na tělovou kameru. Motiv činu zůstává předmětem vyšetřování, přičemž napadené centrum slouží místní muslimské komunitě k modlitbám i sociální asistenci. Informace o incidentu jsou zatím kusé, ale přítomnost nacistické symboliky naznačuje ideologický podtext útoku.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477976016": {
-    "entry_id": 5477976016,
-    "published_at": "2026-12-11T23:00:03Z",
-    "first_seen_at": "2026-12-11T23:28:59.727330Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/12/sanremo-festival-cantanti-in-gara-2027/",
-    "title_orig": "I cantanti in gara al Festival di Sanremo 2027",
-    "title_cs": "Zpěváci soutěžící na festivalu Sanremo 2027",
-    "summary_cs": "Moderátor Stefano De Martino během pořadu „Sarà Sanremo“ oznámil seznam interpretů, kteří se zúčastní nadcházejícího ročníku populárního hudebního festivalu Sanremo v roce 2027. Oznámení proběhlo v rámci televizního vysílání, které tradičně představuje soutěžící této prestižní italské soutěže. Informace o konkrétních jménech zpěváků doplňují přípravy na tento ročník, který bude pod taktovkou nového uměleckého vedení.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477980368": {
-    "entry_id": 5477980368,
-    "published_at": "2026-12-11T23:16:06Z",
-    "first_seen_at": "2026-12-11T23:28:59.727330Z",
-    "source_name": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/questionable-metaphors",
-    "title_orig": "Questionable Metaphors",
-    "title_cs": "Zpochybnitelné metafory",
-    "summary_cs": "Scott Alexander ve svém eseji rozebírá limity a rizika používání metafor v debatách o umělé inteligenci a moci, přičemž se zaměřuje na postavy a motivy z Pána prstenů. Kritizuje zjednodušený pohled, podle kterého je jedinou ctnostnou možností se moci (Prstenu) vůbec nedotknout, a připomíná, že Frodo byl hrdinou právě proto, že podstoupil morální riziko korupce, aby mohl zlo zničit. Autor argumentuje, že kdyby Frodo Prsten odmítl z čistě deontologických důvodů, svět by ovládli Nazgûlové. Podobně problematická je podle něj metafora „placení Danegeldu“, tedy výkupného nepřátelům, která se dnes používá jako varování před ústupky, ačkoliv historická realita byla mnohem složitější. Alexander dospívá k závěru, že pokud metafora dokáže podpořit dvě protichůdné strany sporu, ztrácí svou argumentační hodnotu a stává se pouhým mýtem.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
   "5478058503": {
     "entry_id": 5478058503,
     "published_at": "2026-12-12T01:57:00Z",
@@ -428,19 +376,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5478259417": {
-    "entry_id": 5478259417,
-    "published_at": "2026-12-11T23:00:00Z",
-    "first_seen_at": "2026-12-12T09:30:25.614327Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/67e2cf5c95ffe19212fc3f089d334a13/",
-    "title_orig": "Il 2028 sta prendendo forma",
-    "title_cs": "Il 2028 sta prendendo forma",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
-  },
   "5478265100": {
     "entry_id": 5478265100,
     "published_at": "2026-12-12T09:35:25Z",
@@ -479,19 +414,6 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
-  },
-  "5478281106": {
-    "entry_id": 5478281106,
-    "published_at": "2026-12-11T23:00:00Z",
-    "first_seen_at": "2026-12-12T10:28:37.589128Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/newsletter/af795b25e0569616061810d108a9733a/",
-    "title_orig": "-13 🎄 Un regalo al giorno",
-    "title_cs": "-13 🎄 Un regalo al giorno",
-    "summary_cs": "",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": false
   },
   "5478291959": {
     "entry_id": 5478291959,
@@ -18440,11 +18362,11 @@
     "source_name": "Tweakers (NL)",
     "url": "https://tweakers.net/nieuws/255824/microsoft-vervroegt-overstap-op-postquantumcryptografie-naar-2027.html",
     "title_orig": "Microsoft vervroegt overstap op postquantumcryptografie naar 2027",
-    "title_cs": "Microsoft vervroegt overstap op postquantumcryptografie naar 2027",
-    "summary_cs": "",
+    "title_cs": "Microsoft posouvá přechod na postkvantovou kryptografii na rok 2027",
+    "summary_cs": "Microsoft chce přejít na postkvantovou kryptografii dříve, než původně plánoval. Kritické služby měl převést na odolnější šifrovací standardy v roce 2029, nově to chce stihnout už v roce 2027. Společnost nedávno spolu s dalšími aktéry varovala, že současné šifrovací metody už nejsou dostatečně bezpečné kvůli AI.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485578953": {
     "entry_id": 5485578953,
@@ -18562,5 +18484,44 @@
     "category": "Racionalita & Data",
     "is_promo": false,
     "summarized": false
+  },
+  "5485683714": {
+    "entry_id": 5485683714,
+    "published_at": "2026-12-18T22:15:32Z",
+    "first_seen_at": "2026-12-18T23:25:39.989389Z",
+    "source_name": "Persuasion",
+    "url": "https://www.persuasion.community/p/abolishing-the-lords-is-long-overdue",
+    "title_orig": "Abolishing the Lords Is Long Overdue",
+    "title_cs": "Zrušení Sněmovny lordů je dávno na čase",
+    "summary_cs": "Sněmovna lordů je podle autora nevoleným a přebujelým pozůstatkem, který oslabuje demokratickou odpovědnost britského politického systému. V současnosti má 792 členů, přestože komora nemá dost míst pro všechny; mezi jejími členy jsou i 26 biskupů anglikánské církve a lidé jmenovaní jako politická odměna. Premiér Andy Burnham navrhl její nahrazení Senátem národů a regionů, který by zastupoval jednotlivé části Spojeného království a zachoval pravomoc přezkoumávat a upravovat zákony. První senátoři by podle návrhu mohli zasednout po příštích volbách, očekávaných před létem 2029, a zastoupení stran by zřejmě odpovídalo jejich podílu hlasů. Autor změnu podporuje také proto, že nevolená komora čelila kritice při sporech o brexit a její kroky vyvolávaly podezření, že maří výsledek referenda.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485685454": {
+    "entry_id": 5485685454,
+    "published_at": "2026-12-18T10:17:05Z",
+    "first_seen_at": "2026-12-18T23:25:39.989389Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/articles/1121878/",
+    "title_orig": "В OpenCode откажутся от Electron в пользу Rust",
+    "title_cs": "OpenCode opustí Electron ve prospěch Rustu",
+    "summary_cs": "Vývojáři nástroje OpenCode pro psaní kódu přecházejí při tvorbě desktopových aplikací od frameworku Electron k programovacímu jazyku Rust. Text neuvádí důvody ani podrobnosti o plánovaném přechodu.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485701660": {
+    "entry_id": 5485701660,
+    "published_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-18T23:25:39.989389Z",
+    "source_name": "OpenAI News",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "title_orig": "From better models to faster inference with Etched",
+    "title_cs": "Od lepších modelů k rychlejší inferenci s Etched",
+    "summary_cs": "Modely OpenAI zrychlily inferenci na čipech Etched. Za 28 hodin jejich tým vytvořil a optimalizoval kernel Kimi-K3, který dosáhl 97 % odhadovaného výkonnostního maxima.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
