@@ -1,121 +1,4 @@
 {
-  "5477412635": {
-    "entry_id": 5477412635,
-    "published_at": "2026-12-11T12:38:51Z",
-    "first_seen_at": "2026-12-11T13:31:39.310869Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255526/discord-brengt-nieuwe-rust-apps-die-veel-minder-ram-gebruiken-uit-voor-abonnees.html",
-    "title_orig": "Discord brengt nieuwe Rust-apps die veel minder ram gebruiken uit voor abonnees",
-    "title_cs": "Discord vydává pro předplatitele nové aplikace v Rustu, které využívají mnohem méně paměti RAM",
-    "summary_cs": "Komunikační platforma Discord zpřístupnila svým předplatitelům nového klientského softwaru s kódovým označením Phoenix. Tato verze byla kompletně přepsána do programovacího jazyka Rust, který nahrazuje dosavadní aplikace postavené na frameworku Electron. Podle vyjádření společnosti přináší tato změna výrazné zefektivnění provozu, zejména v podobě mnohem nižší spotřeby operační paměti RAM. Kromě šetření paměti by nový klient měl také méně zatěžovat procesor (CPU), což by mělo vést k celkově plynulejšímu chodu aplikace.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477414362": {
-    "entry_id": 5477414362,
-    "published_at": "2026-12-11T12:54:57Z",
-    "first_seen_at": "2026-12-11T13:31:39.310869Z",
-    "source_name": "Microsiervos (ES)",
-    "url": "http://www.microsiervos.com/archivo/mundoreal/contaminacion-luminica-ver-via-lactea-lugares.html",
-    "title_orig": "La contaminación lumínica sigue amenazando el cielo nocturno, pero se pueden encontrar otros sitios donde ver hasta la Vía Láctea",
-    "title_cs": "Světelné znečištění nadále ohrožuje noční oblohu, ale lze najít i místa k pozorování Mléčné dráhy",
-    "summary_cs": "Interaktivní mapa světelného znečištění byla aktualizována o data pro rok 2025 a nabízí nové funkce pro astronomy amatéry. Aplikace nyní obsahuje 360stupňový simulátor jasu oblohy, který umožňuje „vypnout“ Měsíc pro přesnější modelování jasu a porovnávat historický vývoj oblohy od roku 2012. K měření viditelnosti astronomických objektů se využívá Bortleova stupnice od 1 (absolutní tma) do 9 (městské osvětlení), přičemž Mléčná dráha je pozorovatelná již při hodnotě 3,5. Novinkou je beta vrstva predikující pravděpodobnost výskytu polární záře na základě dat NOAA. Pro plánování výletů vyhledávač navrhuje až deset vhodných lokalit v okruhu 100 kilometrů a automaticky odfiltrovává nepřístupná místa na moři.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477420859": {
-    "entry_id": 5477420859,
-    "published_at": "2026-12-11T12:53:17Z",
-    "first_seen_at": "2026-12-11T13:31:39.310869Z",
-    "source_name": "OKO.press (PL)",
-    "url": "https://oko.press/na-zywo/na-zywo-relacja/ursula-von-der-leyen-trzecia-kadencja",
-    "title_orig": "Von der Leyen nie będzie starać się o trzecią kadencję na stanowisku Przewodniczącej KE",
-    "title_cs": "Von der Leyenová se nebude ucházet o třetí funkční období v čele Evropské komise",
-    "summary_cs": "Ursula von der Leyenová oznámila, že po skončení stávajícího mandátu již nebude usilovat o pozici předsedkyně Evropské komise. Po završení svého druhého funkčního období plánuje uvolnit místo svému nástupci či nástupkyni. Tato zpráva byla zveřejněna polským serverem oko.press, který uvádí, že politička nehodlá kandidovat potřetí. Text nepředkládá žádné bližší podrobnosti o důvodech jejího rozhodnutí ani o případných kandidátech na tuto funkci. Jedná se o zásadní personální změnu ve vedení unijních institucí po skončení současného cyklu.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477428697": {
-    "entry_id": 5477428697,
-    "published_at": "2026-12-11T13:02:36Z",
-    "first_seen_at": "2026-12-11T13:31:39.310869Z",
-    "source_name": "NewsGuard's Reality Check",
-    "url": "https://www.newsguardrealitycheck.com/p/did-white-house-replace-christmas",
-    "title_orig": "Did White House Replace Christmas Tree With a Menorah?",
-    "title_cs": "Nahradil Bílý dům vánoční stromek menorou?",
-    "summary_cs": "Sociálními sítěmi se šířila dezinformace podložená AI generovaným obrázkem, která tvrdila, že administrativa Donalda Trumpa nahradila Národní vánoční stromek obří chanukovou menorou. Analýza NewsGuard prokázala, že se jednalo o upravenou fotografii z roku 2019, na níž byl stromek nahrazen menorou s deseti rameny namísto obvyklých devíti. Ve skutečnosti byl vánoční stromek rozsvícen na svém obvyklém místě a Národní menora stojí samostatně na jiném prostranství již 47 let. Tento případ ilustruje rostoucí trend využívání umělé inteligence k vytváření falešného obsahu cílícího na náboženské a politické nálady veřejnosti.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477440416": {
-    "entry_id": 5477440416,
-    "published_at": "2026-12-11T13:15:35Z",
-    "first_seen_at": "2026-12-11T13:31:39.310869Z",
-    "source_name": "Persuasion",
-    "url": "https://www.persuasion.community/p/this-week-at-persuasion-4c0",
-    "title_orig": "This Week at Persuasion",
-    "title_cs": "Tento týden v Persuasion",
-    "summary_cs": "Redakce Persuasion se chystá na vánoční přestávku, která začne za týden. Jako součást komunitních aktivit se dnes, v pátek 11. prosince v 18:30, koná setkání čtenářů v londýnské hospodě Ye Olde Mitre v Holbornu. Zájemci o účast mají zaslat potvrzení na e-mailovou adresu londýnské pobočky. Jedná se o poslední společenskou akci před sváteční pauzou, po které bude následovat omezení publikační činnosti během prázdninového období.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477441642": {
-    "entry_id": 5477441642,
-    "published_at": "2026-12-11T13:24:54Z",
-    "first_seen_at": "2026-12-11T13:31:39.310869Z",
-    "source_name": "Next / Next.ink (FR)",
-    "url": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
-    "title_orig": "☕️ Le vol de données du FBI par ShinyHunters concernerait 100 000 personnes",
-    "title_cs": "☕️ Krádež dat z FBI skupinou ShinyHunters se má týkat 100 000 osob",
-    "summary_cs": "Skupina hackerů ShinyHunters v září oznámila krádež dat několika tisíc zaměstnanců FBI, přičemž aktuální informace předané americkému Kongresu potvrzují, že únik zasáhl nejméně 100 000 osob. Demokratický poslanec Jamie Raskin kritizoval vedení FBI a Kashyapa Patela za údajnou snahu zakrýt závažná kybernetická selhání, včetně hackerského útoku na systém National Crime Information Center (NCIC). Tento systém je klíčový pro každodenní práci agentů při identifikaci uprchlíků a ověřování zatykačů, přičemž kompromitace dat může přímo ohrozit bezpečnost veřejnosti. Raskin obviňuje vedení z toho, že nařídilo agentům nepořizovat o vyšetřování žádné písemné záznamy, což by znemožnilo analýzu způsobu proniknutí do systémů. FBI obvinění zatajování odmítá s tím, že Kongres informovala v zákonném termínu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477444982": {
-    "entry_id": 5477444982,
-    "published_at": "2026-12-11T13:22:03Z",
-    "first_seen_at": "2026-12-11T14:31:56.881684Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255530/ziggos-storing-in-zakelijke-modems-kwam-door-cyberaanval.html",
-    "title_orig": "Ziggo's 'storing' in zakelijke modems kwam door cyberaanval",
-    "title_cs": "Výpadek firemních modemů u Ziggo byl způsoben kybernetickým útokem",
-    "summary_cs": "Srpnový incident, při kterém musel nizozemský poskytovatel Ziggo vyměnit tisíce modemů svým firemním zákazníkům, byl důsledkem cíleného kybernetického útoku. Hackeři zneužili dosud neznámou zranitelnost (zero-day) ve firmwaru zařízení, čímž modemy trvale znefunkčnili. Společnost Ziggo potvrdila, že nedošlo k žádnému úniku nebo krádeži klientských dat. Přesný motiv útočníků ani jejich identita zůstávají nejasné, firma však musela přistoupit k rozsáhlé výměně hardwaru.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477444983": {
-    "entry_id": 5477444983,
-    "published_at": "2026-12-11T13:11:13Z",
-    "first_seen_at": "2026-12-11T14:31:56.881684Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255522/elden-ring-maker-fromsoftware-toont-nieuwe-armored-core-game-met-online-co-op.html",
-    "title_orig": "Elden Ring-maker FromSoftware toont nieuwe Armored Core-game met online co-op",
-    "title_cs": "Tvůrce Elden Ring FromSoftware ukazuje novou hru Armored Core s online kooperací",
-    "summary_cs": "Studio FromSoftware, které stojí za hitem Elden Ring, pracuje na novém díle ze série Armored Core s podtitulem Prisoner's Vigil. Tato hra poprvé v historii franšízy nabídne online kooperativní režim, přičemž zůstane plně hratelná i pro sólové hráče. Titul má vyjít v příštím roce a bude dostupný pro PC a konzole nové generace PlayStation 5 a Xbox Series X/S.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477447500": {
-    "entry_id": 5477447500,
-    "published_at": "2026-12-11T13:11:00Z",
-    "first_seen_at": "2026-12-11T14:31:56.881684Z",
-    "source_name": "Tech Policy Press",
-    "url": "https://techpolicy.press/when-it-comes-to-ai-congress-should-show-its-work",
-    "title_orig": "When It Comes to AI, Congress Should Show Its Work",
-    "title_cs": "Pokud jde o AI, Kongres by měl ukázat svou práci",
-    "summary_cs": "Americký Kongres čelí rostoucímu tlaku veřejnosti na transparentnost při využívání umělé inteligence ve státní správě. Zatímco federální agentury do roku 2025 zdokumentovaly stovky nasazení AI, zákonodárci v Kongresu se potýkají s technologickým zaostáváním a nejasnými pravidly pro používání těchto nástrojů. Autor navrhuje zavedení „Politiky a přehledu používání AI“ (AUPD), který by zveřejňoval, jaké nástroje a k jakým účelům kanceláře používají. AI by mohla pomoci s výzkumem i zrychlením komunikace s voliči, hrozí však riziko „legislativní ztráty dovedností“ v důsledku nadměrného spoléhání se na automatizovaná doporučení.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5477455781": {
     "entry_id": 5477455781,
     "published_at": "2026-12-11T13:39:36Z",
@@ -10893,19 +10776,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5482250304": {
-    "entry_id": 5482250304,
-    "published_at": "2026-12-11T13:01:12Z",
-    "first_seen_at": "2026-12-16T10:25:29.706910Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/ruvds/articles/1117582/",
-    "title_orig": "ИИ-порты и переводы старых игр: насколько они хороши?",
-    "title_cs": "AI porty a překlady starých her: Jak moc jsou dobré?",
-    "summary_cs": "Využití umělé inteligence v posledních měsících výrazně zrychlilo a zjednodušilo proces portování klasických videoher na moderní platformy a jejich překládání do angličtiny. Díky AI vzniká velké množství rekompilací, dekompilací a lokalizací, a to i v případě rozsáhlých her na hrdiny (RPG), které byly dříve exkluzivně v japonštině. Přestože technologie umožňuje bleskový vývoj, vyvstává otázka ohledně výsledné kvality těchto projektů vytvořených za asistence automatizovaných nástrojů. Článek se zamýšlí nad tím, nakolik jsou tyto AI překlady a porty skutečně použitelné pro koncové hráče. Aktuální vlna nového obsahu ukazuje, že AI dokáže zpřístupnit i dříve nedostupné tituly širokému publiku.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5482256207": {
     "entry_id": 5482256207,
     "published_at": "2026-12-16T09:32:08Z",
@@ -17608,11 +17478,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/flashes/biglietto-keith-richards-tony-blair-invasione-iraq/",
     "title_orig": "Il biglietto che Keith Richards dei Rolling Stones scrisse a Tony Blair sull’invasione dell’Iraq",
-    "title_cs": "Il biglietto che Keith Richards dei Rolling Stones scrisse a Tony Blair sull’invasione dell’Iraq",
-    "summary_cs": "",
+    "title_cs": "Dopis, který Keith Richards z Rolling Stones napsal Tonymu Blairovi o invazi do Iráku",
+    "summary_cs": "Keith Richards v březnu 2003 napsal britskému premiérovi Tonymu Blairovi, aby při rozhodnutí napadnout Irák „vydržel“. Ručně psaný vzkaz na papíře Rolling Stones je datován 16. března, čtyři dny před začátkem invaze, a vznikl během turné kapely v Japonsku. Richards už dříve veřejně potvrdil, že Blairovi napsal na podporu invaze; není známo, zda premiér odpověděl. Zveřejněné dokumenty britských Národních archivů obsahují také záznamy o Blairův vztahu s poslankyní Ann Clwydovou a její zprávu o podmínkách vězňů v amerických věznicích v Iráku, včetně Abú Ghrajbu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484943753": {
     "entry_id": 5484943753,
@@ -17725,11 +17595,11 @@
     "source_name": "Netzpolitik.org (DE)",
     "url": "https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/",
     "title_orig": "Vorratsdatenspeicherung: Bundestag beschließt drei Monate Speicherfrist",
-    "title_cs": "Vorratsdatenspeicherung: Bundestag beschließt drei Monate Speicherfrist",
-    "summary_cs": "",
+    "title_cs": "Uchovávání provozních dat: Bundestag schválil tříměsíční dobu uchovávání",
+    "summary_cs": "Bundestag schválil zákon, který od poloviny roku 2027 uloží poskytovatelům internetu uchovávat IP adresy a porty používané jejich zákazníky po dobu tří měsíců, a to bez konkrétního podezření. Zákon nezahrnuje historii navštívených webů, vyhledávání ani zpráv; zvláštní příkaz „Quick Freeze“ ale umožní uchovat provozní údaje konkrétní osoby až na šest měsíců při podezření na trestný čin. Ministryně spravedlnosti Stefanie Hubigová a ministr vnitra Alexander Dobrindt opatření hájí jako pomoc při vyšetřování závažných zločinů, zatímco opozice zpochybňuje nezbytnost délky uchovávání. Sporné je také, zda tři měsíce odpovídají požadavku Soudního dvora EU omezit uchovávání na absolutně nezbytnou dobu. K údajům mají nově mít přístup nejen policie a orgány činné v trestním řízení, ale také zpravodajské služby, finanční úřady a celní správa.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5484985029": {
     "entry_id": 5484985029,
@@ -17764,11 +17634,11 @@
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/espacio/bepicolombo-no-separacion-parasol.html",
     "title_orig": "La sonda BepiColombo de la ESA no consigue librarse del parasol que ya no necesita",
-    "title_cs": "La sonda BepiColombo de la ESA no consigue librarse del parasol que ya no necesita",
-    "summary_cs": "",
+    "title_cs": "Sonda BepiColombo ESA se nedokáže zbavit sluneční clony, kterou už nepotřebuje",
+    "summary_cs": "Orbitální modul MPO mise BepiColombo se nedokázal oddělit od sluneční clony, ačkoli ji už nepotřebuje. Evropská kosmická agentura potvrdila, že plánované oddělení neproběhlo; sonda je podle ní v bezpečném stavu a připravena pokračovat v přípravách na přílet k Merkuru. Komunikaci s ní na několik týdnů přeruší sluneční konjunkce, během níž bude na opačné straně Slunce. Tým analyzuje dostupná data a další postup může být jasnější až v polovině ledna. Pokud clonu nepůjde odhodit, bude třeba posoudit její možný vliv na přístroje, manévrování i spotřebu paliva.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485000066": {
     "entry_id": 5485000066,
@@ -17842,11 +17712,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/18/criteri-soggetti-banconote/",
     "title_orig": "Cosa dice di noi quello che mettiamo sulle banconote",
-    "title_cs": "Cosa dice di noi quello che mettiamo sulle banconote",
-    "summary_cs": "",
+    "title_cs": "Co o nás vypovídá to, co dáváme na bankovky",
+    "summary_cs": "Text uvádí, že při návrhu nových eurobankovek někteří dávali přednost historickým osobnostem před ptáky, ale obecně se rýsuje shoda na zvířatech a abstraktních obrazech. Další podrobnosti ani důvody této volby poskytnutý text neobsahuje.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485016787": {
     "entry_id": 5485016787,
@@ -17881,11 +17751,11 @@
     "source_name": "Stratechery (Ben Thompson)",
     "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
     "title_orig": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-    "title_cs": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-    "summary_cs": "",
+    "title_cs": "Sharp Tech ve videu: nové počítače, OpenAI Skydive a Claude Widgets, výhody ve fyzickém světě",
+    "summary_cs": "Newsletter oznamuje, že pořad Sharp Tech je poprvé dostupný také ve videu na YouTube a Spotify. Na neděli zároveň avizuje epizodu určenou pouze předplatitelům, která se má věnovat ladění softwaru, agentům, osobním financím, sportu, hodinkám a filmům. Text ale nerozvádí témata uvedená v titulku, jako jsou nové počítače, OpenAI Skydive či Claude Widgets.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485023292": {
     "entry_id": 5485023292,
@@ -17933,11 +17803,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/ai-zaglada-ludzkosci",
     "title_orig": "Czy AI spowoduje koniec świata? To tylko marketing Januszy big techu",
-    "title_cs": "Czy AI spowoduje koniec świata? To tylko marketing Januszy big techu",
-    "summary_cs": "",
+    "title_cs": "Způsobí AI konec světa? To je jen marketing technologických magnátů",
+    "summary_cs": "Text představuje rozhovor s odborníkem na kyberbezpečnost Michałem „ryśkem“ Woźniakem o tom, zda varování šéfů firem v oblasti umělé inteligence před možnou apokalypsou AI představují cynický marketing. Samotný dodaný text však neobsahuje průběh rozhovoru ani jeho závěry, pouze úvodní anotaci.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485037218": {
     "entry_id": 5485037218,
@@ -18050,11 +17920,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/18/carles-puigdemont-dimissioni-catalogna/",
     "title_orig": "Carles Puigdemont si è dimesso da parlamentare in Catalogna, nella prima seduta dopo il suo ritorno in Spagna",
-    "title_cs": "Carles Puigdemont si è dimesso da parlamentare in Catalogna, nella prima seduta dopo il suo ritorno in Spagna",
-    "summary_cs": "",
+    "title_cs": "Carles Puigdemont odstoupil z katalánského parlamentu na prvním zasedání po návratu do Španělska",
+    "summary_cs": "Carles Puigdemont se vzdal mandátu poslance katalánského parlamentu při první schůzi, které se zúčastnil po návratu do Španělska po devíti letech v zahraničí. V krátkém projevu uvedl, že chce cestovat po Katalánsku, mluvit s lidmi a poznat jejich problémy; podle něj je nyní důležitější být v terénu než v parlamentním křesle. Zatímco před rokem 2017 patřily vztahy se Španělskem k hlavním starostem katalánských voličů, dnes je více zajímají například imigrace a bytová krize. Puigdemont byl do parlamentu zvolen v roce 2024 za stranu Junts, jejímž zůstává předsedou. Obvinění proti němu byla nedávno odložena na základě zákona o amnestii po dlouhém právním sporu.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485070374": {
     "entry_id": 5485070374,
@@ -18128,11 +17998,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/",
     "title_orig": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis",
-    "title_cs": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis",
-    "summary_cs": "",
+    "title_cs": "Matteo Berrettini nebude hrát na nadcházejícím Australian Open",
+    "summary_cs": "Italský tenista Matteo Berrettini oznámil, že vynechá Australian Open, které se hraje ve druhé polovině ledna, protože jeho zraněný loket ještě není zcela v pořádku. Kvůli stejnému problému odstoupil loni v listopadu před osmifinále turnaje Masters 1000 v Paříži proti Carlosi Alcarazovi a na finále Davis Cupu zvládl nastoupit jen k jednomu utkání ve čtyřhře. Třicetiletý hráč je aktuálně na 42. místě světového žebříčku a v kariéře ho opakovaně trápila zranění. Jeho nejlepším výsledkem na Australian Open je semifinále z roku 2022.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485095024": {
     "entry_id": 5485095024,
@@ -18146,5 +18016,148 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5485117455": {
+    "entry_id": 5485117455,
+    "published_at": "2026-12-18T12:38:41Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255802/gainward-brengt-rtx-3070-ti-in-china-uit-met-dezelfde-gpu-als-in-rtx-3080-ti.html",
+    "title_orig": "Gainward brengt RTX 3070 Ti in China uit met dezelfde gpu als in RTX 3080 Ti",
+    "title_cs": "Gainward uvádí v Číně RTX 3070 Ti se stejným grafickým čipem jako v RTX 3080 Ti",
+    "summary_cs": "Gainward znovu uvedl na čínský trh grafickou kartu RTX 3070 Ti se třemi ventilátory a 8 GB paměti. Karta využívá přebytečné čipy Ampere, které se používaly také v RTX 3080 Ti.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485121098": {
+    "entry_id": 5485121098,
+    "published_at": "2026-12-18T12:45:31Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Balkan Insight (BIRN)",
+    "url": "https://balkaninsight.com/2026/12/18/week-in-review-shocks-setbacks-and-successes/bi/",
+    "title_orig": "Week in Review: Shocks, Setbacks and Successes",
+    "title_cs": "Týdenní přehled: otřesy, nezdary a úspěchy",
+    "summary_cs": "Newsletter nabízí výběr prémiových článků Balkan Insight, které bilancují uplynulý rok a věnují se tomu, co region čeká dál. Mezi tématy jsou také možné reakce na otázky vyvolané smrtícím výbuchem v Srbsku.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485121157": {
+    "entry_id": 5485121157,
+    "published_at": "2026-12-18T12:52:35Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Netzpolitik.org (DE)",
+    "url": "https://netzpolitik.org/2026/neusprech-der-bundesregierung-ueberwachung-ist-freiheit/",
+    "title_orig": "Neusprech der Bundesregierung: Überwachung ist Freiheit",
+    "title_cs": "Neusprech der Bundesregierung: Überwachung ist Freiheit",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485122198": {
+    "entry_id": 5485122198,
+    "published_at": "2026-12-18T12:34:29Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Journal du Hacker (FR)",
+    "url": "https://www.camilleroux.com/shopify-ruby-rust-ai-act-grad-veille-87/",
+    "title_orig": "Veille 87 - 22 actus qu'il ne fallait pas rater cette semaine",
+    "title_cs": "Veille 87 - 22 actus qu'il ne fallait pas rater cette semaine",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485122664": {
+    "entry_id": 5485122664,
+    "published_at": "2026-12-16T13:34:52Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Valigia Blu (IT)",
+    "url": "https://www.valigiablu.it/conte-fatti-armi-kyiv-russia-campo-largo/",
+    "title_orig": "Le bugie di Conte sulle armi a Kyiv",
+    "title_cs": "Conteho lži o zbraních pro Kyjev",
+    "summary_cs": "Autor tvrdí, že Giuseppe Conte nepravdivě vykresluje italskou politiku vůči Ukrajině a prosazuje úplné zastavení dodávek zbraní. Zatímco Salviniho Liga podle článku nakonec opět podpořila vládní postoj a financování Ukrajiny pro rok 2027, Conte žádal Meloniovou, aby Kyjevu oznámila, že Itálie bude poskytovat už jen humanitární pomoc. Ostatní opoziční strany se podle autora snaží prosadit kompromis: ekonomickou pomoc a výslovné omezení podpory na obranné zbraně. Autor Conteho přístup kritizuje jako ideologický a založený na protievropské propagandě; podle něj může rozkol v opozici oslabit její šance čelit vládě.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485127658": {
+    "entry_id": 5485127658,
+    "published_at": "2026-12-15T13:01:37Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Valigia Blu (IT)",
+    "url": "https://www.valigiablu.it/diritto-internazionale-carta-straccia-frulli/",
+    "title_orig": "Il diritto internazionale è carta straccia",
+    "title_cs": "Mezinárodní právo je cár papíru",
+    "summary_cs": "Micaela Frulli v knize zpochybňuje tvrzení, že mezinárodní právo je zbytečné, a upozorňuje, že jeho porušování nelze zaměňovat za jeho neúčinnost. Historické příklady Lassy Oppenheima a Hersche Lauterpachta ukazují, že právní nástroje mohou mít význam i během válek a krizí. Současné konflikty na Ukrajině a v Gaze i útoky na mezinárodní instituce znovu vyvolávají otázku, zda mají právní pojmy jako agrese, válečné zločiny či genocida skutečný dosah. Frulli tvrdí, že státy právo selektivně uplatňují: dovolávají se ho, když je chrání, a obcházejí je, když je omezuje. Narativ o jeho zbytečnosti podle ní oslabuje i nedokonalý nástroj, zbavuje politiky odpovědnosti a nahrává těm, kdo chtějí jednat bez omezení.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485130279": {
+    "entry_id": 5485130279,
+    "published_at": "2026-12-18T12:50:07Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/na-zywo/na-zywo-relacja/pracownicy-handlu-mowia-dosc-bedzie-protest-przed-swietami",
+    "title_orig": "Pracownicy handlu mówią „dość”. Będzie protest przed świętami",
+    "title_cs": "Obchodníci říkají „dost“. Před Vánoci se bude protestovat",
+    "summary_cs": "Zaměstnanci obchodů mají v neděli zahájit italskou stávku v diskontech a drogeriích. V řetězcích Biedronka a Dino zůstává možná i radikálnější varianta: odchod od pokladen.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485137117": {
+    "entry_id": 5485137117,
+    "published_at": "2026-12-18T13:03:48Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/18/multe-unione-europea-regole/",
+    "title_orig": "Come fa l’Unione Europea a calcolare una multa?",
+    "title_cs": "Jak Evropská unie vypočítává pokutu?",
+    "summary_cs": "Text stručně uvádí, že pokuty Evropské unie pro technologické společnosti se počítají poněkud nejasnými metodami a jejich částky nejsou tak vysoké, jak se zdají. Další podrobnosti ani konkrétní příklady neposkytuje.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485142288": {
+    "entry_id": 5485142288,
+    "published_at": "2026-12-18T09:00:30Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Co hýbe Amerikou (Vladimír Foltán)",
+    "url": "https://vladafoltan.substack.com/p/demokrate-necekaji-epstein-files",
+    "title_orig": "‼️🔥 Demokraté nečekají, Epstein Files Transparency Act II už má následky.",
+    "title_cs": "‼️🔥 Demokraté nečekají, Epstein Files Transparency Act II už má následky.",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485148934": {
+    "entry_id": 5485148934,
+    "published_at": "2026-12-18T13:15:54Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Microsiervos (ES)",
+    "url": "http://www.microsiervos.com/archivo/matematicas/mateapocalipsis-seguimiento-problemas-matematicos.html",
+    "title_orig": "¡El mateapocalípsis va a llegar!",
+    "title_cs": "Mateapokalypsa přijde!",
+    "summary_cs": "Tracker Damona Bindera sleduje 100 významných nevyřešených matematických problémů a ukazuje, zda jejich řešení vytvořili lidé, umělá inteligence nebo společně. Na začátku roku 2026 eviduje 41 vyřešených problémů, přičemž poměr řešení připisovaných umělé inteligenci a lidem je podle článku 40 ku 1. Výběr problémů vychází z odkazů v databázi zbMATH z let 1996–2025 a větší váhu dostávají novější výsledky. Za vyřešený se problém počítá až po zveřejnění důkazu, vyvrácení či jiného řešení, které přijme matematická komunita; neověřené veřejné důkazy jsou označeny zvlášť. Tracker také zaznamenává, zda byl důkaz formalizován v systému Lean, přičemž zůstává otázkou, jak rychle matematici zvládnou práci vytvořenou s pomocí AI prověřit a pochopit.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485149043": {
+    "entry_id": 5485149043,
+    "published_at": "2026-12-18T13:10:26Z",
+    "first_seen_at": "2026-12-18T13:26:13.110629Z",
+    "source_name": "Le Grand Continent (FR)",
+    "url": "https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe/",
+    "title_orig": "Les sabotages d’infrastructures clefs se multiplient en Europe",
+    "title_cs": "Les sabotages d’infrastructures clefs se multiplient en Europe",
+    "summary_cs": "",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": false
   }
 }
