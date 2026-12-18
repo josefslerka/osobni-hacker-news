@@ -1,17 +1,4 @@
 {
-  "5476914307": {
-    "entry_id": 5476914307,
-    "published_at": "2026-12-11T00:39:40Z",
-    "first_seen_at": "2026-12-11T00:51:07.597369Z",
-    "source_name": "Grasping Reality (Brad DeLong)",
-    "url": "https://braddelong.substack.com/p/labeling-the-dot-plot-dots-chart",
-    "title_orig": "Labeling the Dot-Plot Dots: CHART OF THE DAY",
-    "title_cs": "Pojmenování bodů v dot-plotu: GRAF DNE",
-    "summary_cs": "Ekonom Tim Duy se pokusil přiřadit konkrétní jména k anonymním bodům v tzv. dot-plotu Federálního rezervního systému, který znázorňuje očekávání vývoje úrokových sazeb. Většina účastníků FOMC předpokládá zvýšení sazeb o dalších 0,50 procentního bodu v příštím roce, a to kvůli přetrvávající nízké nezaměstnanosti a inflaci nad cílem. Výraznou výjimkou je jeden účastník, pravděpodobně Michelle Bowmanová, který prosazuje okamžité snížení sazeb. Text kritizuje její politickou motivaci a napojení na Donalda Trumpa, což údajně ohrožuje nezávislost centrální banky. Autor také připomíná seznam demokratických senátorů, kteří v roce 2018 hlasovali pro její potvrzení do funkce.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
   "5476942102": {
     "entry_id": 5476942102,
     "published_at": "2026-12-11T01:31:38Z",
@@ -1013,19 +1000,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5477326926": {
-    "entry_id": 5477326926,
-    "published_at": "2026-12-11T00:00:00Z",
-    "first_seen_at": "2026-12-11T11:30:08.945525Z",
-    "source_name": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/hf-s3ream",
-    "title_orig": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "title_cs": "Petabajtové streamované kopírování z Amazon S3 do Hugging Face Buckets",
-    "summary_cs": "Platforma Hugging Face představila nový open-source nástroj hf-s3ream, který umožňuje efektivní přenos obrovských objemů dat z Amazon S3 do Hugging Face Storage. Nástroj je navržen pro datové sady o velikosti mnoha terabajtů a statisíců souborů, přičemž v testech dokázal přenést přes 1 000 TiB dat (11,7 milionu souborů) za méně než 6 hodin. Výhodou je, že data neproudí přes lokální počítač uživatele, ale kopírování probíhá paralelně v cloudu prostřednictvím HF Jobs. Cena se pohybuje pod 1 dolarem za přenesený TiB. Nástroj využívá úložný systém Xet, který nahrává pouze nové, dosud neuložené části souborů, což zvyšuje rychlost a spolehlivost procesu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5477328896": {
     "entry_id": 5477328896,
     "published_at": "2026-12-11T11:10:42Z",
@@ -1075,19 +1049,6 @@
     "title_cs": "Íránská vláda vyhlásila na sobotu nový svátek s cílem omezit spotřebu energie a šíření chřipky",
     "summary_cs": "Íránská vláda vyhlásila sobotu 12. prosince mimořádným dnem pracovního klidu, aby čelila kritickému nedostatku zemního plynu a omezila šíření chřipkové nákazy. Veřejné úřady zůstanou uzavřeny, zatímco školy a univerzity přejdou na online výuku. Země se potýká s chronickým nedostatkem plynu pro vytápění domácností v zimních měsících, což je situace zhoršená probíhajícím konfliktem s Izraelem a USA, kteří zasáhli klíčovou infrastrukturu. Toto opatření má umožnit vypnutí tisíců kotlů a snížit zatížení sítě. V Íránu je běžně svátečním dnem pátek, zatímco sobota představuje začátek pracovního týdne.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477340217": {
-    "entry_id": 5477340217,
-    "published_at": "2026-12-11T00:00:00Z",
-    "first_seen_at": "2026-12-11T12:37:28.771396Z",
-    "source_name": "The Record (Recorded Future News)",
-    "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
-    "title_orig": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
-    "title_cs": "Kybernetický útok na české ministerstvo vnitra narušil veřejné služby po celé zemi",
-    "summary_cs": "Česká republika byla v pátek nucena pozastavit poskytování řady vládních služeb v důsledku kybernetického útoku zaměřeného na ministerstvo vnitra. Výpadek postihl zejména agendu vydávání cestovních pasů, občanských průkazů a řidičských průkazů. Incident ochromil klíčové úřady a znemožnil občanům vyřizovat jejich osobní doklady na celostátní úrovni. Ministerstvo vnitra v reakci na útok muselo tyto systémy dočasně odstavit, aby zamezilo dalším škodám. Podrobnosti o původu útoku nebo rozsahu poškození dat nebyly v prvotní zprávě specifikovány.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -1361,19 +1322,6 @@
     "title_cs": "Pokud jde o AI, Kongres by měl ukázat svou práci",
     "summary_cs": "Americký Kongres čelí rostoucímu tlaku veřejnosti na transparentnost při využívání umělé inteligence ve státní správě. Zatímco federální agentury do roku 2025 zdokumentovaly stovky nasazení AI, zákonodárci v Kongresu se potýkají s technologickým zaostáváním a nejasnými pravidly pro používání těchto nástrojů. Autor navrhuje zavedení „Politiky a přehledu používání AI“ (AUPD), který by zveřejňoval, jaké nástroje a k jakým účelům kanceláře používají. AI by mohla pomoci s výzkumem i zrychlením komunikace s voliči, hrozí však riziko „legislativní ztráty dovedností“ v důsledku nadměrného spoléhání se na automatizovaná doporučení.",
     "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477447909": {
-    "entry_id": 5477447909,
-    "published_at": "2026-12-11T00:00:00Z",
-    "first_seen_at": "2026-12-11T14:31:56.881684Z",
-    "source_name": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/training-swarms-part-2",
-    "title_orig": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "title_cs": "Hejna, sólisté, nástěnky a Artifactory: Kdy pomáhá nechat hejno mluvit?",
-    "summary_cs": "Tento odborný text zkoumá efektivitu komunikace v multiagentních systémech (agent swarms) a otázku, zda se vyplatí investovat výpočetní zdroje do vzájemné interakce agentů. Studie porovnává tři přístupy při stejném rozpočtu tokenů: individuální řešení úkolu jedním agentem (Serial solo), většinové hlasování nezávislých agentů (Independent vote) a komunikující tým využívající společnou nástěnku (Team@4). Ke měření přínosu komunikace autoři využívají evaluační žebříček „equal-budget evaluation ladder“, který sleduje, zda komunikující tým dokáže překonat statistickou pravděpodobnost úspěchu nezávislých pokusů (pass@n). Experimenty na laptopu s využitím benchmarku HiddenBench naznačují, že sdílení faktů a důkazů mezi agenty může vést ke správným odpovědím i v situacích, kdy by prosté hlasování selhalo kvůli zavádějícím společným indiciím. Rozhodujícím faktorem zůstává, zda čas ušetřený paralelní prací a přesnějšími výsledky převáží nad náklady na koordinaci.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -2244,19 +2192,6 @@
     "title_orig": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
     "title_cs": "„Svobodná Palestina“: studio hry Big Walk vyzývá k bojkotu Xboxu na Game Awards",
     "summary_cs": "Během předávání cen The Game Awards 2026 vyzval Jake Strasser, spoluzakladatel studia House House, k bojkotu konzolí Xbox a zrušení předplatného Game Pass. Učinil tak při přebírání ceny za dopad pro hru Big Walk, přičemž jako důvod uvedl vazby společnosti Microsoft na Izrael a poskytování cloudových služeb a AI izraelské armádě. Microsoft na výzvu reagoval prohlášením, že po vyšetřování používání svých technologií izraelským ministerstvem obrany pro dohled nad civilisty v Gaze již některé služby ukončil. Studio House House, které se hlásí k hnutí BDS, již dříve stáhlo své tituly z obchodu Xbox Store. Hlavním vítězem ročníku se jinak stala hra GTA VI, která získala titul Hra roku.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5477684807": {
-    "entry_id": 5477684807,
-    "published_at": "2026-12-11T00:00:00Z",
-    "first_seen_at": "2026-12-11T18:33:16.638771Z",
-    "source_name": "OpenAI News",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "title_orig": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "title_cs": "Jak Mozilla využila GPT-6 Cyber k nalezení 146 chyb ve Firefoxu",
-    "summary_cs": "Organizace Mozilla oznámila, že během přibližně tří týdnů testování s modelem GPT-6 Cyber identifikovala 146 chyb ve svém prohlížeči Firefox. Na procesu se podílejí přímo inženýři prohlížeče, kteří zjištění vyhodnocují a prověřují opravy dříve, než se dostanou k uživatelům. Toto využití pokročilé umělé inteligence ukazuje potenciál automatizace při zvyšování bezpečnosti a stability softwaru. Celý proces zajišťuje, že automaticky generované opravy procházejí lidskou kontrolou.",
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
@@ -18120,5 +18055,31 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": false
+  },
+  "5484535474": {
+    "entry_id": 5484535474,
+    "published_at": "2026-12-17T07:31:46Z",
+    "first_seen_at": "2026-12-18T00:40:40.188971Z",
+    "source_name": "El Orden Mundial (ES)",
+    "url": "https://elordenmundial.com/modelo-bukele-el-salvador-haiti-pandillas/",
+    "title_orig": "Por qué el modelo Bukele no funcionará en Haití ",
+    "title_cs": "Proč Bukeleho model nebude na Haiti fungovat",
+    "summary_cs": "Salvadorský prezident Nayib Bukele prezentuje své nové vojenské nasazení jako velkolepou podívanou s využitím dronů, vojáků a estetiky připomínající videohru GTA. Ačkoliv mnoho Haiťanů tento přístup oslavuje, autor textu upozorňuje, že model tvrdé ruky není v haitském prostředí replikovatelný ani dostatečný. Haiti čelí hluboké humanitární krizi a tamní gangy jsou mnohem silnější než ty v Salvadoru. Samotná vojenská síla bez řešení systémových příčin krize tak k nastolení pořádku pravděpodobně nepovede.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484540857": {
+    "entry_id": 5484540857,
+    "published_at": "2026-12-17T23:39:53Z",
+    "first_seen_at": "2026-12-18T00:40:40.188971Z",
+    "source_name": "Andrew Gelman (Statistical Modeling, Causal Inference, and Social Science)",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/17/cmdstanr-1-0-is-now-officially-released/",
+    "title_orig": "CmdStanR 1.0 is now officially released!",
+    "title_cs": "CmdStanR 1.0 byl oficiálně vydán!",
+    "summary_cs": "Byla oficiálně vydána verze 1.0 balíčku CmdStanR, která představuje dosud největší aktualizaci od jeho vzniku. Software lze instalovat prostřednictvím R-universe nebo GitHubu a přináší řadu zásadních změn, nových funkcí i oprav chyb. Pro optimální fungování se doporučuje aktualizovat také související balíčky jako brms (verze 2.24.0 a novější) či instantiate (0.2.4 a novější). Autor rovněž zmiňuje nástroj nutpie, který umožňuje efektivnější kompilaci a spouštění modelů Stan s vylepšeným schématem adaptace přímo z prostředí R. Tato vylepšení by se měla brzy objevit i v samotném rozhraní CmdStanR a CmdStanPy.",
+    "category": "Racionalita & Data",
+    "is_promo": false,
+    "summarized": true
   }
 }
