@@ -1,30 +1,4 @@
 {
-  "5476942102": {
-    "entry_id": 5476942102,
-    "published_at": "2026-12-11T01:31:38Z",
-    "first_seen_at": "2026-12-11T02:35:29.681887Z",
-    "source_name": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
-    "title_orig": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
-    "title_cs": "„Paradoxy utilitarismu“ nejsou výhradně utilitaristické",
-    "summary_cs": "Konvenční moudrost tvrdí, že utilitarismus trpí mnoha paradoxy, jako je Repugnant Conclusion (odporný závěr) nebo dilema mučení versus prach v oku, což vede kritiky k jeho odmítání. Autor však argumentuje, že tyto paradoxy nejsou specifické pro utilitarismus, ale pramení z nekonzistentnosti našeho obecného chápání pojmu „lepší“. Například u Repugnant Conclusion se postupnými logickými kroky dostáváme od světa s 5 miliardami velmi šťastných lidí ke světu s bilionem lidí, kteří jsou jen těsně nad hranicí nesnesitelnosti, přičemž každý krok se zdá být morálně správný. Tento problém musí řešit kdokoli, kdo má názor na hodnotu života, nikoli jen utilitaristé. Paradox odhaluje hlubší zmatek v tom, jak agregujeme štěstí a srovnáváme různé stavy světa, což je výzva pro jakýkoli morální systém.",
-    "category": "Racionalita & Data",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5476945346": {
-    "entry_id": 5476945346,
-    "published_at": "2026-12-11T01:43:03Z",
-    "first_seen_at": "2026-12-11T02:35:29.681887Z",
-    "source_name": "Platformer (Casey Newton)",
-    "url": "https://www.platformer.news/australia-teen-social-media-ban-report/",
-    "title_orig": "The first big social media ban isn't working",
-    "title_cs": "První velký zákaz sociálních sítí pro děti zatím příliš nefunguje",
-    "summary_cs": "Před australským zákazem sociálních sítí pro mladší 16 let uvedlo 83,9 % dotázaných dětí ve věku 10 až 15 let, že během předchozích čtyř týdnů použily některou z dotčených platforem. Po půl roce to bylo 81 %. Podle údajů australského regulátora eSafety tak podíl dětských uživatelů klesl jen mírně. U některých služeb dokonce vzrostl.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5477056834": {
     "entry_id": 5477056834,
     "published_at": "2026-12-11T05:00:00Z",
@@ -18091,6 +18065,19 @@
     "title_orig": "Why Brazil Should Fund Journalism as Digital Infrastructure with New Tax Proceeds",
     "title_cs": "Proč by Brazílie měla financovat žurnalistiku jako digitální infrastrukturu z výnosů nových daní",
     "summary_cs": "Brazílie zavádí novou 5% daň CIDE-Digital z příjmů velkých technologických firem z reklamy a dat, která má ročně vynést přibližně 1,2 miliardy dolarů. Zákon sice uvádí ekonomickou udržitelnost žurnalistiky jako jeden z cílů fondu, postrádá však jasná kritéria pro rozdělování prostředků. Situace v brazilských médiích je přitom kritická, když mezi lety 2013 a 2023 zaniklo 18 % pracovních míst v oboru a 45 % obcí nemá v roce 2025 žádný lokální zpravodajský zdroj. Problém prohlubují AI systémy, které bezplatně využívají novinářský obsah, přičemž návštěvnost webů z organického vyhledávání Google globálně klesla o 33 %. Studie ukazují, že zatímco velké deníky jako Folha de S.Paulo mohou OpenAI žalovat, malá nezávislá média v Brazílii čelí strukturálnímu rasismu a finanční nejistotě bez možnosti obrany.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5484609377": {
+    "entry_id": 5484609377,
+    "published_at": "2026-12-18T01:22:44Z",
+    "first_seen_at": "2026-12-18T02:28:28.557949Z",
+    "source_name": "Platformer (Casey Newton)",
+    "url": "https://www.platformer.news/7-predictions-for-2027/",
+    "title_orig": "7 predictions for 2027",
+    "title_cs": "7 předpovědí pro rok 2027",
+    "summary_cs": "Rok 2026 byl ve znamení dramatického pokroku v oblasti umělé inteligence, kdy modely OpenAI a Anthropic vyřešily prestižní matematické problémy jako Navier-Stokesovy rovnice či Riemannovu hypotézu. Investice technologických gigantů jako Amazon, Alphabet a Microsoft do AI projektů dosáhly rekordních 740 miliard dolarů a tržby společnosti Nvidia se v posledním čtvrtletí zdvojnásobily na 115,8 miliardy dolarů. Přestože automatizace zatím nezpůsobila masové propouštění, začíná omezovat pracovní příležitosti pro začínající pracovníky. Ve Spojených státech sílí odpor veřejnosti vůči AI, což se projevilo i v nedávných volbách, kde někteří kandidáti uspěli s programem moratoria na datová centra. Rok 2027 pravděpodobně přinese modely překonávající lidské schopnosti v dalších doménách a potenciální střety mezi administrativou Donalda Trumpa a Evropskou unií ohledně regulace technologií.",
     "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
