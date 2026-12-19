@@ -1,43 +1,4 @@
 {
-  "5478128826": {
-    "entry_id": 5478128826,
-    "published_at": "2026-12-12T04:30:34Z",
-    "first_seen_at": "2026-12-12T05:31:00.625655Z",
-    "source_name": "Latent Space / AINews",
-    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-    "title_orig": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-    "title_cs": "[AINews] GPT-6.3 Astra: Dárek k 11. narozeninám OpenAI je chytřejší, má 3x nižší náklady na úkol, nativní audio/video a skvělý 3D rendering",
-    "summary_cs": "OpenAI u příležitosti svého 11. výročí uvedla model GPT-6.3 Astra, který napravuje reputaci po vlažně přijaté verzi 6.2. Novinka přináší až desetinásobnou efektivitu nákladů v určitých úlohách a nativní porozumění audiu a videu bez nutnosti převodu. Klíčovou funkcí je „Persistent Mode“, který umožňuje modelu pracovat na jediném úkolu až 24 hodin, čímž zvyšuje úspěšnost při řešení složitých výzkumných matematických problémů ze 67,3 % na 78,5 %. V benchmarku Terminal-Bench Astra dosáhla skóre 67,3 %, čímž překonala Claude Fable 5.2 i Gemini 4 Neon, přičemž náklady na úkol u Astry činí 4,40 USD oproti téměř 50 USD u konkurence. Předplatitelé plánů Plus a Pro získají třikrát vyšší limity využití než u předchozí verze.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478131698": {
-    "entry_id": 5478131698,
-    "published_at": "2026-12-12T05:00:00Z",
-    "first_seen_at": "2026-12-12T05:31:00.625655Z",
-    "source_name": "Follow the Money (NL)",
-    "url": "https://www.ftm.nl/artikelen/overheden-willen-voorrang-op-het-stroomnet-voor-hun-datacenters-en-strijden-daarvoor-bij-de-rechter",
-    "title_orig": "Overheden willen voorrang op het stroomnet voor hun datacenters – en strijden daarvoor bij de rechter",
-    "title_cs": "Vlády chtějí pro svá datová centra přednost v rozvodné síti – a bojují o ni u soudu",
-    "summary_cs": "Nizozemský úřad pro spotřebitele a trhy (ACM) odmítl udělit vládním datovým centrům prioritní přístup k přetížené elektrické síti, což vyvolalo právní spor. Několik ministerstev se následně obrátilo na soud, aby si zajistilo digitální autonomii a možnost rozšiřovat svou infrastrukturu. Aktuální situace nutí státní orgány zvažovat přesun svých kapacit do zahraničí nebo využívání komerčních poskytovatelů. Žalující strany argumentují nutností zachovat suverenitu nad kritickými digitálními službami, které jsou na stabilním připojení k síti závislé.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478151097": {
-    "entry_id": 5478151097,
-    "published_at": "2026-12-12T05:20:13Z",
-    "first_seen_at": "2026-12-12T06:40:17.278018Z",
-    "source_name": "OKO.press (PL)",
-    "url": "https://oko.press/obiecuja-europie-renesans-prym-marine-le-pen",
-    "title_orig": "Pozują teraz na euroentuzjastów. Prym wiedzie Marine Le Pen, która przywołuje Machiavellego",
-    "title_cs": "Nyní se tváří jako euroentusiasté. Prim hraje Marine Le Pen, která se odvolává na Machiavelliho",
-    "summary_cs": "Evropští národní konzervativci a krajní pravice, reprezentovaní osobnostmi jako Marine Le Pen, Giorgia Meloni či Matteo Salvini, mění svou rétoriku a místo úpadku nyní věští renesanci Evropy. Pokud se těmto silám podaří v Evropské unii získat blokační menšinu, hrozí podle textu postupné rozmontovávání unijních struktur. Kampaň před klíčovým volebním cyklem v roce 2027 již naplno začala a tito aktéři v ní zaujímají nové strategické pozice.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5478152812": {
     "entry_id": 5478152812,
     "published_at": "2026-12-12T05:30:00Z",
@@ -18586,6 +18547,32 @@
     "title_cs": "Rozšiřujeme naše bezpečnostní opatření pro výzkum AI",
     "summary_cs": "Anthropic plánuje zablokovat výzkum předtrénování svého příštího modelu Opus a zpomalit, jak rychle se Claude zlepšuje ve výzkumu a vývoji velkých jazykových modelů. Důvody těchto kroků vysvětluje Sam McCandlish, odpovědný za bezpečnost při škálování. Text tak popisuje rozšíření bezpečnostních opatření ve výzkumu AI.",
     "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485878491": {
+    "entry_id": 5485878491,
+    "published_at": "2026-12-19T05:00:00Z",
+    "first_seen_at": "2026-12-19T05:27:21.369618Z",
+    "source_name": "Follow the Money (NL)",
+    "url": "https://www.ftm.nl/artikelen/dit-zijn-de-25-grootste-profiteurs-van-belasting-paradijs-nederland-in-2026",
+    "title_orig": "Dit zijn de 25 grootste profiteurs van belasting­paradijs Nederland in 2026",
+    "title_cs": "Toto je 25 největších profiteérů z nizozemského daňového ráje v roce 2026",
+    "summary_cs": "Nizozemsko zůstává daňovým rájem navzdory domácím i mezinárodním opatřením proti daňovým únikům velkých firem a obavám o podnikatelské prostředí. Nový žebříček 25 největších příjemců výhod letos poprvé vznikl ve spolupráci s katedrou daňového práva Univerzity v Leidenu. Obsahuje několik nových miliardových společností, které využívají nizozemské struktury k převádění značných finančních toků.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485879916": {
+    "entry_id": 5485879916,
+    "published_at": "2026-12-19T05:00:00Z",
+    "first_seen_at": "2026-12-19T05:27:21.369618Z",
+    "source_name": "CORRECTIV (DE)",
+    "url": "https://correctiv.org/aktuelles/gesundheit/2026/12/19/benzos-opiodie-krankenhauser-diebstahl/",
+    "title_orig": "Wenn Krankenhäuser für den „Benzo“-Rausch beklaut werden",
+    "title_cs": "Když jsou nemocnice okrádány kvůli „benzo“ rauši",
+    "summary_cs": "Benzodiazepiny jsou v nemocnicích potřebné, ale někdy se ztrácejí a na černém trhu se prodávají jako drogy. Tyto silné uklidňující léky mohou rychle vyvolat závislost. Investigace se zabývá krádežemi ve zdravotnictví a nemocnicemi, které ukazují, jak jim lze předcházet.",
+    "category": "Média & Dezinformace",
     "is_promo": false,
     "summarized": true
   }
