@@ -220,19 +220,6 @@
     "is_promo": false,
     "summarized": true
   },
-  "5478228043": {
-    "entry_id": 5478228043,
-    "published_at": "2026-12-12T04:07:00Z",
-    "first_seen_at": "2026-12-12T08:32:34.979009Z",
-    "source_name": "Valigia Blu (IT)",
-    "url": "https://www.valigiablu.it/afd-sassonia-anhalt-servizi-segreti-russia/",
-    "title_orig": "AfD al potere in Sassonia-Anhalt e i legami con la Russia: il fronte decisivo sono i servizi segreti",
-    "title_cs": "AfD u moci v Sasku-Anhaltsku a vazby na Rusko: Rozhodující frontou jsou tajné služby",
-    "summary_cs": "Zvolení Ulricha Siegmunda (AfD) ministerským předsedou Saska-Anhaltska staví německou demokracii do bezprecedentní situace, kdy strana označená za „potvrzeně pravicově extremistickou“ získává přímý vliv na lokální tajné služby. Spolkový úřad pro ochranu ústavy (BfV) již preventivně převedl agendu informátorů (V-Personen) v extremistických kruzích pod svou přímou správu, aby zabránil nové zemské vládě v odhalení těchto zdrojů. Napětí zvyšují také vazby AfD na Rusko, které jsou předmětem dlouhodobého sledování ze strany tajných služeb. V Sasku-Anhaltsku přitom AfD v září triumfovala se ziskem 43,8 % hlasů. Koncem prosince má navíc vstoupit v platnost reforma tajných služeb, která má za cíl posílit ochranu před vnitřními i vnějšími hrozbami.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
   "5478232240": {
     "entry_id": 5478232240,
     "published_at": "2026-12-12T08:13:05Z",
@@ -18401,11 +18388,11 @@
     "source_name": "Il Post (IT)",
     "url": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/",
     "title_orig": "Luigi Mangione è stato condannato a più di 35 anni di carcere",
-    "title_cs": "Luigi Mangione è stato condannato a più di 35 anni di carcere",
-    "summary_cs": "",
+    "title_cs": "Luigi Mangione byl odsouzen k více než 35 letům vězení",
+    "summary_cs": "Luigi Mangione byl v prvním procesu za vraždu Briana Thompsona odsouzen k více než 35 letům vězení. Podle titulku se rodině oběti omluvil a vyjádřil lítost.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485647255": {
     "entry_id": 5485647255,
