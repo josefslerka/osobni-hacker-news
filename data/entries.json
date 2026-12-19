@@ -17296,11 +17296,11 @@
     "source_name": "The Record (Recorded Future News)",
     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
     "title_orig": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-    "title_cs": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-    "summary_cs": "",
+    "title_cs": "Britský daňový úřad byl napaden hackery a 8,5 milionu lidí nikdy neinformoval o krádeži jejich dat",
+    "summary_cs": "Britský úřad pro ochranu osobních údajů pokáral daňový úřad HMRC za to, že neopravil snadno zneužitelnou chybu v serveru Oracle WebLogic. Zranitelnost CVE-2017-10271 byla zveřejněna už v roce 2017. Text uvádí, že kvůli hackerskému útoku nebylo o odcizení svých dat informováno 8,5 milionu lidí.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485291331": {
     "entry_id": 5485291331,
@@ -18115,11 +18115,11 @@
     "source_name": "Stratechery (Ben Thompson)",
     "url": "https://stratechery.com/2026/widgets-and-workbenches/",
     "title_orig": "2026.51: Widgets and Workbenches",
-    "title_cs": "2026.51: Widgets and Workbenches",
-    "summary_cs": "",
+    "title_cs": "2026.51: Widgety a pracovní stoly",
+    "summary_cs": "Zpráva OpenRouteru ukazuje, že rozšíření levnějších otevřených modelů umělé inteligence neznamená ústup výdajů na nejvýkonnější uzavřené modely. Otevřené modely představovaly v roce 2026 78 % spotřeby tokenů, zatímco uzavřené modely získaly téměř tři čtvrtiny celkových výdajů. Výdaje na uzavřené modely navíc od ledna do poloviny listopadu vzrostly téměř šestinásobně. Autoři newsletteru tento vývoj spojují s Jevonsovým paradoxem: zlevnění inteligence umožňuje nové aplikace, které mohou levné modely využívat pro většinu práce a nejpokročilejší modely pro složité úlohy. Newsletter zároveň shrnuje debatu o AI zařízeních, nové funkce OpenAI Skydive a widgety Claude i rozhovor s šéfem Amazonu Andym Jassym o investicích do AI a obchodních agentech.",
     "category": "AI & Tech",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485458492": {
     "entry_id": 5485458492,
@@ -18310,11 +18310,11 @@
     "source_name": "404 Media",
     "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
     "title_orig": "Flock To Delete Records That Show What Cops Use Flock For",
-    "title_cs": "Flock To Delete Records That Show What Cops Use Flock For",
-    "summary_cs": "",
+    "title_cs": "Flock smaže záznamy o tom, k čemu policie jeho systém používá",
+    "summary_cs": "Společnost Flock 1. ledna 2027 trvale smaže záznamy o používání svých kamerových systémů policií, které jsou starší než 1. leden 2025. Dosud uchovávala záznamy vyhledávání a auditní protokoly neomezeně dlouho; nově se mají automaticky mazat po dvou letech. Flock změnu zdůvodňuje rozdílnými zákony: ve Virginii se auditní záznamy obvykle mažou po dvou letech, zatímco v Utahu se uchovávají pět let. Tyto protokoly pomohly novinářům a komunitám odhalit například vyhledávání pro imigrační úřad ICE, sledování ženy po samostatně provedeném potratu i případy pronásledování bývalých partnerů. Zveřejnění auditů přispělo k veřejné debatě a některá města následně ukončila smlouvy s Flockem.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485573346": {
     "entry_id": 5485573346,
@@ -18586,6 +18586,19 @@
     "title_cs": "Internet selhal jako sociální technologie",
     "summary_cs": "Autor tvrdí, že internet před nástupem smartphonů a sociálních sítí fungoval jako únik z každodenního sociálního prostředí a umožňoval lidem najít vzdálené komunity se společnými zájmy. Starší mileniálové podle něj jako jediná generace zažili svět před internetem, jeho ranou podobu i dnešní všudypřítomnou síť. Průzkumy z nultých let spojovaly používání internetu s větším štěstím dospívajících, jeho idealizace však může přehlížet rizika sociálního třídění do názorových bublin a úpadku místní spolupráce. S rozšířením chytrých telefonů se internet otevřel masám a síťové efekty sociálních platforem přesunuly uživatele z rozptýlených webových komunit do několika hlavních kanálů. Autor rozlišuje právě tuto změnu od samotné firemní kontroly: podle něj sociální sítě zhoršily zkušenost především tím, že lidi uvěznily v interakcích s lidmi, s nimiž si nerozumějí, a jejich používání se stalo společensky nezbytným.",
     "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485822816": {
+    "entry_id": 5485822816,
+    "published_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T03:26:35.870190Z",
+    "source_name": "Anthropic News",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title_orig": "Expanding our safeguards on AI research",
+    "title_cs": "Rozšiřujeme naše bezpečnostní opatření pro výzkum AI",
+    "summary_cs": "Anthropic plánuje zablokovat výzkum předtrénování svého příštího modelu Opus a zpomalit, jak rychle se Claude zlepšuje ve výzkumu a vývoji velkých jazykových modelů. Důvody těchto kroků vysvětluje Sam McCandlish, odpovědný za bezpečnost při škálování. Text tak popisuje rozšíření bezpečnostních opatření ve výzkumu AI.",
+    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   }
