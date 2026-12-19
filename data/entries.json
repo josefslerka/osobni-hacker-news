@@ -1,108 +1,4 @@
 {
-  "5478333051": {
-    "entry_id": 5478333051,
-    "published_at": "2026-12-12T11:30:34Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "Il Post (IT)",
-    "url": "https://www.ilpost.it/2026/12/12/gotye-causa-doechii-canzone-base/",
-    "title_orig": "Il cantautore Gotye ha fatto causa alla rapper Doechii per aver usato senza permesso la sua canzone più famosa",
-    "title_cs": "Písničkář Gotye zažaloval rapperku Doechii za použití jeho nejslavnější písně bez povolení",
-    "summary_cs": "Belgicko-australský hudebník Gotye podal žalobu na americkou rapperku Doechii a vydavatelství Universal Music Group za porušení autorských práv k hitu „Somebody That I Used to Know“. Požaduje odškodné ve výši 10 milionů dolarů, neboť tvrdí, že nikdy nepovolil použití samplu své skladby v písni „Anxiety“ z roku 2025. Přestože rapperka veřejně děkovala za povolení při předávání cen Grammy, Gotye uvádí, že byl kontaktován až dva dny před vydáním a jednání nikdy nevedla k dohodě. Z písně „Anxiety“, která získala Grammy za nejlepší hudební video, prý nedostal ani dolar.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478336319": {
-    "entry_id": 5478336319,
-    "published_at": "2026-12-12T11:25:47Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255564/openai-komt-maand-na-gebruiksonvriendelijke-gpt-62-astra-met-opvolger.html",
-    "title_orig": "OpenAI komt maand na 'gebruiksonvriendelijke' GPT-6.2 Astra met opvolger",
-    "title_cs": "OpenAI přichází s nástupcem měsíc po „uživatelsky nepřívětivém“ GPT-6.2 Astra",
-    "summary_cs": "Společnost OpenAI vydala novou verzi svého vlajkového modelu GPT-6 Astra, která reaguje na negativní přijetí předchozí verze GPT-6.2 Astra uživateli. Nový model přináší schopnost přímého zpracování zvuku a videa bez prostředníků. Generální ředitel Sam Altman uvedl, že tato aktualizace byla navržena tak, aby adresovala konkrétní kritické body a nedostatky předchůdce. Cílem je zlepšit uživatelskou zkušenost, která byla u předchozí varianty hodnocena jako nedostatečná.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478344968": {
-    "entry_id": 5478344968,
-    "published_at": "2026-12-12T11:45:27Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "Data For Science (Bruno Gonçalves)",
-    "url": "https://data4sci.substack.com/p/the-decreasing-cost-of-intelligence",
-    "title_orig": "The decreasing cost of intelligence",
-    "title_cs": "Klesající náklady na inteligenci",
-    "summary_cs": "Náklady na provoz velkých jazykových modelů (LLM) se v posledních dvou letech dramaticky snížily, přičemž u některých úkolů došlo až k 800násobnému poklesu ceny. Zatímco v září 2024 stála odpověď na náročné otázky z benchmarku GPQA u modelu o1 zhruba 0,25 dolaru, v dubnu 2026 zvládl model Gemma 4 31B stejný úkol za 0,00031 dolaru. Vývojáři mohou výrazně ušetřit správnou volbou modelu nebo nastavením úrovně „úsilí“ (thinking effort), které ovlivňuje počet vnitřních tokenů při uvažování. Například model Claude Fable 5.2 při nízkém úsilí dosahuje podobných výsledků jako Claude Sonnet 5.5 při maximálním nastavení, ale za třetinovou cenu.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478345586": {
-    "entry_id": 5478345586,
-    "published_at": "2026-12-12T11:48:47Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "OKO.press (PL)",
-    "url": "https://oko.press/na-zywo/na-zywo-relacja/serbia-wybuchy-w-zakladzie-zbrojeniowym",
-    "title_orig": "Serbia: wybuchy w zakładzie zbrojeniowym",
-    "title_cs": "Srbsko: výbuchy ve zbrojovce",
-    "summary_cs": "V noci na 12. prosince došlo k sérii silných explozí ve zbrojním závodě „Prva Iskra“ v obci Barič nedaleko srbského Bělehradu. Tragická událost si vyžádala jednu oběť na životě a nejméně 700 zraněných osob. V reakci na tento incident byl na území obce Obrenovac, pod kterou továrna spadá, vyhlášen výjimečný stav. Příčiny výbuchů v tomto strategickém podniku jsou předmětem vyšetřování.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478347372": {
-    "entry_id": 5478347372,
-    "published_at": "2026-12-12T12:00:00Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "Pew Research Center",
-    "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-12-26/",
-    "title_orig": "🏠 Who are America’s stay-at-home parents?",
-    "title_cs": "🏠 Kdo jsou američtí rodiče v domácnosti?",
-    "summary_cs": "Tento týdenní přehled Pew Research Center přináší nejnovější zjištění z výzkumů veřejného mínění a sociologických šetření v USA. Jedním z témat je analýza demografického složení a postavení rodičů, kteří zůstávají v domácnosti. Vedle toho newsletter zmiňuje výsledky průzkumu o popularitě mezinárodních kuchyní, ve kterém italské jídlo získalo nejvíce pozitivních hodnocení ze všech dotazovaných národních kuchyní.",
-    "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478349849": {
-    "entry_id": 5478349849,
-    "published_at": "2026-12-12T12:00:00Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "404 Media",
-    "url": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
-    "title_orig": "Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover",
-    "title_cs": "Jako my: Vědci zjistili, že paviáni si rádi hrají hry na dotykových obrazovkách",
-    "summary_cs": "Nová studie francouzských vědců z primatologické stanice CNRS přinesla první přímý důkaz o tom, že i zvířata mohou projevovat zvědavost poháněnou procesem učení, podobně jako lidé. Při experimentu s dotykovými obrazovkami dostali paviáni možnost plnit úkoly různé obtížnosti za odměnu v podobě jídla. Zatímco většina z 22 testovaných jedinců preferovala jednoduché úkoly pro snadný zisk potravy, dvě samice, Mako a Lome, si dobrovolně vybíraly složitější varianty s více rušivými prvky. To naznačuje, že tito jedinci mohou oceňovat samotný proces mistrovství a učení více než vnější odměnu. Studie dále informuje o objevu možných exoměsíců pomocí dalekohledu Jamese Webba a o nálezu nejstaršího kadidla v Saúdské Arábii, starého 7 000 let.",
-    "category": "Média & Dezinformace",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478353807": {
-    "entry_id": 5478353807,
-    "published_at": "2026-12-12T11:59:12Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "Tweakers (NL)",
-    "url": "https://tweakers.net/nieuws/255566/id-bedrijf-lekt-identiteitsbewijzen-van-klanten-van-saxo-bank.html",
-    "title_orig": "ID-bedrijf lekt identiteitsbewijzen van klanten van Saxo Bank",
-    "title_cs": "ID firma unikla identifikační doklady klientů Saxo Bank",
-    "summary_cs": "Při úniku dat u společnosti zajišťující ověřování identity došlo k odcizení osobních údajů omezeného počtu klientů investiční banky Saxo Bank. Podle dostupných informací se jedná o kopie identifikačních průkazů a cestovních pasů. Tento incident podtrhuje rizika spojená s outsourcingem citlivých procesů ověřování identity třetím stranám.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478360874": {
-    "entry_id": 5478360874,
-    "published_at": "2026-12-12T12:21:28Z",
-    "first_seen_at": "2026-12-12T12:34:55.463039Z",
-    "source_name": "Ahead of AI (Sebastian Raschka)",
-    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-    "title_orig": "How US and Chinese LLMs Build on Each Other",
-    "title_cs": "Jak se americké a čínské LLM modely vzájemně doplňují",
-    "summary_cs": "Analýza vzájemného ovlivňování amerických a čínských laboratoří při vývoji velkých jazykových modelů (LLM) ukazuje, že otevřené modely na obou stranách těží z architektonických inovací té druhé. Příkladem jsou rotační poziční embeddingy (RoPE), které do mechanismu pozornosti přidávají explicitní informace o pozici tokenů. Tento koncept poprvé navrhl Jianlin Su s kolegy z čínské společnosti Zhuiyi Technology v roce 2021. Původní práce o modelu LLaMA od americké společnosti Meta tento čínský přínos výslovně cituje jako základ svého designu. Dnes využívá RoPE téměř každý moderní model založený na architektuře transformer, což dokládá hlubokou propojenost globálního výzkumu v oblasti umělé inteligence.",
-    "category": "AI & Tech",
-    "is_promo": false,
-    "summarized": true
-  },
   "5478376822": {
     "entry_id": 5478376822,
     "published_at": "2026-12-12T12:29:52Z",
@@ -698,19 +594,6 @@
     "title_cs": "Jedno město, dvě velmi odlišné demonstrace",
     "summary_cs": "V sobotu se v Tel Avivu konaly dvě názorově protichůdné akce, které ilustrují napětí v izraelské společnosti. První z nich bylo pokojné shromáždění na podporu nové izraelské vlády, zatímco druhou tvořil pravicový protest, který vyústil v násilné střety s policií. Události ukazují hlubokou polarizaci ohledně směřování země a postojů k exekutivě. Bezpečnostní složky musely zasahovat, aby situaci v ulicích města stabilizovaly. Rozdílný průběh obou akcí podtrhuje aktuální politický neklid v Izraeli.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5478987163": {
-    "entry_id": 5478987163,
-    "published_at": "2026-12-12T11:31:47Z",
-    "first_seen_at": "2026-12-13T08:32:59.340494Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/articles/1119120/",
-    "title_orig": "Почему в ИТ больше не будет как раньше. И что с этим делать",
-    "title_cs": "Proč v IT už nic nebude jako dřív. A co s tím dělat",
-    "summary_cs": "V IT sektoru nastala podle Alexandra Šišenina, spoluzakladatele společnosti JayJoy, situace „dokonalé bouře“, kdy dosavadní faktory rychlého růstu příjmů přestávají fungovat. Trh se potýká s krizí nadvýroby méně zkušených specialistů a následky umělého navyšování seniorních pozic (tzv. inflace gradů). Šišenin, který vychází ze své zkušenosti podnikatele i bývalého zaměstnance, tvrdí, že současná situace není jen dočasným výkyvem, ale novou realitou. Článek slibuje analýzu příčin tohoto stavu a konkrétní rady pro adaptaci v měnícím se prostředí. Krize je zde vnímána především jako příležitost pro ty, kteří dokážou změny přijmout a jednat.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -1465,19 +1348,6 @@
     "title_cs": "Itálie poprvé vyhrála mistrovství světa ve fotbale hráčů do 17 let",
     "summary_cs": "Italský národní tým dosáhl historického úspěchu, když poprvé v historii zvítězil na mistrovství světa ve fotbale v kategorii do 17 let. Ve finálovém utkání se Italové utkali se španělským výběrem, který dokázali porazit výsledkem 3:1. Tento triumf představuje pro italský mládežnický fotbal významný milník. Text stručně informuje o konečném skóre a soupeři v závěrečném zápase turnaje. Itálie tak potvrdila svou pozici v mezinárodní fotbalové špičce i v této věkové kategorii.",
     "category": "Ekonomie & Geopolitika",
-    "is_promo": false,
-    "summarized": true
-  },
-  "5479329017": {
-    "entry_id": 5479329017,
-    "published_at": "2026-12-12T12:00:49Z",
-    "first_seen_at": "2026-12-13T18:31:57.781783Z",
-    "source_name": "Habr Best Daily (RU)",
-    "url": "https://habr.com/ru/companies/selectel/articles/1115202/",
-    "title_orig": "Как в 1988 году обычный Ту-155 превратили в летающий термос на водороде",
-    "title_cs": "Jak se v roce 1988 obyčejné Tu-155 proměnilo v létající termosku na vodík",
-    "summary_cs": "V roce 1988 se sovětský letoun Tu-155 stal prvním dopravním letadlem na světě, které vzlétlo s pohonem na kapalný vodík. Namísto sedadel v zadní části kabiny byl instalován obří izolovaný rezervoár udržující palivo při extrémní teplotě -253 °C. Vývoj motoru probíhal v Kujbyševě pod vedením expertů, kteří dříve pracovali na pohonných jednotkách pro měsíční rakety. Přestože Airbus plánuje nasazení vodíkových letadel až po roce 2040, tento experimentální stroj již před téměř čtyřiceti lety úspěšně řešil problémy s vypařováním paliva a rizikem požáru. Po testech s vodíkem byl letoun upraven na pohon zemním plynem, se kterým doletěl až do Nice, sériové výroby se však nikdy nedočkal.",
-    "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
   },
@@ -16088,10 +15958,10 @@
     "url": "https://vladafoltan.substack.com/p/demokrate-necekaji-epstein-files",
     "title_orig": "‼️🔥 Demokraté nečekají, Epstein Files Transparency Act II už má následky.",
     "title_cs": "‼️🔥 Demokraté nečekají, Epstein Files Transparency Act II už má následky.",
-    "summary_cs": "",
+    "summary_cs": "Kongres podle článku přehlasoval Trumpovo veto zákona Epstein Files Transparency Act II drtivou většinou: ve Sněmovně poměrem 415:5 a v Senátu 98:1. Robert Garcia následně požádal ministerstvo spravedlnosti o rozsáhlé materiály ke kauze Jeffreyho Epsteina, včetně dokumentů týkajících se Donalda Trumpa, a stanovil termín 24. prosince 2026. Garcia uvádí, že ministerstvo dosud předalo asi 33 tisíc stran, z nichž většina byla veřejná, zatímco přibližně 2,5 milionu stran nadále zadržuje. Ministerstvo oznámilo, že zákon napadne u soudu, avšak samotná žaloba podle textu jeho účinnost nepozastaví; soud by ji mohl dočasně pozastavit zvláštním rozhodnutím. Článek také cituje republikána Thomase Massieho, který hájí ustanovení umožňující státním vrchním žalobcům žalovat federální vládu s odkazem na obdobnou úpravu v Laken Riley Act.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485148934": {
     "entry_id": 5485148934,
@@ -17478,11 +17348,11 @@
     "source_name": "Grasping Reality (Brad DeLong)",
     "url": "https://braddelong.substack.com/p/partial-crosspost-ian-millhiser-the",
     "title_orig": "(PARTIAL-)CROSSPOST: IAN MILLHISER: The Supreme Court Is Wasting Its Time on Donald Trump’s Personal Legal Problems",
-    "title_cs": "(PARTIAL-)CROSSPOST: IAN MILLHISER: The Supreme Court Is Wasting Its Time on Donald Trump’s Personal Legal Problems",
-    "summary_cs": "",
+    "title_cs": "(ČÁSTEČNÝ CROSSPOST) IAN MILLHISER: Nejvyšší soud ztrácí čas osobními právními problémy Donalda Trumpa",
+    "summary_cs": "Nejvyšší soud USA se rozhodl projednat Trumpovo odvolání ve sporu s E. Jean Carrollovou, přestože právní otázka má podle komentáře jen malý obecný význam. Porota přiznala Carrollové 83,3 milionu dolarů za Trumpovy pomlouvačné výroky a nižší soudy odmítly pozdní pokus nahradit Trumpa jako žalovaného Spojenými státy podle Westfallova zákona. Ian Millhiser tvrdí, že Trumpovi právníci zmeškali lhůtu a že budoucí právníci mohou této chybě snadno předejít, takže případ nepředstavuje zásadní precedens. Zároveň upozorňuje, že projednávání může vyostřit politické spory kolem soudu, který má konzervativní většinu 6 ku 3. Brad DeLong bez doložených alternativních vysvětlení spekuluje, že cílem většiny je Trumpovi v případu pomoci.",
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5485425702": {
     "entry_id": 5485425702,
@@ -18648,11 +18518,11 @@
     "source_name": "Microsiervos (ES)",
     "url": "http://www.microsiervos.com/archivo/humor/firefox-anuncio-memes-internet.html",
     "title_orig": "Un anuncio de Firefox recupera memes míticos de internet al ritmo del «Dragostea din tei»",
-    "title_cs": "Un anuncio de Firefox recupera memes míticos de internet al ritmo del «Dragostea din tei»",
-    "summary_cs": "",
+    "title_cs": "Reklama Firefoxu oživuje legendární internetové memy za doprovodu „Dragostea din tei“",
+    "summary_cs": "Reklama Firefoxu s názvem „Welcome Back“ láká uživatele k návratu ke staršímu prohlížeči Mozilly a připomíná známé internetové memy. Objevují se v ní mimo jiné Matt z videí „Where the Hell is Matt“, takzvaná Psychopatická přítelkyně, dítě z videa Numa Numa i preparátor Chuck Testa. Hudebním doprovodem je píseň „Dragostea din tei“ rumunské skupiny O-Zone. Text zasazuje propagaci do konkurenčního prostředí, kde má Chrome 70% podíl, Safari 16 %, Edge 5 % a Firefox 2,5 % celosvětového trhu, respektive 6 % na počítačích.",
     "category": "Racionalita & Data",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5486068688": {
     "entry_id": 5486068688,
@@ -18674,11 +18544,11 @@
     "source_name": "OKO.press (PL)",
     "url": "https://oko.press/na-zywo/na-zywo-relacja/trump-grozi-korei-poludniowej-wycofaniem-amerykanskich-wojsk",
     "title_orig": "Trump grozi Korei Południowej wycofaniem amerykańskich wojsk",
-    "title_cs": "Trump grozi Korei Południowej wycofaniem amerykańskich wojsk",
-    "summary_cs": "",
+    "title_cs": "Trump hrozí Jižní Koreji stažením amerických vojsk",
+    "summary_cs": "Donald Trump pohrozil Jižní Koreji stažením amerických vojsk a spojil obranné závazky s obchodní bilancí. Novinářům řekl, že USA nemohou obchodovat se zemí, s níž mají obchodní deficit, a zároveň nést náklady na její obranu. Současně klade Soulu podmínky a odkazuje na dobré vztahy s Kim Čong-unem.",
     "category": "Média & Dezinformace",
     "is_promo": false,
-    "summarized": false
+    "summarized": true
   },
   "5486084785": {
     "entry_id": 5486084785,
@@ -18705,5 +18575,83 @@
     "category": "Ekonomie & Geopolitika",
     "is_promo": false,
     "summarized": true
+  },
+  "5486105370": {
+    "entry_id": 5486105370,
+    "published_at": "2026-12-19T11:49:31Z",
+    "first_seen_at": "2026-12-19T12:27:53.996688Z",
+    "source_name": "Tweakers (NL)",
+    "url": "https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html",
+    "title_orig": "Minister VS wil dat chipmakers gesmokkelde AI-chips op afstand bricken",
+    "title_cs": "Nizozemský ministr chce, aby výrobci na dálku znefunkčnili pašované čipy s umělou inteligencí",
+    "summary_cs": "Americká vláda připravuje nová pravidla proti pašování čipů, uvedl ministr obchodu Howard Lutnick při slyšení v Senátu. Chce, aby výrobci mohli na dálku znefunkčnit AI čipy, které jsou propašovány do zemí, jako je Čína.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5486111751": {
+    "entry_id": 5486111751,
+    "published_at": "2026-12-19T12:03:00Z",
+    "first_seen_at": "2026-12-19T12:27:53.996688Z",
+    "source_name": "Il Post (IT)",
+    "url": "https://www.ilpost.it/2026/12/19/dune-cina/",
+    "title_orig": "In Cina il nuovo “Dune” ha problemi ancora prima di uscire",
+    "title_cs": "Nová Duna má v Číně problémy ještě před uvedením",
+    "summary_cs": "V Číně byly náhle zrušeny předpremiérové projekce nového filmu Duna. Jako možný důvod se uvádějí odkazy ve filmu na dalajlamu.",
+    "category": "Ekonomie & Geopolitika",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5486113593": {
+    "entry_id": 5486113593,
+    "published_at": "2026-12-19T12:00:00Z",
+    "first_seen_at": "2026-12-19T12:27:53.996688Z",
+    "source_name": "404 Media",
+    "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+    "title_orig": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+    "title_cs": "Vědci zjistili, že chování psů a lidí vychází ze stejných genů",
+    "summary_cs": "Studie 1 089 dospělých retrívrů zjistila, že některé genetické vzorce spojené s povahovými rysy psů se překrývají s genovými soubory spojovanými s lidskou psychikou. Vědci sledovali například smělost a společenskost při úkolech zahrnujících hledání ukrytých pamlsků či reakce na nové a překvapivé podněty. Překryv se týkal mimo jiné smělosti a lidských temperamentových rysů, jako jsou spolehlivost a citlivost. Výsledky podle výzkumníků mohou mít význam pro šlechtění pracovních psů a možnost geneticky předpovídat jejich temperament.",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5486117887": {
+    "entry_id": 5486117887,
+    "published_at": "2026-12-19T11:49:00Z",
+    "first_seen_at": "2026-12-19T12:27:53.996688Z",
+    "source_name": "Heise Online Top (DE)",
+    "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "title_orig": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+    "title_cs": "Shelly Cloud: obnovení přihlašovacích údajů po kybernetickém incidentu",
+    "summary_cs": "Uživatelé Shelly Cloud, který slouží například k dálkovému ovládání domácí automatizace, si kvůli IT incidentu musí vytvořit nové přihlašovací údaje.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5486122470": {
+    "entry_id": 5486122470,
+    "published_at": "2026-12-18T09:05:59Z",
+    "first_seen_at": "2026-12-19T12:27:53.996688Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/timeweb/articles/1120608/",
+    "title_orig": "Первый массовый советский мультиметр",
+    "title_cs": "První masový sovětský multimetr",
+    "summary_cs": "TT-1 byl prvním masově vyráběným sovětským kombinovaným měřicím přístrojem a odstartoval historii tamních ručičkových multimetrů. Článek slibuje ukázat, co přístroj uměl a jak se používal. Autor jej také rozebírá, obnovuje jeho funkčnost a zkoumá, zda se dá využít i dnes.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5486125524": {
+    "entry_id": 5486125524,
+    "published_at": "2026-12-19T12:03:42Z",
+    "first_seen_at": "2026-12-19T12:27:53.996688Z",
+    "source_name": "OKO.press (PL)",
+    "url": "https://oko.press/wegry-sprzataja-po-orbanie-miliony-odkopane-w-lesie",
+    "title_orig": "Węgry sprzątają po Orbánie. Miliony odkopane w lesie",
+    "title_cs": "Węgry sprzątają po Orbánie. Miliony odkopane w lesie",
+    "summary_cs": "",
+    "category": "Média & Dezinformace",
+    "is_promo": false,
+    "summarized": false
   }
 }
