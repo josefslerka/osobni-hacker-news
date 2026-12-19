@@ -3382,5 +3382,14 @@
     "requests": 12,
     "measured_requests": 12,
     "cost_microusd": 6909
+  },
+  {
+    "run_id": 50419530472,
+    "attempt": 1,
+    "recorded_at": "2026-12-19T00:40:09.952869Z",
+    "model": "openai/gpt-6-luna",
+    "requests": 12,
+    "measured_requests": 12,
+    "cost_microusd": 7557
   }
 ]

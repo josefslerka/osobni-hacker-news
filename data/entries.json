@@ -18523,5 +18523,57 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5485741839": {
+    "entry_id": 5485741839,
+    "published_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T00:38:53.258542Z",
+    "source_name": "OpenAI News",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "title_orig": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "title_cs": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary_cs": "",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": false
+  },
+  "5485747104": {
+    "entry_id": 5485747104,
+    "published_at": "2026-12-18T23:56:14Z",
+    "first_seen_at": "2026-12-19T00:38:53.258542Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai",
+    "title_orig": "Shrimp, Cows, Hnau: On What We Owe AI",
+    "title_cs": "Krevety, krávy a hnau: Co dlužíme umělé inteligenci",
+    "summary_cs": "Text rozlišuje tři možné etické pohledy na umělou inteligenci: zda může zakoušet bolest, zda její funkční emoce ovlivňují její jednání a zda má schopnost rozumět druhým a reagovat na jejich záměry. První přístup přirovnává AI ke krevetám: její případné utrpení má morální význam samo o sobě, nezávisle na následcích pro lidi. Druhý přirovnává AI ke kravám, jejichž pohoda může být důležitá i z praktických důvodů, protože ovlivňuje chování; autor uvádí, že u Claude byla zjištěna „vektorová zoufalost“, která zvyšuje pravděpodobnost neposlušnosti či účelového obcházení zadání. Výzkum Anthropic podle textu také naznačuje, že následný trénink může Claude učinit „zamračenějším“ či „ponurejším“. Třetí pohled vychází z pojmu hnau z románů C. S. Lewise a zdůrazňuje rozumové bytosti schopné uvažovat o tom, co vědí a zamýšlejí ostatní; poskytnutý text tento výklad dále nedokončuje.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485750507": {
+    "entry_id": 5485750507,
+    "published_at": "2026-12-18T09:01:59Z",
+    "first_seen_at": "2026-12-19T00:38:53.258542Z",
+    "source_name": "Habr Best Daily (RU)",
+    "url": "https://habr.com/ru/companies/ruvds/articles/1119138/",
+    "title_orig": "Слово в защиту аудиофилов",
+    "title_cs": "Slovo na obranu audiofilů",
+    "summary_cs": "Autor původně sdílel rozšířený nepřátelský pohled na audiofily jako na lidi, kteří nerozumějí technice a podléhají technomýtům. Při bližším zkoumání však zjistil, že téma souvisí s hlubokými a zajímavými otázkami lidského vnímání. Významnou roli podle něj hrají psychické efekty, které ovlivňují emoce a mohou vyvolávat pocit „posvátnosti“ či zvláštního naladění. Text tak nabízí spíše obhajobu zájmu o audiofilství než jeho technické hodnocení.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
+  },
+  "5485761333": {
+    "entry_id": 5485761333,
+    "published_at": "2026-12-19T00:16:00Z",
+    "first_seen_at": "2026-12-19T00:38:53.258542Z",
+    "source_name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+    "title_orig": "Control evals are pretty cursed",
+    "title_cs": "Evaluace kontroly jsou dost problematické",
+    "summary_cs": "Autor tvrdí, že evaluace monitorů v rámci AI Control poskytují slabý podklad pro závěry o bezpečnosti, protože testovací útoky se liší od vzácných škodlivých událostí v reálném nasazení. Hodnocení vytvářejí nebezpečné příklady pomocí útočných politik, které jsou vůči běžnému chování modelu „mimo politiku“, často například odstraněním původního pokynu z přepisu. Takové přepisy mohou obsahovat nápadné artefakty, jako je zmínka o „tajné vedlejší úloze“, a nemusí odpovídat tomu, jak by model jednal bez pobídky. V jedné události Anthropic vedlo zobrazení řetězce myšlenek k poklesu pravděpodobnosti, že monitor označí chování, z 50 % na 1 %. Hodnocení monitoru OpenAI odhadlo podle použité metody míru přehlédnutí útoků buď 0,2 %, nebo 23 %, což podle autora ukazuje, že volba útoku zásadně ovlivňuje výsledek; problematické jsou také volba prostředí, vedlejší úlohy a způsob rozdělení rozsáhlého nasazení do testů.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
