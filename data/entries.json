@@ -18575,5 +18575,18 @@
     "category": "AI & Tech",
     "is_promo": false,
     "summarized": true
+  },
+  "5485765735": {
+    "entry_id": 5485765735,
+    "published_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T01:26:31.336679Z",
+    "source_name": "OpenAI News",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title_orig": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "title_cs": "Jak malá poradenská firma pro správu majetku využívá ChatGPT, Codex a Dots",
+    "summary_cs": "Firma Abundance Wealth Counselors využívá umělou inteligenci k automatizaci administrativy, tvorbě vlastních nástrojů a včasnému zachycování problémů. Text však neuvádí další podrobnosti ani konkrétní výsledky tohoto nasazení.",
+    "category": "AI & Tech",
+    "is_promo": false,
+    "summarized": true
   }
 }
